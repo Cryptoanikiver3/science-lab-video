@@ -1,0 +1,52 @@
+name: SCIENCE LAB independent Chinese Hindi audio audit
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/independent-asr-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: science-lab-independent-asr
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [zh, hi]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free local audit tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install numpy soundfile Pillow 'faster-whisper==1.2.1' opencc-python-reimplemented
+      - name: Retrieve exact existing audit input
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANG_CODE: ${{ matrix.language }}
+        run: |
+          test "$(gh run view 47603914856 --repo "$GITHUB_REPOSITORY" --json headSha --jq .headSha)" = 0e287f75266599d7de30ea3161a3ee60284b357c
+          test "$(gh run view 47603914856 --repo "$GITHUB_REPOSITORY" --json conclusion --jq .conclusion)" = success
+          gh run download 47603914856 --repo "$GITHUB_REPOSITORY" --name "science-lab-v8-${LANG_CODE}-review" --dir "audit/$LANG_CODE"
+      - name: Diagnose script mismatch and stronger recognizer
+        env:
+          LANG_CODE: ${{ matrix.language }}
+        run: python independent_asr_audit.py --folder "audit/$LANG_CODE" --language "$LANG_CODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: independent-asr-${{ matrix.language }}
+          path: audit/${{ matrix.language }}/independent_asr_audit.json
+          retention-days: 7
+          if-no-files-found: warn
