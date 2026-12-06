@@ -4,7 +4,9 @@ from pathlib import Path
 from unittest.mock import patch
 from urllib.request import Request, urlopen
 from urllib.parse import urlencode, urlsplit
-from urllib.error import HTTPError
+from urllib.error import HTTPError, URLError
+from http.client import HTTPException
+import socket
 import numpy as np
 import soundfile as sf
 import quality_multilingual as q
@@ -102,15 +104,26 @@ def find_asset(videos,marker,tag):
     v=matches[0]
     require(v["status"]["privacyStatus"]=="private" and not v["status"].get("publishAt"),"existing asset not unscheduled private")
     return v["id"]
+def upload_location(value):
+    require(isinstance(value,str) and bool(value),"upload session header missing")
+    u=urlsplit(value)
+    require(u.scheme=="https" and u.hostname in ("www.googleapis.com","youtube.googleapis.com") and not u.username and not u.password and u.port in (None,443) and u.path=="/upload/youtube/v3/videos" and not u.fragment,"unsafe upload URL")
+    return value
 def resumable_video(token,path,metadata):
     size=path.stat().st_size
     require(0<size<200_000_000,"media size outside gate")
-    endpoint=UPLOAD+"videos?"+urlencode({"part":"snippet,status","uploadType":"resumable","notifySubscribers":"false"})
+    require(metadata.get("status",{}).get("privacyStatus")=="private" and "publishAt" not in metadata["status"],"private upload gate")
+    # For modest files use the same multipart protocol as the proven smoke test.
+    # Do not attempt a second upload following an uncertain write.
+    if size<=20_000_000:
+        print(json.dumps({"transport":"multipart","bytes":size,"phase":"video_insert"}),flush=True)
+        return multipart(token,"videos",{"part":"snippet,status","notifySubscribers":"false"},metadata,path.read_bytes(),"video/mp4")["id"]
+    print(json.dumps({"transport":"resumable","bytes":size,"phase":"session_init"}),flush=True)
+    endpoint="https://www.googleapis.com/upload/youtube/v3/videos?"+urlencode({"part":"snippet,status","uploadType":"resumable","notifySubscribers":"false"})
     req=Request(endpoint,data=json.dumps(metadata,ensure_ascii=False).encode(),headers={"Authorization":"Bearer "+token,"Content-Type":"application/json; charset=UTF-8","X-Upload-Content-Type":"video/mp4","X-Upload-Content-Length":str(size)},method="POST")
     try:
-        with urlopen(req,timeout=30) as r: location=r.headers["Location"]
-        u=urlsplit(location)
-        require(u.scheme=="https" and u.hostname in ("www.googleapis.com","youtube.googleapis.com") and not u.username and not u.password,"unsafe upload URL")
+        with urlopen(req,timeout=30) as r: location=upload_location(r.headers.get("Location"))
+        print(json.dumps({"phase":"session_initialized"}),flush=True)
         req=Request(location,data=path.read_bytes(),headers={"Authorization":"Bearer "+token,"Content-Type":"video/mp4","Content-Length":str(size)},method="PUT")
         with urlopen(req,timeout=180) as r:return json.load(r)["id"]
     except HTTPError as e:raise RuntimeError("Google video HTTP "+str(e.code)) from None
@@ -124,11 +137,14 @@ def stage(root,report):
     for p,h in report["files"].items():
         require(re.fullmatch(r"(main|short)(\.(en|es|zh|hi|ja))?\.(mp4|wav|srt)",p) is not None and sha(root/p)==h,"asset changed after audit")
     ep=q.read("episodes/coin-intuition-01.json")
+    print(json.dumps({"phase":"auth"}),flush=True)
     token=auth()
     result={}
     for k in KINDS:
         asset=root/(k+".mp4");marker="SL-"+report["files"][asset.name];tag="SCIENCE-LAB-V9-"+ep["id"]+"-"+k
+        print(json.dumps({"kind":k,"phase":"inventory"}),flush=True)
         vid=find_asset(inventory(token),marker,tag)
+        print(json.dumps({"kind":k,"phase":"inventory_reconciled","existing":bool(vid)}),flush=True)
         if not vid:
             title=ep["title"]+(" #Shorts" if k=="short" else "")
             desc="公平・独立なコインを仮定したコンピューター模擬実験と確率の科学。実物測定ではありません。\n参考論文: "+ep["source"]["authors"]+" ("+str(ep["source"]["year"])+"), "+ep["source"]["title"]+" "+ep["source"]["url"]+"\n"+tag+"\n"+marker
@@ -136,8 +152,10 @@ def stage(root,report):
             vid=resumable_video(token,asset,meta)
         require(re.fullmatch(r"[A-Za-z0-9_-]{11}",vid) is not None,"invalid video ID")
         private_video(token,vid,marker)
+        print(json.dumps({"kind":k,"phase":"private_video_verified"}),flush=True)
         states={}
         for l in SUBS:
+            print(json.dumps({"kind":k,"language":l,"phase":"caption_reconcile"}),flush=True)
             name="SCIENCE LAB "+l+" "+report["files"][k+"."+l+".srt"][:12]
             tracks=api(token,"captions",part="snippet",videoId=vid).get("items",[])
             matching=[c for c in tracks if c["snippet"].get("name")==name and c["snippet"].get("language")==l]
@@ -154,6 +172,21 @@ def stage(root,report):
         print(json.dumps({"kind":k,**result[k]},ensure_ascii=False),flush=True)
     return result
 class Tests(unittest.TestCase):
+    def test_upload_location(self):
+        self.assertEqual(upload_location("https://www.googleapis.com/upload/youtube/v3/videos?upload_id=test"),"https://www.googleapis.com/upload/youtube/v3/videos?upload_id=test")
+        for url in (None,"https://evil.example/upload/youtube/v3/videos","http://www.googleapis.com/upload/youtube/v3/videos","https://www.googleapis.com/other","https://www.googleapis.com:444/upload/youtube/v3/videos"):
+            with self.assertRaises(RuntimeError):upload_location(url)
+    def test_private_gate(self):
+        from tempfile import TemporaryDirectory
+        with TemporaryDirectory() as d:
+            p=Path(d)/"test.mp4";p.write_bytes(b"test")
+            with patch(__name__+".multipart") as send:
+                with self.assertRaises(RuntimeError):resumable_video("fake",p,{"status":{"privacyStatus":"public"}})
+                send.assert_not_called()
+                send.return_value={"id":"abcdefghijk"}
+                self.assertEqual(resumable_video("fake",p,{"status":{"privacyStatus":"private"}}),"abcdefghijk")
+                send.assert_called_once()
+
     def test_new(self):self.assertIsNone(find_asset([],"SL-a","tag"))
     def test_dedupe(self):
         v={"id":"id","snippet":{"description":"tag\nSL-a"},"status":{"privacyStatus":"private"}}
@@ -182,5 +215,8 @@ if __name__=="__main__":
         except Exception as e:
             msg=str(e)
             # Only audit runs on non-secret media may print diagnostic details.
-            print(msg[:300] if v.mode=="audit" else (msg if re.fullmatch(r"Google (?:write|video) HTTP [0-9]{3}",msg) else "Private staging stopped safely; verify existing assets before retry."))
+            safe_messages={"upload session header missing","unsafe upload URL","media size outside gate","private upload gate","package gate closed","asset changed after audit","channel mismatch","incomplete inventory","ownership mismatch","duplicate asset","episode already staged with different digest","existing asset not unscheduled private","video readback failed","private video verification failed","invalid video ID","duplicate caption","caption language mismatch","caption readback mismatch","repeated pagination token","pagination safety limit"}
+            if v.mode=="audit": print(msg[:300])
+            elif msg in safe_messages or re.fullmatch(r"Google (?:write|video) HTTP [0-9]{3}",msg): print(json.dumps({"safe_error":msg}),flush=True)
+            else: print(json.dumps({"error_type":type(e).__name__,"error":"Private staging stopped safely; verify existing assets before retry."}),flush=True)
             sys.exit(1)
