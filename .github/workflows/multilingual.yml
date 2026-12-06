@@ -18,7 +18,7 @@ jobs:
       matrix:
         language: [en, zh, hi, es]
     runs-on: ubuntu-24.04
-    timeout-minutes: 25
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,16 +30,57 @@ jobs:
         env:
           LANGUAGE_CODE: ${{ matrix.language }}
         run: |
-          python -m pip install -r requirements.txt
+          python -m pip install -r requirements.txt 'faster-whisper==1.2.1'
           if [ "$LANGUAGE_CODE" = zh ]; then python -m pip install 'misaki[zh]'; fi
       - name: Generate localized review media
         env:
           LANGUAGE_CODE: ${{ matrix.language }}
         run: |
           python video_engine_multilingual.py --language "$LANGUAGE_CODE" --output "out-v8/$LANGUAGE_CODE"
+      - name: Independent audio and subtitle audit
+        env:
+          LANGUAGE_CODE: ${{ matrix.language }}
+        run: python quality_multilingual.py inspect --folder "out-v8/$LANGUAGE_CODE"
       - uses: actions/upload-artifact@v4
         with:
           name: science-lab-v8-${{ matrix.language }}-review
           path: out-v8/${{ matrix.language }}/
+          retention-days: 7
+          if-no-files-found: error
+
+  align:
+    needs: render
+    if: github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg fonts-noto-cjk
+      - run: python -m pip install numpy soundfile Pillow
+      - uses: actions/download-artifact@v4
+        with:
+          name: science-lab-v8-en-review
+          path: input/en
+      - uses: actions/download-artifact@v4
+        with:
+          name: science-lab-v8-zh-review
+          path: input/zh
+      - uses: actions/download-artifact@v4
+        with:
+          name: science-lab-v8-hi-review
+          path: input/hi
+      - uses: actions/download-artifact@v4
+        with:
+          name: science-lab-v8-es-review
+          path: input/es
+      - name: Build common timeline and four audio-only tracks
+        run: python quality_multilingual.py align --root input --out out-aligned
+      - uses: actions/upload-artifact@v4
+        with:
+          name: science-lab-v9-studio-review
+          path: out-aligned/
           retention-days: 7
           if-no-files-found: error
