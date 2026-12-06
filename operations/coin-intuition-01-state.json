@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "coin-intuition-01",
   "policy": "multilingual_first_no_extra_cost",
-  "state": "V9_RENDER_COMPLETE_ASR_REAUDIT_AND_PLATFORM_AUDIO_GATE",
+  "state": "ALL_FOUR_ASR_SCREEN_PASS_PRIVATE_STAGING_PENDING",
   "approved_reference": {
     "run_id": 47597328901,
     "release": "v7-30b6bcb8ac914d93"
@@ -39,7 +39,7 @@
     "quota_remaining": null,
     "tracks_registration_capability": "official_Studio_only_route_found_not_account_verified",
     "public_video_ids": [],
-    "state": "blocked_pending_hindi_quality_and_audio_registration",
+    "state": "blocked_publication_pending_aligned_integrity_and_platform_audio_registration",
     "youtube_oauth_read_run": 47628470985,
     "private_write_run": 47629034413,
     "private_upload_verified": true,
@@ -76,12 +76,12 @@
     }
   ],
   "next": [
-    "Read Hindi independent ASR result; if failing diagnose actual transcript and TTS versus ASR without lowering threshold",
-    "Verify aligned media files, language and scientific review; no public release until passed",
-    "Verify official Studio audio upload eligibility and track registration; no unofficial API",
-    "Implement and verify actual guarded publishAt write only after audio and caption readiness",
-    "Confirm Instagram scheduled publication and comment permissions",
-    "Verify daily scheduled runs and monitor no-cost status"
+    "Check exact V9 package verification and stage run; if failure inspect logs and reconcile actual video state before retry",
+    "Verify scientific translation and listening separately from ASR; preserve owner approvals without claiming exact aligned files listened to",
+    "Verify Studio audio track access and register three secondary audio tracks per format with English original, five captions; no official Data API route for custom audio found",
+    "Implement and verify guarded publishAt only after all readiness evidence",
+    "Confirm Instagram real publication and comment permissions",
+    "Verify daily scheduled runs and no-cost status"
   ],
   "notes": "No public registration or quota claim without evidence. This ledger records observation, not automatic execution. User permits same-quality autonomous publication; extra cost remains prohibited.",
   "independent_asr": {
@@ -96,9 +96,16 @@
       "screen_pass": true
     },
     "hi": {
-      "status": "in_progress"
+      "status": "success",
+      "input_sha256": "1a8fbffa6d528c3301b46697266e306528cdb015dafa576c471d1699b30238b8",
+      "old_mean_raw": 0,
+      "new_mean": 0.8589099927169186,
+      "new_min": 0.6183574879227053,
+      "screen_pass": true,
+      "old_script_mismatch": "Arabic or Latin rather than Devanagari; unchanged audio"
     },
-    "human_listening_verified": false
+    "human_listening_verified": false,
+    "all_four_screen_pass": true
   },
   "operations": {
     "daily_workflow": ".github/workflows/youtube-daily-operations.yml",
@@ -111,5 +118,15 @@
     "actual_reply_verified": false,
     "reply_scope": "Five-language exact positive messages only; hold all other comments; daily maximum 3; no raw comment logs",
     "reservation_guard": "implemented_offline_tested_no_live_schedule_write"
+  },
+  "private_stage": {
+    "run_id": 47630917893,
+    "commit": "ac22df56db234ecd9efe179f02166bee13317b1e",
+    "status": "queued",
+    "expected_files": 20,
+    "verified_files": 0,
+    "private_upload_verified": false,
+    "captions_verified": false,
+    "public_release": false
   }
 }
