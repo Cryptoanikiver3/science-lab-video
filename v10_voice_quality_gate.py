@@ -10,6 +10,7 @@ import soundfile as sf
 from faster_whisper import WhisperModel
 from opencc import OpenCC
 from v10_japanese_anime_preview import get,post
+from v10_ja_pronunciation import spoken, verify_query, RULE_VERSION
 from video_engine_multilingual import make_voice,split_text,srt
 from quality_multilingual import parse_srt
 LANGS=("ja","en","zh","hi")
@@ -47,7 +48,10 @@ def normalize(raw,out):
 def synth_ja(text,config,sid,tmp):
     parts=[];cues=[];offset=0
     for phrase in split_text(text):
-        q=json.loads(post("audio_query",{"text":phrase,"speaker":sid}))
+        speech=spoken(phrase)
+        q=json.loads(post("audio_query",{"text":speech,"speaker":sid}))
+        proof=verify_query(q,speech)
+        print(json.dumps({"pronunciation":proof,"source":phrase,"speech":speech},ensure_ascii=False),flush=True)
         for k in ("speedScale","pitchScale","intonationScale","volumeScale","prePhonemeLength","postPhonemeLength","outputSamplingRate","outputStereo"):q[k]=config[k]
         p=tmp/"phrase.wav";p.write_bytes(post("synthesis",{"speaker":sid},json.dumps(q,ensure_ascii=False).encode()))
         x,rate=sf.read(p,dtype="float32");assert rate==24000 and x.ndim==1 and len(x)>0 and np.isfinite(x).all()
@@ -85,12 +89,12 @@ def scene_audit(lang,out):
         segments,_=model.transcribe(str(path),language=lang,task="transcribe",beam_size=5,condition_on_previous_text=False,vad_filter=False)
         actual=" ".join(seg.text for seg in segments)
         raw_score=SequenceMatcher(None,norm(text,lang),norm(actual,lang),autojunk=False).ratio()
-        score=SequenceMatcher(None,reading(text,lang),reading(actual,lang),autojunk=False).ratio()
+        score=SequenceMatcher(None,reading(spoken(text) if lang=="ja" else text,lang),reading(actual,lang),autojunk=False).ratio()
         technical=bool(.01<peak<.99 and rms>.001 and -21<=lu<=-15 and tp<=-1)
         row={"scene":i,"reference":text,"recognized":actual,"raw_similarity":raw_score,"similarity":score,"duration":duration,"lufs":lu,"true_peak_dbtp":tp,"peak":peak,"rms":rms,"technical_pass":technical,"sha256":sha(path),"cues":cues}
         rows.append(row);print(json.dumps({k:v for k,v in row.items() if k!="cues"},ensure_ascii=False),flush=True)
     scores=[r["similarity"] for r in rows];mean=float(np.mean(scores));low=min(scores)
-    report={"language":lang,"voice":voice,"engine":engine,"config_sha256":sha(CFG),"episode_sha256":sha(EP),"translation_sha256":sha(TR),"asr_model":"faster-whisper small int8","asr_mean":mean,"asr_min":low,"technical_pass":all(r["technical_pass"] for r in rows),"asr_screen_pass":mean>=.90 and low>=.80,"needs_editorial_review":True,"listening_verified":False,"publish":False,"scenes":rows}
+    report={"pronunciation_rule_version":RULE_VERSION if lang=="ja" else None,"language":lang,"voice":voice,"engine":engine,"config_sha256":sha(CFG),"episode_sha256":sha(EP),"translation_sha256":sha(TR),"asr_model":"faster-whisper small int8","asr_mean":mean,"asr_min":low,"technical_pass":all(r["technical_pass"] for r in rows),"asr_screen_pass":mean>=.90 and low>=.80,"needs_editorial_review":True,"listening_verified":False,"publish":False,"scenes":rows}
     write(out/"report.json",report);print(json.dumps({k:v for k,v in report.items() if k!="scenes"},ensure_ascii=False),flush=True)
 def align(root,out):
     cfg,ep,tr=map(read,(CFG,EP,TR));root=Path(root);out=Path(out);out.mkdir(parents=True,exist_ok=True)
