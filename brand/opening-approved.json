@@ -1,0 +1,35 @@
+{
+  "schema": 1,
+  "brand": "SCIENCE LAB | Human × AI",
+  "title": "Connect. Discover.",
+  "subtitle": "知を掛け合わせ、未知を切り拓く。",
+  "credit": "This program is produced by SCIENCE LAB｜Human × AI",
+  "approval": {
+    "status": "approved",
+    "user_message": "採用",
+    "scope": "Exact opening MP4; YouTube long-form videos"
+  },
+  "asset": {
+    "filename": "SCIENCE_LAB_Opening_4p8s.mp4",
+    "conversation_file_id": "file_000000006b1c82068df8e86bd6165c40",
+    "sha256": "f6e7d516d79ced7d930550c064b76fd19567529740d922cced032b25fa888cdb",
+    "bytes": 1551431,
+    "duration_seconds": 4.8,
+    "width": 1920,
+    "height": 1080,
+    "fps": 30,
+    "video_codec": "h264",
+    "audio_codec": "aac"
+  },
+  "integration": {
+    "long_form": true,
+    "shorts": false,
+    "instagram": false,
+    "shift_all_subtitle_cues_seconds": 4.8,
+    "prepend_once_to_each_audio_track": true,
+    "validate_final_av_sync": true,
+    "verify_source_sha256": true,
+    "publication_allowed": false
+  },
+  "limitations": "Manifest only: approved binary has not been transferred to repository. Do not substitute a re-created version or assume the file is available to scheduled runs."
+}
