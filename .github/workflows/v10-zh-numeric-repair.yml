@@ -1,0 +1,37 @@
+name: SCIENCE LAB V10 Mandarin numeric repair
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v10-zh-numeric-repair.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-v10-zh-numeric-repair
+  cancel-in-progress: false
+jobs:
+  numeric-check:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free offline voice and audit tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install -r requirements.txt 'misaki[zh]' 'faster-whisper==1.2.1' opencc-python-reimplemented
+      - name: Generate two versions and verify critical numbers
+        run: python v10_zh_numeric_repair.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-zh-numeric-repair
+          path: zh-number-repair/
+          retention-days: 7
+          if-no-files-found: error
