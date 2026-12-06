@@ -1,0 +1,44 @@
+name: SCIENCE LAB Japanese anime voice audition
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v10-japanese-anime-preview.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-ja-anime-preview
+  cancel-in-progress: false
+jobs:
+  preview:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Start free local VOICEVOX engine
+        run: |
+          set -euo pipefail
+          docker pull voicevox/voicevox_engine:cpu-0.26.3
+          docker image inspect voicevox/voicevox_engine:cpu-0.26.3 --format '{{json .RepoDigests}}'
+          docker run -d --rm --name sl-voicevox -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-0.26.3
+          for n in $(seq 1 60); do
+            if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Generate same-script audition WAV and MP3 files
+        run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
+          python3 v10_japanese_anime_preview.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: science-lab-japanese-anime-voice-preview
+          path: anime-voice-preview/
+          retention-days: 7
+          if-no-files-found: error
+      - name: Stop local engine
+        if: always()
+        run: docker stop sl-voicevox || true
