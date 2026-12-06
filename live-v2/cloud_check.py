@@ -48,8 +48,11 @@ def check_tls():
     # Validate only the configured ingest URL. Do not read, send, or print the key.
     u=urlsplit(os.environ.get("KICK_STREAM_URL",""))
     if u.scheme!="rtmps" or u.hostname!=live.HOST or u.port not in (None,443) or u.path.rstrip("/")!="/app" or u.username or u.password or u.query or u.fragment:
+        log("INGEST_FORMAT_FAIL",public_stream=False)
         raise ValueError("Ingest URL mismatch")
+    log("INGEST_FORMAT_PASS", key_present=bool(os.environ.get("KICK_STREAM_KEY")),public_stream=False)
     if not os.environ.get("KICK_STREAM_KEY"):
+        log("KEY_MISSING",public_stream=False)
         raise ValueError("Key variable empty")
     context=ssl.create_default_context()
     with socket.create_connection((u.hostname,443),timeout=5) as raw:
@@ -61,7 +64,8 @@ if __name__=="__main__":
     signal.alarm(45)
     try:
         log("PREFLIGHT_START",public_stream=False,deadline_seconds=45)
-        check_encoder()
+        if "--tls-only" not in __import__("sys").argv:
+            check_encoder()
         check_tls()
         log("PREFLIGHT_PASS",public_stream=False)
     except Exception as err:
