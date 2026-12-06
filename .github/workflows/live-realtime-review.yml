@@ -31,10 +31,29 @@ jobs:
           python -c 'import av; assert av.__version__ == "15.1.0"; print(av.library_versions)'
           sudo apt-get update -qq
           sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+      - name: Verify extracted artifact layout and exact voice hashes
+        working-directory: live-v2
+        run: |
+          python - <<'PY'
+          import hashlib,json
+          from pathlib import Path
+          root=Path("voice-bank/live-adaptive-review")
+          reports=list(Path("voice-bank").rglob("report.json"))
+          assert reports==[root/"report.json"], [str(p) for p in reports]
+          from realtime_review import EXPECTED
+          report=json.loads((root/"report.json").read_text())["clips"]
+          assert set(report)==set(EXPECTED)
+          for key,expected in EXPECTED.items():
+              p=root/(key+".wav")
+              actual=hashlib.sha256(p.read_bytes()).hexdigest()
+              assert expected==actual==report[key]["sha256"],key
+              print("VOICE_HASH_PASS",key,actual)
+          print("ARTIFACT_LAYOUT_PASS",root)
+          PY
       - name: Realtime pacing and adaptive audio verification
         working-directory: live-v2
         run: |
-          timeout 100s python realtime_review.py --bank voice-bank --out realtime-review
+          timeout 100s python realtime_review.py --bank voice-bank/live-adaptive-review --out realtime-review
       - uses: actions/upload-artifact@v4
         with:
           name: live-realtime-review
