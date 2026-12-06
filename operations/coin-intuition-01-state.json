@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "coin-intuition-01",
   "policy": "multilingual_first_no_extra_cost",
-  "state": "PRIVATE_VIDEO_AND_CAPTIONS_VERIFIED_AUDIO_REGISTRATION_PENDING",
+  "state": "STUDIO_CUSTOM_AUDIO_REGISTRATION_REQUIRED",
   "approved_reference": {
     "run_id": 47597328901,
     "release": "v7-30b6bcb8ac914d93"
@@ -39,17 +39,18 @@
     "quota_remaining": null,
     "tracks_registration_capability": "official_Studio_only_route_found_not_account_verified",
     "public_video_ids": [],
-    "state": "blocked_publication_pending_platform_audio_registration_and_final_quality",
+    "state": "blocked_pending_studio_audio_registration_and_final_quality",
     "youtube_oauth_read_run": 47628470985,
     "private_write_run": 47629034413,
     "private_upload_verified": true,
     "caption_registration_verified": true,
     "youtube_inventory": {
       "public": 0,
-      "private": 1,
+      "private": 3,
       "unlisted": 0,
       "scheduled": 0,
-      "test_private": 1
+      "test_private": 1,
+      "observation": "known verified V9 pair and previous test only; full inventory counts not emitted by new job"
     },
     "inventory_run": 47630150880
   },
@@ -76,11 +77,10 @@
     }
   ],
   "next": [
-    "Read back Shorts processing completion; do not reupload existing exact assets",
-    "Register custom Spanish, Chinese and Hindi audio tracks for both videos using official Studio capability; verify actual audio language selection",
-    "Verify scientific translation and listening independently of ASR",
-    "Verify guarded 18:00 JST reservation and public release after gates pass",
-    "Confirm Instagram first scheduled publication and comment permissions"
+    "Confirm advanced-feature eligibility and Languages > Dub > Add in authenticated Studio, do not reauthenticate API",
+    "Register exact 6 verified WAVs to two private videos using official Studio; verify language selector and actual playback",
+    "Only after audio readiness and final quality, implement verified 18:00 JST reservation and public readback",
+    "Then verify Instagram publication, comment reply permissions, actual costs and 7/30-day autonomous execution"
   ],
   "notes": "No public registration or quota claim without evidence. This ledger records observation, not automatic execution. User permits same-quality autonomous publication; extra cost remains prohibited.",
   "independent_asr": {
@@ -150,11 +150,28 @@
     "short": {
       "existing_reconciled": false,
       "private_verified": true,
-      "upload_status": "uploaded",
+      "upload_status": "processed",
       "caption_count": 5,
       "caption_status": "serving",
       "scheduled": false
     },
     "verified_at": "2026-12-06T18:11:38+09:00"
+  },
+  "audio_readiness": {
+    "run_id": 47632086402,
+    "job_id": 146026724199,
+    "commit": "ed3466891aa3fa0707594f4fc4467aa262d806f7",
+    "verified_at": "2026-12-06T18:15:09+09:00",
+    "status": "success",
+    "files_verified": 20,
+    "additional_audio_files_verified": 6,
+    "main_processing": "succeeded",
+    "short_processing": "succeeded",
+    "caption_count": 10,
+    "source_artifact_id": 15969095279,
+    "source_artifact_run": 47603914856,
+    "platform_audio_tracks_verified": false,
+    "studio_account_eligibility": "unverified",
+    "publication_write": false
   }
 }
