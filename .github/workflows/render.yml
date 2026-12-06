@@ -1,0 +1,82 @@
+name: SCIENCE LAB Shorts render and delivery
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/render.yml']
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'render = review artifact; release = approve reviewed MP4 by SHA256'
+        type: choice
+        options: [render, release]
+        default: render
+      seed:
+        description: 'Fixed experiment seed'
+        default: '20261206'
+        type: string
+      run_id:
+        description: 'Successful render workflow run ID (release only)'
+        type: string
+      approved_sha256:
+        description: 'Exact SHA256 after listening and review (release only)'
+        type: string
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-video
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.event.repository.private == false && (github.event_name == 'push' || inputs.mode == 'render')
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test reservation safety
+        run: python -m unittest -v test_reservation
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-noto-cjk
+      - run: python -m pip install -r requirements.txt
+      - name: Generate English narration and synchronized Japanese captions
+        env:
+          SEED: ${{ inputs.seed || '20261206' }}
+        run: |
+          [[ "$SEED" =~ ^[0-9]{1,9}$ ]] || exit 1
+          mkdir -p out
+          python video_engine.py --seed "$SEED" --output out/short.mp4
+          python quality_gate.py out | tee out/quality.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: science-lab-review
+          path: out/
+          retention-days: 3
+          if-no-files-found: error
+  release:
+    if: github.event_name == 'workflow_dispatch' && inputs.mode == 'release' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update && sudo apt-get install -y ffmpeg
+      - name: Download reviewed render
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RUN_ID: ${{ inputs.run_id }}
+          APPROVED_SHA: ${{ inputs.approved_sha256 }}
+        run: |
+          [[ "$RUN_ID" =~ ^[0-9]+$ && "$APPROVED_SHA" =~ ^[a-f0-9]{64}$ ]] || exit 1
+          test "$(gh run view "$RUN_ID" --repo "$GITHUB_REPOSITORY" --json conclusion --jq .conclusion)" = success
+          gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" --name science-lab-review --dir out
+          test "$(sha256sum out/short.mp4 | cut -d' ' -f1)" = "$APPROVED_SHA"
+          python quality_gate.py out
+          python release_manifest.py out "$GITHUB_REPOSITORY" "$RUN_ID" "$APPROVED_SHA"
+          TAG="short-${APPROVED_SHA:0:16}"
+          if gh release view "$TAG" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            echo 'Release already exists; no overwrite'; exit 1
+          fi
+          gh release create "$TAG" out/short.mp4 out/short.srt out/manifest.json --repo "$GITHUB_REPOSITORY" --title "SCIENCE LAB approved Short ${APPROVED_SHA:0:12}" --notes 'Original educational simulation. English narration with Japanese captions.'
