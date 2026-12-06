@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "coin-intuition-01",
   "policy": "multilingual_first_no_extra_cost",
-  "state": "ALL_FOUR_ASR_SCREEN_PASS_PRIVATE_STAGING_PENDING",
+  "state": "PACKAGE_VERIFIED_PRIVATE_UPLOAD_RETRY",
   "approved_reference": {
     "run_id": 47597328901,
     "release": "v7-30b6bcb8ac914d93"
@@ -76,12 +76,10 @@
     }
   ],
   "next": [
-    "Check exact V9 package verification and stage run; if failure inspect logs and reconcile actual video state before retry",
-    "Verify scientific translation and listening separately from ASR; preserve owner approvals without claiming exact aligned files listened to",
-    "Verify Studio audio track access and register three secondary audio tracks per format with English original, five captions; no official Data API route for custom audio found",
-    "Implement and verify guarded publishAt only after all readiness evidence",
-    "Confirm Instagram real publication and comment permissions",
-    "Verify daily scheduled runs and no-cost status"
+    "Check retry run job 146025257113 and phase diagnostics; verify both exact private video records and five caption languages each before marking upload pass",
+    "If error, reconcile inventory before any further write and isolate exact step; do not regenerate verified media",
+    "Register custom audio via official Studio capability and verify language tracks before any public scheduling",
+    "Verify actual Instagram publication and comment permissions; preserve current bookings"
   ],
   "notes": "No public registration or quota claim without evidence. This ledger records observation, not automatic execution. User permits same-quality autonomous publication; extra cost remains prohibited.",
   "independent_asr": {
@@ -120,13 +118,22 @@
     "reservation_guard": "implemented_offline_tested_no_live_schedule_write"
   },
   "private_stage": {
-    "run_id": 47630917893,
-    "commit": "ac22df56db234ecd9efe179f02166bee13317b1e",
-    "status": "queued",
+    "run_id": 47631620007,
+    "commit": "2c0ed1f41692f37a0a2ba625a2415acfc8e8a7f9",
+    "status": "in_progress",
     "expected_files": 20,
-    "verified_files": 0,
+    "verified_files": 20,
     "private_upload_verified": false,
     "captions_verified": false,
-    "public_release": false
+    "public_release": false,
+    "previous_run": {
+      "id": 47630917893,
+      "job_id": 146023010083,
+      "conclusion": "failure",
+      "package_verified": true,
+      "file_count": 20,
+      "stage_error": "sanitized generic failure; precise cause not established"
+    },
+    "repair": "multipart for <=20MB using previously verified protocol; official resumable endpoint for larger media; phase diagnostics and inventory reconciliation; no fallback retry after uncertain write"
   }
 }
