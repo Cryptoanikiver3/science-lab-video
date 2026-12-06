@@ -11,9 +11,20 @@ FPS=30
 def read_int(p):
     return int(Path(p).read_text().strip())
 def main(out,bank):
-    assert read_int("/sys/fs/cgroup/memory.max")==500000000
-    quota,period=Path("/sys/fs/cgroup/cpu.max").read_text().split()
-    assert int(quota)==int(period)
+    # Linux cgroup limits are accounted in OS pages. Never accept a larger limit.
+    requested=500000000
+    page=os.sysconf("SC_PAGE_SIZE")
+    memory_limit_raw=Path("/sys/fs/cgroup/memory.max").read_text().strip()
+    swap_limit_raw=Path("/sys/fs/cgroup/memory.swap.max").read_text().strip()
+    cpu_raw=Path("/sys/fs/cgroup/cpu.max").read_text().strip()
+    print(json.dumps({"event":"RESOURCE_LIMIT_OBSERVED","requested_memory_bytes":requested,"memory_max":memory_limit_raw,"page_size":page,"swap_max":swap_limit_raw,"cpu_max":cpu_raw}),flush=True)
+    assert page>0 and memory_limit_raw.isdecimal(),("invalid memory limit",memory_limit_raw,page)
+    memory_limit=int(memory_limit_raw)
+    assert requested-page<memory_limit<=requested,("unsafe or unexpected memory cap",memory_limit,requested,page)
+    assert swap_limit_raw=="0",("swap must be disabled",swap_limit_raw)
+    quota,period=cpu_raw.split()
+    assert quota.isdecimal() and int(quota)==int(period)>0,("CPU limit",cpu_raw)
+    print(json.dumps({"event":"RESOURCE_LIMIT_PASS","effective_memory_limit_bytes":memory_limit,"cpu_limit":1,"swap_limit_bytes":0}),flush=True)
     out.mkdir(parents=True,exist_ok=True)
     report=audit_inputs(out,bank)
     clips={}
@@ -98,8 +109,8 @@ def main(out,bank):
         if proc.poll() is None:proc.kill();proc.wait()
     subprocess.run(["ffmpeg","-v","error","-xerror","-threads","2","-i",str(path),"-map","0:v:0","-f","null","-"],check=True,timeout=600)
     peak=read_int("/sys/fs/cgroup/memory.peak")
-    assert peak<=500000000 and len(rows)==SECONDS and n==86400000
-    result={"event":"ENDURANCE_45M_PASS","seconds":elapsed,"frames":81000,"trials":n,"heads":h,"tails":n-h,"replay_match":verified,"voice_hashes_verified":6,"audio_events":events,"min_audio_correlation":min(e["decoded_audio_correlation"] for e in events),"max_tick_lag":max(x["tick_lag"] for x in rows),"max_processing_seconds":max(x["processing_seconds"] for x in rows),"memory_peak_bytes":peak,"cpu_limit":1,"memory_limit_bytes":500000000,"public_stream":False,"human_listening_verified":False}
+    assert peak<=memory_limit and len(rows)==SECONDS and n==86400000
+    result={"event":"ENDURANCE_45M_PASS","seconds":elapsed,"frames":81000,"trials":n,"heads":h,"tails":n-h,"replay_match":verified,"voice_hashes_verified":6,"audio_events":events,"min_audio_correlation":min(e["decoded_audio_correlation"] for e in events),"max_tick_lag":max(x["tick_lag"] for x in rows),"max_processing_seconds":max(x["processing_seconds"] for x in rows),"memory_peak_bytes":peak,"cpu_limit":1,"memory_limit_bytes":memory_limit,"requested_memory_limit_bytes":requested,"page_size":page,"swap_limit_bytes":0,"public_stream":False,"human_listening_verified":False}
     (out/"endurance-report.json").write_text(json.dumps(result,ensure_ascii=False,indent=2))
     (out/"ticks.json").write_text(json.dumps(rows))
     print(json.dumps(result,ensure_ascii=False),flush=True)
