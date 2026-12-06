@@ -52,7 +52,7 @@ jobs:
           name: v9-verified-package-manifest
           path: verified.json
           retention-days: 7
-      - name: Stage approved episode privately with five caption languages
+      - name: Reconcile existing uploads and stage privately with phase diagnostics
         env:
           YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
         run: python youtube_v9_private_stage.py stage --root aligned --record verified.json
