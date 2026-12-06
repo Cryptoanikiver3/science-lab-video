@@ -1,0 +1,45 @@
+name: LIVE adaptive narration review
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['live-v2/adaptive_review.py', '.github/workflows/live-adaptive-review.yml']
+permissions:
+  contents: read
+concurrency:
+  group: live-adaptive-review
+  cancel-in-progress: false
+jobs:
+  offline-review:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Decision boundary self-test
+        run: python live-v2/adaptive_review.py --check
+      - name: Install review dependencies
+        run: |
+          python -m pip install Pillow==12.3.0
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core
+      - name: Start pinned approved voice engine
+        run: |
+          docker run -d --rm --name live-review-voice -p 127.0.0.1:50021:50021 ghcr.io/voicevox/voicevox_engine@sha256:5bab72a79a45f2ad899a531200042800e149670d3b2ad7a5a1d66e5671ddfd3b
+          for i in $(seq 1 45); do
+            if curl -fsS --max-time 2 http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 2
+          done
+          exit 1
+      - name: Generate and verify adaptive preview (offline only)
+        working-directory: live-v2
+        run: python adaptive_review.py --out adaptive-review
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-adaptive-review
+          path: live-v2/adaptive-review/
+          retention-days: 2
+      - name: Stop voice engine
+        if: always()
+        run: docker rm -f live-review-voice || true
