@@ -1,0 +1,148 @@
+{
+  "id": "coin-intuition-01",
+  "title": "なぜ人間は偶然に法則を見つけるのか？｜確率の科学",
+  "instagram_theme": "コインを10回投げると、表は何回出る？",
+  "source": {
+    "authors": "Amos Tversky and Daniel Kahneman",
+    "year": 1974,
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "doi": "10.1126/science.185.4157.1124",
+    "url": "https://doi.org/10.1126/science.185.4157.1124",
+    "pages": "1124–1125",
+    "evidence": "Representative judgments and misconceptions of chance; short sequences need not look balanced. Historical discussion, not a new measurement of viewers."
+  },
+  "short_indices": [
+    0,
+    1
+  ],
+  "scenes": [
+    [
+      "QUESTION",
+      "次は裏が出やすい？",
+      "表が5回続いた。次の1回は？",
+      "Imagine tossing a coin five times and seeing heads every single time. You are about to toss it again. Would you choose tails, because the coin seems overdue for a change? Make a prediction before we look at the mathematics.",
+      "コインを5回投げ、すべて表でした。次は裏が出やすいと思いますか？ 数学を見る前に予想してみましょう。",
+      3
+    ],
+    [
+      "ANSWER",
+      "次も50%",
+      "公平・独立なら、過去は影響しない",
+      "For a fair coin with independent tosses, the answer is still fifty percent for heads and fifty percent for tails. The previous results do not change the next probability. The surprising part is why this simple answer can feel so wrong.",
+      "公平で各試行が独立なら、次も表と裏は50%ずつ。過去の結果は次の確率を変えません。なぜ直感と違うのでしょうか？",
+      0
+    ],
+    [
+      "MODEL",
+      "独立とは？",
+      "前の結果を条件にしても確率は同じ",
+      "Independence is an assumption about how the experiment works. It means knowing an earlier outcome gives us no extra information about a later outcome. Fairness alone is not enough. A machine that deliberately alternates heads and tails could be balanced overall but would not be independent.",
+      "独立とは、前の結果を知っても次の結果に関する情報が増えないこと。表裏が同数でも、交互に出る装置は独立ではありません。",
+      0
+    ],
+    [
+      "SEQUENCES",
+      "見た目は違っても同じ確率",
+      "特定の6回の並び = 1/64",
+      "Compare these two specific sequences of six tosses. One contains six heads; the other alternates heads and tails. Under our model, every specified sequence has the same probability, one half multiplied by itself six times. That equals one in sixty four.",
+      "6回すべて表と、表裏が交互の特定の並び。公平・独立なら、どちらも確率は2の6乗分の1、つまり64分の1です。",
+      0
+    ],
+    [
+      "COUNT",
+      "並びと回数は別",
+      "6回で表3回：20通り",
+      "But there is an important distinction. Exactly three heads in six tosses can happen in twenty different arrangements. Six heads can happen in only one arrangement. A category of outcomes can therefore be much more likely than an individual sequence, even when all individual sequences are equally likely.",
+      "6回中表3回になる並びは20通り、全部表は1通り。個々の並びが等確率でも、まとめた結果の確率は異なります。",
+      0
+    ],
+    [
+      "PAPER",
+      "人間の判断を研究する",
+      "Tversky & Kahneman (1974)",
+      "In a classic article published in Science in nineteen seventy four, Amos Tversky and Daniel Kahneman discussed how people judge uncertain events. One idea is that we sometimes judge probability by how closely an outcome resembles what we expect from the underlying process.",
+      "1974年のScience誌で、トベルスキーとカーネマンは不確実な事象の判断を論じました。予想する典型像に似ているかで確率を判断することがあります。",
+      0
+    ],
+    [
+      "BIAS",
+      "短い標本への過剰な期待",
+      "ランダムでも偏りは起こる",
+      "The authors described a tendency to expect short random sequences to resemble the long run pattern. A streak can seem suspicious simply because it looks unbalanced. Their discussion is a historical scientific account of judgment, not proof that every person thinks this way in every situation.",
+      "短いランダムな並びにも長期的特徴を期待する傾向が論じられました。ただし、全員がいつも同じ判断をするという証明ではありません。",
+      0
+    ],
+    [
+      "EXPERIMENT",
+      "コンピューター模擬実験",
+      "固定seedで10,000組を生成",
+      "Let us test the mathematics rather than relying on appearances. We use a computer to simulate ten thousand independent groups of ten fair tosses, with a fixed random seed. Before seeing the outcome, we predict that groups with exactly five heads will be common, but far from universal.",
+      "見た目ではなく計算で確かめます。固定乱数seedで公平・独立な10回投げを1万組模擬。表5回はよく出ても、必ずではないと予想します。",
+      0
+    ],
+    [
+      "RESULT",
+      "表が5回になる確率",
+      "理論値 24.61%",
+      "There are one thousand and twenty four equally likely sequences of ten tosses. Two hundred and fifty two contain exactly five heads. Dividing gives about twenty four point six percent. Our simulated frequency is displayed alongside that prediction. A difference is expected because simulation itself involves sampling variability.",
+      "10回の並びは1024通り。表5回は252通りなので理論値は約24.61%。模擬実験値と比較すると、標本のばらつきによる差も生じます。",
+      0
+    ],
+    [
+      "VARIATION",
+      "試行回数とばらつき",
+      "標準誤差 = 0.5 / √n",
+      "Now increase the number of tosses in each group. The standard deviation of the proportion of heads is one half divided by the square root of the sample size. When the sample size becomes one hundred times larger, that measure of variability becomes ten times smaller.",
+      "1組の試行回数を増やすと、表の割合の標準偏差は0.5を試行回数の平方根で割った値。回数100倍でばらつきは10分の1です。",
+      0
+    ],
+    [
+      "LAW",
+      "大数の法則",
+      "割合の収束 ≠ 次の結果の変化",
+      "This is connected to the law of large numbers. In repeated independent fair tosses, the proportion tends toward one half as the sample grows. It does not mean every new toss must repair an earlier imbalance. A small early streak simply matters less when many later observations are added.",
+      "大数の法則では、独立な試行を増やすと割合は50%に近づきます。新しい試行が過去の偏りを打ち消す必要はありません。",
+      0
+    ],
+    [
+      "EXAMPLE",
+      "6回目の表は？",
+      "確率は条件で決まる",
+      "Return to our original five heads. If we toss the coin another ninety five times, the expected total number of heads is five plus forty seven and a half, not fifty. The early imbalance has not magically disappeared. Its influence on the overall proportion is much smaller.",
+      "表5回のあと95回投げると、表の合計期待値は5＋47.5＝52.5回。過去の偏りは消えず、全体割合への影響が薄まります。",
+      0
+    ],
+    [
+      "APPLICATION",
+      "日常の判断に応用",
+      "小さなデータから結論を急がない",
+      "This way of thinking applies far beyond coins. Imagine comparing two study methods using only five students in each group. A difference in test scores could reflect the methods, chance variation, or another factor. We need an appropriate study design and more evidence before claiming a cause.",
+      "勉強法を各5人で比較する場合も同様です。点数差は方法の効果、偶然、他の要因かもしれません。原因を断定する前に研究設計と証拠が必要です。",
+      0
+    ],
+    [
+      "LIMIT",
+      "仮定が違えば答えも違う",
+      "実物のコインを測定した研究ではない",
+      "Our experiment is a simulation under a specified probability model, not a physical test of a particular coin. A biased coin, a mechanical defect, or dependence between tosses would change the analysis. The right scientific response is to test those assumptions, not to treat every apparent pattern as a discovery.",
+      "今回は確率モデルの模擬実験で、実物のコイン測定ではありません。偏りや依存があれば分析は変わります。見かけの法則より仮定を検証しましょう。",
+      0
+    ],
+    [
+      "TRY",
+      "自分で実験してみよう",
+      "結果を記録する前に予想を固定",
+      "Here is a challenge you can try. Write down your prediction for how often exactly five heads will occur in ten tosses. Then repeat groups of ten, record every result, and compare your observed frequency with the theoretical probability. Do not discard a result just because it looks unusual.",
+      "10回中表5回になる頻度を先に予想し、10回ずつ繰り返して全結果を記録しましょう。珍しい結果も捨てず、理論値と比較します。",
+      0
+    ],
+    [
+      "NEXT",
+      "より良い問いを立てる",
+      "偶然と法則を区別するには？",
+      "Finally, ask yourself a deeper question. What evidence would convince you that a coin is not fair? Decide on your test before looking at the results, and consider how often a fair coin might pass your threshold by chance. Science begins when curiosity becomes a testable question.",
+      "最後に、どんな証拠ならコインが公平でないと考えますか？ 結果を見る前に検証方法を決め、偶然の可能性も考えましょう。",
+      0
+    ]
+  ]
+}
