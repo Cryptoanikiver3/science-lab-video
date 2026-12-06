@@ -1,0 +1,47 @@
+name: SCIENCE LAB V10 female narrator comparison
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v10-female-voice-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-v10-voice-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ja, en, zh, hi]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local open-source synthesis and audit tools
+        env:
+          LANG_CODE: ${{ matrix.language }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install -r requirements.txt 'faster-whisper==1.2.1' opencc-python-reimplemented
+          if [ "$LANG_CODE" = zh ]; then python -m pip install 'misaki[zh]'; fi
+          if [ "$LANG_CODE" = ja ]; then python -m pip install 'misaki[ja]'; python -m unidic download; fi
+      - name: Compare female voices on fixed episode passages
+        env:
+          LANG_CODE: ${{ matrix.language }}
+        run: python v10_female_voice_audit.py --language "$LANG_CODE" --out "v10/$LANG_CODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-female-voices-${{ matrix.language }}
+          path: v10/${{ matrix.language }}/
+          retention-days: 7
+          if-no-files-found: warn
