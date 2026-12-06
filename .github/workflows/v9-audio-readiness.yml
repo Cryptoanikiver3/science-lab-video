@@ -1,0 +1,80 @@
+name: SCIENCE LAB V9 audio readiness readback
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v9-audio-readiness.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: science-lab-v9-audio-readiness
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Retrieve verified manifests and unchanged audio package
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh run view 47631620007 --repo "$GITHUB_REPOSITORY" --json conclusion --jq .conclusion)" = success
+          test "$(gh run view 47631620007 --repo "$GITHUB_REPOSITORY" --json headSha --jq .headSha)" = 2c0ed1f41692f37a0a2ba625a2415acfc8e8a7f9
+          test "$(gh run view 47603914856 --repo "$GITHUB_REPOSITORY" --json headSha --jq .headSha)" = 0e287f75266599d7de30ea3161a3ee60284b357c
+          gh run download 47631620007 --repo "$GITHUB_REPOSITORY" --name v9-verified-package-manifest --dir verified
+          gh run download 47603914856 --repo "$GITHUB_REPOSITORY" --name science-lab-v9-studio-review --dir aligned
+      - name: Verify six exact additional audio files and read back video processing
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python3 - <<'PY'
+          import hashlib,json,wave
+          from pathlib import Path
+          from youtube_private_write_check import auth,all_items,require
+          from youtube_oauth_probe import api,CHANNEL
+          try:
+              p=json.loads(Path("verified/verified.json").read_text())
+              require(p["package_verified"] is True and p["file_count"]==20 and p["public_release"] is False,"package gate")
+              for n,h in p["files"].items():
+                  require(hashlib.sha256((Path("aligned")/n).read_bytes()).hexdigest()==h,"digest mismatch")
+              token=auth()
+              c=api(token,"channels",part="id,contentDetails",mine="true")["items"]
+              require(len(c)==1 and c[0]["id"]==CHANNEL,"wrong channel")
+              pl=c[0]["contentDetails"]["relatedPlaylists"]["uploads"]
+              ids=list(dict.fromkeys(v["contentDetails"]["videoId"] for v in all_items(token,"playlistItems",part="contentDetails",playlistId=pl,maxResults=50)))
+              videos=[]
+              for i in range(0,len(ids),50):
+                  group=ids[i:i+50]
+                  got=api(token,"videos",part="snippet,status,processingDetails",id=",".join(group))["items"]
+                  require({v["id"] for v in got}==set(group),"incomplete inventory")
+                  videos.extend(got)
+              result={}
+              for k in ("main","short"):
+                  marker="SL-"+p["files"][k+".mp4"]
+                  matches=[v for v in videos if marker in v["snippet"].get("description","").splitlines()]
+                  require(len(matches)==1,"missing or duplicate video")
+                  v=matches[0]; s=v["status"]
+                  require(v["snippet"]["channelId"]==CHANNEL and s["privacyStatus"]=="private" and not s.get("publishAt"),"video safety gate")
+                  tracks=api(token,"captions",part="snippet",videoId=v["id"])["items"]
+                  for l in ("ja","en","es","zh","hi"):
+                      name="SCIENCE LAB "+l+" "+p["files"][k+"."+l+".srt"][:12]
+                      matches=[c for c in tracks if c["snippet"].get("name")==name and c["snippet"].get("language")==l and c["snippet"].get("status")=="serving" and c["snippet"].get("isDraft") is False]
+                      require(len(matches)==1,"caption gate")
+                  audio={}
+                  for l in ("es","zh","hi"):
+                      n=k+"."+l+".wav"
+                      with wave.open(str(Path("aligned")/n),"rb") as w:
+                          require(w.getframerate()==48000 and w.getnchannels()==1,"audio format gate")
+                          audio[l]={"file":n,"seconds":round(w.getnframes()/w.getframerate(),3),"sha256":p["files"][n]}
+                  result[k]={"private":True,"upload_status":s.get("uploadStatus"),"processing_status":v.get("processingDetails",{}).get("processingStatus"),"caption_count":5,"additional_audio_files":audio}
+              print(json.dumps({"files_verified":20,"additional_audio_files_verified":6,"video_readback":result,"platform_audio_tracks_verified":False,"publication_write":False},ensure_ascii=False),flush=True)
+          except Exception as e:
+              print(json.dumps({"error_type":type(e).__name__,"readback_failed":True}),flush=True)
+              raise SystemExit(1)
+          PY
