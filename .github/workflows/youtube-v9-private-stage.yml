@@ -1,0 +1,58 @@
+name: SCIENCE LAB V9 audited private staging
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/youtube-v9-private-stage.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: science-lab-v9-private-stage
+  cancel-in-progress: false
+jobs:
+  verify-and-stage:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free media verification tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install numpy soundfile Pillow
+      - name: Offline safety tests
+        run: python youtube_v9_private_stage.py selftest
+      - name: Retrieve exact completed source and audit runs
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          test "$(gh run view 47603914856 --repo "$GITHUB_REPOSITORY" --json headSha --jq .headSha)" = 0e287f75266599d7de30ea3161a3ee60284b357c
+          test "$(gh run view 47603914856 --repo "$GITHUB_REPOSITORY" --json conclusion --jq .conclusion)" = success
+          test "$(gh run view 47629944875 --repo "$GITHUB_REPOSITORY" --json headSha --jq .headSha)" = 7fbebe9cac07adf800e7bdbba33e02bb261c70e1
+          test "$(gh run view 47629944875 --repo "$GITHUB_REPOSITORY" --json conclusion --jq .conclusion)" = success
+          gh run download 47603914856 --repo "$GITHUB_REPOSITORY" --name science-lab-v9-studio-review --dir aligned
+          for l in en es zh hi; do
+            gh run download 47603914856 --repo "$GITHUB_REPOSITORY" --name "science-lab-v8-$l-review" --dir "source/$l"
+          done
+          for l in zh hi; do
+            gh run download 47629944875 --repo "$GITHUB_REPOSITORY" --name "independent-asr-$l" --dir "reports/$l"
+          done
+      - name: Independently verify all 20 media and subtitle files
+        run: python youtube_v9_private_stage.py audit --root aligned --inputs source --reports reports --record verified.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v9-verified-package-manifest
+          path: verified.json
+          retention-days: 7
+      - name: Stage approved episode privately with five caption languages
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: python youtube_v9_private_stage.py stage --root aligned --record verified.json
