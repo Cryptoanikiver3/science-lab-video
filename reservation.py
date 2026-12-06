@@ -12,7 +12,7 @@ def prepare(manifest,scheduled,published_keys,remaining_verified,now):
     if not re.fullmatch(r'https://github\.com/[\w.-]+/[\w.-]+/releases/download/'+tag+r'/short\.mp4',url):raise ValueError('Unexpected release URL')
     key='SL-'+sha
     if key in published_keys or any(key in p.get('text','') or url in p.get('media',[]) for p in scheduled):raise ValueError('Duplicate')
-    now=now.astimezone(JST);date=datetime.combine(now.date(),time(19),JST)
+    now=now.astimezone(JST);date=datetime.combine(now.date(),time(18),JST)
     if date<=now+timedelta(minutes=15):date+=timedelta(days=1)
     while any(p.get('publicationDate',{}).get('dateTime','').startswith(date.date().isoformat()) and any(x.get('network')=='youtube' for x in p.get('providers',[])) for p in scheduled):date+=timedelta(days=1)
     if (date.year,date.month)!=(now.year,now.month):raise ValueError('Next month quota requires verification')
