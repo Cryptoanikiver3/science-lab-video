@@ -13,7 +13,7 @@ jobs:
   preview:
     if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
     runs-on: ubuntu-24.04
-    timeout-minutes: 12
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
         with:
@@ -21,13 +21,14 @@ jobs:
       - name: Start free local VOICEVOX engine
         run: |
           set -euo pipefail
-          docker pull voicevox/voicevox_engine:cpu-0.26.3
-          docker image inspect voicevox/voicevox_engine:cpu-0.26.3 --format '{{json .RepoDigests}}'
-          docker run -d --rm --name sl-voicevox -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-0.26.3
-          for n in $(seq 1 60); do
+          docker pull ghcr.io/voicevox/voicevox_engine:cpu-0.26.2
+          docker image inspect ghcr.io/voicevox/voicevox_engine:cpu-0.26.2 --format '{{json .RepoDigests}}'
+          docker run -d --rm --name sl-voicevox -p 127.0.0.1:50021:50021 ghcr.io/voicevox/voicevox_engine:cpu-0.26.2
+          for n in $(seq 1 100); do
             if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
             sleep 3
           done
+          docker logs --tail 40 sl-voicevox
           exit 1
       - name: Generate same-script audition WAV and MP3 files
         run: |
