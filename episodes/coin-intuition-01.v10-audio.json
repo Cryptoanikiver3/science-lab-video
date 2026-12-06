@@ -78,5 +78,25 @@
   "source": "episodes/coin-intuition-01.json",
   "model": "hexgrad/Kokoro-82M",
   "license_reference": "https://huggingface.co/hexgrad/Kokoro-82M/blob/main/VOICES.md",
-  "note": "Official grades estimate training data quality/quantity, not creator popularity. Chinese and Hindi lack reliable creator rank. jf_gongitsune has CC BY source; require attribution review before release."
+  "note": "Official grades estimate training data quality/quantity, not creator popularity. Chinese and Hindi lack reliable creator rank. jf_gongitsune has CC BY source; require attribution review before release. Japanese Kokoro candidates retained for historical comparison only; selected_japanese_voice is authoritative for new production. No automatic fallback or publication before quality verification.",
+  "selected_japanese_voice": {
+    "engine": "VOICEVOX",
+    "engine_image": "ghcr.io/voicevox/voicevox_engine:cpu-0.26.2",
+    "speaker": "春日部つむぎ",
+    "style": "ノーマル",
+    "credit": "VOICEVOX:春日部つむぎ",
+    "speedScale": 0.96,
+    "pitchScale": 0,
+    "intonationScale": 1.05,
+    "volumeScale": 1,
+    "prePhonemeLength": 0.15,
+    "postPhonemeLength": 0.2,
+    "outputSamplingRate": 24000,
+    "outputStereo": false,
+    "preview_run": 47636109423,
+    "preview_artifact": 15982550161,
+    "preview_wav_sha256": "b90f117fba1244e5ab59b8f1004f75423bdd05c8ad34d044718e2a5ef42c4131",
+    "owner_selected": true,
+    "full_episode_verified": false
+  }
 }
