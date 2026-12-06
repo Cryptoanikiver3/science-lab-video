@@ -2,8 +2,7 @@
 import re
 RULE_VERSION="coin-ja-v1"
 # Match longest phrases first; do not rewrite unrelated compounds (表示, 発表, 表面).
-RULES=(("表と裏","おもてとうら"),("表が","おもてが"),("表だ","おもてだ"),("表で","おもてで"),("表に","おもてに"),("表の","おもての"),("表を","おもてを"),("裏が","うらが"),("裏だ","うらだ"),("裏で","うらで"),("裏に","うらに"),("裏の","うらの"),("裏を","うらを"))
-PATTERN=re.compile(r"(?<![一-龯])(?:"+"|".join(re.escape(a) for a,b in RULES)+r")")
+RULES=(("表と裏","おもてとうら"),("表、","おもて、"),("表が","おもてが"),("表だ","おもてだ"),("表で","おもてで"),("表に","おもてに"),("表の","おもての"),("表を","おもてを"),("裏が","うらが"),("裏だ","うらだ"),("裏で","うらで"),("裏に","うらに"),("裏の","うらの"),("裏を","うらを"))
 # In this lesson every occurrence of 表/裏 is a coin face. Review unknown contexts.
 def spoken(text):
     result=text
