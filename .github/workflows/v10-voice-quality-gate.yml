@@ -1,0 +1,91 @@
+name: SCIENCE LAB V10 full voice quality gate
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/v10-voice-quality-gate.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-v10-full-voice-qa
+  cancel-in-progress: false
+jobs:
+  scenes:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      matrix:
+        language: [ja, en, zh, hi]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free local tools
+        env:
+          LANG_CODE: ${{ matrix.language }}
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg espeak-ng
+          python -m pip install -r requirements.txt 'faster-whisper==1.2.1' opencc-python-reimplemented pykakasi kanjize
+          if [ "$LANG_CODE" = zh ]; then python -m pip install 'misaki[zh]'; fi
+      - name: Start verified VOICEVOX version for Japanese only
+        if: matrix.language == 'ja'
+        run: |
+          set -euo pipefail
+          IMG=$(python -c 'import json; print(json.load(open("episodes/coin-intuition-01.v10-audio.json"))["selected_japanese_voice"]["engine_image"])')
+          docker pull "$IMG"
+          docker image inspect "$IMG" --format '{{json .RepoDigests}}'
+          docker run -d --rm --name sl-v10-voicevox -p 127.0.0.1:50021:50021 "$IMG"
+          for n in $(seq 1 100); do
+            if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 3
+          done
+          docker logs --tail 40 sl-v10-voicevox
+          exit 1
+      - name: Synthesize and verify all sixteen scenes
+        env:
+          LANG_CODE: ${{ matrix.language }}
+        run: python v10_voice_quality_gate.py scene --language "$LANG_CODE" --out "qa/$LANG_CODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-voice-qa-${{ matrix.language }}
+          path: qa/${{ matrix.language }}/
+          retention-days: 7
+          if-no-files-found: error
+      - name: Stop VOICEVOX
+        if: always() && matrix.language == 'ja'
+        run: docker stop sl-v10-voicevox || true
+  common-timeline:
+    needs: scenes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v10-voice-qa-*
+          path: downloaded
+      - name: Validate full and short audio and subtitle package
+        run: |
+          python -m pip install numpy soundfile Pillow 'faster-whisper==1.2.1' opencc-python-reimplemented pykakasi kanjize
+          mkdir qa
+          for l in ja en zh hi; do mv "downloaded/v10-voice-qa-$l" "qa/$l"; done
+          python v10_voice_quality_gate.py align --root qa --out aligned
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v10-audio-timeline-and-qa
+          path: aligned/
+          retention-days: 7
+          if-no-files-found: warn
