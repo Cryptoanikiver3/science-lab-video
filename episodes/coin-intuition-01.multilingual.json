@@ -1,0 +1,124 @@
+{
+  "episode_id": "coin-intuition-01",
+  "source_episode": "episodes/coin-intuition-01.json",
+  "scene_order": [
+    "QUESTION",
+    "ANSWER",
+    "MODEL",
+    "SEQUENCES",
+    "COUNT",
+    "PAPER",
+    "BIAS",
+    "EXPERIMENT",
+    "RESULT",
+    "VARIATION",
+    "LAW",
+    "EXAMPLE",
+    "APPLICATION",
+    "LIMIT",
+    "TRY",
+    "NEXT"
+  ],
+  "languages": {
+    "en": {
+      "lang_code": "a",
+      "voice": "af_heart",
+      "title": "Why do humans see patterns in randomness?",
+      "narration": [
+        "Imagine tossing a coin five times and seeing heads every single time. You are about to toss it again. Would you choose tails, because the coin seems overdue for a change? Make a prediction before we look at the mathematics.",
+        "For a fair coin with independent tosses, the answer is still fifty percent for heads and fifty percent for tails. The previous results do not change the next probability. The surprising part is why this simple answer can feel so wrong.",
+        "Independence is an assumption about how the experiment works. It means knowing an earlier outcome gives us no extra information about a later outcome. Fairness alone is not enough. A machine that deliberately alternates heads and tails could be balanced overall but would not be independent.",
+        "Compare these two specific sequences of six tosses. One contains six heads; the other alternates heads and tails. Under our model, every specified sequence has the same probability, one half multiplied by itself six times. That equals one in sixty four.",
+        "But there is an important distinction. Exactly three heads in six tosses can happen in twenty different arrangements. Six heads can happen in only one arrangement. A category of outcomes can therefore be much more likely than an individual sequence, even when all individual sequences are equally likely.",
+        "In a classic article published in Science in nineteen seventy four, Amos Tversky and Daniel Kahneman discussed how people judge uncertain events. One idea is that we sometimes judge probability by how closely an outcome resembles what we expect from the underlying process.",
+        "The authors described a tendency to expect short random sequences to resemble the long run pattern. A streak can seem suspicious simply because it looks unbalanced. Their discussion is a historical scientific account of judgment, not proof that every person thinks this way in every situation.",
+        "Let us test the mathematics rather than relying on appearances. We use a computer to simulate ten thousand independent groups of ten fair tosses, with a fixed random seed. Before seeing the outcome, we predict that groups with exactly five heads will be common, but far from universal.",
+        "There are one thousand and twenty four equally likely sequences of ten tosses. Two hundred and fifty two contain exactly five heads. Dividing gives about twenty four point six percent. Our simulated frequency is displayed alongside that prediction. A difference is expected because simulation itself involves sampling variability.",
+        "Now increase the number of tosses in each group. The standard deviation of the proportion of heads is one half divided by the square root of the sample size. When the sample size becomes one hundred times larger, that measure of variability becomes ten times smaller.",
+        "This is connected to the law of large numbers. In repeated independent fair tosses, the proportion tends toward one half as the sample grows. It does not mean every new toss must repair an earlier imbalance. A small early streak simply matters less when many later observations are added.",
+        "Return to our original five heads. If we toss the coin another ninety five times, the expected total number of heads is five plus forty seven and a half, not fifty. The early imbalance has not magically disappeared. Its influence on the overall proportion is much smaller.",
+        "This way of thinking applies far beyond coins. Imagine comparing two study methods using only five students in each group. A difference in test scores could reflect the methods, chance variation, or another factor. We need an appropriate study design and more evidence before claiming a cause.",
+        "Our experiment is a simulation under a specified probability model, not a physical test of a particular coin. A biased coin, a mechanical defect, or dependence between tosses would change the analysis. The right scientific response is to test those assumptions, not to treat every apparent pattern as a discovery.",
+        "Here is a challenge you can try. Write down your prediction for how often exactly five heads will occur in ten tosses. Then repeat groups of ten, record every result, and compare your observed frequency with the theoretical probability. Do not discard a result just because it looks unusual.",
+        "Finally, ask yourself a deeper question. What evidence would convince you that a coin is not fair? Decide on your test before looking at the results, and consider how often a fair coin might pass your threshold by chance. Science begins when curiosity becomes a testable question."
+      ]
+    },
+    "zh": {
+      "lang_code": "z",
+      "voice": "zf_xiaoxiao",
+      "title": "为什么人类会在随机现象中寻找规律？",
+      "narration": [
+        "想象一下，你连续抛了五次硬币，每次都是正面。现在你准备再抛一次。你会不会选择反面，觉得也该轮到反面了？在看数学分析之前，请先做出自己的预测。",
+        "如果硬币是公平的，而且每次抛掷相互独立，那么正面和反面的概率仍然各是百分之五十。之前的结果不会改变下一次的概率。令人好奇的是，为什么这样简单的答案却让人感觉不太对呢？",
+        "独立性是对实验过程的一项假设。它意味着，知道之前的结果，并不会为之后的结果提供额外的信息。仅仅公平还不够。假如一台机器故意让正反面交替出现，那么总体上可能各占一半，但每次结果并不独立。",
+        "比较两种指定的六次抛掷序列。一种是连续六次正面，另一种是正反面交替出现。在我们的模型中，每一个指定序列的概率都相同，也就是六个二分之一相乘，等于六十四分之一。",
+        "但有一个重要的区别。六次抛掷中恰好出现三次正面，有二十种不同的排列方式。而六次全部是正面，只有一种排列。所以，即使每种具体排列的概率相等，一类结果的总概率也可能比某一个具体序列大得多。",
+        "一九七四年，阿莫斯·特沃斯基和丹尼尔·卡尼曼在《科学》杂志发表了一篇经典论文，讨论人们如何判断不确定事件。其中一个观点是，我们有时会根据结果与心目中典型过程的相似程度，来判断它的概率。",
+        "两位作者描述了一种倾向：人们期待短短的随机序列也能体现长期规律。连续出现同一个结果，可能仅仅因为看起来不均衡，就让人觉得可疑。这是关于判断方式的经典科学论述，并不证明每个人在所有情况下都这样想。",
+        "与其凭外观判断，不如检验数学。我们使用计算机，固定随机数种子，模拟一万组独立的实验，每组抛十次公平硬币。在看到结果之前，我们预测恰好五次正面的情况比较常见，但绝不是每组都会发生。",
+        "十次抛掷一共有一千零二十四种等可能的序列。其中恰好五次正面的序列有二百五十二种。相除得到大约百分之二十四点六。图中展示了模拟频率和理论预测。两者出现差异很正常，因为模拟本身也存在抽样波动。",
+        "现在增加每组抛掷的次数。正面所占比例的标准差，等于二分之一除以样本量的平方根。当样本量扩大到原来的一百倍时，这个衡量波动的数值就会缩小到原来的十分之一。",
+        "这与大数定律有关。在反复进行独立、公平的抛掷时，随着样本量增大，正面的比例趋近于二分之一。但这并不意味着每次新的抛掷都必须弥补之前的不均衡。只是后续数据变多之后，最开始的短暂连胜所产生的影响变小了。",
+        "回到最开始连续五次正面的情况。如果我们接着再抛九十五次，那么正面总次数的期望值是五加上四十七点五，等于五十二点五，而不是五十。最初的不均衡并没有神奇地消失，只是它对总体比例的影响小得多。",
+        "这种思考方式远不止适用于硬币。假设比较两种学习方法，每组只有五名学生。考试分数的差异可能来自学习方法，也可能来自偶然波动或其他因素。在断言因果关系之前，我们需要合理的研究设计和更多证据。",
+        "我们的实验是在明确的概率模型下进行的模拟，并不是对某一枚真实硬币的物理测量。如果硬币有偏差、设备有机械缺陷，或者各次结果不独立，那么分析就会改变。科学的做法是检验这些假设，而不是把所有看起来像规律的现象都当成发现。",
+        "给你一个可以亲自尝试的挑战。先写下自己的预测：十次抛掷中恰好五次正面的情况，会以多高的频率出现？然后每十次为一组重复实验，记录所有结果，再把观察到的频率与理论概率比较。不要仅仅因为某个结果看起来特别，就把它丢掉。",
+        "最后，问自己一个更深入的问题：什么样的证据会让你相信一枚硬币并不公平？在查看结果之前就确定检验方法，还要考虑一枚公平硬币因偶然而超过你设定的判断门槛的概率。科学始于好奇心转化为可检验的问题。"
+      ]
+    },
+    "hi": {
+      "lang_code": "h",
+      "voice": "hf_alpha",
+      "title": "हम संयोग में पैटर्न क्यों खोजते हैं?",
+      "narration": [
+        "कल्पना कीजिए कि आप एक सिक्का पाँच बार उछालते हैं, और हर बार चित आता है। अब आप उसे फिर उछालने वाले हैं। क्या आपको लगता है कि अब पट आने की बारी है? गणित देखने से पहले अपना अनुमान लगाइए।",
+        "यदि सिक्का निष्पक्ष है और हर उछाल स्वतंत्र है, तो चित और पट की संभावना अब भी पचास प्रतिशत है। पिछले परिणाम अगली संभावना नहीं बदलते। आश्चर्य की बात यह है कि इतना सरल उत्तर भी हमें गलत क्यों महसूस हो सकता है।",
+        "स्वतंत्रता प्रयोग के काम करने के तरीके से जुड़ी एक मान्यता है। इसका अर्थ है कि पहले का परिणाम जानने से अगले परिणाम की अतिरिक्त जानकारी नहीं मिलती। केवल निष्पक्षता पर्याप्त नहीं है। यदि कोई मशीन जानबूझकर चित और पट बारी बारी से निकाले, तो कुल संख्या बराबर हो सकती है, लेकिन परिणाम स्वतंत्र नहीं होंगे।",
+        "छह उछालों के इन दो निश्चित क्रमों की तुलना कीजिए। एक में छह बार चित है, दूसरे में चित और पट बारी बारी से हैं। हमारे मॉडल में हर निश्चित क्रम की संभावना समान है। आधे को छह बार गुणा करने पर चौंसठ में एक मिलता है।",
+        "लेकिन एक महत्वपूर्ण अंतर है। छह उछालों में ठीक तीन बार चित आने के बीस अलग अलग क्रम हो सकते हैं। छह बार चित आने का केवल एक क्रम है। इसलिए सभी अलग अलग क्रम समान रूप से संभावित होने पर भी परिणामों के एक पूरे समूह की संभावना किसी एक क्रम से बहुत अधिक हो सकती है।",
+        "उन्नीस सौ चौहत्तर में साइंस पत्रिका में प्रकाशित एक प्रसिद्ध लेख में आमोस टवर्स्की और डैनियल काह्नमैन ने बताया कि लोग अनिश्चित घटनाओं का आकलन कैसे करते हैं। एक विचार यह है कि हम कभी कभी संभावना का आकलन इस आधार पर करते हैं कि परिणाम हमारी अपेक्षित प्रक्रिया के सामान्य रूप से कितना मिलता है।",
+        "लेखकों ने एक प्रवृत्ति का वर्णन किया। हम छोटे यादृच्छिक क्रमों से भी लंबी अवधि के पैटर्न जैसी विशेषताओं की अपेक्षा करते हैं। लगातार एक जैसा परिणाम केवल असंतुलित दिखने के कारण संदिग्ध लग सकता है। यह निर्णय करने की एक ऐतिहासिक वैज्ञानिक व्याख्या है, यह प्रमाण नहीं कि हर व्यक्ति हर स्थिति में ऐसा ही सोचता है।",
+        "दिखावे पर भरोसा करने की बजाय गणित को परखते हैं। कंप्यूटर पर एक निश्चित यादृच्छिक बीज से दस हजार स्वतंत्र समूह बनाते हैं। हर समूह में निष्पक्ष सिक्के के दस उछाल हैं। परिणाम देखने से पहले हमारा अनुमान है कि ठीक पाँच चित वाले समूह आम होंगे, लेकिन हर समूह ऐसा नहीं होगा।",
+        "दस उछालों के एक हजार चौबीस समान संभावित क्रम हैं। इनमें दो सौ बावन क्रमों में ठीक पाँच चित हैं। भाग देने पर लगभग चौबीस दशमलव छह प्रतिशत मिलता है। चित्र में सिमुलेशन की आवृत्ति और सैद्धांतिक अनुमान साथ दिखाए गए हैं। अंतर स्वाभाविक है, क्योंकि सिमुलेशन में भी नमूने का उतार चढ़ाव होता है।",
+        "अब हर समूह में उछालों की संख्या बढ़ाइए। चित के अनुपात का मानक विचलन, आधे को नमूने के आकार के वर्गमूल से भाग देने पर मिलता है। नमूना सौ गुना बड़ा करने पर परिवर्तनशीलता का यह माप दस गुना छोटा हो जाता है।",
+        "यह बड़ी संख्याओं के नियम से जुड़ा है। स्वतंत्र और निष्पक्ष उछाल दोहराने पर, नमूना बढ़ने के साथ चित का अनुपात आधे के करीब जाता है। इसका अर्थ यह नहीं है कि हर नया उछाल पहले का असंतुलन दूर करे। अधिक परिणाम जुड़ने पर शुरुआती छोटे क्रम का प्रभाव कम हो जाता है।",
+        "फिर अपने शुरुआती पाँच चित पर लौटते हैं। यदि सिक्का और पंचानवे बार उछालें, तो चित की कुल अपेक्षित संख्या पाँच और साढ़े सैंतालीस का योग है, यानी साढ़े बावन, पचास नहीं। शुरुआती असंतुलन जादू से गायब नहीं हुआ। कुल अनुपात पर उसका प्रभाव बहुत कम हो गया है।",
+        "यह सोच सिक्कों से बहुत आगे लागू होती है। मान लीजिए दो पढ़ाई के तरीकों की तुलना में हर समूह में केवल पाँच विद्यार्थी हैं। अंकों का अंतर तरीकों के प्रभाव, संयोग या किसी अन्य कारण से हो सकता है। कारण का दावा करने से पहले उपयुक्त अध्ययन योजना और अधिक प्रमाण चाहिए।",
+        "हमारा प्रयोग एक निर्धारित संभाव्यता मॉडल का सिमुलेशन है, किसी वास्तविक सिक्के की भौतिक जाँच नहीं। पक्षपाती सिक्का, मशीन की खराबी या उछालों की निर्भरता विश्लेषण को बदल देगी। वैज्ञानिक तरीका इन मान्यताओं को परखना है, न कि हर दिखने वाले पैटर्न को खोज मान लेना।",
+        "यह चुनौती आप खुद आजमा सकते हैं। पहले लिखिए कि दस उछालों में ठीक पाँच चित कितनी बार आएँगे, ऐसा आपका अनुमान है। फिर दस दस उछालों के समूह दोहराइए, हर परिणाम लिखिए और देखी गई आवृत्ति की तुलना सैद्धांतिक संभावना से कीजिए। कोई परिणाम असामान्य दिखने पर उसे मत हटाइए।",
+        "अंत में खुद से एक गहरा सवाल पूछिए। कौन सा प्रमाण आपको विश्वास दिलाएगा कि सिक्का निष्पक्ष नहीं है? परिणाम देखने से पहले अपनी जाँच तय कीजिए, और सोचिए कि निष्पक्ष सिक्का भी संयोग से आपकी निर्धारित सीमा कितनी बार पार कर सकता है। विज्ञान तब शुरू होता है जब जिज्ञासा एक जाँचने योग्य प्रश्न बन जाती है।"
+      ]
+    },
+    "es": {
+      "lang_code": "e",
+      "voice": "ef_dora",
+      "title": "¿Por qué vemos patrones en el azar?",
+      "narration": [
+        "Imagina que lanzas una moneda cinco veces y obtienes cara en todas ellas. Estás a punto de lanzarla otra vez. ¿Elegirías cruz, porque parece que ya le toca salir? Haz una predicción antes de que analicemos las matemáticas.",
+        "Con una moneda equilibrada y lanzamientos independientes, la respuesta sigue siendo cincuenta por ciento para cara y cincuenta por ciento para cruz. Los resultados anteriores no cambian la siguiente probabilidad. Lo sorprendente es por qué una respuesta tan sencilla puede parecernos equivocada.",
+        "La independencia es un supuesto sobre el funcionamiento del experimento. Significa que conocer un resultado anterior no aporta información adicional sobre uno posterior. No basta con que la moneda sea equilibrada. Una máquina que alternara cara y cruz deliberadamente podría dar cantidades iguales en total, pero sus resultados no serían independientes.",
+        "Compara estas dos secuencias concretas de seis lanzamientos. Una contiene seis caras y la otra alterna cara y cruz. En nuestro modelo, cada secuencia específica tiene la misma probabilidad: un medio multiplicado por sí mismo seis veces. Eso equivale a uno entre sesenta y cuatro.",
+        "Pero hay una distinción importante. Obtener exactamente tres caras en seis lanzamientos puede ocurrir de veinte maneras distintas. Obtener seis caras solo puede ocurrir de una manera. Por tanto, una categoría de resultados puede ser mucho más probable que una secuencia concreta, aunque todas las secuencias individuales sean igualmente probables.",
+        "En un artículo clásico publicado en la revista Science en mil novecientos setenta y cuatro, Amos Tversky y Daniel Kahneman analizaron cómo juzgamos los sucesos inciertos. Una de sus ideas es que a veces estimamos la probabilidad según cuánto se parece el resultado al proceso típico que esperamos.",
+        "Los autores describieron la tendencia a esperar que las secuencias aleatorias cortas se parezcan al patrón a largo plazo. Una racha puede parecer sospechosa solo porque no parece equilibrada. Su análisis es una explicación científica histórica del juicio humano, no una prueba de que todas las personas piensen así en cualquier situación.",
+        "Comprobemos las matemáticas en vez de confiar en las apariencias. Usamos un ordenador para simular diez mil grupos independientes de diez lanzamientos de una moneda equilibrada, con una semilla aleatoria fija. Antes de ver los resultados, predecimos que los grupos con exactamente cinco caras serán frecuentes, pero no universales.",
+        "Hay mil veinticuatro secuencias igualmente probables de diez lanzamientos. Doscientas cincuenta y dos contienen exactamente cinco caras. Al dividir obtenemos aproximadamente un veinticuatro coma seis por ciento. La gráfica compara la frecuencia simulada con esa predicción. Es normal que haya diferencias, porque la simulación también presenta variabilidad muestral.",
+        "Ahora aumenta el número de lanzamientos en cada grupo. La desviación estándar de la proporción de caras es un medio dividido por la raíz cuadrada del tamaño de la muestra. Cuando multiplicamos el tamaño de la muestra por cien, esa medida de variabilidad se reduce a una décima parte.",
+        "Esto se relaciona con la ley de los grandes números. En lanzamientos repetidos, independientes y equilibrados, la proporción de caras tiende a un medio cuando crece la muestra. No significa que cada lanzamiento nuevo deba corregir un desequilibrio previo. Una pequeña racha inicial simplemente pesa menos al añadir muchas observaciones.",
+        "Volvamos a las cinco caras iniciales. Si lanzamos la moneda otras noventa y cinco veces, el número total esperado de caras es cinco más cuarenta y siete coma cinco, es decir, cincuenta y dos coma cinco, no cincuenta. El desequilibrio inicial no desaparece por arte de magia. Su influencia sobre la proporción total es mucho menor.",
+        "Esta forma de pensar se aplica mucho más allá de las monedas. Imagina comparar dos métodos de estudio usando solo cinco alumnos por grupo. Una diferencia en las notas podría deberse a los métodos, al azar o a otro factor. Necesitamos un diseño de estudio adecuado y más pruebas antes de afirmar una causa.",
+        "Nuestro experimento es una simulación bajo un modelo de probabilidad definido, no una prueba física de una moneda concreta. Una moneda sesgada, un defecto mecánico o la dependencia entre lanzamientos cambiarían el análisis. La respuesta científica correcta es comprobar esos supuestos, no tratar cada patrón aparente como un descubrimiento.",
+        "Te propongo un reto que puedes probar. Escribe tu predicción de la frecuencia con que saldrán exactamente cinco caras en diez lanzamientos. Repite grupos de diez, anota todos los resultados y compara la frecuencia observada con la probabilidad teórica. No descartes un resultado solo porque parezca extraño.",
+        "Por último, hazte una pregunta más profunda. ¿Qué pruebas te convencerían de que una moneda no es equilibrada? Decide tu prueba antes de mirar los resultados y considera con qué frecuencia una moneda equilibrada podría superar tu umbral por azar. La ciencia comienza cuando la curiosidad se convierte en una pregunta comprobable."
+      ]
+    }
+  },
+  "subtitles": {
+    "embedded": "ja",
+    "sidecar": [
+      "ja",
+      "narration_language"
+    ]
+  },
+  "translation_review": "Candidate translations of the original approved narration; pronunciation and scientific equivalence require validation."
+}
