@@ -40,7 +40,9 @@ def inspect(folder,ep,cfg):
         media=b.probe(path);a=next(s for s in media['streams'] if s['codec_type']=='audio')
         assert a.get('tags',{}).get('language')=={'en':'eng','zh':'zho','hi':'hin','es':'spa'}[lang]
         x=pcm(path,16000);assert np.isfinite(x).all() and abs(len(x)/16000-metric['duration'])<1
-        peak=float(np.max(np.abs(x)));rms=float(np.sqrt(np.mean(x*x)));assert .01<peak<=1.05 and rms>.001
+        peak=float(np.max(np.abs(x)));rms=float(np.sqrt(np.mean(x*x)))
+        print(f'{lang} {kind}: decoded peak={peak:.6f}, rms={rms:.6f}',flush=True)
+        assert .01<peak<=1.05 and rms>.001, (lang,kind,peak,rms)
         ja=parse_srt(folder/(kind+'.ja.srt'),metric['duration']);native=parse_srt(folder/(kind+'.'+lang+'.srt'),metric['duration'])
         indices=list(range(16)) if kind=='main' else m['short_origin']['indices']
         assert len(ja)==len(indices)
