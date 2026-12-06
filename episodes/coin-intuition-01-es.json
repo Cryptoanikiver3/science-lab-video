@@ -1,0 +1,150 @@
+{
+  "id": "coin-intuition-01-es",
+  "title": "¿Por qué vemos patrones en el azar? | Ciencia de la probabilidad",
+  "instagram_theme": "コインを10回投げると、表は何回出る？",
+  "source": {
+    "authors": "Amos Tversky and Daniel Kahneman",
+    "year": 1974,
+    "title": "Judgment under Uncertainty: Heuristics and Biases",
+    "doi": "10.1126/science.185.4157.1124",
+    "url": "https://doi.org/10.1126/science.185.4157.1124",
+    "pages": "1124–1125",
+    "evidence": "Representative judgments and misconceptions of chance; short sequences need not look balanced. Historical discussion, not a new measurement of viewers."
+  },
+  "short_indices": [
+    0,
+    1
+  ],
+  "scenes": [
+    [
+      "QUESTION",
+      "¿Ahora es más probable que salga cruz?",
+      "Cinco caras seguidas. ¿Qué ocurrirá después?",
+      "Imagina que lanzas una moneda cinco veces y siempre sale cara. Estás a punto de lanzarla otra vez. ¿Elegirías cruz porque parece que ya le toca salir? Haz tu predicción antes de examinar las matemáticas.",
+      "コインを5回投げ、すべて表でした。次は裏が出やすいと思いますか？ 数学を見る前に予想してみましょう。",
+      3
+    ],
+    [
+      "ANSWER",
+      "La probabilidad sigue siendo del 50 %",
+      "Si los lanzamientos son justos e independientes",
+      "Si la moneda es equilibrada y los lanzamientos son independientes, cara y cruz tienen la misma probabilidad: cincuenta por ciento cada una. Los resultados anteriores no cambian la siguiente probabilidad. Lo sorprendente es por qué esta respuesta puede parecernos equivocada.",
+      "公平で各試行が独立なら、次も表と裏は50%ずつ。過去の結果は次の確率を変えません。なぜ直感と違うのでしょうか？",
+      0
+    ],
+    [
+      "MODEL",
+      "¿Qué significa independencia?",
+      "Conocer el resultado anterior no cambia la probabilidad",
+      "La independencia es una hipótesis sobre el funcionamiento del experimento. Conocer un resultado anterior no aporta información sobre uno posterior. No basta con que ambos resultados sean igual de frecuentes. Una máquina que alternara cara y cruz podría estar equilibrada, pero sus resultados no serían independientes.",
+      "独立とは、前の結果を知っても次の結果に関する情報が増えないこと。表裏が同数でも、交互に出る装置は独立ではありません。",
+      0
+    ],
+    [
+      "SEQUENCES",
+      "Distinto aspecto, misma probabilidad",
+      "Cada secuencia concreta de seis lanzamientos: 1/64",
+      "Compara estas dos secuencias concretas de seis lanzamientos. Una contiene seis caras. La otra alterna cara y cruz. Según nuestro modelo, toda secuencia concreta tiene la misma probabilidad: un medio multiplicado por sí mismo seis veces. Es decir, uno entre sesenta y cuatro.",
+      "6回すべて表と、表裏が交互の特定の並び。公平・独立なら、どちらも確率は2の6乗分の1、つまり64分の1です。",
+      0
+    ],
+    [
+      "COUNT",
+      "Una secuencia no es una categoría",
+      "Tres caras en seis lanzamientos: 20 secuencias",
+      "Pero hay una distinción importante. Obtener exactamente tres caras en seis lanzamientos es posible de veinte maneras distintas. Obtener seis caras solo es posible de una manera. Por eso una categoría de resultados puede ser mucho más probable que una secuencia individual, aunque todas las secuencias sean igual de probables.",
+      "6回中表3回になる並びは20通り、全部表は1通り。個々の並びが等確率でも、まとめた結果の確率は異なります。",
+      0
+    ],
+    [
+      "PAPER",
+      "Investigar el juicio humano",
+      "Tversky y Kahneman (1974)",
+      "En un artículo clásico publicado en Science en mil novecientos setenta y cuatro, Amos Tversky y Daniel Kahneman analizaron cómo juzgamos los sucesos inciertos. Una de sus ideas es que a veces estimamos la probabilidad según cuánto se parece un resultado a lo que esperamos del proceso que lo genera.",
+      "1974年のScience誌で、トベルスキーとカーネマンは不確実な事象の判断を論じました。予想する典型像に似ているかで確率を判断することがあります。",
+      0
+    ],
+    [
+      "BIAS",
+      "Esperar demasiado de muestras pequeñas",
+      "El azar también produce rachas",
+      "Los autores describieron la tendencia a esperar que las secuencias aleatorias cortas se parezcan al patrón de largo plazo. Una racha puede parecernos sospechosa solo porque se ve desequilibrada. Se trata de una explicación científica histórica del juicio humano, no de una prueba de que todos pensemos así en cualquier situación.",
+      "短いランダムな並びにも長期的特徴を期待する傾向が論じられました。ただし、全員がいつも同じ判断をするという証明ではありません。",
+      0
+    ],
+    [
+      "EXPERIMENT",
+      "Experimento por computadora",
+      "10 000 grupos con una semilla fija",
+      "Comprobemos las matemáticas en vez de confiar en las apariencias. Simulamos diez mil grupos independientes de diez lanzamientos de una moneda equilibrada, con una semilla aleatoria fija. Antes de ver los resultados, predecimos que obtener exactamente cinco caras será frecuente, pero no ocurrirá siempre.",
+      "見た目ではなく計算で確かめます。固定乱数seedで公平・独立な10回投げを1万組模擬。表5回はよく出ても、必ずではないと予想します。",
+      0
+    ],
+    [
+      "RESULT",
+      "Probabilidad de obtener cinco caras",
+      "Valor teórico: 24,61 %",
+      "Hay mil veinticuatro secuencias igualmente probables de diez lanzamientos. Doscientas cincuenta y dos contienen exactamente cinco caras. Al dividir obtenemos aproximadamente veinticuatro coma seis por ciento. La gráfica compara la frecuencia simulada con esa predicción. Es normal que difieran un poco por la variabilidad del muestreo.",
+      "10回の並びは1024通り。表5回は252通りなので理論値は約24.61%。模擬実験値と比較すると、標本のばらつきによる差も生じます。",
+      0
+    ],
+    [
+      "VARIATION",
+      "Tamaño de la muestra y variabilidad",
+      "Desviación típica = 0,5 / √n",
+      "Aumentemos ahora el número de lanzamientos por grupo. La desviación típica de la proporción de caras es un medio dividido por la raíz cuadrada del tamaño de la muestra. Al multiplicar ese tamaño por cien, esta medida de variabilidad se divide por diez.",
+      "1組の試行回数を増やすと、表の割合の標準偏差は0.5を試行回数の平方根で割った値。回数100倍でばらつきは10分の1です。",
+      0
+    ],
+    [
+      "LAW",
+      "La ley de los grandes números",
+      "Convergencia de la proporción ≠ cambio del próximo resultado",
+      "Esto se relaciona con la ley de los grandes números. Al aumentar los lanzamientos independientes de una moneda equilibrada, la proporción de caras tiende a un medio. No significa que cada nuevo lanzamiento deba corregir un desequilibrio anterior. Una racha inicial pesa menos cuando añadimos muchas observaciones.",
+      "大数の法則では、独立な試行を増やすと割合は50%に近づきます。新しい試行が過去の偏りを打ち消す必要はありません。",
+      0
+    ],
+    [
+      "EXAMPLE",
+      "¿Y después de cien lanzamientos?",
+      "La probabilidad depende de las condiciones",
+      "Volvamos a las cinco caras iniciales. Si lanzamos la moneda otras noventa y cinco veces, el número esperado de caras en total es cinco más cuarenta y siete coma cinco: cincuenta y dos coma cinco, no cincuenta. El desequilibrio inicial no desaparece por arte de magia. Su influencia sobre la proporción se reduce.",
+      "表5回のあと95回投げると、表の合計期待値は5＋47.5＝52.5回。過去の偏りは消えず、全体割合への影響が薄まります。",
+      0
+    ],
+    [
+      "APPLICATION",
+      "Aplicar la idea a la vida cotidiana",
+      "No precipitar conclusiones con pocos datos",
+      "Este razonamiento va mucho más allá de las monedas. Imagina comparar dos métodos de estudio con solo cinco estudiantes por grupo. Una diferencia de notas podría deberse al método, al azar o a otro factor. Necesitamos un diseño de investigación adecuado y más pruebas antes de afirmar una causa.",
+      "勉強法を各5人で比較する場合も同様です。点数差は方法の効果、偶然、他の要因かもしれません。原因を断定する前に研究設計と証拠が必要です。",
+      0
+    ],
+    [
+      "LIMIT",
+      "Si cambian las hipótesis, cambia la respuesta",
+      "Una simulación no es una medición física",
+      "Nuestro experimento es una simulación con un modelo probabilístico definido, no una prueba física de una moneda concreta. Una moneda sesgada, un defecto mecánico o la dependencia entre lanzamientos cambiarían el análisis. La respuesta científica es poner a prueba esas hipótesis, no convertir cada patrón aparente en un descubrimiento.",
+      "今回は確率モデルの模擬実験で、実物のコイン測定ではありません。偏りや依存があれば分析は変わります。見かけの法則より仮定を検証しましょう。",
+      0
+    ],
+    [
+      "TRY",
+      "Experimenta por tu cuenta",
+      "Fija tu predicción antes de registrar resultados",
+      "Te proponemos un reto. Anota tu predicción de la frecuencia con que aparecerán exactamente cinco caras en diez lanzamientos. Repite grupos de diez, registra todos los resultados y compara tu frecuencia observada con la probabilidad teórica. No descartes un resultado solo porque te parezca extraño.",
+      "10回中表5回になる頻度を先に予想し、10回ずつ繰り返して全結果を記録しましょう。珍しい結果も捨てず、理論値と比較します。",
+      0
+    ],
+    [
+      "NEXT",
+      "Aprende a formular mejores preguntas",
+      "¿Cómo distinguimos el azar de una regla?",
+      "Por último, plantéate una pregunta más profunda. ¿Qué pruebas te convencerían de que una moneda no es equilibrada? Decide tu criterio antes de ver los resultados y considera con qué frecuencia una moneda justa podría superarlo por azar. La ciencia empieza cuando la curiosidad se convierte en una pregunta comprobable.",
+      "最後に、どんな証拠ならコインが公平でないと考えますか？ 結果を見る前に検証方法を決め、偶然の可能性も考えましょう。",
+      0
+    ]
+  ],
+  "language": "es",
+  "source_episode": "coin-intuition-01"
+}
