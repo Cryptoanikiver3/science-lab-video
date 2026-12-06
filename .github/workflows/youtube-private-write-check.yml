@@ -21,6 +21,7 @@ jobs:
         run: python3 youtube_private_write_check.py selftest
       - name: Generate synthetic private test clip
         run: |
+          if ! command -v ffmpeg >/dev/null; then sudo apt-get update -qq && sudo apt-get install -y ffmpeg; fi
           command -v ffmpeg
           ffmpeg -hide_banner -loglevel error -f lavfi -i color=c=black:s=640x360:r=25 -f lavfi -i anullsrc=r=44100:cl=stereo -t 3 -c:v libx264 -pix_fmt yuv420p -c:a aac -movflags +faststart -y /tmp/sl-private-test.mp4
       - name: Verify private video and draft caption only
