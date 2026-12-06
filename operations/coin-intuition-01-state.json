@@ -45,12 +45,20 @@
     "private_upload_verified": true,
     "caption_registration_verified": true,
     "youtube_inventory": {
-      "public": 0,
-      "private": 3,
-      "unlisted": 0,
-      "scheduled": 0,
-      "test_private": 1,
-      "observation": "known verified V9 pair and previous test only; full inventory counts not emitted by new job"
+      "last_full_inventory_run": 47630150880,
+      "last_full_inventory": {
+        "public": 0,
+        "private": 1,
+        "unlisted": 0,
+        "scheduled": 0,
+        "test_private": 1
+      },
+      "latest_verified_v9_assets": {
+        "private": 2,
+        "processed": 2,
+        "scheduled": 0
+      },
+      "note": "Current total channel counts not emitted in readiness run; do not infer full inventory from known assets."
     },
     "inventory_run": 47630150880
   },
