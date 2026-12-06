@@ -15,19 +15,21 @@ EXPECTED={
  "caution":"469d65df6f0d0b1754e4f80484fdd862d06135278f7b72f775709b4dc21687a4",
  "end":"29732129c5bc08a50e11e203e5166a003c9c372a638b75219946422b9438c008"
 }
-def audit_inputs(out):
-    report=speech.bank(out)
+def audit_inputs(out,bank):
+    import shutil
+    report=json.loads((bank/"report.json").read_text())["clips"]
     for key,want in EXPECTED.items():
-        p=out/(key+".wav")
+        p=bank/(key+".wav")
         assert report[key]["sha256"]==want==hashlib.sha256(p.read_bytes()).hexdigest(),key
+        shutil.copyfile(p,out/(key+".wav"))
     return report
 
-def main(out):
+def main(out,bank):
     import av,numpy as np,subprocess
     from fractions import Fraction
     out.mkdir(parents=True,exist_ok=True)
     n_cases=speech.check()
-    report=audit_inputs(out)
+    report=audit_inputs(out,bank)
     clips={}
     for k in EXPECTED:
         pcm=np.asarray(speech.wavread(out/(k+".wav")),dtype=np.int16)
@@ -110,5 +112,5 @@ def main(out):
     (out/"ticks.json").write_text(json.dumps(rows))
     print(json.dumps(result,ensure_ascii=False),flush=True)
 if __name__=="__main__":
-    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,default=Path("realtime-review"));a=p.parse_args()
-    main(a.out)
+    p=argparse.ArgumentParser();p.add_argument("--out",type=Path,default=Path("realtime-review"));p.add_argument("--bank",type=Path,required=True);a=p.parse_args()
+    main(a.out,a.bank)
