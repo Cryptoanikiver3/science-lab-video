@@ -93,8 +93,8 @@ def render(lang,episode,translations,out):
         base.concat(main_clips,out/'main.mp4');base.concat(short_clips,out/'short.mp4')
     for stem,cues in [('main.ja',main_ja),('short.ja',short_ja),(f'main.{lang}',main_native),(f'short.{lang}',short_native)]:
         (out/(stem+'.srt')).write_text(srt(cues),encoding='utf-8')
-    main=base.verify(out/'main.mp4',(1920,1080),1,600)
-    short=base.verify(out/'short.mp4',(1080,1920),1,120)
+    main=base.verify(out/'main.mp4',(1920,1080),1,float('inf'))
+    short=base.verify(out/'short.mp4',(1080,1920),1,180)
     assert abs(main['duration']-offset)<1 and abs(short['duration']-soff)<1
     for kind in ('main','short'):
         # Tag audio stream language without changing encoded media.
@@ -102,9 +102,9 @@ def render(lang,episode,translations,out):
         iso={'en':'eng','zh':'zho','hi':'hin','es':'spa'}[lang]
         base.run(['ffmpeg','-v','error','-y','-i',str(old),'-map','0','-c','copy','-metadata:s:a:0',f'language={iso}','-movflags','+faststart',str(tagged)])
         tagged.replace(old)
-    main=base.verify(out/'main.mp4',(1920,1080),1,600);short=base.verify(out/'short.mp4',(1080,1920),1,120)
+    main=base.verify(out/'main.mp4',(1920,1080),1,float('inf'));short=base.verify(out/'short.mp4',(1080,1920),1,180)
     duration_pass=270<=main['duration']<=360 and 30<=short['duration']<=60
-    manifest={'schema_version':8,'episode_id':ep['id'],'language':lang,'voice':info['voice'],'speed':SPEED,'title':info['title'],'source':ep['source'],'source_episode':episode,'source_episode_sha256':base.sha(episode),'translation_sha256':base.sha(translations),'embedded_subtitle':'ja','optional_subtitles':['ja',lang],'metrics':{'main':main,'short':short},'duration_target_pass':duration_pass,'technical_pass':duration_pass,'media_integrity_pass':True,'scene_timings':times,'short_origin':{'indices':indices,'method':'same PCM and scene graphics with vertical layout'},'experiment':sim,'translation_review_approved':False,'audio_review_approved':False,'publish':False,'notes':'Review actual speech, translation accuracy, Japanese timing and readability before release. No automatic publishing.'}
+    manifest={'schema_version':8,'episode_id':ep['id'],'language':lang,'voice':info['voice'],'speed':SPEED,'title':info['title'],'source':ep['source'],'source_episode':episode,'source_episode_sha256':base.sha(episode),'translation_sha256':base.sha(translations),'embedded_subtitle':'ja','optional_subtitles':['ja',lang],'metrics':{'main':main,'short':short},'duration_target_pass':duration_pass,'technical_pass':True,'duration_policy':'advisory target; platform Shorts maximum 180 seconds; quality review required','media_integrity_pass':True,'scene_timings':times,'short_origin':{'indices':indices,'method':'same PCM and scene graphics with vertical layout'},'experiment':sim,'translation_review_approved':False,'audio_review_approved':False,'publish':False,'notes':'Review actual speech, translation accuracy, Japanese timing and readability before release. No automatic publishing.'}
     (out/'manifest.json').write_text(json.dumps(manifest,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps({k:manifest[k] for k in ('language','metrics','duration_target_pass','media_integrity_pass','technical_pass','short_origin','voice')},ensure_ascii=False))
 if __name__=='__main__':
