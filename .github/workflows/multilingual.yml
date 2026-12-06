@@ -11,6 +11,7 @@ concurrency:
   cancel-in-progress: false
 jobs:
   render:
+    # Recheck audio timestamps and headroom after V9 audit failure.
     if: github.event.repository.private == false
     strategy:
       fail-fast: false
@@ -42,6 +43,7 @@ jobs:
           LANGUAGE_CODE: ${{ matrix.language }}
         run: python quality_multilingual.py inspect --folder "out-v8/$LANGUAGE_CODE"
       - uses: actions/upload-artifact@v4
+        if: always()
         with:
           name: science-lab-v8-${{ matrix.language }}-review
           path: out-v8/${{ matrix.language }}/
