@@ -100,7 +100,9 @@ def render(lang,episode,translations,out):
         # Tag audio stream language without changing encoded media.
         old=out/(kind+'.mp4');tagged=out/(kind+'.tagged.mp4')
         iso={'en':'eng','zh':'zho','hi':'hin','es':'spa'}[lang]
-        base.run(['ffmpeg','-v','error','-y','-i',str(old),'-map','0','-c','copy','-metadata:s:a:0',f'language={iso}','-movflags','+faststart',str(tagged)])
+        # Rebuild monotonically increasing audio timestamps and reserve headroom
+        # for AAC reconstruction/resampling. Never change narration speed.
+        base.run(['ffmpeg','-v','error','-y','-i',str(old),'-map','0:v:0','-map','0:a:0','-c:v','copy','-af','aresample=48000:async=1:first_pts=0,asetpts=N/SR/TB,alimiter=limit=0.75:level=false:latency=true','-c:a','aac','-b:a','192k','-ar','48000','-ac','1','-metadata:s:a:0',f'language={iso}','-movflags','+faststart',str(tagged)])
         tagged.replace(old)
     main=base.verify(out/'main.mp4',(1920,1080),1,float('inf'));short=base.verify(out/'short.mp4',(1080,1920),1,180)
     duration_pass=270<=main['duration']<=360 and 30<=short['duration']<=60
