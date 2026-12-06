@@ -10,6 +10,8 @@ W,H=1080,1920
 FONT='/usr/share/fonts/opentype/noto/NotoSansCJK-Regular.ttc'
 VOICE='af_heart'
 SPEED=0.95
+# V6.1: user requested another half second after narration.
+POST_SPEECH_HOLD=0.65
 def run(args): subprocess.run(args,check=True)
 def probe(path): return json.loads(subprocess.check_output(['ffprobe','-v','error','-show_streams','-show_format','-of','json',str(path)]))
 def ts(s):
@@ -81,7 +83,7 @@ def generate(output,seed):
     pipe=KPipeline(lang_code='a',repo_id='hexgrad/Kokoro-82M',device='cpu')
     out=Path(output).resolve();out.parent.mkdir(parents=True,exist_ok=True)
     if out.exists():raise FileExistsError(out)
-    c=experiment(seed);scenes=script(c);offset=0;srt=[]
+    c=experiment(seed);scenes=script(c);offset=0;srt=[];timings=[]
     with tempfile.TemporaryDirectory() as temp:
         tmp=Path(temp);clips=[]
         for i,(_,_,ja,en) in enumerate(scenes):
@@ -95,11 +97,12 @@ def generate(output,seed):
             raw=tmp/f'{i}-raw.wav';wav=tmp/f'{i}.wav'
             sf.write(raw,np.concatenate(samples),24000,subtype='PCM_16')
             run(['ffmpeg','-v','error','-y','-i',str(raw),'-af','loudnorm=I=-18:TP=-2:LRA=7','-ar','24000','-ac','1','-c:a','pcm_s16le',str(wav)])
-            x,sr=sf.read(wav);duration=math.ceil((len(x)/sr+0.15)*24)/24
+            x,sr=sf.read(wav);speech_duration=len(x)/sr;duration=math.ceil((speech_duration+POST_SPEECH_HOLD)*24)/24
+            timings.append({'scene':i+1,'start':offset,'speech_seconds':speech_duration,'end':offset+duration,'hold_seconds':duration-speech_duration})
             if not 1<=duration<=25 or np.max(np.abs(x))<0.01:raise ValueError('Invalid speech duration/level')
             folder=tmp/f'frames{i}';folder.mkdir()
             nframes=max(2,math.ceil(duration*2)) if i==1 else 1
-            for j in range(nframes):frame(c,i,ja,j/max(1,nframes-1)).save(folder/f'{j:03d}.png')
+            for j in range(nframes):frame(c,i,ja,min(1,j/max(1,nframes-1)*duration/speech_duration)).save(folder/f'{j:03d}.png')
             clip=tmp/f'{i}.mp4';clips.append(clip)
             run(['ffmpeg','-v','error','-y','-framerate',str(nframes/duration),'-i',str(folder/'%03d.png'),'-i',str(wav),'-vf','fps=24,format=yuv420p','-af','apad','-t',str(duration),'-c:v','libx264','-preset','veryfast','-threads','2','-crf','21','-c:a','aac','-ar','48000','-ac','1','-b:a','128k',str(clip)])
             srt.append(f'{i+1}\n{ts(offset)} --> {ts(offset+duration)}\n{ja}\n');offset+=duration
@@ -108,7 +111,7 @@ def generate(output,seed):
         run(['ffmpeg','-v','error','-y','-f','concat','-safe','0','-i',str(tmp/'concat.txt'),'-c','copy','-movflags','+faststart',str(out)])
     out.with_suffix('.srt').write_text('\n'.join(srt),encoding='utf-8')
     frame(c,0,scenes[0][2]).save(out.with_suffix('.jpg'),quality=93)
-    meta={'schema_version':6,'seed':seed,'counts':{str(n):c[n] for n in (10,100,1000)},'speaker_id':VOICE,'speech_speed':SPEED,'audio_language':'en-US','subtitle_language':'ja','experiment':'One seeded computer simulation of 1000 independent fair coin tosses; no physical measurement','script':[{'section':a,'ja':j,'en':e} for a,_,j,e in scenes],'duration':float(probe(out)['format']['duration']),'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'publish':False,'quality_gate':'human_audio_review_required','title':'コインを1000回投げると？｜確率の科学 #Shorts','description':f'目的：試行回数と表の割合の関係を調べる。\n方法：公平・独立なコインを仮定した疑似乱数（seed={seed}）で1000回模擬実験。\n結果：10回で{c[10]}回、100回で{c[100]}回、1000回で{c[1000]}回が表。\n結論：大数の法則の一例。実測値ではなく、毎回同じ結果にはなりません。\n英語音声：Kokoro-82M\n#科学 #数学 #統計学 #Shorts'}
+    meta={'schema_version':6,'render_revision':'6.1','post_speech_hold_target':POST_SPEECH_HOLD,'scene_timings':timings,'seed':seed,'counts':{str(n):c[n] for n in (10,100,1000)},'speaker_id':VOICE,'speech_speed':SPEED,'audio_language':'en-US','subtitle_language':'ja','experiment':'One seeded computer simulation of 1000 independent fair coin tosses; no physical measurement','script':[{'section':a,'ja':j,'en':e} for a,_,j,e in scenes],'duration':float(probe(out)['format']['duration']),'sha256':hashlib.sha256(out.read_bytes()).hexdigest(),'publish':False,'quality_gate':'human_audio_review_required','title':'コインを1000回投げると？｜確率の科学 #Shorts','description':f'目的：試行回数と表の割合の関係を調べる。\n方法：公平・独立なコインを仮定した疑似乱数（seed={seed}）で1000回模擬実験。\n結果：10回で{c[10]}回、100回で{c[100]}回、1000回で{c[1000]}回が表。\n結論：大数の法則の一例。実測値ではなく、毎回同じ結果にはなりません。\n英語音声：Kokoro-82M\n#科学 #数学 #統計学 #Shorts'}
     out.with_suffix('.json').write_text(json.dumps(meta,ensure_ascii=False,indent=2),encoding='utf-8')
     print(json.dumps(meta,ensure_ascii=False))
 if __name__=='__main__':
