@@ -1,4 +1,5 @@
 name: SCIENCE LAB Shorts render and delivery
+# V6.1 review render: post-narration hold +0.5 seconds.
 on:
   push:
     branches: [main]
