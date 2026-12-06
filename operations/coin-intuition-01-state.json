@@ -2,7 +2,7 @@
   "schema": 1,
   "episode": "coin-intuition-01",
   "policy": "multilingual_first_no_extra_cost",
-  "state": "V9_RENDER_AND_AUDIT_RUNNING",
+  "state": "V9_RENDER_COMPLETE_ASR_REAUDIT_AND_PLATFORM_AUDIO_GATE",
   "approved_reference": {
     "run_id": 47597328901,
     "release": "v7-30b6bcb8ac914d93"
@@ -14,10 +14,22 @@
     "quality": "unverified"
   },
   "v9": {
-    "run_id": 47603257171,
-    "commit": "63c66d57d3e87e692b66d866e3da1843891829e0",
-    "status": "in_progress",
-    "artifacts_verified": 0
+    "run_id": 47603914856,
+    "commit": "0e287f75266599d7de30ea3161a3ee60284b357c",
+    "status": "completed_success",
+    "artifacts_verified": 0,
+    "prior_failed_run_id": 47603257171,
+    "artifact_id": 15969095279,
+    "artifact_zip_digest_logged": "ccfd47b1b35d2836a95e25d9d32fff54e386eb18285485c102fdf696f6716236",
+    "technical_jobs_success": 5,
+    "main_duration": 414.521333,
+    "short_duration": 43.979667,
+    "raw_asr": {
+      "en": 0.9652594323674908,
+      "es": 0.9569076463097359,
+      "zh": 0.6696953042496069,
+      "hi": 0
+    }
   },
   "publication": {
     "brand_id": 8599847,
@@ -25,9 +37,21 @@
     "instagram_pending": 7,
     "youtube_pending": 0,
     "quota_remaining": null,
-    "tracks_registration_capability": "not_verified",
+    "tracks_registration_capability": "official_Studio_only_route_found_not_account_verified",
     "public_video_ids": [],
-    "state": "blocked_pending_quality_quota_and_track_registration"
+    "state": "blocked_pending_hindi_quality_and_audio_registration",
+    "youtube_oauth_read_run": 47628470985,
+    "private_write_run": 47629034413,
+    "private_upload_verified": true,
+    "caption_registration_verified": true,
+    "youtube_inventory": {
+      "public": 0,
+      "private": 1,
+      "unlisted": 0,
+      "scheduled": 0,
+      "test_private": 1
+    },
+    "inventory_run": 47630150880
   },
   "checks": [
     {
@@ -52,11 +76,40 @@
     }
   ],
   "next": [
-    "Inspect running job results, don't duplicate run",
-    "On failure preserve logs and isolate failed stage; rerun only after fix",
-    "Verify Studio eligibility and quota using supported authenticated interface",
-    "Transfer only quality-passed assets",
-    "Reserve once with duplicate checks and verify publication"
+    "Read Hindi independent ASR result; if failing diagnose actual transcript and TTS versus ASR without lowering threshold",
+    "Verify aligned media files, language and scientific review; no public release until passed",
+    "Verify official Studio audio upload eligibility and track registration; no unofficial API",
+    "Implement and verify actual guarded publishAt write only after audio and caption readiness",
+    "Confirm Instagram scheduled publication and comment permissions",
+    "Verify daily scheduled runs and monitor no-cost status"
   ],
-  "notes": "No public registration or quota claim without evidence. This ledger records observation, not automatic execution. User permits same-quality autonomous publication; extra cost remains prohibited."
+  "notes": "No public registration or quota claim without evidence. This ledger records observation, not automatic execution. User permits same-quality autonomous publication; extra cost remains prohibited.",
+  "independent_asr": {
+    "run_id": 47629944875,
+    "commit": "7fbebe9cac07adf800e7bdbba33e02bb261c70e1",
+    "zh": {
+      "status": "success",
+      "input_sha256": "4af7232b91e52f57177ca47b2744cfaaa4cc4c8e8589878c0c04238450c95dba",
+      "old_normalized_mean": 0.9509281076518799,
+      "new_mean": 0.9454523700610988,
+      "new_min": 0.7619047619047619,
+      "screen_pass": true
+    },
+    "hi": {
+      "status": "in_progress"
+    },
+    "human_listening_verified": false
+  },
+  "operations": {
+    "daily_workflow": ".github/workflows/youtube-daily-operations.yml",
+    "daily_jst": "10:15",
+    "first_push_run": 47630150880,
+    "offline_tests_passed": 6,
+    "first_readonly_success": true,
+    "scheduled_trigger_verified": false,
+    "comment_count": 0,
+    "actual_reply_verified": false,
+    "reply_scope": "Five-language exact positive messages only; hold all other comments; daily maximum 3; no raw comment logs",
+    "reservation_guard": "implemented_offline_tested_no_live_schedule_write"
+  }
 }
