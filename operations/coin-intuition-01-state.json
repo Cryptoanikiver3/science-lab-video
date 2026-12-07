@@ -63,13 +63,26 @@
     "qa_v3": {
       "path": "operations/coin-intuition-01-qa-20261208-v3.json",
       "commit": "290f264be66894dbb864a821e00b1eaf6e4b5002",
-      "subtitle_archive_id": "file_00000000918482068323d8da7b92b136",
+      "subtitle_archive_id": "file_00000000959c82069fea93eb200298b8",
       "archive_sha256": "d0127c602a1b1eb603b1638bea1adc9c050a516064bb2a08c2c7e76181cfef4a",
       "old_long_cues": 66,
       "new_long_cues": 0,
       "acoustic_pause_boundaries": 59,
       "lexical_alignment_verified": false,
       "actual_listening_verified": false
+    },
+    "qa_v4": {
+      "path": "operations/coin-intuition-01-qa-20261208-v4.json",
+      "commit": "b7fb362d730c48110329b1c6ab1c13caeac9bafc",
+      "archive_id": "file_00000000976c82068cd07301aba1f686",
+      "archive_sha256": "fb3cb11e43078b9bb9bda053007c92d649be409777482c7449e3146e681fd5a6",
+      "waveform_samples_passed": "144/144",
+      "max_measured_offset_ms": 0,
+      "min_correlation": 0.93818,
+      "spanish_max_cps": 20,
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false,
+      "rights_final": false
     }
   },
   "live": {
@@ -92,10 +105,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Retrieve V3 subtitles and verify archive/individual SHA. Do not repeat completed layout and acoustic pause checks. Verify lexical timestamp alignment of 59 split boundaries and native actual listening; check Spanish reading speed, Chinese pauses, English AV end delta; no public caption replacement before pass.",
-    "Verify precise voice/intro/asset rights, required credits, current channel identity, quota/free conditions and official processing. Preserve all existing Instagram reservations; Dec 11 10:00 JST remains candidate only.",
-    "Independently verify KICK external playback and YouTube live eligibility; avoid repeat sender test or paid hosting.",
-    "MMT v11 draft and synthetic results preserved; empirical calibration and independent reproduction pending."
+    "Retrieve V4 SHA-pinned subtitle archive; completed waveform identity/timing checks need no repeat. Resolve actual listening and lexical alignment of 59 split boundaries using legitimate free available capabilities, or explicitly request minimal owner review if no equivalent method exists. Do not confuse waveform agreement with listening. English end stream duration difference still separate.",
+    "Confirm exact model/voice revisions and intro image/effect provenance; finalize credits and 8 format-specific metadata. Recheck channel identity, current free quotas, processing before scheduling. Existing IG reservations unchanged; Dec 11 10:00 candidate only.",
+    "Independently verify KICK playback and current YouTube live eligibility without repeat sender test or paid hosting.",
+    "MMT v11 synthetic results and draft preserved; empirical calibration and independent reproduction pending."
   ],
   "historical": {
     "executable": false,
