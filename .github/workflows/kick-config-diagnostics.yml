@@ -25,6 +25,7 @@ jobs:
           try:
               u=urlsplit(s.strip())
               out.update(url_scheme_valid=u.scheme=="rtmps",url_host_valid=u.hostname=="fa723fc1b171.global-contribute.live-video.net",url_port_valid=u.port in (None,443),url_path_valid=u.path.rstrip("/") == "/app",url_has_no_extra=not any((u.username,u.password,u.query,u.fragment)))
+              out.update(path_empty=u.path in ("","/"),path_case_only=u.path.rstrip("/").lower()=="/app",path_has_app_prefix=u.path.startswith("/app/"),url_exact_official=s.rstrip("/")=="rtmps://fa723fc1b171.global-contribute.live-video.net:443/app")
           except ValueError:out["url_parse_valid"]=False
           print("KICK_CONFIG_DIAGNOSTIC "+json.dumps(out),flush=True)
           PY
