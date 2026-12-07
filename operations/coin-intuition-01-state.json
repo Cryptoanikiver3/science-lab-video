@@ -46,7 +46,20 @@
     ],
     "candidate_common_slot_jst": "2026-12-11T10:00:00+09:00",
     "candidate_slot_is_reservation": false,
-    "final_listening_verified": false
+    "final_listening_verified": false,
+    "qa_v2": {
+      "path": "operations/coin-intuition-01-qa-20261208-v2.json",
+      "commit": "68b0ff53b9ec0aa08960161f6a6050d98ba0c978",
+      "reported_full_decode": "8/8",
+      "measured_audio": "8/8",
+      "science_replay": "histogram exact",
+      "visual_sample_count": 48,
+      "subtitle_layout_archive_id": "file_000000003f8c8206a8c7203fd2fc2792",
+      "subtitle_layout_archive_sha256": "172c16409f170390cb5d2456901d77bc5dd981f1df73bb4c930b0b2e20816fd3",
+      "remaining_long_cues": 66,
+      "actual_listening_verified": false,
+      "rights_final": false
+    }
   },
   "live": {
     "kick_external_playback_verified": null,
@@ -68,10 +81,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Retrieve exact eight review candidates from conversation file ID file_000000007df08206a918782882e4cdf2 if available, verify archive SHA; otherwise rebuild from pinned original artifacts using review manifest. Do not presume final assets approved.",
-    "Full decode and final actual listening/visual/science/rights review, current channel identity, free quota and processing; then common scheduled publication. Existing IG 12/11 10:00 JST candidate only, no schedule change.",
-    "Independently verify KICK VOD/playback; recheck YouTube live owner eligibility, avoid repeating completed sender test. No paid hosting.",
-    "MMT v11 synthetic pilot and draft saved; empirical calibration, independent implementation and rights remain. Keep release/live priorities."
+    "Use verified review candidate hashes and QA v2 evidence; no unnecessary full-decode repeat. Refine 66 long cues by phrase-level speech alignment; use native language actual listening and verify Chinese sentence gaps plus English end sync; do not claim ASR is actual listening.",
+    "Verify asset/voice provenance, VOICEVOX credit, rights, scientific/visual quality and current channel identity, processing, free quotas before new publication; 12/11 10:00 JST candidate only. Preserve existing Instagram reservations.",
+    "Independently reconcile KICK playback and current YouTube live owner eligibility; avoid re-running sender test. No paid hosting.",
+    "MMT v11 exploratory draft saved; empirical calibration and independent reproduction pending. Maintain release/live priority."
   ],
   "historical": {
     "executable": false,
