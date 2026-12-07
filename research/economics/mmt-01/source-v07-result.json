@@ -1,0 +1,111 @@
+{
+  "run": 47924695531,
+  "job": 146996751316,
+  "commit": "175e6f780629ba333dd6bf35399f3fc7ad379d50",
+  "initial_failed_run": 47924468632,
+  "report": {
+    "stage": "v07b",
+    "utc": "2026-12-07T21:36:02.881673+00:00",
+    "period": "FY April-March",
+    "publish": false,
+    "calibrated": false,
+    "debt": {
+      "source_sha_verified": true,
+      "prior_debt_series_sha_match": true,
+      "components": {
+        "6301": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "7c8574eaefd11ab341956ad69cd87a78807278f309953f6d16cdec34a04ee628"
+        },
+        "6302": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "2f90d2e6203bec202f783b9e039a71fbaa237cb1c4aafb8d0c65a668a8943abd"
+        },
+        "6303": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "04c9aa99564b8fb12915bf993f3abc4ad92672686e0becb86991c19467cc98e3"
+        },
+        "6304": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "dd81accae1ab1af62fc62efdad7f2d53278b2857e2bafe047803e24f565a837a"
+        },
+        "6306": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "20a83b6d3088c4d14225c3eb4f7af0e5e51b394e5c896de374a15148d8b0337a"
+        },
+        "6308": {
+          "years": 30,
+          "max_abs_error_billion_JPY": 0,
+          "stock_sha256": "c67ae8ca2eaad66cf3f3905ac2b7b16490745c983150c5a238406dab58e04fbc"
+        }
+      },
+      "component_checks": 180,
+      "aggregate_years": 30,
+      "max_abs_error_billion_JPY": 0,
+      "component_pass": true,
+      "aggregate_pass": true,
+      "no_missing_imputed": true
+    },
+    "capacity": {
+      "source_sha256": "924afcdfbd6f4ac58601963306455a0b239375c969ddb524e401b03bbf23ea8c",
+      "FY_gap": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "0f118cc2b3925042cc6ed3870d42cbde628f45acafd08abdae8808e3ba348914"
+      },
+      "FY_potential_growth_proxy": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "533fc4eb1614a2a5a56e1cc93998ce81b5cc9621c4f7fbbb477f1b4b111f9ba0"
+      },
+      "gap_missing": [],
+      "potential_missing": [],
+      "method": "FY Apr-Mar four quarterly mean; two FY half-year y/y estimates mean, proxy only"
+    },
+    "macro": {
+      "source_sha_verified": 3,
+      "nominal_gdp_prior_sha_match": true,
+      "deflator_level_max_abs_error_index_points": 0.04882549,
+      "deflator_identity_rounding_pass": true,
+      "real_GDP": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "5878400d3d0ef9450708499c3f8b5d2fbec0cb467b8f48f70896275d56f0c3d2"
+      },
+      "GDP_deflator": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "177f473db36a55fd4bb938710188c35854b2ff32f3a25449e1d2d1a968e17e88"
+      },
+      "real_growth_pct": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "748aecafa2cba173fb6ef8e8609f0b8c2b8d9f58dc6412c81439f16296ce49ce"
+      },
+      "GDP_deflator_inflation_pct": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "c96e07aea558961377e4fcd396cd8c2d5e4816cece99d441fded348f65c7467d"
+      },
+      "CPI_equivalence": false
+    }
+  },
+  "protocol_commit": "b983b49ddd72ddc36a4fd5689e684e4cfddffddc",
+  "limitations": [
+    "Initial run failed debt SHA check or other unlabeled assertion; exact original cause not established; corrected summation now matches prior SHA.",
+    "Fiscal-year dataset aligned, no model fit yet; no causal identification.",
+    "GDP deflator inflation not CPI, interest-burden ratio not contractual effective interest rate.",
+    "No raw data redistribution; rights verification remains pending."
+  ]
+}
