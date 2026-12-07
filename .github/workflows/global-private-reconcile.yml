@@ -1,0 +1,30 @@
+name: Reconcile global private tests without duplicate uploads
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/global-private-reconcile.yml']
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-global-private-write-v1
+  cancel-in-progress: false
+jobs:
+  reconcile:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Existing video and live permission readback
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: python3 live-v2/global_private_reconcile.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: global-private-reconciliation
+          path: global-private-reconciliation.json
+          retention-days: 1
