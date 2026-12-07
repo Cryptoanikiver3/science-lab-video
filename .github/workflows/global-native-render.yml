@@ -1,0 +1,51 @@
+name: Independent global native language render
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/global-native-render.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: science-lab-global-native-render-v16
+  cancel-in-progress: false
+jobs:
+  render:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        language: [en, zh, es]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install local free media tools
+        run: sudo apt-get update && sudo apt-get install -y ffmpeg espeak-ng fonts-noto-cjk
+      - name: Install neural voice and independent ASR
+        env:
+          LANGUAGE_CODE: ${{ matrix.language }}
+        run: |
+          python -m pip install -r requirements.txt 'faster-whisper==1.2.1'
+          if [ "$LANGUAGE_CODE" = zh ]; then python -m pip install 'misaki[zh]'; fi
+      - name: Render native graphics, narration and subtitle files
+        env:
+          LANGUAGE_CODE: ${{ matrix.language }}
+        run: python live-v2/global_native_render.py --language "$LANGUAGE_CODE" --output "out-global/$LANGUAGE_CODE"
+      - name: Independent technical and ASR checks
+        env:
+          LANGUAGE_CODE: ${{ matrix.language }}
+        run: python quality_multilingual.py inspect --folder "out-global/$LANGUAGE_CODE"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: global-native-${{ matrix.language }}-review
+          path: out-global/${{ matrix.language }}/
+          retention-days: 7
+          if-no-files-found: warn
