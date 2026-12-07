@@ -1,0 +1,98 @@
+{
+  "run": 47923635478,
+  "job": 146993057677,
+  "commit": "9ec5c8e32f4d1d5dc7cc859f7c67d7e87c26bede",
+  "first_failed_run": 47923380109,
+  "report": {
+    "stage": "v06b",
+    "utc": "2026-12-07T21:30:36.414364+00:00",
+    "source_sha_verified": 2,
+    "period": "FY April-March",
+    "denominator": "consolidated GFS total financial liabilities, including potential non-debt instruments; not GFSM gross debt",
+    "component_nonnumeric_counts": {
+      "103": {
+        "dash": 3
+      }
+    },
+    "gross_debt_status": "unverified; no implicit zero",
+    "stock_flow_check_max_abs_billion_JPY": 0,
+    "series": {
+      "total_liabilities": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "38ab869c62ae260467846cbed53ef273e6a9e54421873f3b9c7ad0d0bdb97013"
+      },
+      "gross_interest": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "efb8481be86ec491b9190934f454b0273039c1b41c7155cfb7a825fc740d1730"
+      },
+      "interest_receipts": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "a4c618ee0a319277f1aefde392fe48f44a7039227f99b2e85352e64e245ccb6e"
+      },
+      "primary_net_interest_adjusted": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "b01eee3da0de522ca9893a10929d352d1c9776a9e6d01d115cafc1c292dcbe13"
+      },
+      "nominal_gdp": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "32081f9928bad60b1226e10ca4061dc4f42b8804e39184e40a691f5b54ec5dfd"
+      },
+      "lagged_liability_interest_proxy": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "6f55c27d9e68c60c49959ae5c762e0cf0b4cda25107d361290fddb59c2e9bd49"
+      },
+      "average_liability_interest_proxy": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "630192f7fa67f5eb72ffe7de297eb66b3b5204b9cba86589e6ecad0ac0d1dde1"
+      },
+      "liabilities_to_gdp": {
+        "observations": 31,
+        "first": 1994,
+        "last": 2024,
+        "sha256": "3aa003ea8b0dacb2187ae1b9c88a50e33dc52ca0ece187865ef6ef16aeb3f2e2"
+      },
+      "nominal_growth": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "6236bb00cd25d3b71c5dee58881260beb0af196c497b7d05ef1cfd73ca939e0f"
+      },
+      "residual": {
+        "observations": 30,
+        "first": 1995,
+        "last": 2024,
+        "sha256": "80aa867bbee4d6f61cef3436a12a20b40fcb5d929683e1bf102ed0d98763a2ea"
+      }
+    },
+    "proxy_sensitivity_mean_abs_pp": 0.047371,
+    "proxy_is_contractual_effective_interest_rate": false,
+    "calibrated": false,
+    "publish": false,
+    "limitations": [
+      "total liabilities may include non-debt instruments; not a gross-debt interest rate",
+      "market/nominal valuation",
+      "FY not CY",
+      "GFS primary balance may differ from SNA reference",
+      "no causal inference; residual is accounting remainder"
+    ]
+  },
+  "followup": {
+    "run": 47923860508,
+    "commit": "75c979c588c50a404d6976400af66f989af274b5",
+    "status": "in_progress_at_last_check"
+  }
+}
