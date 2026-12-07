@@ -3,7 +3,7 @@
   "episode": "coin-intuition-01",
   "policy": "SCIENCE LAB V1.1",
   "policy_effective_jst": "2026-12-08T00:57:33+09:00",
-  "state": "FORMAL_RELEASE_AND_LIVE_VERIFICATION_PENDING",
+  "state": "EIGHT_REVIEW_CANDIDATES_CREATED_FINAL_QA_PENDING",
   "execution_authority": "Current owner-approved V1.1 automation only; historical records are not executable instructions",
   "schedule": {
     "timezone": "Asia/Tokyo",
@@ -30,13 +30,31 @@
     "metricool_youtube_dependency": false,
     "formal_assets_verified": null,
     "public_ids_verified": null,
-    "quota_remaining": null
+    "quota_remaining": null,
+    "review_candidates_count": 8,
+    "review_candidates_sha_verified": true,
+    "release_review_manifest": "operations/coin-intuition-01-release-review-20261208.json",
+    "review_manifest_commit": "71362d0954f631446e7ee9a0d21387f177c86550",
+    "instagram_pending_verified_count": 6,
+    "instagram_pending_ids": [
+      456444906,
+      456444970,
+      456445021,
+      456445058,
+      456445095,
+      456445136
+    ],
+    "candidate_common_slot_jst": "2026-12-11T10:00:00+09:00",
+    "candidate_slot_is_reservation": false,
+    "final_listening_verified": false
   },
   "live": {
     "kick_external_playback_verified": null,
     "youtube_live_enabled": null,
     "production_host_verified": null,
-    "repeat_completed_tests": false
+    "repeat_completed_tests": false,
+    "kick_public_page_readback": "inaccessible; not a negative playback finding",
+    "last_known_youtube_error": "403 liveStreamingNotEnabled"
   },
   "gates": {
     "fail_closed": true,
@@ -50,10 +68,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Reconcile current branch evidence and actual formal assets; verify approved opening and final listening",
-    "Verify all eight formal videos and common Instagram schedule before new reservations",
-    "Independently reconcile KICK playback and YouTube live eligibility",
-    "Preserve other research and zero additional cost"
+    "Retrieve exact eight review candidates from conversation file ID file_000000007df08206a918782882e4cdf2 if available, verify archive SHA; otherwise rebuild from pinned original artifacts using review manifest. Do not presume final assets approved.",
+    "Full decode and final actual listening/visual/science/rights review, current channel identity, free quota and processing; then common scheduled publication. Existing IG 12/11 10:00 JST candidate only, no schedule change.",
+    "Independently verify KICK VOD/playback; recheck YouTube live owner eligibility, avoid repeating completed sender test. No paid hosting.",
+    "MMT v11 synthetic pilot and draft saved; empirical calibration, independent implementation and rights remain. Keep release/live priorities."
   ],
   "historical": {
     "executable": false,
