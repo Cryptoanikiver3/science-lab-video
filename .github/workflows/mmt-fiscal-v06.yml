@@ -19,3 +19,5 @@ jobs:
           persist-credentials: false
       - run: python3 -m pip install openpyxl==3.1.5
       - run: python3 research/economics/mmt-01/fiscal_proxy_v06.py
+
+# v06b: audit full liabilities without imputing missing debt components
