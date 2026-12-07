@@ -1,0 +1,75 @@
+{
+  "run": 47925042434,
+  "job": 146997987402,
+  "commit": "a87a549dee4bc62d92f003bfc0c4998acfbce8db",
+  "debt_gap_audit_commit": "58c0d17948dafe8e22e875242c3fb23923f77d0e",
+  "report": {
+    "stage": "v07b",
+    "utc": "2026-12-07T21:37:58.613783+00:00",
+    "source_sha_verified": 3,
+    "period": "FY April-March",
+    "series": {
+      "real": {
+        "source": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx",
+        "source_sha256": "feb8277f0eb59513c8b0e6fbdd00da77401da0739c91d6c2cc729295029390f0",
+        "level": {
+          "observations": 31,
+          "first": 1994,
+          "last": 2024,
+          "sha256": "5878400d3d0ef9450708499c3f8b5d2fbec0cb467b8f48f70896275d56f0c3d2"
+        },
+        "published_growth": {
+          "observations": 30,
+          "first": 1995,
+          "last": 2024,
+          "sha256": "87a168d4eb52f72a7b9736768e7a074149cb551b4b597e30b00da7fe9f18bdcf"
+        },
+        "computed_growth": {
+          "observations": 30,
+          "first": 1995,
+          "last": 2024,
+          "sha256": "748aecafa2cba173fb6ef8e8609f0b8c2b8d9f58dc6412c81439f16296ce49ce"
+        },
+        "growth_crosscheck_years": 30,
+        "max_abs_pp": 0.04928011,
+        "tolerance_pp": 0.2
+      },
+      "deflator": {
+        "source": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx",
+        "source_sha256": "dc0c6009fe38413e4da47fc4d54f930035b830fd1ec307a080fdce7b44285d5c",
+        "level": {
+          "observations": 31,
+          "first": 1994,
+          "last": 2024,
+          "sha256": "177f473db36a55fd4bb938710188c35854b2ff32f3a25449e1d2d1a968e17e88"
+        },
+        "published_growth": {
+          "observations": 30,
+          "first": 1995,
+          "last": 2024,
+          "sha256": "0ae24070fdc376cb3520b886abb882a132f2edb6aa8440e324db76285b7db06f"
+        },
+        "computed_growth": {
+          "observations": 30,
+          "first": 1995,
+          "last": 2024,
+          "sha256": "c96e07aea558961377e4fcd396cd8c2d5e4816cece99d441fded348f65c7467d"
+        },
+        "growth_crosscheck_years": 30,
+        "max_abs_pp": 0.10649627,
+        "tolerance_pp": 0.2
+      }
+    },
+    "nominal_gdp_sha_matches_v06": true,
+    "implied_deflator_crosscheck_years": 31,
+    "implied_deflator_max_index_point_difference": 0.04882549,
+    "raw_values_published": false,
+    "calibrated": false,
+    "publish": false
+  },
+  "limitations": [
+    "GDP deflator is not CPI; fiscal-year gap/potential growth are estimates or proxies; no policy causal identification.",
+    "Source and series hashes recorded; no public raw values or commercial rights clearance.",
+    "Data alignment audited; calibration and policy comparisons not executed."
+  ]
+}
