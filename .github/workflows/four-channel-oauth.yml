@@ -1,0 +1,30 @@
+name: Four channel OAuth connection audit
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['live-v2/four_channel_oauth.py', '.github/workflows/four-channel-oauth.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Offline routing and security tests
+        run: python3 live-v2/four_channel_oauth.py selftest
+      - name: Read-only OAuth and channel identity audit
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: python3 live-v2/four_channel_oauth.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: four-channel-oauth-report
+          path: four-channel-oauth-report.json
+          retention-days: 7
