@@ -1,0 +1,30 @@
+name: KICK redacted configuration diagnostics
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/kick-config-diagnostics.yml']
+permissions:
+  contents: read
+jobs:
+  diagnose:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Report format checks only
+        env:
+          KICK_STREAM_URL: ${{ secrets.KICK_STREAM_URL }}
+          KICK_STREAM_KEY: ${{ secrets.KICK_STREAM_KEY }}
+        run: |
+          python3 - <<'PY'
+          import os,json,re
+          from urllib.parse import urlsplit
+          s=os.environ.get("KICK_STREAM_URL","")
+          k=os.environ.get("KICK_STREAM_KEY","")
+          out={"url_present":bool(s),"key_present":bool(k),"url_outer_whitespace":s!=s.strip(),"key_outer_whitespace":k!=k.strip(),"key_format_valid":bool(re.fullmatch(r"[A-Za-z0-9_-]{8,512}",k)),"key_trimmed_format_valid":bool(re.fullmatch(r"[A-Za-z0-9_-]{8,512}",k.strip())),"key_looks_like_url":"://" in k,"url_looks_like_key":bool(re.fullmatch(r"[A-Za-z0-9_-]{8,512}",s.strip()))}
+          try:
+              u=urlsplit(s.strip())
+              out.update(url_scheme_valid=u.scheme=="rtmps",url_host_valid=u.hostname=="fa723fc1b171.global-contribute.live-video.net",url_port_valid=u.port in (None,443),url_path_valid=u.path.rstrip("/") == "/app",url_has_no_extra=not any((u.username,u.password,u.query,u.fragment)))
+          except ValueError:out["url_parse_valid"]=False
+          print("KICK_CONFIG_DIAGNOSTIC "+json.dumps(out),flush=True)
+          PY
