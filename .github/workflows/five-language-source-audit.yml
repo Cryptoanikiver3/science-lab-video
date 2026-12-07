@@ -1,0 +1,40 @@
+name: Five-language source pacing audit
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['live-v2/five_language_source_audit.py', '.github/workflows/five-language-source-audit.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15969095279
+          run-id: 47603914856
+          github-token: ${{ github.token }}
+          path: aligned
+      - uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 15992316964
+          run-id: 47660237372
+          github-token: ${{ github.token }}
+          path: ja
+      - name: Locate exact source manifests and audit
+        run: |
+          set -euo pipefail
+          mapfile -t m < <(find aligned -name aligned_manifest.json -type f)
+          mapfile -t j < <(find ja -name report.json -type f)
+          test "${#m[@]}" -eq 1
+          test "${#j[@]}" -eq 1
+          python3 live-v2/five_language_source_audit.py --root "$(dirname "${m[0]}")" --ja "$(dirname "${j[0]}")"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: five-language-source-audit
+          path: five-language-source-audit.json
+          retention-days: 7
