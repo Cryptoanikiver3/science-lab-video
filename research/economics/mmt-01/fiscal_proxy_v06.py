@@ -79,5 +79,30 @@ def main():
     resid2={y:100*(total[y]-total[y-1]+lending[y]-receipt[y])/gd[y] for y in years}
     assert max(abs(residual[y]-resid2[y]) for y in years)<1e-9
     report={"stage":"v06b","utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_sha_verified":2,"period":"FY April-March","denominator":"consolidated GFS total financial liabilities, including potential non-debt instruments; not GFSM gross debt","component_nonnumeric_counts":missing,"gross_debt_status":"unverified; no implicit zero","stock_flow_check_max_abs_billion_JPY":round(err,8),"series":{"total_liabilities":meta(total),"gross_interest":meta(interest),"interest_receipts":meta(receipt),"primary_net_interest_adjusted":meta(pb),"nominal_gdp":meta(gd),"lagged_liability_interest_proxy":meta(proxy),"average_liability_interest_proxy":meta(avgproxy),"liabilities_to_gdp":meta(ratio),"nominal_growth":meta(growth),"residual":meta(residual)},"proxy_sensitivity_mean_abs_pp":round(statistics.mean(abs(proxy[y]-avgproxy[y]) for y in years),6),"proxy_is_contractual_effective_interest_rate":False,"calibrated":False,"publish":False,"limitations":["total liabilities may include non-debt instruments; not a gross-debt interest rate","market/nominal valuation","FY not CY","GFS primary balance may differ from SNA reference","no causal inference; residual is accounting remainder"]}
+    # GFSM debt: sum the six included components directly. Missing excluded derivatives
+    # are not filled. Cross-check years with all exclusions reported independently.
+    included=[series(s,r,sc,str(k)) for r,k in [(95,6301),(96,6302),(97,6303),(98,6304),(102,6306),(104,6308)]]
+    debt={y:sum(v[y] for v in included) for y in Y}
+    eq=series(s,99,sc,"6305")
+    checked={}
+    excluded_missing=[]
+    for y,c in sc.items():
+        d=s.cell(103,c).value
+        if isinstance(d,(int,float)) and math.isfinite(d):
+            checked[y]=abs(total[y]-eq[y]-d-debt[y])
+        else:excluded_missing.append(y)
+    assert len(checked)==28 and max(checked.values())<=0.51
+    assert all(x>0 for x in debt.values())
+    dr={y:100*debt[y]/gd[y] for y in Y}
+    ip={y:100*interest[y]/debt[y-1] for y in years}
+    ipavg={y:100*interest[y]/((debt[y-1]+debt[y])/2) for y in years}
+    rr={y:dr[y]-(1+ip[y]/100)/(1+growth[y])*dr[y-1]+pb[y] for y in years}
+    rr2={y:100*(debt[y]-debt[y-1]+lending[y]-receipt[y])/gd[y] for y in years}
+    assert max(abs(rr[y]-rr2[y]) for y in years)<1e-9
+    report.update(stage="v06c",gross_debt_status="six GFSM debt components directly summed; SNA valuation",gross_debt_component_crosscheck_years=len(checked),gross_debt_component_crosscheck_max_abs_billion_JPY=round(max(checked.values()),8),excluded_derivative_missing_years=excluded_missing,excluded_values_imputed=False)
+    report["series"].update(gfs_debt=meta(debt),gfs_debt_to_gdp=meta(dr),gfs_debt_lagged_interest_proxy=meta(ip),gfs_debt_average_interest_proxy=meta(ipavg),gfs_debt_residual=meta(rr))
+    report["debt_proxy_denominator_sensitivity_mean_abs_pp"]=round(statistics.mean(abs(ip[y]-ipavg[y]) for y in years),6)
+    report["debt_vs_total_liability_proxy_mean_abs_pp"]=round(statistics.mean(abs(ip[y]-proxy[y]) for y in years),6)
+    report["limitations"].append("Debt sum excludes equity and derivatives; crosscheck 28/31, three missing excluded derivative cells not imputed. Full liability stock-flow checked; debt-specific stock-flow not yet checked. Interest burden proxy is not a nominal contractual rate.")
     print("MMT06_RESULT "+json.dumps(report),flush=True)
 if __name__=="__main__":main()
