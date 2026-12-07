@@ -1,0 +1,109 @@
+{
+  "episode": "coin-intuition-01",
+  "schema": 1,
+  "review_only": true,
+  "publish": false,
+  "source_artifacts": {
+    "ja": 15992316964,
+    "ja_visual": 15965477233,
+    "en": 16071610547,
+    "es": 16071011410,
+    "zh": 16070653894
+  },
+  "source_zip_sha256": {
+    "ja": "c326b39e05e842adb437a833e61df8e592eb8ed9a8a60138f8ee6ba4f151bedd",
+    "ja_visual": "aecf2b40a5f2f81c6e020b74b746dd342d4c8908bf310ab9323e433d466e3881",
+    "en": "bea9cba56b27508d26adcf829cbb81b9b99fcc3293230181fbe0b43fd02ae2d9",
+    "es": "1334771f866d5feb079265b187343206684862e187c6cabcfdeaba14cdb147be",
+    "zh": "d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a"
+  },
+  "opening_sha256": "f6e7d516d79ced7d930550c064b76fd19567529740d922cced032b25fa888cdb",
+  "opening_seconds": 4.8,
+  "review_archive": {
+    "name": "SCIENCE_LAB_8_review_candidates.zip",
+    "sha256": "6013b79c91d9bb7a2f60574a4908f70ae9485e5a5c75c5488bd811cdfd360891",
+    "location": "generated in current ChatGPT conversation; media binary not uploaded to GitHub; do not assume a local path is durable"
+  },
+  "media": [
+    {
+      "language": "ja",
+      "format": "main",
+      "seconds": 323.008333,
+      "sha256": "10d2553c5f3486ce7e2979603b4d488fdc49a0eba230a69b9109b7d77b9627b3"
+    },
+    {
+      "language": "ja",
+      "format": "short",
+      "seconds": 30.041667,
+      "sha256": "76333ea311427df370599fedd066aca34ba88f69b2b5debc181d693f180efbc5"
+    },
+    {
+      "language": "en",
+      "format": "main",
+      "seconds": 333.039,
+      "sha256": "edc6556ce51151f3fc213459a034089f6dabe58abfc2c93e642b6826913d32d0"
+    },
+    {
+      "language": "en",
+      "format": "short",
+      "seconds": 35.861,
+      "sha256": "0b837026cb5feb35db51ca7e15538fb2bb5b6c74a5950f5d936cfbbaeaf06ab2"
+    },
+    {
+      "language": "zh",
+      "format": "main",
+      "seconds": 359.877,
+      "sha256": "35e3a82407dde695bd7ea3a3dd7851ae3fbd96d2bdc3fba3471d58d16a482a8e"
+    },
+    {
+      "language": "zh",
+      "format": "short",
+      "seconds": 41.472,
+      "sha256": "5bb82c87c45e6f410944b54aa6fa712fc5e5f04ea347966063f918f8bda4e167"
+    },
+    {
+      "language": "es",
+      "format": "main",
+      "seconds": 343.279,
+      "sha256": "46462518ea6fff7191d3cc6d18f1c09ba423bd35c12bc23d8beb7611291989d1"
+    },
+    {
+      "language": "es",
+      "format": "short",
+      "seconds": 37.568,
+      "sha256": "02f0da3a6dbf89bcbbeab3fb449820dc72cdb2530a1596d975e658178d8958e7"
+    }
+  ],
+  "checks": {
+    "source_zip_digests_match": true,
+    "approved_opening_sha_recomputed": true,
+    "japanese_scene_wav_sha_matches": "16/16",
+    "eight_video_hashes_recomputed": true,
+    "dimensions_and_duration_pass": true,
+    "subtitles_bounds_pass": true,
+    "sampled_frame_decode_pass": true,
+    "opening_frame_at_2s_rgb_mae_all_four": 0,
+    "full_decode": null,
+    "final_listening": false,
+    "publication": false,
+    "official_processing": null,
+    "rights_final": null,
+    "account_quota": null
+  },
+  "chinese_asr": {
+    "previous_mean": 0.6542956360012194,
+    "normalized_mean": 0.9496827462962659,
+    "normalized_min": 0.8383233532934131,
+    "method": "ICU Hant-Hans, NFKC, alphanumeric characters, difflib SequenceMatcher; transcript-only, not fresh speech recognition"
+  },
+  "assembly": "Existing native en/es/zh main video streams remuxed with original 4.8s intro via H264 avc3 and 90kHz video timebase; stereo AAC concat reencode; main subtitles +4.8s; shorts unchanged. Japanese approved V7 scene artwork with old static narration panels cleared, H scene WAVs SHA verified, 24fps scene durations ceil((speech+.65s+[3s for scene0])*24)/24, native SRT from H report, same first two scene audio for short. New assembly not owner-listened. Initial Japanese audio was truncated after process timeout, discarded; full video stream validated frame count and new complete audio assembled separately. EN main stream-end duration difference ~0.131s needs final AV review.",
+  "live": {
+    "kick_existing_sender_success": true,
+    "external_playback_verified": false,
+    "kick_public_page_accessible_in_current_environment": false,
+    "youtube_public_streams_page_accessible_in_current_environment": false,
+    "youtube_last_api_error": "403 liveStreamingNotEnabled; current authenticated state not rechecked",
+    "repeat_completed_sender_test": false
+  },
+  "next": "Retrieve current review archive or regenerate from SHA-pinned sources; full decode, listen and visual inspect all eight, confirm science, rights, free quota and official YouTube processing; then sync common reservation. Do not publish review_only files. Preserve Instagram reservations. Independently verify Kick VOD and enable YouTube live through owner if still disabled."
+}
