@@ -1,0 +1,55 @@
+name: V15 Japanese opening pacing experiment
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['live-v2/v15_ja_pacing.py', '.github/workflows/v15-ja-pacing.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  review:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/checkout@v4
+        with:
+          ref: b3cc02eca553ddad43569b220b8e8b234bc03e68
+          path: voice-source
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install proven free local synthesis and QA tools
+        working-directory: voice-source
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg
+          python -m pip install -r requirements.txt 'faster-whisper==1.2.1' opencc-python-reimplemented pykakasi kanjize
+          python v10_ja_pronunciation.py
+      - name: Start pinned VOICEVOX
+        run: |
+          set -euo pipefail
+          IMG=ghcr.io/voicevox/voicevox_engine@sha256:5bab72a79a45f2ad899a531200042800e149670d3b2ad7a5a1d66e5671ddfd3b
+          docker pull "$IMG"
+          docker run -d --rm --name sl-v15-pacing -p 127.0.0.1:50021:50021 "$IMG"
+          for n in $(seq 1 100); do
+            if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 3
+          done
+          exit 1
+      - name: Generate and independently screen three candidates
+        working-directory: voice-source
+        run: PYTHONPATH="$PWD" python ../live-v2/v15_ja_pacing.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: v15-ja-pacing-review
+          path: v15-ja-pacing/
+          if-no-files-found: error
+          retention-days: 7
+      - name: Stop local voice engine
+        if: always()
+        run: docker stop sl-v15-pacing || true
