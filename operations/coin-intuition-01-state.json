@@ -74,7 +74,7 @@
     "qa_v4": {
       "path": "operations/coin-intuition-01-qa-20261208-v4.json",
       "commit": "b7fb362d730c48110329b1c6ab1c13caeac9bafc",
-      "archive_id": "file_00000000976c82068cd07301aba1f686",
+      "archive_id": "file_000000000e98820689d30eaf6da5826a",
       "archive_sha256": "fb3cb11e43078b9bb9bda053007c92d649be409777482c7449e3146e681fd5a6",
       "waveform_samples_passed": "144/144",
       "max_measured_offset_ms": 0,
@@ -83,6 +83,28 @@
       "actual_listening_verified": false,
       "lexical_alignment_verified": false,
       "rights_final": false
+    },
+    "qa_v5": {
+      "path": "operations/coin-intuition-01-qa-20261208-v5.json",
+      "commit": "e36cdb337964dec06d42130b2228b54a94fbc716",
+      "archive_id": "file_0000000024a882068169e2d4b8321698",
+      "archive_sha256": "afd3b227261945099360362437d0ad73ec297d49c8df317043627fbae2660e3a",
+      "screened_scenes": 64,
+      "priority_review_clips": 15,
+      "critical_es_scene_09_numeric_discrepancy": "1024 vs ASR 124 unresolved",
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false,
+      "rights_final": false
+    },
+    "quota_plan": {
+      "default_upload_bucket": 100,
+      "default_other_daily_units": 10000,
+      "planned_upload_calls": 8,
+      "estimated_other_units": 4220,
+      "proposed_other_reserve": 1000,
+      "actual_remaining": null,
+      "source": "https://developers.google.com/youtube/data/determine_quota_cost",
+      "source_updated": "2026-12-03"
     }
   },
   "live": {
@@ -105,10 +127,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Retrieve V4 SHA-pinned subtitle archive; completed waveform identity/timing checks need no repeat. Resolve actual listening and lexical alignment of 59 split boundaries using legitimate free available capabilities, or explicitly request minimal owner review if no equivalent method exists. Do not confuse waveform agreement with listening. English end stream duration difference still separate.",
-    "Confirm exact model/voice revisions and intro image/effect provenance; finalize credits and 8 format-specific metadata. Recheck channel identity, current free quotas, processing before scheduling. Existing IG reservations unchanged; Dec 11 10:00 candidate only.",
-    "Independently verify KICK playback and current YouTube live eligibility without repeat sender test or paid hosting.",
-    "MMT v11 synthetic results and draft preserved; empirical calibration and independent reproduction pending."
+    "Resolve Spanish scene 9 numeric discrepancy via independent ASR with timestamps and qualified actual listening; V5 review archive has 4 full audio and 15 priority clips. No duplicate waveform/decode/layout audits. Full listening and lexical alignment remain mandatory.",
+    "Verify precise model/voice hashes and intro rights, all eight format-specific metadata and current OAuth/free quota using updated split buckets, not stale shared upload units. No actual upload or booking before gates pass.",
+    "Independently verify KICK playback and YouTube live owner eligibility. Preserve existing Instagram reservations and other research; 12/11 10:00 JST candidate only.",
+    "MMT v11 remains exploratory; empirical calibration and independent reproduction pending."
   ],
   "historical": {
     "executable": false,
