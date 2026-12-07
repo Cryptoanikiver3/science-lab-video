@@ -1,0 +1,236 @@
+{
+  "run": 47925590647,
+  "job": 146999949151,
+  "commit": "3bd7f3967f671b20957c03bdb93117824ef5da43",
+  "report": {
+    "stage": "v08",
+    "utc": "2026-12-07T21:40:57.576224+00:00",
+    "protocol_blob": "83723dbea6c42312de835fe7bcfbb249edbaf29e",
+    "source_hashes_verified": 5,
+    "prior_series_hashes_verified": 19,
+    "debt_stock_flow_checks": 180,
+    "period": "FY April-March",
+    "train": [
+      1996,
+      2014
+    ],
+    "validation": [
+      2015,
+      2019
+    ],
+    "retrospective_test": [
+      2020,
+      2024
+    ],
+    "features": [
+      "real_growth",
+      "deflator_inflation",
+      "output_gap",
+      "primary_balance",
+      "debt_ratio",
+      "interest_burden"
+    ],
+    "univariate_lambda": 1,
+    "selftests": 3,
+    "scores": {
+      "real_growth": {
+        "persistence": {
+          "validation": {
+            "n": 5,
+            "mae": 1.317493,
+            "rmse": 1.325244
+          },
+          "test": {
+            "n": 5,
+            "mae": 2.99905,
+            "rmse": 3.888148
+          }
+        },
+        "training_mean": {
+          "validation": {
+            "n": 5,
+            "mae": 0.830736,
+            "rmse": 1.015215
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.894042,
+            "rmse": 2.517864
+          }
+        },
+        "univariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 0.877522,
+            "rmse": 1.029897
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.880491,
+            "rmse": 2.567532
+          }
+        },
+        "multivariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 1.941484,
+            "rmse": 2.118924
+          },
+          "test": {
+            "n": 5,
+            "mae": 2.157033,
+            "rmse": 2.68128
+          }
+        },
+        "multivariate_ridge_lambda10": {
+          "validation": {
+            "n": 5,
+            "mae": 1.84343,
+            "rmse": 2.098047
+          },
+          "test": {
+            "n": 5,
+            "mae": 2.321408,
+            "rmse": 2.644402
+          }
+        }
+      },
+      "deflator_inflation": {
+        "persistence": {
+          "validation": {
+            "n": 5,
+            "mae": 0.795318,
+            "rmse": 0.953566
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.438945,
+            "rmse": 1.832374
+          }
+        },
+        "training_mean": {
+          "validation": {
+            "n": 5,
+            "mae": 1.345614,
+            "rmse": 1.49665
+          },
+          "test": {
+            "n": 5,
+            "mae": 2.798595,
+            "rmse": 3.27261
+          }
+        },
+        "univariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 0.825121,
+            "rmse": 0.947975
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.414661,
+            "rmse": 1.7888
+          }
+        },
+        "multivariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 1.450764,
+            "rmse": 1.646649
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.546966,
+            "rmse": 1.693003
+          }
+        },
+        "multivariate_ridge_lambda10": {
+          "validation": {
+            "n": 5,
+            "mae": 0.710629,
+            "rmse": 0.803664
+          },
+          "test": {
+            "n": 5,
+            "mae": 0.873095,
+            "rmse": 1.517539
+          }
+        }
+      },
+      "output_gap": {
+        "persistence": {
+          "validation": {
+            "n": 5,
+            "mae": 0.388803,
+            "rmse": 0.514803
+          },
+          "test": {
+            "n": 5,
+            "mae": 0.965616,
+            "rmse": 1.204383
+          }
+        },
+        "training_mean": {
+          "validation": {
+            "n": 5,
+            "mae": 1.972284,
+            "rmse": 2.040005
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.229487,
+            "rmse": 1.393812
+          }
+        },
+        "univariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 1.094358,
+            "rmse": 1.171665
+          },
+          "test": {
+            "n": 5,
+            "mae": 0.983439,
+            "rmse": 1.035943
+          }
+        },
+        "multivariate_ridge_lambda1": {
+          "validation": {
+            "n": 5,
+            "mae": 1.189713,
+            "rmse": 1.258281
+          },
+          "test": {
+            "n": 5,
+            "mae": 0.883344,
+            "rmse": 1.085403
+          }
+        },
+        "multivariate_ridge_lambda10": {
+          "validation": {
+            "n": 5,
+            "mae": 1.383629,
+            "rmse": 1.441016
+          },
+          "test": {
+            "n": 5,
+            "mae": 1.015227,
+            "rmse": 1.11811
+          }
+        }
+      }
+    },
+    "predictive_fit": true,
+    "structural_calibration": false,
+    "causal_identification": false,
+    "publish": false,
+    "limitations": [
+      "latest revised vintage; not prospective",
+      "five test observations per target; prior CY results known",
+      "GDP deflator not CPI",
+      "GFS interest burden proxy not contractual rate",
+      "no raw observations or fitted coefficients disclosed"
+    ]
+  },
+  "interpretation": "Retrospective aggregate forecast diagnostic. Real growth: univariate ridge min test MAE, training mean min RMSE. Deflator: ridge lambda10 min both. Output gap: multivariate ridge lambda1 min MAE, univariate ridge min RMSE. No general superiority or causal policy conclusion. Validation and test winners differ; do not select on test. Next: pre-register rolling-origin validation and structural scenario assumptions."
+}
