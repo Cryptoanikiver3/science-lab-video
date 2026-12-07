@@ -28,3 +28,5 @@ jobs:
           except ValueError:out["url_parse_valid"]=False
           print("KICK_CONFIG_DIAGNOSTIC "+json.dumps(out),flush=True)
           PY
+
+# Fresh post-correction credential snapshot
