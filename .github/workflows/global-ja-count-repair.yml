@@ -1,0 +1,61 @@
+name: V1.1 Japanese COUNT correction (review only)
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/global-ja-count-repair.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: science-lab-global-ja-count-repair-v11
+  cancel-in-progress: false
+jobs:
+  assemble:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false && github.ref == 'refs/heads/live-research-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      max-parallel: 1
+      matrix:
+        include:
+          - lang: ja
+            artifact: 15992316964
+            digest: c326b39e05e842adb437a833e61df8e592eb8ed9a8a60138f8ee6ba4f151bedd
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Check original opening
+        run: echo 'f6e7d516d79ced7d930550c064b76fd19567529740d922cced032b25fa888cdb  brand/SCIENCE_LAB_Opening_4p8s.mp4' | sha256sum -c -
+      - name: Retrieve pinned review artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ARTIFACT: ${{ matrix.artifact }}
+          DIGEST: ${{ matrix.digest }}
+        run: |
+          set -euo pipefail
+          gh api "repos/$GITHUB_REPOSITORY/actions/artifacts/$ARTIFACT/zip" > source.zip
+          echo "$DIGEST  source.zip" | sha256sum -c -
+          mkdir source
+          unzip -q source.zip -d source
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free media tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y ffmpeg fonts-noto-cjk
+          python -m pip install numpy pillow soundfile
+      - name: Assemble and decode-check without publishing
+        env:
+          LANG_CODE: ${{ matrix.lang }}
+          ARTIFACT: ${{ matrix.artifact }}
+        run: python live-v2/global_intro_assembly.py --lang "$LANG_CODE" --source source --out assembled --source-artifact "$ARTIFACT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v11-assembled-ja-count-repair-review
+          path: assembled/
+          retention-days: 7
+          if-no-files-found: error
