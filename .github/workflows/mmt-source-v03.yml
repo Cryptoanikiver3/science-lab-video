@@ -1,0 +1,25 @@
+name: MMT-01 official fiscal and wage source expansion v03
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-source-v03.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-source-v03
+  cancel-in-progress: false
+jobs:
+  source_probe:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 research/economics/mmt-01/source_expansion_v03.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: mmt-source-v03-report
+          path: mmt-source-v03-report.json
+          retention-days: 7
