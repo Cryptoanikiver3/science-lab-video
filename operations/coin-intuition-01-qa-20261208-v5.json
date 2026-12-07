@@ -1,0 +1,103 @@
+{
+  "schema": 1,
+  "review_only": true,
+  "publish": false,
+  "prior_commit": "b7fb362d730c48110329b1c6ab1c13caeac9bafc",
+  "inputs": {
+    "video_archive_sha256": "6013b79c91d9bb7a2f60574a4908f70ae9485e5a5c75c5488bd811cdfd360891",
+    "v4_archive_sha256": "fb3cb11e43078b9bb9bda053007c92d649be409777482c7449e3146e681fd5a6",
+    "v4_archive_correct_file_id": "file_000000000e98820689d30eaf6da5826a"
+  },
+  "review": {
+    "existing_asr_scenes": 64,
+    "media_sha_matches": 8,
+    "method": "Read exact original quality_audit.json or Japanese report.json for each language. Rank by existing score; normalize Chinese via ICU Hant-Hans, NFKC/alphanumeric. Include critical count and expectation scenes regardless of score. Extract from verified final main MP4 using scene offsets and speech duration; 1-based scene display.",
+    "priority_scene_numbers": {
+      "ja": [
+        2,
+        5,
+        8,
+        9,
+        12
+      ],
+      "en": [
+        2,
+        9,
+        12
+      ],
+      "zh": [
+        5,
+        9,
+        10,
+        12
+      ],
+      "es": [
+        6,
+        9,
+        12
+      ]
+    },
+    "critical_discrepancy": {
+      "language": "es",
+      "scene": 9,
+      "reference": "mil veinticuatro",
+      "prior_asr": "124",
+      "status": "unresolved recognition versus pronunciation; no correction without confirmation"
+    },
+    "full_audio_derivatives": 4,
+    "priority_clips": 15,
+    "new_asr": false,
+    "actual_listening": false,
+    "lexical_alignment": false,
+    "archive": {
+      "name": "SCIENCE_LAB_listening_review_v5.zip",
+      "sha256": "afd3b227261945099360362437d0ad73ec297d49c8df317043627fbae2660e3a",
+      "bytes": 14038244,
+      "report_sha256": "bdd3ff03b482ea9dca81caf1ac4e3944c6c9a4893061282d48dc0961805a885a",
+      "location": "current chat output; no GitHub binary upload; regenerate from verified source if unavailable"
+    }
+  },
+  "provenance": {
+    "source_run": 47843569226,
+    "jobs": [
+      146713295715,
+      146713296260,
+      146713296344
+    ],
+    "logged_downloads": {
+      "kokoro": "0.9.4",
+      "misaki": "0.9.4",
+      "fonts_noto_cjk": "1:20230817+repack1-3"
+    },
+    "ja_job": 146115871531,
+    "ja_engine_image": "ghcr.io/voicevox/voicevox_engine:cpu-0.26.2",
+    "model_weights_revision_and_voice_hashes": null,
+    "rights_final": false
+  },
+  "youtube_quota": {
+    "official_source": "https://developers.google.com/youtube/data/determine_quota_cost",
+    "official_last_updated": "2026-12-03 UTC",
+    "default_upload_bucket_per_project_per_day": 100,
+    "default_other_units_per_project_per_day": 10000,
+    "planned_upload_calls": 8,
+    "planned_other_calls": {
+      "channels_list": 4,
+      "captions_insert": 8,
+      "captions_list": 8,
+      "thumbnails_set_main_only": 4,
+      "videos_update": 8,
+      "videos_list": 16
+    },
+    "estimated_other_units": 4220,
+    "minimum_reserve_proposed": 1000,
+    "scope": "one native caption per video; 4 long-form thumbnails; 2 video readbacks per video, no retries or extra captions; aggregate worst-case shared project; actual project/channel limits, current balances, billing, upload audit and quota resets unverified; proposed reserve not authoritative",
+    "actual_remaining": null,
+    "current_oauth_identity": null
+  },
+  "blocked": "Current execution lacks working actual listening and independent ASR model; plugin discovery yielded potential vidIQ/Descript but no confirmed zero-cost or connected access. No paid operation or new booking. Owner or qualified native reviewer may review exact audio; samples alone cannot pass full listening. Resolve Spanish discrepancy first.",
+  "next": [
+    "Use V5 review materials; verify Spanish scene 9 numbers via independent ASR with timestamps and actual native listening. Review all four main and four shorts; unresolved lexical boundaries stay blocked.",
+    "Check exact model weights/voice hashes and intro rights, current account identity, actual quota/charge status. Review updated quota split; do not use old 100-unit shared upload assumption.",
+    "Recheck YouTube live eligibility and KICK VOD via authorized route; preserve existing IG bookings and other research."
+  ]
+}
