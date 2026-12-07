@@ -54,35 +54,30 @@ def main():
     receipt=series(f,66,fc,"1411")
     lending=series(f,160,fc,"純貸出")
     total=series(s,94,sc,"63")
-    # Debt under GFSM 7.237 excludes equity and derivatives. Check against component sum.
-    eq=series(s,99,sc,"6305");deriv=series(s,103,sc,"6307")
-    debt={y:total[y]-eq[y]-deriv[y] for y in Y}
-    components=[series(s,r,sc,str(k)) for r,k in [(95,6301),(96,6302),(97,6303),(98,6304),(102,6306),(104,6308)]]
-    max_component=max(abs(debt[y]-sum(x[y] for x in components)) for y in Y)
-    # Source values rounded to 0.1 billion JPY; allow <=0.5 billion component error.
-    assert max_component<=0.51,"debt component mismatch"
-    assert all(v>0 for v in debt.values()) and all(v>=0 for v in interest.values())
-    # Check all debt stock changes against transactions + valuation + other volume changes.
-    def debtflow(base,p):
-        t=series(s,base,sc,str(p))
-        e=series(s,base+5,sc,str(p*100+5))
-        d=series(s,base+9,sc,str(p*100+7))
-        return {y:t[y]-e[y]-d[y] for y in Y}
-    tr=debtflow(19,33);vg=debtflow(44,43);ov=debtflow(69,53)
+    # Full consolidated liabilities are an explicitly different denominator.
+    # Do not silently interpret unavailable component cells as zero.
+    missing={}
+    for row in (95,96,97,98,99,102,103,104):
+        categories={}
+        for y,c in sc.items():
+            v=s.cell(row,c).value
+            if not isinstance(v,(int,float)):
+                k="blank" if v is None else "dash" if str(v).strip() in ("-","－","—","―") else "other_nonnumeric"
+                categories[k]=categories.get(k,0)+1
+        if categories:missing[str(row)]=categories
+    tr=series(s,19,sc,"33");vg=series(s,44,sc,"43");ov=series(s,69,sc,"53")
     years=range(1995,2025)
-    err=max(abs(debt[y]-debt[y-1]-tr[y]-vg[y]-ov[y]) for y in years)
-    assert err<=1.0,"stock-flow reconciliation failed"
-    proxy={y:100*interest[y]/debt[y-1] for y in years}
-    avgproxy={y:100*interest[y]/((debt[y-1]+debt[y])/2) for y in years}
+    assert all(v>0 for v in total.values()) and all(v>=0 for v in interest.values())
+    err=max(abs(total[y]-total[y-1]-tr[y]-vg[y]-ov[y]) for y in years)
+    assert err<=1.0,"total liability stock-flow reconciliation failed"
+    proxy={y:100*interest[y]/total[y-1] for y in years}
+    avgproxy={y:100*interest[y]/((total[y-1]+total[y])/2) for y in years}
     pb={y:100*(lending[y]+interest[y]-receipt[y])/gd[y] for y in Y}
-    # A net-interest primary balance includes interest receipts; keep this in residual.
-    b_ratio={y:100*debt[y]/gd[y] for y in Y}
+    ratio={y:100*total[y]/gd[y] for y in Y}
     growth={y:gd[y]/gd[y-1]-1 for y in years}
-    residual={y:b_ratio[y]-(1+proxy[y]/100)/(1+growth[y])*b_ratio[y-1]+pb[y] for y in years}
-    # Independent expression for the residual, using observed debt change.
-    # It includes asset transactions and interest receipts, not merely market revaluations.
-    resid2={y:100*(debt[y]-debt[y-1]+lending[y]-receipt[y])/gd[y] for y in years}
+    residual={y:ratio[y]-(1+proxy[y]/100)/(1+growth[y])*ratio[y-1]+pb[y] for y in years}
+    resid2={y:100*(total[y]-total[y-1]+lending[y]-receipt[y])/gd[y] for y in years}
     assert max(abs(residual[y]-resid2[y]) for y in years)<1e-9
-    report={"stage":"v06","utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_sha_verified":2,"period":"FY April-March","debt_coverage":"consolidated GFS debt instrument stock, SNA valuation; not nominal WEO debt","component_check_max_abs_billion_JPY":round(max_component,8),"stock_flow_check_max_abs_billion_JPY":round(err,8),"series":{"debt":meta(debt),"gross_interest":meta(interest),"interest_receipts":meta(receipt),"primary_net_interest_adjusted":meta(pb),"nominal_gdp":meta(gd),"lagged_stock_interest_proxy":meta(proxy),"average_stock_interest_proxy":meta(avgproxy),"debt_to_gdp":meta(b_ratio),"nominal_growth":meta(growth),"residual":meta(residual)},"proxy_sensitivity_mean_abs_pp":round(statistics.mean(abs(proxy[y]-avgproxy[y]) for y in years),6),"proxy_is_contractual_effective_interest_rate":False,"calibrated":False,"publish":False,"limitations":["market/nominal mixed valuation; stock denominator is broad debt not only interest bearing securities","FY not CY; no year-label merge","primary balance definition differs from prior SNA reference; GFS consolidated","no causal inference; residual is accounting remainder"]}
+    report={"stage":"v06b","utc":datetime.datetime.now(datetime.timezone.utc).isoformat(),"source_sha_verified":2,"period":"FY April-March","denominator":"consolidated GFS total financial liabilities, including potential non-debt instruments; not GFSM gross debt","component_nonnumeric_counts":missing,"gross_debt_status":"unverified; no implicit zero","stock_flow_check_max_abs_billion_JPY":round(err,8),"series":{"total_liabilities":meta(total),"gross_interest":meta(interest),"interest_receipts":meta(receipt),"primary_net_interest_adjusted":meta(pb),"nominal_gdp":meta(gd),"lagged_liability_interest_proxy":meta(proxy),"average_liability_interest_proxy":meta(avgproxy),"liabilities_to_gdp":meta(ratio),"nominal_growth":meta(growth),"residual":meta(residual)},"proxy_sensitivity_mean_abs_pp":round(statistics.mean(abs(proxy[y]-avgproxy[y]) for y in years),6),"proxy_is_contractual_effective_interest_rate":False,"calibrated":False,"publish":False,"limitations":["total liabilities may include non-debt instruments; not a gross-debt interest rate","market/nominal valuation","FY not CY","GFS primary balance may differ from SNA reference","no causal inference; residual is accounting remainder"]}
     print("MMT06_RESULT "+json.dumps(report),flush=True)
 if __name__=="__main__":main()
