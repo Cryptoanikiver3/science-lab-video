@@ -110,7 +110,7 @@
       "workflow": ".github/workflows/coin-es-numeric-reaudit-v6.yml",
       "commit": "52597513a8836d40a7cd273c7bf924adc1bea0ce",
       "run_id": 47946055234,
-      "observed_status": "queued",
+      "observed_status": "in_progress",
       "conclusion": null,
       "source_artifact": 16071011410,
       "source_model_prior": "faster-whisper base multilingual int8",
@@ -119,7 +119,24 @@
       "lexical_alignment_verified": false,
       "rights_final": false,
       "scope": "read-only numerical speech screening of Spanish scene 9, original SHA-pinned MP4. Prior waveform comparison supports source identity at sampled points, not final full lexical alignment. Same ASR model family, alternative size and decoding, not independent human listening.",
-      "cost_basis": "public repo standard ubuntu-24.04 runner, official GitHub free compute; no paid API, no new artifact upload; billing account not independently inspected"
+      "cost_basis": "public repo standard ubuntu-24.04 runner, official GitHub free compute; no paid API, no new artifact upload; billing account not independently inspected",
+      "first_attempt": {
+        "run_id": 47946055234,
+        "job_id": 147071693127,
+        "conclusion": "failure",
+        "source_zip_sha256_verified": true,
+        "source_main_sha256_verified": true,
+        "diagnosis": "ffmpeg: command not found, exit 127; ASR not reached"
+      },
+      "repair_commit": "6efe1f38a6c3aecd926964f97fe48c549243c45e",
+      "repair": "Explicit FFmpeg installation before extracting audio",
+      "repair_runs": [
+        {
+          "id": 47946214507,
+          "status": "in_progress",
+          "conclusion": null
+        }
+      ]
     }
   },
   "live": {
@@ -142,7 +159,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Reconcile existing run 47946055234 via jobs and logs, do NOT create duplicate run. Inspect NUMERIC_REAUDIT status; verify source and model SHA, classify 1024 vs 124 and uncertainty. If result unavailable/failure, diagnose only specific error; no blind reruns.",
+    "Reconcile V6 repair commit 6efe1f38a6c3aecd926964f97fe48c549243c45e push run; initial run 47946055234 failed because FFmpeg absent after source SHA verified. Explicit install is committed. Do not rerun old failed code or trigger duplicates; inspect repair job logs and NUMERIC_REAUDIT. Record exact model SHA and numeric status; no actual listening pass inferred.",
     "Full actual native listening and lexical alignment of V4 59 split boundaries still required; same-family ASR agreement not actual listening. Verify final exact media and rights before scheduling.",
     "Verify current channel identities and free quota, KICK VOD and YouTube live eligibility; preserve all existing IG reservations. Dec 11 10:00 JST candidate only.",
     "MMT v11 synthetic research preserved; empirical calibration/independent reproduction pending."
