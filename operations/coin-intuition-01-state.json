@@ -105,6 +105,21 @@
       "actual_remaining": null,
       "source": "https://developers.google.com/youtube/data/determine_quota_cost",
       "source_updated": "2026-12-03"
+    },
+    "qa_v6": {
+      "workflow": ".github/workflows/coin-es-numeric-reaudit-v6.yml",
+      "commit": "52597513a8836d40a7cd273c7bf924adc1bea0ce",
+      "run_id": 47946055234,
+      "observed_status": "queued",
+      "conclusion": null,
+      "source_artifact": 16071011410,
+      "source_model_prior": "faster-whisper base multilingual int8",
+      "new_model": "Systran/faster-whisper-small int8",
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false,
+      "rights_final": false,
+      "scope": "read-only numerical speech screening of Spanish scene 9, original SHA-pinned MP4. Prior waveform comparison supports source identity at sampled points, not final full lexical alignment. Same ASR model family, alternative size and decoding, not independent human listening.",
+      "cost_basis": "public repo standard ubuntu-24.04 runner, official GitHub free compute; no paid API, no new artifact upload; billing account not independently inspected"
     }
   },
   "live": {
@@ -127,10 +142,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Resolve Spanish scene 9 numeric discrepancy via independent ASR with timestamps and qualified actual listening; V5 review archive has 4 full audio and 15 priority clips. No duplicate waveform/decode/layout audits. Full listening and lexical alignment remain mandatory.",
-    "Verify precise model/voice hashes and intro rights, all eight format-specific metadata and current OAuth/free quota using updated split buckets, not stale shared upload units. No actual upload or booking before gates pass.",
-    "Independently verify KICK playback and YouTube live owner eligibility. Preserve existing Instagram reservations and other research; 12/11 10:00 JST candidate only.",
-    "MMT v11 remains exploratory; empirical calibration and independent reproduction pending."
+    "Reconcile existing run 47946055234 via jobs and logs, do NOT create duplicate run. Inspect NUMERIC_REAUDIT status; verify source and model SHA, classify 1024 vs 124 and uncertainty. If result unavailable/failure, diagnose only specific error; no blind reruns.",
+    "Full actual native listening and lexical alignment of V4 59 split boundaries still required; same-family ASR agreement not actual listening. Verify final exact media and rights before scheduling.",
+    "Verify current channel identities and free quota, KICK VOD and YouTube live eligibility; preserve all existing IG reservations. Dec 11 10:00 JST candidate only.",
+    "MMT v11 synthetic research preserved; empirical calibration/independent reproduction pending."
   ],
   "historical": {
     "executable": false,
