@@ -31,5 +31,14 @@
     "verify_source_sha256": true,
     "publication_allowed": false
   },
-  "limitations": "Manifest only: approved binary has not been transferred to repository. Do not substitute a re-created version or assume the file is available to scheduled runs."
+  "limitations": "Approved binary is present and byte-verified at the recorded commit. Recheck SHA256 in each integration run. Final integrated video quality and publication remain unverified.",
+  "repository_asset": {
+    "path": "brand/SCIENCE_LAB_Opening_4p8s.mp4",
+    "branch": "live-research-v1",
+    "verified_commit": "f72128346312a999f84c47ac8e09a4f246c303d7",
+    "git_blob_sha": "a15783a8d14a9dfe5dc52ea901cf588b6487047b",
+    "bytes": 1551431,
+    "sha256": "f6e7d516d79ced7d930550c064b76fd19567529740d922cced032b25fa888cdb",
+    "verified_by": "retrieved GitHub file bytes, SHA256 computed with known-vector self-test"
+  }
 }
