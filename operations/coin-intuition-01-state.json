@@ -54,11 +54,22 @@
       "measured_audio": "8/8",
       "science_replay": "histogram exact",
       "visual_sample_count": 48,
-      "subtitle_layout_archive_id": "file_000000003f8c8206a8c7203fd2fc2792",
+      "subtitle_layout_archive_id": "file_0000000063b08206b13f763003510c3c",
       "subtitle_layout_archive_sha256": "172c16409f170390cb5d2456901d77bc5dd981f1df73bb4c930b0b2e20816fd3",
       "remaining_long_cues": 66,
       "actual_listening_verified": false,
       "rights_final": false
+    },
+    "qa_v3": {
+      "path": "operations/coin-intuition-01-qa-20261208-v3.json",
+      "commit": "290f264be66894dbb864a821e00b1eaf6e4b5002",
+      "subtitle_archive_id": "file_00000000918482068323d8da7b92b136",
+      "archive_sha256": "d0127c602a1b1eb603b1638bea1adc9c050a516064bb2a08c2c7e76181cfef4a",
+      "old_long_cues": 66,
+      "new_long_cues": 0,
+      "acoustic_pause_boundaries": 59,
+      "lexical_alignment_verified": false,
+      "actual_listening_verified": false
     }
   },
   "live": {
@@ -81,10 +92,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Use verified review candidate hashes and QA v2 evidence; no unnecessary full-decode repeat. Refine 66 long cues by phrase-level speech alignment; use native language actual listening and verify Chinese sentence gaps plus English end sync; do not claim ASR is actual listening.",
-    "Verify asset/voice provenance, VOICEVOX credit, rights, scientific/visual quality and current channel identity, processing, free quotas before new publication; 12/11 10:00 JST candidate only. Preserve existing Instagram reservations.",
-    "Independently reconcile KICK playback and current YouTube live owner eligibility; avoid re-running sender test. No paid hosting.",
-    "MMT v11 exploratory draft saved; empirical calibration and independent reproduction pending. Maintain release/live priority."
+    "Retrieve V3 subtitles and verify archive/individual SHA. Do not repeat completed layout and acoustic pause checks. Verify lexical timestamp alignment of 59 split boundaries and native actual listening; check Spanish reading speed, Chinese pauses, English AV end delta; no public caption replacement before pass.",
+    "Verify precise voice/intro/asset rights, required credits, current channel identity, quota/free conditions and official processing. Preserve all existing Instagram reservations; Dec 11 10:00 JST remains candidate only.",
+    "Independently verify KICK external playback and YouTube live eligibility; avoid repeat sender test or paid hosting.",
+    "MMT v11 draft and synthetic results preserved; empirical calibration and independent reproduction pending."
   ],
   "historical": {
     "executable": false,
