@@ -1,0 +1,237 @@
+{
+  "run_id": 47914619403,
+  "job_id": 146960999419,
+  "source_snapshot_run": 47864614281,
+  "source_snapshot_artifact": 16080186842,
+  "commit": "1cd9bfd92494feef2c92cb94ac9cc74f36489d32",
+  "artifacts": [
+    {
+      "id": 16102039622,
+      "name": "mmt-01-empirical-v02",
+      "expired": false,
+      "digest": "sha256:6092f55eac4d4ba336cf371bc13666ea4c227f4174c52f36a6e4e042905cbedc"
+    }
+  ],
+  "report": {
+    "event": "MMT01_EMPIRICAL_DIAGNOSTIC",
+    "wdi_raw_hashes_verified": 5,
+    "csv_verified": true,
+    "fiscal": {
+      "retrieved_utc": "2026-12-07T20:43:22.982817+00:00",
+      "vintage": "current catalogue/data; historical estimate status not independently verified",
+      "series": {},
+      "catalogue_error": "HTTPError"
+    },
+    "forecast": {
+      "GDP_growth_pct": {
+        "metrics": {
+          "persistence": {
+            "validation": {
+              "mae": 0.967893,
+              "rmse": 0.976787
+            },
+            "test": {
+              "mae": 3.125307,
+              "rmse": 4.090537
+            }
+          },
+          "training_mean": {
+            "validation": {
+              "mae": 0.606673,
+              "rmse": 0.757911
+            },
+            "test": {
+              "mae": 1.907798,
+              "rmse": 2.64935
+            }
+          },
+          "univariate_ridge": {
+            "validation": {
+              "mae": 0.598682,
+              "rmse": 0.754385
+            },
+            "test": {
+              "mae": 1.884332,
+              "rmse": 2.620368
+            }
+          },
+          "multivariate_ridge": {
+            "validation": {
+              "mae": 1.695988,
+              "rmse": 2.302701
+            },
+            "test": {
+              "mae": 2.783393,
+              "rmse": 3.397086
+            }
+          }
+        },
+        "test_rows": [
+          {
+            "year": 2020,
+            "actual": -4.283279,
+            "predictions": {
+              "persistence": -0.308497,
+              "training_mean": 0.840569,
+              "univariate_ridge": 0.938129,
+              "multivariate_ridge": 2.23954
+            }
+          },
+          {
+            "year": 2021,
+            "actual": 3.564195,
+            "predictions": {
+              "persistence": -4.283279,
+              "training_mean": 0.840569,
+              "univariate_ridge": 1.246315,
+              "multivariate_ridge": 2.537983
+            }
+          },
+          {
+            "year": 2022,
+            "actual": 1.331648,
+            "predictions": {
+              "persistence": 3.564195,
+              "training_mean": 0.840569,
+              "univariate_ridge": 0.637858,
+              "multivariate_ridge": 2.830579
+            }
+          },
+          {
+            "year": 2023,
+            "actual": 0.720785,
+            "predictions": {
+              "persistence": 1.331648,
+              "training_mean": 0.840569,
+              "univariate_ridge": 0.81096,
+              "multivariate_ridge": -1.726336
+            }
+          },
+          {
+            "year": 2024,
+            "actual": -0.240084,
+            "predictions": {
+              "persistence": 0.720785,
+              "training_mean": 0.840569,
+              "univariate_ridge": 0.858323,
+              "multivariate_ridge": -2.661964
+            }
+          }
+        ]
+      },
+      "CPI_inflation_pct": {
+        "metrics": {
+          "persistence": {
+            "validation": {
+              "mae": 0.904631,
+              "rmse": 1.059028
+            },
+            "test": {
+              "mae": 0.946642,
+              "rmse": 1.313006
+            }
+          },
+          "training_mean": {
+            "validation": {
+              "mae": 0.435341,
+              "rmse": 0.478973
+            },
+            "test": {
+              "mae": 1.706684,
+              "rmse": 2.0472
+            }
+          },
+          "univariate_ridge": {
+            "validation": {
+              "mae": 0.435635,
+              "rmse": 0.482087
+            },
+            "test": {
+              "mae": 1.310304,
+              "rmse": 1.57691
+            }
+          },
+          "multivariate_ridge": {
+            "validation": {
+              "mae": 0.494481,
+              "rmse": 0.722941
+            },
+            "test": {
+              "mae": 1.102956,
+              "rmse": 1.14324
+            }
+          }
+        },
+        "test_rows": [
+          {
+            "year": 2020,
+            "actual": -0.024996,
+            "predictions": {
+              "persistence": 0.468776,
+              "training_mean": 0.229301,
+              "univariate_ridge": 0.318636,
+              "multivariate_ridge": 1.020183
+            }
+          },
+          {
+            "year": 2021,
+            "actual": -0.233353,
+            "predictions": {
+              "persistence": -0.024996,
+              "training_mean": 0.229301,
+              "univariate_ridge": 0.116361,
+              "multivariate_ridge": 0.337357
+            }
+          },
+          {
+            "year": 2022,
+            "actual": 2.497703,
+            "predictions": {
+              "persistence": -0.233353,
+              "training_mean": 0.229301,
+              "univariate_ridge": 0.031007,
+              "multivariate_ridge": 1.365992
+            }
+          },
+          {
+            "year": 2023,
+            "actual": 3.268134,
+            "predictions": {
+              "persistence": 2.497703,
+              "training_mean": 0.229301,
+              "univariate_ridge": 1.149791,
+              "multivariate_ridge": 1.945645
+            }
+          },
+          {
+            "year": 2024,
+            "actual": 2.738537,
+            "predictions": {
+              "persistence": 3.268134,
+              "training_mean": 0.229301,
+              "univariate_ridge": 1.4654,
+              "multivariate_ridge": 1.293846
+            }
+          }
+        ]
+      }
+    },
+    "train": [
+      1992,
+      2014
+    ],
+    "validation": [
+      2015,
+      2019
+    ],
+    "test": [
+      2020,
+      2024
+    ],
+    "current_revised_vintage": true,
+    "causal_identification": false,
+    "calibrated_to_japan": false,
+    "publish": false
+  },
+  "conclusion": "WDI hash and CSV verified; 2020-2024 retrospective holdout diagnostics only; IMF catalogue HTTPError; fiscal calibration not complete; no publication."
+}
