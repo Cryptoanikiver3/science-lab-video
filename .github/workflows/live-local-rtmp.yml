@@ -1,0 +1,46 @@
+name: LIVE adaptive RTMP receiver proof
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['live-v2/local_rtmp_review.py', '.github/workflows/live-local-rtmp.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: live-local-rtmp-review
+  cancel-in-progress: false
+jobs:
+  local-rtmp:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download exact V3 voice bank
+        uses: actions/download-artifact@v4
+        with:
+          artifact-ids: 16009544119
+          run-id: 47702297607
+          github-token: ${{ github.token }}
+          path: live-v2/voice-bank
+      - name: Build offline test encoder
+        run: |
+          docker build -t science-rtmp-review:local - <<'DOCKER'
+          FROM python:3.12-slim
+          RUN apt-get update && apt-get install -y --no-install-recommends ffmpeg fonts-dejavu-core && rm -rf /var/lib/apt/lists/*
+          RUN pip install --only-binary=:all: --no-cache-dir av==15.1.0 numpy==2.2.6 Pillow==12.3.0
+          ENV OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 PYTHONDONTWRITEBYTECODE=1
+          WORKDIR /app
+          DOCKER
+      - name: Verify local RTMP ingest under isolated resource limits
+        run: |
+          mkdir -p rtmp-output
+          timeout --kill-after=5s 125s docker run --rm --name science-rtmp-proof --network none --cpus 1 --memory 500000000 --memory-swap 500000000 --pids-limit 128 -v "$PWD/live-v2:/app:ro" -v "$PWD/rtmp-output:/out" science-rtmp-review:local python local_rtmp_review.py --bank /app/voice-bank/live-adaptive-review --out /out
+      - name: Cleanup
+        if: always()
+        run: docker rm -f science-rtmp-proof 2>/dev/null || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: live-local-rtmp-review
+          path: rtmp-output/
+          if-no-files-found: error
+          retention-days: 2
