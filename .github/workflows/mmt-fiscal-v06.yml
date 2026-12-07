@@ -21,3 +21,5 @@ jobs:
       - run: python3 research/economics/mmt-01/fiscal_proxy_v06.py
 
 # v06b: audit full liabilities without imputing missing debt components
+
+# v06c: independently verify direct sum of six debt components
