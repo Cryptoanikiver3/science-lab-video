@@ -38,6 +38,21 @@ def srt_shift(src,dst,shift,duration):
     return n
 def write_srt(p,cues):
     p.write_text("\n\n".join(f"{i}\n{stamp(round(a*1000))} --> {stamp(round(b*1000))}\n{t}" for i,(a,b,t) in enumerate(cues,1))+"\n",encoding="utf-8")
+def japanese_review_slide(ep,i,sim,portrait=False):
+    """V1.1 editorial repair: COUNT explains six tosses, not the ten-toss experiment."""
+    im=base.slide(ep,i,sim,portrait)
+    if ep["scenes"][i][0]!="COUNT":
+        return im
+    from PIL import ImageDraw, ImageFont
+    draw=ImageDraw.Draw(im)
+    w,h=im.size
+    top,bottom=355,1190 if portrait else 760
+    draw.rounded_rectangle((70,top,w-70,bottom),25,fill="#172B3B")
+    font=ImageFont.truetype(base.FONT,62 if portrait else 66,index=0)
+    for y,label,color in [(top+(bottom-top)*.24,"C(6, 3) = 20","#3DDAC1"),(top+(bottom-top)*.65,"C(6, 6) = 1","#E0A45A")]:
+        draw.text((w//2,int(y)),label,font=font,fill=color,anchor="mm")
+    return im
+
 def japanese(src,work):
     ep=read(ROOT/"episodes/coin-intuition-01.json");cfg=read(ROOT/"episodes/coin-intuition-01.v14-audio.json");r=read(src/"report.json")
     assert r["language"]=="ja" and r["owner_approved_sample"]=="V14 H" and r["technical_pass"] and r["asr_screen_pass"]
@@ -55,7 +70,7 @@ def japanese(src,work):
         clips=[];cues=[];offset=0
         for i in seq:
             wav,duration,sc,sd=rows[i];img=work/f"{kind}-{i}.png";clip=work/f"{kind}-{i}.mp4"
-            base.slide(ep,i,sim,kind=="short").save(img);base.make_clip(img,wav,duration,clip);clips.append(clip)
+            japanese_review_slide(ep,i,sim,kind=="short").save(img);base.make_clip(img,wav,duration,clip);clips.append(clip)
             for a,b,t in sc:
                 assert 0<=a<min(b,sd)<=sd
                 cues.append((offset+a,offset+min(b,sd),t))
