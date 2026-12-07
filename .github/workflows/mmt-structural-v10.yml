@@ -1,0 +1,20 @@
+name: MMT-01 structural fiscal sensitivity v10
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-structural-v10.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-structural-v10
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 research/economics/mmt-01/structural_sensitivity_v10.py
