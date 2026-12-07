@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "review_only": true,
+  "publish": false,
+  "prior_release_manifest_commit": "71362d0954f631446e7ee9a0d21387f177c86550",
+  "scheduled_run": {
+    "scheduled_jst": "2026-12-08T08:00:00+09:00",
+    "recorded_status": "completed",
+    "run_id": "6901ae7a-b524-8325-ba20-038b7caaf97b",
+    "reported_full_decode_pass": "8/8",
+    "reported_errors": 0,
+    "scope": "from scheduled task result, not fresh full video decode in this turn"
+  },
+  "current_checks": {
+    "media_sha": "8/8 matched prior manifest",
+    "audio_measurement": "FFmpeg EBU R128 + silencedetect -45dB 1s",
+    "audio": [
+      {
+        "language": "ja",
+        "format": "main",
+        "lufs": -18.2,
+        "peak_dbfs": -5,
+        "longest_silence_s": 4.748229,
+        "stream_end_delta_s": 0.000333
+      },
+      {
+        "language": "ja",
+        "format": "short",
+        "lufs": -17.8,
+        "peak_dbfs": -2,
+        "longest_silence_s": 4.745292,
+        "stream_end_delta_s": 0.000667
+      },
+      {
+        "language": "en",
+        "format": "main",
+        "lufs": -18.3,
+        "peak_dbfs": -5.4,
+        "longest_silence_s": 4.464104,
+        "stream_end_delta_s": 0.130667
+      },
+      {
+        "language": "en",
+        "format": "short",
+        "lufs": -18.3,
+        "peak_dbfs": -2.4,
+        "longest_silence_s": 4.458375,
+        "stream_end_delta_s": 0.069333
+      },
+      {
+        "language": "zh",
+        "format": "main",
+        "lufs": -18.2,
+        "peak_dbfs": -5.4,
+        "longest_silence_s": 4.903479,
+        "stream_end_delta_s": 0.093667
+      },
+      {
+        "language": "zh",
+        "format": "short",
+        "lufs": -18.2,
+        "peak_dbfs": -2.5,
+        "longest_silence_s": 4.901937,
+        "stream_end_delta_s": 0.055333
+      },
+      {
+        "language": "es",
+        "format": "main",
+        "lufs": -19,
+        "peak_dbfs": -5.4,
+        "longest_silence_s": 4.088938,
+        "stream_end_delta_s": 0.079
+      },
+      {
+        "language": "es",
+        "format": "short",
+        "lufs": -19,
+        "peak_dbfs": -2.4,
+        "longest_silence_s": 4.088375,
+        "stream_end_delta_s": 0.068
+      }
+    ],
+    "visual_sample_frames_reviewed": 48,
+    "visual_scope": "7 per main, 5 per short, across 4 languages; intro and sampled chart/typography reviewed; not complete playback or caption overlay test",
+    "actual_listening": false,
+    "science": {
+      "seed": 20261206,
+      "groups": 10000,
+      "tosses_each": 10,
+      "python_rng": "random.Random(seed).randrange(2)",
+      "histogram": [
+        5,
+        95,
+        466,
+        1180,
+        2056,
+        2475,
+        2052,
+        1106,
+        448,
+        109,
+        8
+      ],
+      "matches_existing_histogram": true,
+      "exact_five_sim": 0.2475,
+      "exact_five_theory": 0.24609375,
+      "expected_heads_after_five_then_95": 52.5,
+      "six_specific_sequences_probability": 0.015625,
+      "six_choose_three": 20,
+      "source_doi": "10.1126/science.185.4157.1124",
+      "source_abstract": "https://pubmed.ncbi.nlm.nih.gov/17835457/",
+      "scope": "read all four native subtitle transcripts; core formulas consistent; abstract-level source review, not independent replication of human cognition study"
+    },
+    "subtitle_layout": {
+      "archive_file_id": "file_000000003f8c8206a8c7203fd2fc2792",
+      "archive_sha256": "172c16409f170390cb5d2456901d77bc5dd981f1df73bb4c930b0b2e20816fd3",
+      "line_limit": {
+        "ja": 22,
+        "zh": 22,
+        "en": 42,
+        "es": 42
+      },
+      "cue_count": 263,
+      "old_long_cues": 197,
+      "new_overlength_lines": 0,
+      "cues_still_more_than_two_lines": 66,
+      "timecodes_unchanged": true,
+      "verbatim_text_preserved": true,
+      "scope": "layout-only candidates; need phrase-level audio alignment before replacing longer cues; do not publish automatically"
+    },
+    "rights": {
+      "voicevox": "https://voicevox.hiroshiba.jp/term/",
+      "voicevox_resource": "https://github.com/VOICEVOX/voicevox_resource/blob/main/core/README.md",
+      "required_credit": "VOICEVOX:春日部つむぎ",
+      "kokoro": "https://huggingface.co/hexgrad/Kokoro-82M",
+      "model_license": "Apache-2.0",
+      "remaining": "exact installed model/voice provenance, opening audio provenance, asset rights, metadata credits and AI disclosure; do not infer blanket clearance"
+    }
+  },
+  "remaining": [
+    "final actual listening and phonetic quality (Chinese repeated sentence silences ~1.3s), verify English end sync",
+    "subtitle phrase-level alignment for 66 long cues",
+    "official channel authentication, quota and free conditions",
+    "external live playback, YouTube owner live eligibility"
+  ],
+  "cost": "no new paid action; account billing not independently verified"
+}
