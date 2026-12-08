@@ -13,7 +13,7 @@
     {
       "id": "Q01",
       "priority": 1,
-      "status": "ready",
+      "status": "blocked",
       "action": "Apply only the 21 guarded source-relative timestamp candidates in executor result to exact SHA-pinned final SRT, using V10 waveform mapping; verify actual before/after cue text, readability, no overlap and source media SHA. Keep other 38 unchanged or held; resolve Japanese splits separately. If exact file unavailable, record retrieval blocker and take next eligible independent task.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
@@ -31,7 +31,8 @@
         "held": 38,
         "tests": 7,
         "scope": "candidate planning only; no SRT changed"
-      }
+      },
+      "blocked_on": "Exact final review ZIP absent in runtime; two authorized conversation/library searches did not locate it. Resume on exact package SHA 374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f or verified equivalent source SRT and mapping."
     },
     {
       "id": "Q02",
@@ -61,8 +62,14 @@
       "id": "Q05",
       "priority": 5,
       "status": "ready",
-      "action": "MMT V12 reproduced; build empirical calibration protocol with source series, dates, holdout and identification assumptions; no duplicate synthetic replay.",
-      "acceptance": "New versioned protocol or actual verified data/calibration result; no causal claims from simulation."
+      "action": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication.",
+      "acceptance": "New versioned protocol or actual verified data/calibration result; no causal claims from simulation.",
+      "observed": {
+        "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
+        "commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
+        "readback": true,
+        "calibrated": false
+      }
     }
   ],
   "last_reconciled": {
@@ -71,7 +78,7 @@
     "result": "all 4 jobs success; 59 boundaries screened; 23 within, 27 outside, 9 unresolved; not publication approval"
   },
   "proof_of_autonomy": {
-    "status": "not_yet_verified",
+    "status": "first_scheduled_substantive_action_verified",
     "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy.",
     "development_test": {
       "run_id": 48042847634,
@@ -79,6 +86,20 @@
       "selected": "Q01",
       "handled": true,
       "scheduled": false
-    }
+    },
+    "first_evidence": "SL-20261208T195522JST-Q05"
+  },
+  "last_execution": {
+    "id": "SL-20261208T195522JST-Q05",
+    "start_jst": "2026-12-08T19:55:22+09:00",
+    "end_jst": null,
+    "end_time_note": "Exact completion clock unavailable",
+    "selected": "Q05",
+    "q01": "blocked after two searches",
+    "result": "new frozen protocol saved and read back",
+    "evidence_commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
+    "publication_writes": 0,
+    "paid_operations": 0,
+    "next": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication."
   }
 }
