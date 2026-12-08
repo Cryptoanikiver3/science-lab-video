@@ -1,0 +1,57 @@
+{
+  "schema": 1,
+  "run_id": 47960694139,
+  "job_id": 147122007265,
+  "workflow_commit": "850d77592733cd3b71b3bc1e42d45b7e22438a98",
+  "result_time_utc": "2026-12-08T01:13:37.6329511Z",
+  "tests_passed": 13,
+  "report": {
+    "channels": {
+      "ja": {
+        "identity_verified": true,
+        "inventory_read_verified": true,
+        "channel_video_count": 0,
+        "channel_privacy": "public"
+      },
+      "en": {
+        "identity_verified": true,
+        "inventory_read_verified": true,
+        "channel_video_count": 0,
+        "channel_privacy": "public"
+      },
+      "zh": {
+        "identity_verified": true,
+        "inventory_read_verified": true,
+        "channel_video_count": 0,
+        "channel_privacy": "public"
+      },
+      "es": {
+        "identity_verified": true,
+        "inventory_read_verified": true,
+        "channel_video_count": 0,
+        "channel_privacy": "public"
+      }
+    },
+    "verified_count": 4,
+    "youtube_live": {
+      "read_verified": false,
+      "live_started": false,
+      "liveBroadcasts": {
+        "read_verified": false,
+        "http_status": 403,
+        "reason": "liveStreamingNotEnabled"
+      },
+      "liveStreams": {
+        "read_verified": false,
+        "http_status": 403,
+        "reason": "liveStreamingNotEnabled"
+      }
+    },
+    "quota_remaining": null,
+    "public_release_verified": false,
+    "writes": 0,
+    "publish": false
+  },
+  "log_note": "GitHub secret masking collapsed braces; JSON could not be parsed directly. Extracted and checked visible whitelisted fields only; no secret values reconstructed.",
+  "interpretation": "Four fixed identities verified. Public videoCount zero does not imply no private videos. Both live endpoints HTTP 403 liveStreamingNotEnabled. Owner activation necessary if eligible. Actual quota and public release remain unverified."
+}
