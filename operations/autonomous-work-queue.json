@@ -3,7 +3,7 @@
   "policy": "V1.3",
   "episode": "coin-intuition-01",
   "rules": {
-    "schedule": "existing SCIENCE LAB hourly automation only, JST",
+    "schedule": "Existing ChatGPT hourly JST orchestration plus separate bounded repository CI scheduled every 30 minutes (07/37 JST), development/testing only; no production hosting or automated SNS publication by this CI.",
     "user_trigger_required": false,
     "selection": "Each scheduled invocation fetches this queue with GitHub fetch_file before any report. Attempt first eligible actionable item; if blocked, unavailable or no executable handler, record precise reason and continue to next independent eligible item in the SAME invocation. Do not repeatedly choose a known blocker without changed evidence. A scheduled read-only run is not substantive.",
     "completion": "Require a new actual artifact, computation, code change, verification or platform operation with independent durable readback; no repeat protocol or report counted. A single substantive step need not finish whole item. Record trigger, run ID, before/after evidence, remaining gate and next action. No claim of complete autonomy from manual work.",
@@ -129,5 +129,22 @@
     "publication_writes": 0,
     "paid_operations": 0,
     "next": "Reconstruct exact FY1994–2024 inputs from pinned official sources and prior V06–V09 extraction scripts; verify all 19 derived hashes and units per frozen V13 protocol. Execute diagnostic-calibration-kernel-v13.mjs on verified rows only; independently reproduce scores and report all models. If source acquisition is unavailable, record blocker and immediately proceed to Q06 in same run; no synthetic substitution or duplicate protocol."
+  },
+  "half_hour_ci": {
+    "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
+    "branch": "main",
+    "commit": "410aa8771937b1fcc08f99734330a4e6919023b6",
+    "workflow_blob": "4dafb09af31e1d08a519024d8c3e3caeb71911b9",
+    "cron": "7,37 * * * *",
+    "status_context": "science-lab/research-ci-v1",
+    "first_push_run": 48057366499,
+    "initial_observation": "in_progress",
+    "scheduled_execution_verified": false,
+    "scope": "finite synthetic regression and queue schema validation; no empirical calibration, media render, AI inference or publication",
+    "skip_unchanged_completed": true,
+    "timeout_minutes": 2,
+    "runner": "public standard ubuntu-24.04",
+    "billing": "standard public runner free per official GitHub policy; no paid API or artifact uploads; production use prohibited",
+    "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
   }
 }
