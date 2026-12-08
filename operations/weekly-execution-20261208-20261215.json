@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "title": "SCIENCE LAB 168-hour implementation and acceptance plan",
+  "start_jst": "2026-12-08T23:00:00+09:00",
+  "end_jst": "2026-12-15T23:00:00+09:00",
+  "scheduled_window": "168 hourly slots inclusive start exclusive end; final audit at end",
+  "status": "targets_not_results",
+  "constraints": [
+    "existing task only",
+    "zero additional cost; verify available free capacity",
+    "preserve existing reservations, study order, policy, science/rights/listening/quota gates",
+    "no public upload of private assets or secrets",
+    "no user continue instruction",
+    "no auto-follow or likes",
+    "no paid or unauthorized always-on host"
+  ],
+  "baseline": {
+    "queue_blob": "d0bd99d5ab624baf4acdac6d6993afe4d150782d",
+    "state_blob": "6ab4ad051b72751b4dab077475986aecfe6180b3",
+    "staging_evidence": "7152dabfd9b441f2fc9e149fcc4ba06b176a69fe",
+    "staging_manual": true,
+    "staging_scheduled": false,
+    "video_candidates": 8,
+    "formal_reserved": 0,
+    "formal_public_verified": 0,
+    "subtitle_applied_candidates": 21,
+    "outside_remaining": 6,
+    "unresolved_anchors": 9,
+    "japanese_word_splits": 2,
+    "mmT_calibrated": false,
+    "IG_period_pending": [
+      456444906,
+      456444970,
+      456445021
+    ],
+    "X_period_pending": 1,
+    "X_sent_prior": 2
+  },
+  "milestones": [
+    {
+      "id": "W01",
+      "priority": 0,
+      "task": "Scheduled Drive restoration, stage_release_v2 actual execution, run-level receipt",
+      "due_jst": "2026-12-09T03:00:00+09:00",
+      "accept": "Both ZIP SHA+CRC, code SHA, 8 videos/28 assets/42 changed cues and expected receipt SHA, durable evidence and readback tied to scheduled run",
+      "fallback": "Record exact missing tool/permission/timeout; use authorized Drive retrieval or pinned source reconstruction and finite development QA if available; independently advance Q05/Q06 if blocked. No manual result counted as scheduled.",
+      "recheck_jst": "2026-12-09T09:00:00+09:00"
+    },
+    {
+      "id": "W02",
+      "priority": 1,
+      "task": "Remaining lexical/caption issues and listening evidence; exact rights/credits and actual quota/project mapping",
+      "due_jst": "2026-12-09T23:00:00+09:00",
+      "accept": "Targeted 6 outside anchors, 9 unresolved anchors and 2 Japanese word splits evaluated; all mandatory release gates passed with actual evidence, no ASR-as-listening",
+      "fallback": "Apply only verified corrections; preserve approved prior settings where valid; identify exact native listening/rights/quota gap and request minimal indispensable owner/expert action only. No upload before mandatory pass.",
+      "recheck_jst": "2026-12-10T12:00:00+09:00"
+    },
+    {
+      "id": "W03",
+      "priority": 1,
+      "task": "Eight private uploads, processing/captions, common publishAt, video IDs/status readback",
+      "due_jst": "2026-12-10T20:00:00+09:00",
+      "accept": "8/8 exact authorized channels, no duplicate, processed, caption/metadata checked; all readback common 12/11 10 JST",
+      "fallback": "On timeout reconcile existing uploads before retries; if gates not met do not schedule partial group; notify once by 12/10 23 JST with real blockers. New candidate 12/13 10 JST only if all conditions pass and existing synchronized rules permit; reevaluate 12/12 20 JST; otherwise hold and report next conditions, no false date.",
+      "recheck_jst": "2026-12-12T20:00:00+09:00"
+    },
+    {
+      "id": "W04",
+      "priority": 1,
+      "task": "Formal public release",
+      "due_jst": "2026-12-11T10:00:00+09:00",
+      "accept": "8/8 official public status and accessible URLs; verify first successful run after slot; notification with actual IDs/URLs",
+      "fallback": "Reconcile processing/privacy and if public group is partial record incident and use authorized safe handling; no fabricated link/announcement; use verified fallback slot only after W03 acceptance.",
+      "recheck_jst": "2026-12-13T10:00:00+09:00"
+    },
+    {
+      "id": "W05",
+      "priority": 2,
+      "task": "YouTube Live eligibility/read-only verification, then finite real calculation stream and independent viewing",
+      "not_before_jst": "2026-12-09T11:18:00+09:00",
+      "due_jst": "2026-12-11T23:00:00+09:00",
+      "accept": "Fixed Japanese channel, eligibility, actual stream ID and independent external playback evidence; sender logs alone fail",
+      "fallback": "If 403 after countdown, record error and verify authorized activation route; no duplicate owner setup; if free host unavailable use recorded actual computation honestly labeled, no 24h host abuse.",
+      "recheck_jst": "2026-12-13T18:00:00+09:00"
+    },
+    {
+      "id": "W06",
+      "priority": 3,
+      "task": "KICK external viewing or authorized VOD verification",
+      "due_jst": "2026-12-12T23:00:00+09:00",
+      "accept": "Official player/viewer-side evidence for actual research calculation; no repeat known sender test",
+      "fallback": "Authorized dashboard/VOD alternate; if impossible, keep unverified and publish verified offline research clips only if separately approved quality gates pass.",
+      "recheck_jst": "2026-12-14T18:00:00+09:00"
+    },
+    {
+      "id": "W07",
+      "priority": 4,
+      "task": "MMT V13 FY1994–2024 exact sources and 19 hashes, real descriptive calibration and independent replication",
+      "due_jst": "2026-12-13T23:00:00+09:00",
+      "accept": "Pinned sources, units, fixed train/validation/test, all models, independent score agreement <=1e-8, no imputation or causal claims",
+      "fallback": "Identify missing official series, recover exact extraction paths, exclude unavailable input only with separately predeclared version and no comparison as original V13; no synthetic substitution.",
+      "recheck_jst": "2026-12-14T23:00:00+09:00"
+    },
+    {
+      "id": "W08",
+      "priority": 5,
+      "task": "Four-language prosody A/B executable improvement test",
+      "due_jst": "2026-12-14T18:00:00+09:00",
+      "accept": "Same script baseline/candidate per language, legal sources, hashes, F0/stress/tone/pause/rate/ASR/sync/clipping and listening evidence; adoption only if all gates pass",
+      "fallback": "Keep approved voice settings; save technical metrics and mark listening unresolved; ask exact unavoidable evaluator task, no voice cloning or paid service.",
+      "recheck_jst": "2026-12-15T18:00:00+09:00"
+    },
+    {
+      "id": "W09",
+      "priority": 6,
+      "task": "Instagram existing three reservations 12/9 18, 12/11 10, 12/14 18; verify each",
+      "due_jst": "2026-12-15T10:00:00+09:00",
+      "accept": "Per-post provider state and actual public URL/visibility separately verified, preserve scheduled posts",
+      "fallback": "If error, check existing public post before retry; correct format or permissions only within free existing rules; no duplicate.",
+      "recheck_jst": "2026-12-15T18:00:00+09:00"
+    },
+    {
+      "id": "W10",
+      "priority": 6,
+      "task": "X growth, 7–10 eligible sends during interval incl existing scheduled; target 3 quotes/reposts counted in total; follow candidates, 24h/72h metrics",
+      "due_jst": "2026-12-15T18:00:00+09:00",
+      "accept": "Verified exact X source ID and primary evidence, Buffer readback, sent vs public distinction, metrics freshness, no auto-follow; no forced quota",
+      "fallback": "If exact X ID unavailable, verified original science commentary linking primary source, not fake quote; if metrics/follower count unavailable report unknown; respect daily/max queue/free limits.",
+      "recheck_jst": "2026-12-15T23:00:00+09:00"
+    },
+    {
+      "id": "W11",
+      "priority": 7,
+      "task": "MMT bilingual draft revision and eight-stage cross-media narrative registry, research evidence and platform links",
+      "due_jst": "2026-12-15T18:00:00+09:00",
+      "accept": "Actual results and limits, no fabricated findings; each episode stage×channel status, real evidence/IDs/URLs, promo/shorts/reels/live/story plan; future content scheduled only on pass",
+      "fallback": "If calibration blocked, revise methods/limitations and unresolved evidence only; no empirical claim, no paper completion or submission claim.",
+      "recheck_jst": "2026-12-15T23:00:00+09:00"
+    },
+    {
+      "id": "W12",
+      "priority": 0,
+      "task": "Autonomy 24-hour checkpoint and 168-hour audit",
+      "due_jst": "2026-12-15T23:00:00+09:00",
+      "checkpoint_jst": "2026-12-09T23:00:00+09:00",
+      "accept": "Per-slot actual run IDs with outcome and substantive work evidence/commits, readback, no progress prompts, missing/failed counts, blocked reason and recovery, verified cost status; no inferred coverage from last 25 records",
+      "fallback": "Save incremental history daily within available history window, use GitHub evidence. Any missing history or manual intervention fails corresponding criterion. No new automation or paid resources. Report unsolved platform restrictions.",
+      "recheck_jst": "2026-12-15T23:00:00+09:00"
+    }
+  ],
+  "reporting": {
+    "daily": "existing 10 JST report; actual vs due and next step",
+    "monday": "existing Dec 14 10 JST weekly report and idea question",
+    "deadline": "on missed milestone first successful run report actual failure, action, alternate, recheck; avoid repeating same known failure every hour",
+    "final": "Dec 15 23 JST if scheduled run supports delivery; if missed, next successful run report coverage gap; don't claim exact dispatch guarantee",
+    "owner": "no routine progress instruction; only precise indispensable authorization or review; no repeat completed setup"
+  }
+}
