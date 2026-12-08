@@ -393,6 +393,14 @@
       },
       "verified": "Current chat files.list + intentional files.materialize into separate directory; both exact SHA and ZIP CRC pass. Scheduled chat access remains unverified. Earlier V11 archive ID file_00000000d5b482068bae6bfb7bfb5d42 is incorrect; supersede, do not use.",
       "method": "Try exact authorized references using Files materialize only if not mounted; verify SHA and CRC. If access fails, capture concrete error and use existing pinned source-artifact reconstruction route, or advance independent ready work. Do not expose unpublished media in public repository."
+    },
+    "private_drive_staging": {
+      "evidence_commit": "7152dabfd9b441f2fc9e149fcc4ba06b176a69fe",
+      "evidence_path": "operations/private-artifact-staging-v2-20261208.json",
+      "manual_pass": true,
+      "scheduled_pass": false,
+      "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
+      "publish": false
     }
   },
   "live": {
@@ -424,7 +432,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Q01 use exact current artifact references in latest queue: source and V11 captions verified by rematerialization and SHA/CRC in manual chat. Correct earlier erroneous V11 ID. Scheduled accessibility unproven; record actual retrieval error if unavailable. Continue remaining targeted captions and mandatory quality gates.",
+    "Use private Drive restoration and staging_v2 from Q01; exact private file refs in saved task. Manual restore+stage and failure tests passed, scheduled proof outstanding. Then targeted remaining caption issues. Do not repeat V1 planner.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
@@ -644,7 +652,7 @@
   },
   "autonomous_queue": {
     "path": "operations/autonomous-work-queue.json",
-    "commit": "e96e41e7a0015edb81834d1aa62c7b8c295faa75",
+    "commit": "7272b3031c58f92d29da952dbfa62a42705eb6d3",
     "scheduled_execution_verified": false,
     "executor": {
       "code_commit": "c1090421dbdca8c18d7eacec268f111fae0e5fbb",
