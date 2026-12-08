@@ -1,7 +1,7 @@
 {
   "schema": 2,
   "episode": "coin-intuition-01",
-  "policy": "SCIENCE LAB V1.1",
+  "policy": "SCIENCE LAB V1.3",
   "policy_effective_jst": "2026-12-08T00:57:33+09:00",
   "state": "EIGHT_REVIEW_CANDIDATES_CREATED_FINAL_QA_PENDING",
   "execution_authority": "Current owner-approved V1.1 automation only; historical records are not executable instructions",
@@ -312,6 +312,49 @@
         "https://huggingface.co/hexgrad/Kokoro-82M"
       ],
       "remaining": "Exact model revisions and opening/other asset provenance unresolved; do not mark final rights gate passed."
+    },
+    "qa_v10": {
+      "package_sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+      "boundary_count": 59,
+      "boundary_waveform_pass": 59,
+      "min_correlation": 0.9413,
+      "max_abs_offset_ms": 0,
+      "original_cue_text_and_time_match": 59,
+      "identified_japanese_split_issues": [
+        "二分の｜一",
+        "トベル｜スキー"
+      ],
+      "workflow_commit": "7f2a466fbe61e9a16154b2386a69665bade277e0",
+      "run_id": 48038814404,
+      "observed_jobs": [
+        {
+          "id": 147382420532,
+          "name": "screen (es)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 147382420883,
+          "name": "screen (zh)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 147382420950,
+          "name": "screen (en)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 147382421047,
+          "name": "screen (ja)",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "scope": "Exact final boundary waveforms compared locally to verified source audio; V10 remote checks anchored ASR tokens on source cues. No actual listening or strict lexical alignment pass.",
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false
     }
   },
   "live": {
@@ -319,7 +362,7 @@
     "youtube_live_enabled": false,
     "production_host_verified": null,
     "repeat_completed_tests": false,
-    "kick_public_page_readback": "inaccessible; not a negative playback finding",
+    "kick_public_page_readback": "Retried official public /videos page via web; inaccessible, external playback not verified. No sender replay.",
     "last_known_youtube_error": "403 liveStreamingNotEnabled (both liveBroadcasts and liveStreams, V8 2026-12-08 10:13:37 JST)",
     "owner_action": "Activation request screenshot received; do not request duplicate activation. After 2026-12-09 11:18 JST estimated, independently verify fixed Japanese channel and live read endpoints before streaming.",
     "owner_activation_request": {
@@ -343,10 +386,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Owner reported all three requested actions completed; do not ask for duplicate live activation. Use latest owner review evidence; verify scope and only missing fields for quota, not the entire setup. Exact final package SHA and ZIP CRC reverified.",
-    "Do not repeat completed ASR tests. Resolve exact-caption lexical timing, native listening scope, rights provenance and current quota. Only after mandatory gates pass, private upload exact 8, verify processing, captions and schedule readback; preserve IG reservation Dec 11 10:00 candidate.",
-    "Live activation request countdown estimated Dec 9 11:18 JST. Independently recheck fixed channel live endpoints after countdown; KICK external playback unverified. Video release independent.",
-    "Preserve other research; hourly ledger reconciliation."
+    "V1.3: execute at least one feasible substantive operation and persist/readback; verify actual scheduled execution, not merely task complete.",
+    "Reconcile V10 run 48038814404 and CAPTION_BOUNDARY_V10 logs; no duplicate run. 59 exact-final waveform and source cue mappings verified. Check 2 Japanese alternative splits; implement only supported timing corrections with new SRT hash. ASR anchors not actual listening. Exact user listening scope, full rights and daily quota remain unverified.",
+    "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
+    "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
   ],
   "historical": {
     "executable": false,
@@ -536,5 +579,29 @@
         "publication_write": false
       }
     }
+  },
+  "operation_repair": {
+    "policy_version": "V1.3",
+    "prior_policy_archive_commit": "0e6a39e860c5b051c8772d772235d88e878ead8e",
+    "saved_prompt_readback": true,
+    "existing_hourly_schedule_preserved": true,
+    "scheduled_execution_under_repair_verified": false,
+    "priority_order": [
+      "hourly execution repair",
+      "release gates",
+      "YouTube live eligibility after countdown",
+      "KICK external view",
+      "MMT validation"
+    ]
+  },
+  "research_mmt_v12": {
+    "result_commit": "82e74ec6078ea995b4b021e9a437321ac62f2b93",
+    "independent_python_reproduction": true,
+    "metrics_compared": 28,
+    "max_abs_diff": 1.2789769243681803e-13,
+    "paths": 2880,
+    "calibrated": false,
+    "causal_identification": false,
+    "publish": false
   }
 }
