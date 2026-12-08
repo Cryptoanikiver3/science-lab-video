@@ -216,32 +216,52 @@
       "observed_jobs": [
         {
           "id": 147133258763,
-          "name": "screen (ja)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147133259091,
-          "name": "screen (en)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147133259230,
-          "name": "screen (zh)",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147133259266,
-          "name": "screen (es)",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
       ],
       "actual_listening_verified": false,
-      "lexical_alignment_verified": false
-    }
+      "lexical_alignment_verified": false,
+      "result_commit": "18977cd51a9ce556233f3378092817163320c047",
+      "all_literal_probes_pass": true,
+      "generic_similarity_flags_remaining": 11
+    },
+    "release_package": {
+      "name": "SCIENCE_LAB_release_review_complete.zip",
+      "sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+      "bytes": 45467014,
+      "video_sha_matched": 8,
+      "native_srt_v4": 8,
+      "thumbnails": 4,
+      "format_specific_metadata_drafts": 8,
+      "zip_readback_verified": true,
+      "location": "current conversation artifact; not uploaded to GitHub or YouTube",
+      "review_only": true,
+      "publish": false
+    },
+    "release_requested": true,
+    "current_blockers": [
+      "Actual native listening of exact 8 videos; automated ASR is not sufficient.",
+      "Exact final 59 split caption boundaries need lexical alignment verification.",
+      "Asset and voice rights final confirmation; exact weights/voice/intro provenance incomplete.",
+      "Actual Google Cloud project quota and free conditions unverified; official standard quota is not account balance.",
+      "Platform processing and synchronized reservation not yet performed."
+    ]
   },
   "live": {
     "kick_external_playback_verified": null,
@@ -264,10 +284,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Reconcile existing V9 run 47964010242; check TARGETED_ASR_V9 reports and model revision/SHA across 4 languages, especially JA10/12 and ZH10. No duplicate run; no actual listening inferred. V9 exact-final audio review pack 13 clips has SHA recorded; remaining native listening and 59 exact-final caption boundaries still required.",
-    "Four current fixed OAuth identities V8 verified. Confirm asset/voice rights and actual available quotas before any publication. Existing Instagram reservations unchanged; 12/11 10:00 JST candidate only.",
-    "Japanese YouTube live owner activation required per V8; KICK external playback unverified. No repeat sender trial.",
-    "Hourly read current ledger before checking existing run IDs, then save/readback; MMT v11 synthetic study and draft preserved."
+    "Formal release requested; prioritize resolving actual listening of exact 8 SHA-pinned candidates, lexical caption alignment, rights and quota. Use consolidated review package; do not repeat passed model tests or escalate ASR solely for a higher score. V9 13/13 execution success, literal probes all true, generic flags 11; actual listening not passed.",
+    "If required conditions cannot be verified in current environment, notify owner with specific missing evidence and minimal action; do not treat release request as a waiver of previously explicit quality and cost rules. Only after all mandatory gates pass, upload exact 8 as private, verify processing and captions, then common schedule and readback. Preserve IG bookings; Dec 11 10:00 JST candidate only.",
+    "V8 four fixed identities verified; Japanese YouTube live 403 requires owner activation; KICK playback unverified. Live independent of video release.",
+    "Hourly latest ledger reconciliation; preserve other research."
   ],
   "historical": {
     "executable": false,
