@@ -252,16 +252,67 @@
       "zip_readback_verified": true,
       "location": "current conversation artifact; not uploaded to GitHub or YouTube",
       "review_only": true,
-      "publish": false
+      "publish": false,
+      "current_zip_sha_reverified": true,
+      "current_zip_crc_pass": true
     },
     "release_requested": true,
     "current_blockers": [
-      "Actual native listening of exact 8 videos; automated ASR is not sufficient.",
-      "Exact final 59 split caption boundaries need lexical alignment verification.",
-      "Asset and voice rights final confirmation; exact weights/voice/intro provenance incomplete.",
-      "Actual Google Cloud project quota and free conditions unverified; official standard quota is not account balance.",
+      "Owner reports video quality checked; scope of actual listening by language/format not specified. Record only supported scope, do not infer native listening of all 8.",
+      "59 split subtitle boundaries exact lexical alignment still pending.",
+      "Asset/voice rights final provenance review pending; official general license and credits checked.",
+      "Owner reports quota checked; exact mapped daily queries and video upload cap/usage, project-to-OAuth mapping and free conditions not fully verified.",
       "Platform processing and synchronized reservation not yet performed."
-    ]
+    ],
+    "owner_review_report": {
+      "reported_items": [
+        "YouTube live activation",
+        "API remaining quota check",
+        "video quality check"
+      ],
+      "source": "explicit owner message following checklist",
+      "package_referenced": "SCIENCE_LAB_release_review_complete.zip",
+      "package_sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+      "per_language_full_listening_scope": null,
+      "owner_report_received": true,
+      "not_inferred": "No inference of all-language native listening, exact caption boundary approval, or numeric API balances."
+    },
+    "owner_quota_observation": {
+      "project_display_name": "SCIENCE-LAB-SNS",
+      "service": "youtube.googleapis.com",
+      "enabled": true,
+      "quota_items": 9,
+      "above_90_percent_current_count": 0,
+      "above_90_percent_7day_peak_count": 0,
+      "visible_unmapped_limits": [
+        600,
+        1800000,
+        100,
+        180000
+      ],
+      "daily_queries_limit": null,
+      "daily_queries_used": null,
+      "daily_uploads_limit": null,
+      "daily_uploads_used": null,
+      "source": "owner screenshots IMG_1176–1183; labels and values not simultaneously visible",
+      "actual_remaining_verified": false,
+      "official_standard": {
+        "other_units": 10000,
+        "upload_calls": 100,
+        "source": "https://developers.google.com/youtube/data/determine_quota_cost",
+        "last_updated": "2026-12-03"
+      }
+    },
+    "rights_reference_update": {
+      "voicevox": "Commercial/non-commercial allowed under engine and voice terms; required VOICEVOX:春日部つむぎ credit present in both Japanese metadata drafts.",
+      "kokoro": "Official hexgrad/Kokoro-82M model card Apache-2.0; commercial deployments explicitly permitted; voice names and AI disclosure present in foreign metadata drafts.",
+      "sources": [
+        "https://voicevox.hiroshiba.jp/term/",
+        "https://github.com/VOICEVOX/voicevox_resource/blob/main/engine/README.md",
+        "https://huggingface.co/hexgrad/Kokoro-82M"
+      ],
+      "remaining": "Exact model revisions and opening/other asset provenance unresolved; do not mark final rights gate passed."
+    }
   },
   "live": {
     "kick_external_playback_verified": null,
@@ -292,10 +343,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Formal release requested; prioritize resolving actual listening of exact 8 SHA-pinned candidates, lexical caption alignment, rights and quota. Use consolidated review package; do not repeat passed model tests or escalate ASR solely for a higher score. V9 13/13 execution success, literal probes all true, generic flags 11; actual listening not passed.",
-    "If required conditions cannot be verified in current environment, notify owner with specific missing evidence and minimal action; do not treat release request as a waiver of previously explicit quality and cost rules. Only after all mandatory gates pass, upload exact 8 as private, verify processing and captions, then common schedule and readback. Preserve IG bookings; Dec 11 10:00 JST candidate only.",
-    "V8 four fixed identities verified; Japanese YouTube live 403 requires owner activation; KICK playback unverified. Live independent of video release. Owner screenshot now shows activation requested 2026-12-08 11:18 JST; estimated eligibility 2026-12-09 11:18 JST. Do not repeat request; verify channel and live endpoints after countdown.",
-    "Hourly latest ledger reconciliation; preserve other research."
+    "Owner reported all three requested actions completed; do not ask for duplicate live activation. Use latest owner review evidence; verify scope and only missing fields for quota, not the entire setup. Exact final package SHA and ZIP CRC reverified.",
+    "Do not repeat completed ASR tests. Resolve exact-caption lexical timing, native listening scope, rights provenance and current quota. Only after mandatory gates pass, private upload exact 8, verify processing, captions and schedule readback; preserve IG reservation Dec 11 10:00 candidate.",
+    "Live activation request countdown estimated Dec 9 11:18 JST. Independently recheck fixed channel live endpoints after countdown; KICK external playback unverified. Video release independent.",
+    "Preserve other research; hourly ledger reconciliation."
   ],
   "historical": {
     "executable": false,
