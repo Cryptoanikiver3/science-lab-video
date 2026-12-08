@@ -629,5 +629,21 @@
       "scheduled_execution_verified": false,
       "handler_scope": "Q01 candidate planning only; remaining handlers not implemented"
     }
+  },
+  "x_community_growth": {
+    "policy_path": "operations/x-community-growth-v1.json",
+    "policy_commit": "6f85b56744a9b143cdd13b969597aa53d314e8d5",
+    "hourly_instruction_updated": true,
+    "follow_automation": false,
+    "quote_repost_enabled_in_policy": true,
+    "first_quote_repost_verified": false,
+    "baseline": {
+      "sent": 2,
+      "scheduled": 1,
+      "followers": null,
+      "api_monthly_remaining": 976,
+      "metrics_freshness": "stale"
+    },
+    "next": "Verify an exact public scientific X post and primary source, check duplicate and quota, schedule/readback at most one eligible quote/repost within existing limits; follow candidates only in weekly digest. Do not delay priority release/live or other independent research."
   }
 }
