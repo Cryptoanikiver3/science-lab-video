@@ -70,6 +70,15 @@
         "readback": true,
         "calibrated": false
       }
+    },
+    {
+      "id": "Q06",
+      "priority": 6,
+      "status": "ready",
+      "action": "Implement and test four-language prosody calibration V1 using existing licensed TTS engines. Inspect the user reference https://youtu.be/KjswFcOXfo8?si=dhRR0pi7xPSxP6t8 via authorized access; if unavailable record unverified and use lawful reference speech/phonetics. Generate short baseline and candidate clips of identical language-specific scientific scripts, compare relative F0, stress/tone, pause, speech rate, ASR, caption alignment, clipping and actual listening; preserve approved voices; adopt only verified improvements. No unauthorized downloads, cloning, paid operations or existing publication changes. Maintain priority Q01–Q05.",
+      "acceptance": "Versioned executable changes and tests; per-language source/licence and listening evidence, baseline/candidate hashes and metrics, decision and independent readback. No claim of listening or improved quality absent evidence.",
+      "reference_status": "user-specified YouTube URL inaccessible via web in initial check; audio not inspected",
+      "scope": "ja/en/zh/es; existing narration for new videos, Shorts, narrated Reels and permitted live explanations"
     }
   ],
   "last_reconciled": {
