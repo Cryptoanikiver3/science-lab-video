@@ -1,0 +1,273 @@
+{
+  "schema": 1,
+  "run_id": 47964010242,
+  "results": [
+    {
+      "job_id": 147133258763,
+      "timestamp_utc": "2026-12-08T01:38:29.8687528Z",
+      "language": "ja",
+      "source_artifact": 15992316964,
+      "source_zip_sha256": "c326b39e05e842adb437a833e61df8e592eb8ed9a8a60138f8ee6ba4f151bedd",
+      "model_revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "model_sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+      "engine": "1.2.1",
+      "scenes": [
+        {
+          "scene": 1,
+          "old_normalized_similarity": 0.897436,
+          "new_normalized_similarity": 0.948718,
+          "words_with_timestamps": 31,
+          "timestamp_monotone": true,
+          "recognized_sha256": "8b7e9ce38a265640849f12f612f50f7d919584f4bf0dd91573ac854613a6f771",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": false
+        },
+        {
+          "scene": 4,
+          "old_normalized_similarity": 0.828729,
+          "new_normalized_similarity": 0.850829,
+          "words_with_timestamps": 80,
+          "timestamp_monotone": true,
+          "recognized_sha256": "922511fd7d0dc4ea7270020e418840263da4f4f7fdfc668e3c68ed29af81b3a4",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": true
+        },
+        {
+          "scene": 5,
+          "old_normalized_similarity": 0.860104,
+          "new_normalized_similarity": 0.891192,
+          "words_with_timestamps": 79,
+          "timestamp_monotone": true,
+          "recognized_sha256": "67e17cd812b0568f15addb6b7ee13ca887f5da5f9c8be6335e1b8316225bf95e",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": true
+        },
+        {
+          "scene": 9,
+          "old_normalized_similarity": 0.769874,
+          "new_normalized_similarity": 0.806723,
+          "words_with_timestamps": 94,
+          "timestamp_monotone": true,
+          "recognized_sha256": "d60f0c944c593e9c01a8ec1fd07cd21b4cce75d5ddae69d74c6308e79a2da582",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": true
+        },
+        {
+          "scene": 10,
+          "old_normalized_similarity": 0.787097,
+          "new_normalized_similarity": 0.83871,
+          "words_with_timestamps": 65,
+          "timestamp_monotone": true,
+          "recognized_sha256": "5ce3f52a0027361e49b9f1284bdb490fc450fd425e07b7511a4f15bfad83bcc8",
+          "numeric_screen": null,
+          "literal_term_probes": {
+            "standard_deviation": true,
+            "square_root": true,
+            "divide": true
+          },
+          "needs_review": true
+        },
+        {
+          "scene": 12,
+          "old_normalized_similarity": 0.762887,
+          "new_normalized_similarity": 0.824742,
+          "words_with_timestamps": 77,
+          "timestamp_monotone": true,
+          "recognized_sha256": "360cc692adfbf0c3522290d214564ccbafa900746961d15fde91c3f82539321f",
+          "numeric_screen": null,
+          "literal_term_probes": {
+            "sum_52_5": true,
+            "not_50": true,
+            "addition": true
+          },
+          "needs_review": true
+        }
+      ],
+      "old_mean": 0.8176878333333333,
+      "new_mean": 0.8601523333333333,
+      "new_min": 0.806723,
+      "flagged_scenes": [
+        4,
+        5,
+        9,
+        10,
+        12
+      ],
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "scope": "Flagged source scenes only. Medium model revision and hash recorded after download, not pinned in advance. Same model family, literal term probes are incomplete screening, not actual listening or final-media lexical alignment."
+    },
+    {
+      "job_id": 147133259091,
+      "timestamp_utc": "2026-12-08T01:38:22.3150663Z",
+      "language": "en",
+      "source_artifact": 16071610547,
+      "source_zip_sha256": "bea9cba56b27508d26adcf829cbb81b9b99fcc3293230181fbe0b43fd02ae2d9",
+      "model_revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "model_sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+      "engine": "1.2.1",
+      "scenes": [
+        {
+          "scene": 9,
+          "old_normalized_similarity": 0.832,
+          "new_normalized_similarity": 0.820926,
+          "words_with_timestamps": 40,
+          "timestamp_monotone": true,
+          "recognized_sha256": "b8c9b25146a9934eb6493b9bf65a75cb91042a3ca9c2d1b0f4520ba73e033e66",
+          "numeric_screen": null,
+          "literal_term_probes": {
+            "total_1024": true,
+            "count_252": true
+          },
+          "needs_review": true
+        }
+      ],
+      "old_mean": 0.832,
+      "new_mean": 0.820926,
+      "new_min": 0.820926,
+      "flagged_scenes": [
+        9
+      ],
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "scope": "Flagged source scenes only. Medium model revision and hash recorded after download, not pinned in advance. Same model family, literal term probes are incomplete screening, not actual listening or final-media lexical alignment."
+    },
+    {
+      "job_id": 147133259230,
+      "timestamp_utc": "2026-12-08T01:39:52.4413505Z",
+      "language": "zh",
+      "source_artifact": 16070653894,
+      "source_zip_sha256": "d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a",
+      "model_revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "model_sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+      "engine": "1.2.1",
+      "scenes": [
+        {
+          "scene": 9,
+          "old_normalized_similarity": 0.965909,
+          "new_normalized_similarity": 0.802395,
+          "words_with_timestamps": 74,
+          "timestamp_monotone": true,
+          "recognized_sha256": "c75de734b81b57638efb2654a850bd8b6c73cef61ba5e35baa3c1c73cf20c20e",
+          "numeric_screen": null,
+          "literal_term_probes": {
+            "total_1024": true,
+            "count_252": true
+          },
+          "needs_review": true
+        },
+        {
+          "scene": 10,
+          "old_normalized_similarity": 0.875,
+          "new_normalized_similarity": 0.895105,
+          "words_with_timestamps": 68,
+          "timestamp_monotone": true,
+          "recognized_sha256": "b67123c379fef79c10a21fe3653d80ce326f9519fa893991bd03cf32bce1f59a",
+          "numeric_screen": null,
+          "literal_term_probes": {
+            "standard_deviation": true,
+            "square_root": true,
+            "divide": true
+          },
+          "needs_review": true
+        },
+        {
+          "scene": 12,
+          "old_normalized_similarity": 0.838323,
+          "new_normalized_similarity": 0.809524,
+          "words_with_timestamps": 70,
+          "timestamp_monotone": true,
+          "recognized_sha256": "cdeffbd9e462c4df526563bfa5465b63dc714cfe29461031db47673be4012f48",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": true
+        }
+      ],
+      "old_mean": 0.8930773333333334,
+      "new_mean": 0.8356746666666667,
+      "new_min": 0.802395,
+      "flagged_scenes": [
+        9,
+        10,
+        12
+      ],
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "scope": "Flagged source scenes only. Medium model revision and hash recorded after download, not pinned in advance. Same model family, literal term probes are incomplete screening, not actual listening or final-media lexical alignment."
+    },
+    {
+      "job_id": 147133259266,
+      "timestamp_utc": "2026-12-08T01:40:35.6604931Z",
+      "language": "es",
+      "source_artifact": 16071011410,
+      "source_zip_sha256": "1334771f866d5feb079265b187343206684862e187c6cabcfdeaba14cdb147be",
+      "model_revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "model_sha256": "9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae",
+      "engine": "1.2.1",
+      "scenes": [
+        {
+          "scene": 6,
+          "old_normalized_similarity": 0.89172,
+          "new_normalized_similarity": 0.92569,
+          "words_with_timestamps": 44,
+          "timestamp_monotone": true,
+          "recognized_sha256": "749d9d5b8d766ef1e3120d5c8f3eff585e7b345f6873807b6279ad3ffd80836a",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": false
+        },
+        {
+          "scene": 9,
+          "old_normalized_similarity": 0.862129,
+          "new_normalized_similarity": 0.842478,
+          "words_with_timestamps": 44,
+          "timestamp_monotone": true,
+          "recognized_sha256": "84cc99cb0aa06ffe1730c58d66332ff3c28f5eb177c839882c772a67306bb444",
+          "numeric_screen": {
+            "124": false,
+            "1024": true
+          },
+          "literal_term_probes": {},
+          "needs_review": true
+        },
+        {
+          "scene": 12,
+          "old_normalized_similarity": 0.825996,
+          "new_normalized_similarity": 0.826722,
+          "words_with_timestamps": 54,
+          "timestamp_monotone": true,
+          "recognized_sha256": "9d9aeb5ecd74ca03d100f11f12ae55d066343e472949063e0d6afd06f6c668ac",
+          "numeric_screen": null,
+          "literal_term_probes": {},
+          "needs_review": true
+        }
+      ],
+      "old_mean": 0.8599483333333333,
+      "new_mean": 0.8649633333333333,
+      "new_min": 0.826722,
+      "flagged_scenes": [
+        9,
+        12
+      ],
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "scope": "Flagged source scenes only. Medium model revision and hash recorded after download, not pinned in advance. Same model family, literal term probes are incomplete screening, not actual listening or final-media lexical alignment."
+    }
+  ],
+  "scenes": 13,
+  "all_literal_probes_pass": true,
+  "flags_remaining": 11,
+  "numeric_es": "1024 true; 124 false",
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "interpretation": "Targeted literal probes passed; 11 of 13 remain below generic normalized similarity threshold in Medium. No further model-size escalation without new substantive evidence. No blanket speech approval.",
+  "publish": false
+}
