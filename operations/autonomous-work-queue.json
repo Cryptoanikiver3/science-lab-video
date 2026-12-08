@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "policy": "V1.3",
+  "episode": "coin-intuition-01",
+  "rules": {
+    "schedule": "existing SCIENCE LAB hourly automation only, JST",
+    "user_trigger_required": false,
+    "selection": "Select first eligible item in priority order. If blocked by an external precondition, inspect the next eligible independent item. Never claim completion from read-only status; reconcile existing run before starting another; compare and update latest blob SHA; record new evidence and readback; no duplicate work or paid operations.",
+    "completion": "A task is done only with its acceptance evidence; a failed, queued, or read-only attempt is not completion. Each run records action, observation, disposition, next action and blocker.",
+    "retry": "Do not start an identical run again; after a transient failure try a bounded official alternative, then record blocked reason. No bypass of quality, rights, quota, or owner controls."
+  },
+  "items": [
+    {
+      "id": "Q01",
+      "priority": 1,
+      "status": "ready",
+      "action": "Use completed V10 report to create caption timing correction candidates only for high confidence anchors and compare before/after cue readability, text preservation and source media SHA; keep 9 unresolved anchors and word splits under review.",
+      "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
+      "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
+      "acceptance": "New exact SRT hashes, old/new cue timing report, preserved text and no overlaps; no final listening claim.",
+      "observed": {
+        "within": 23,
+        "outside": 27,
+        "unresolved": 9
+      }
+    },
+    {
+      "id": "Q02",
+      "priority": 2,
+      "status": "blocked",
+      "action": "Resolve actual listening scope, caption synchronization, precise asset rights, mapped daily quota and current free capacity before private upload.",
+      "blocked_on": "Q01 and remaining external evidence; owner already reported checking three items, no duplicate activation request.",
+      "acceptance": "Evidence for every mandatory release gate, exact media SHA."
+    },
+    {
+      "id": "Q03",
+      "priority": 3,
+      "status": "waiting",
+      "not_before_jst": "2026-12-09T11:18:00+09:00",
+      "action": "Recheck Japanese channel live endpoints after estimated activation.",
+      "acceptance": "Fixed channel identity and live endpoint result; not actual playback."
+    },
+    {
+      "id": "Q04",
+      "priority": 4,
+      "status": "blocked",
+      "action": "Verify KICK external playback or archived VOD via official authorized route; no repeat sender trial.",
+      "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
+      "acceptance": "Independent viewer-side playback evidence."
+    },
+    {
+      "id": "Q05",
+      "priority": 5,
+      "status": "ready",
+      "action": "MMT V12 reproduced; build empirical calibration protocol with source series, dates, holdout and identification assumptions; no duplicate synthetic replay.",
+      "acceptance": "New versioned protocol or actual verified data/calibration result; no causal claims from simulation."
+    }
+  ],
+  "last_reconciled": {
+    "run_id": 48038814404,
+    "result_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
+    "result": "all 4 jobs success; 59 boundaries screened; 23 within, 27 outside, 9 unresolved; not publication approval"
+  },
+  "proof_of_autonomy": {
+    "status": "not_yet_verified",
+    "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy."
+  }
+}
