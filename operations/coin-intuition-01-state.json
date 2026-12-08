@@ -270,7 +270,15 @@
     "repeat_completed_tests": false,
     "kick_public_page_readback": "inaccessible; not a negative playback finding",
     "last_known_youtube_error": "403 liveStreamingNotEnabled (both liveBroadcasts and liveStreams, V8 2026-12-08 10:13:37 JST)",
-    "owner_action": "Enable live in official Japanese YouTube Studio, then recheck read endpoints. No new stream until owner activation and quality gates."
+    "owner_action": "Activation request screenshot received; do not request duplicate activation. After 2026-12-09 11:18 JST estimated, independently verify fixed Japanese channel and live read endpoints before streaming.",
+    "owner_activation_request": {
+      "reported_by": "owner supplied YouTube Studio screenshot IMG_1175.png",
+      "requested_jst": "2026-12-08T11:18:00+09:00",
+      "remaining_display": "23:59:45",
+      "estimated_eligible_jst": "2026-12-09T11:18:00+09:00",
+      "status": "activation_requested_countdown",
+      "channel_id_independently_verified": false
+    }
   },
   "gates": {
     "fail_closed": true,
@@ -286,7 +294,7 @@
   "next": [
     "Formal release requested; prioritize resolving actual listening of exact 8 SHA-pinned candidates, lexical caption alignment, rights and quota. Use consolidated review package; do not repeat passed model tests or escalate ASR solely for a higher score. V9 13/13 execution success, literal probes all true, generic flags 11; actual listening not passed.",
     "If required conditions cannot be verified in current environment, notify owner with specific missing evidence and minimal action; do not treat release request as a waiver of previously explicit quality and cost rules. Only after all mandatory gates pass, upload exact 8 as private, verify processing and captions, then common schedule and readback. Preserve IG bookings; Dec 11 10:00 JST candidate only.",
-    "V8 four fixed identities verified; Japanese YouTube live 403 requires owner activation; KICK playback unverified. Live independent of video release.",
+    "V8 four fixed identities verified; Japanese YouTube live 403 requires owner activation; KICK playback unverified. Live independent of video release. Owner screenshot now shows activation requested 2026-12-08 11:18 JST; estimated eligibility 2026-12-09 11:18 JST. Do not repeat request; verify channel and live endpoints after countdown.",
     "Hourly latest ledger reconciliation; preserve other research."
   ],
   "historical": {
