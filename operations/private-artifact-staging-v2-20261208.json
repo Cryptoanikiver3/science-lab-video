@@ -1,0 +1,47 @@
+{
+  "schema": 2,
+  "status": "PRIVATE_DRIVE_RESTORE_AND_STAGING_MANUAL_PASS",
+  "storage": "Existing owner-only SCIENCE LAB SNS Private Drafts folder; private file identifiers retained in saved task instructions, not public repo.",
+  "artifacts": [
+    {
+      "name": "SCIENCE_LAB_release_review_complete.zip",
+      "sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+      "bytes": 45467014
+    },
+    {
+      "name": "SCIENCE_LAB_V11_caption_candidates.zip",
+      "sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
+      "bytes": 20144
+    },
+    {
+      "name": "stage_release_v2.py",
+      "sha256": "73b720000248f07bb35ad478613ea46c513250452be4519a58f282788eeffed6",
+      "bytes": 4633
+    },
+    {
+      "name": "staging_receipt_v2.json",
+      "sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
+      "bytes": 5644
+    }
+  ],
+  "verified": {
+    "drive_metadata_hash_match": 4,
+    "owner_only": 4,
+    "archive_rematerialized_into_new_directory": 2,
+    "archive_sha_and_crc_match": 2,
+    "staging_videos": 8,
+    "staging_files": 28,
+    "changed_cues": 42,
+    "caption_text_preserved": true,
+    "caption_nonoverlap": true,
+    "metadata_srt_hashes_updated": true,
+    "rerun_receipt_identical": true,
+    "altered_archive_rejected": true,
+    "altered_staged_file_rejected": true,
+    "restored_stage_verified": true
+  },
+  "initial_failure": "Shorts have no custom thumbnail SHA; corrected validator to require main thumbnail SHA and null Shorts custom thumbnail field. No source assets changed.",
+  "scope": "Manual current chat, not scheduled. Stage worker does not upload or publish. All actual listening, lexical, rights, actual quota, processing, reservation, publication gates remain false.",
+  "scheduled_execution_verified": false,
+  "publish": false
+}
