@@ -148,22 +148,63 @@
       "workflow": ".github/workflows/coin-four-language-asr-v7.yml",
       "commit": "ce08457250570ad08119c28978285d3255893287",
       "run_id": 47957413941,
-      "status": "queued",
-      "conclusion": null,
+      "status": "completed",
+      "conclusion": "success",
       "planned_scenes": 64,
       "planned_languages": 4,
       "scope": "SHA-pinned original source audio, same-family ASR screening and word timestamp availability/monotonicity; not exact final media lexical alignment or human listening",
       "actual_listening_verified": false,
-      "lexical_alignment_verified": false
+      "lexical_alignment_verified": false,
+      "result_commit": "c597bb274639536f45f7307ebc44bc3362b960d4",
+      "screened_scenes": 64,
+      "flagged_scenes": {
+        "ja": [
+          1,
+          4,
+          5,
+          9,
+          10,
+          12
+        ],
+        "en": [
+          9
+        ],
+        "zh": [
+          9,
+          10,
+          12
+        ],
+        "es": [
+          6,
+          9,
+          12
+        ]
+      },
+      "screen_pass_count": 51,
+      "all_timestamp_monotone": true
+    },
+    "qa_v8": {
+      "run_id": 47960694139,
+      "job_id": 147122007265,
+      "workflow_commit": "850d77592733cd3b71b3bc1e42d45b7e22438a98",
+      "result_commit": "485a81a80fd8d5536bdbddd782ba6d67a667dd53",
+      "status": "completed",
+      "conclusion": "success",
+      "identity_verified_count": 4,
+      "safety_tests_passed": 13,
+      "observed_jst": "2026-12-08T10:13:37+09:00",
+      "quota_remaining": null,
+      "writes": 0
     }
   },
   "live": {
     "kick_external_playback_verified": null,
-    "youtube_live_enabled": null,
+    "youtube_live_enabled": false,
     "production_host_verified": null,
     "repeat_completed_tests": false,
     "kick_public_page_readback": "inaccessible; not a negative playback finding",
-    "last_known_youtube_error": "403 liveStreamingNotEnabled"
+    "last_known_youtube_error": "403 liveStreamingNotEnabled (both liveBroadcasts and liveStreams, V8 2026-12-08 10:13:37 JST)",
+    "owner_action": "Enable live in official Japanese YouTube Studio, then recheck read endpoints. No new stream until owner activation and quality gates."
   },
   "gates": {
     "fail_closed": true,
@@ -177,10 +218,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Reconcile V7 run 47957413941 by job logs FOUR_LANG_ASR_V7; do not start duplicates. V6 complete and evidence persisted. Validate all four language reports and compare 64 scene scores, inspect flags, preserve old and new results; ASR is not native listening. Resolve 59 split boundaries on exact final media separately.",
-    "Complete native listening/rights checks and current official channel identity and actual free quotas before any reservation; preserve existing Instagram reservations. Dec 11 10:00 JST remains candidate only.",
-    "Improve hourly execution stability: read current branch ledger first, compare actual run statuses, record failed reads and retries bounded; no task-complete claim if no external evidence. Independently check KICK playback and YouTube live owner eligibility; no duplicate sender test or paid hosting.",
-    "MMT v11 synthetic results and draft preserved; empirical calibration and independent reproduction pending."
+    "Review 13 V7 flagged scenes; JA identical prior/current scores require prior model/config reconciliation; Chinese small ASR lower, retain both. Scene 9 across languages deserves numeric checks. Exact final media 59 inner-cue lexical alignments and actual listening remain blocked. No repeat completed V7.",
+    "V8 current OAuth fixed identity 4/4 verified; quota remaining and rights not verified. No upload/reservation before required gates. Existing Instagram reservations preserved.",
+    "Owner must enable Japanese YouTube live; both live endpoints currently 403 liveStreamingNotEnabled. KICK external playback remains unverified; no duplicate sender test or paid host.",
+    "Hourly read-only ledger/run reconciliation; MMT v11 synthetic results and draft preserved."
   ],
   "historical": {
     "executable": false,
