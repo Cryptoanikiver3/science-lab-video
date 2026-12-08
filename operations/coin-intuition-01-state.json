@@ -254,7 +254,8 @@
       "review_only": true,
       "publish": false,
       "current_zip_sha_reverified": true,
-      "current_zip_crc_pass": true
+      "current_zip_crc_pass": true,
+      "archive_id": "file_00000000f7448206abc8b173252b4331"
     },
     "release_requested": true,
     "current_blockers": [
@@ -369,13 +370,29 @@
       "held": 0,
       "other_boundaries_unchanged": 38,
       "archive_sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
-      "archive_id": "file_00000000d5b482068bae6bfb7bfb5d42",
+      "archive_id": "file_000000006e848206b692d23385e26247",
       "all_8_media_sha_verified": true,
       "all_text_preserved": true,
       "no_overlaps": true,
       "actual_listening_verified": false,
       "lexical_alignment_verified": false,
       "scheduled": false
+    },
+    "artifact_retrieval_repair": {
+      "source": {
+        "name": "SCIENCE_LAB_release_review_complete.zip",
+        "file_id": "file_00000000f7448206abc8b173252b4331",
+        "sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+        "bytes": 45467014
+      },
+      "captions": {
+        "name": "SCIENCE_LAB_V11_caption_candidates.zip",
+        "file_id": "file_000000006e848206b692d23385e26247",
+        "sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
+        "bytes": 20144
+      },
+      "verified": "Current chat files.list + intentional files.materialize into separate directory; both exact SHA and ZIP CRC pass. Scheduled chat access remains unverified. Earlier V11 archive ID file_00000000d5b482068bae6bfb7bfb5d42 is incorrect; supersede, do not use.",
+      "method": "Try exact authorized references using Files materialize only if not mounted; verify SHA and CRC. If access fails, capture concrete error and use existing pinned source-artifact reconstruction route, or advance independent ready work. Do not expose unpublished media in public repository."
     }
   },
   "live": {
@@ -407,7 +424,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Q01 V11 exact candidate application 21/21 completed in current manual chat; review remaining anchors and word splits, use patch manifest b33241ab77834d3bdf15cec8d6b7b3fe32f53bf8, do not repeat planner. Scheduled environment access to source assets not demonstrated.",
+    "Q01 use exact current artifact references in latest queue: source and V11 captions verified by rematerialization and SHA/CRC in manual chat. Correct earlier erroneous V11 ID. Scheduled accessibility unproven; record actual retrieval error if unavailable. Continue remaining targeted captions and mandatory quality gates.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
@@ -627,7 +644,7 @@
   },
   "autonomous_queue": {
     "path": "operations/autonomous-work-queue.json",
-    "commit": "5e2b9e828866937a477ea2839e09883b52388c73",
+    "commit": "e96e41e7a0015edb81834d1aa62c7b8c295faa75",
     "scheduled_execution_verified": false,
     "executor": {
       "code_commit": "c1090421dbdca8c18d7eacec268f111fae0e5fbb",
