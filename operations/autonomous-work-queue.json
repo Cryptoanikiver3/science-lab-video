@@ -13,8 +13,8 @@
     {
       "id": "Q01",
       "priority": 1,
-      "status": "blocked",
-      "action": "Apply only the 21 guarded source-relative timestamp candidates in executor result to exact SHA-pinned final SRT, using V10 waveform mapping; verify actual before/after cue text, readability, no overlap and source media SHA. Keep other 38 unchanged or held; resolve Japanese splits separately. If exact file unavailable, record retrieval blocker and take next eligible independent task.",
+      "status": "ready",
+      "action": "V11 applied all 21 guarded timing candidates on exact SRT in manual chat. Retrieve V11 archive or reconstruct from exact original and patch manifest; verify SHA. Review remaining 6 outside-screen anchors, 9 unresolved anchors and Japanese word splits using targeted evidence, not repeat broad ASR. Confirm final listening and strict lexical timing; if current scheduled environment lacks exact inputs, record blocker and proceed to independent eligible work.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "New exact SRT hashes, old/new cue timing report, preserved text and no overlaps; no final listening claim.",
@@ -32,7 +32,15 @@
         "tests": 7,
         "scope": "candidate planning only; no SRT changed"
       },
-      "blocked_on": "Exact final review ZIP absent in runtime; two authorized conversation/library searches did not locate it. Resume on exact package SHA 374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f or verified equivalent source SRT and mapping."
+      "v11": {
+        "commit": "b33241ab77834d3bdf15cec8d6b7b3fe32f53bf8",
+        "archive_id": "file_00000000d5b482068bae6bfb7bfb5d42",
+        "sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
+        "applied": 21,
+        "all_text_preserved": true,
+        "no_overlap": true,
+        "scheduled": false
+      }
     },
     {
       "id": "Q02",
