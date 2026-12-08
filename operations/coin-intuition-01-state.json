@@ -91,7 +91,7 @@
       "archive_sha256": "afd3b227261945099360362437d0ad73ec297d49c8df317043627fbae2660e3a",
       "screened_scenes": 64,
       "priority_review_clips": 15,
-      "critical_es_scene_09_numeric_discrepancy": "1024 vs ASR 124 unresolved",
+      "critical_es_scene_09_numeric_discrepancy": "Small ASR recognized 1024 in both configurations; old recognition error likely; actual listening pending",
       "actual_listening_verified": false,
       "lexical_alignment_verified": false,
       "rights_final": false
@@ -110,8 +110,8 @@
       "workflow": ".github/workflows/coin-es-numeric-reaudit-v6.yml",
       "commit": "52597513a8836d40a7cd273c7bf924adc1bea0ce",
       "run_id": 47946055234,
-      "observed_status": "in_progress",
-      "conclusion": null,
+      "observed_status": "completed",
+      "conclusion": "success",
       "source_artifact": 16071011410,
       "source_model_prior": "faster-whisper base multilingual int8",
       "new_model": "Systran/faster-whisper-small int8",
@@ -133,10 +133,28 @@
       "repair_runs": [
         {
           "id": 47946214507,
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         }
-      ]
+      ],
+      "result_commit": "10c81ec7dc943572c8936c22e350f9dc1238b498",
+      "numeric_recognition": {
+        "correct_1024": "2/2",
+        "incorrect_124": "0/2",
+        "actual_listening": false
+      }
+    },
+    "qa_v7": {
+      "workflow": ".github/workflows/coin-four-language-asr-v7.yml",
+      "commit": "ce08457250570ad08119c28978285d3255893287",
+      "run_id": 47957413941,
+      "status": "queued",
+      "conclusion": null,
+      "planned_scenes": 64,
+      "planned_languages": 4,
+      "scope": "SHA-pinned original source audio, same-family ASR screening and word timestamp availability/monotonicity; not exact final media lexical alignment or human listening",
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false
     }
   },
   "live": {
@@ -159,10 +177,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Reconcile V6 repair commit 6efe1f38a6c3aecd926964f97fe48c549243c45e push run; initial run 47946055234 failed because FFmpeg absent after source SHA verified. Explicit install is committed. Do not rerun old failed code or trigger duplicates; inspect repair job logs and NUMERIC_REAUDIT. Record exact model SHA and numeric status; no actual listening pass inferred.",
-    "Full actual native listening and lexical alignment of V4 59 split boundaries still required; same-family ASR agreement not actual listening. Verify final exact media and rights before scheduling.",
-    "Verify current channel identities and free quota, KICK VOD and YouTube live eligibility; preserve all existing IG reservations. Dec 11 10:00 JST candidate only.",
-    "MMT v11 synthetic research preserved; empirical calibration/independent reproduction pending."
+    "Reconcile V7 run 47957413941 by job logs FOUR_LANG_ASR_V7; do not start duplicates. V6 complete and evidence persisted. Validate all four language reports and compare 64 scene scores, inspect flags, preserve old and new results; ASR is not native listening. Resolve 59 split boundaries on exact final media separately.",
+    "Complete native listening/rights checks and current official channel identity and actual free quotas before any reservation; preserve existing Instagram reservations. Dec 11 10:00 JST remains candidate only.",
+    "Improve hourly execution stability: read current branch ledger first, compare actual run statuses, record failed reads and retries bounded; no task-complete claim if no external evidence. Independently check KICK playback and YouTube live owner eligibility; no duplicate sender test or paid hosting.",
+    "MMT v11 synthetic results and draft preserved; empirical calibration and independent reproduction pending."
   ],
   "historical": {
     "executable": false,
