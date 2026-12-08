@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Use completed V10 report to create caption timing correction candidates only for high confidence anchors and compare before/after cue readability, text preservation and source media SHA; keep 9 unresolved anchors and word splits under review.",
+      "action": "Apply only the 21 guarded source-relative timestamp candidates in executor result to exact SHA-pinned final SRT, using V10 waveform mapping; verify actual before/after cue text, readability, no overlap and source media SHA. Keep other 38 unchanged or held; resolve Japanese splits separately. If exact file unavailable, record retrieval blocker and take next eligible independent task.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "New exact SRT hashes, old/new cue timing report, preserved text and no overlaps; no final listening claim.",
@@ -22,6 +22,15 @@
         "within": 23,
         "outside": 27,
         "unresolved": 9
+      },
+      "candidate_plan": {
+        "path": "operations/autonomous-queue-executor-v1-result.json",
+        "commit": "aaba76f4932c8a7ba585ca992006c2a5c9f7005a",
+        "run_id": 48042847634,
+        "proposed": 21,
+        "held": 38,
+        "tests": 7,
+        "scope": "candidate planning only; no SRT changed"
       }
     },
     {
@@ -63,6 +72,13 @@
   },
   "proof_of_autonomy": {
     "status": "not_yet_verified",
-    "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy."
+    "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy.",
+    "development_test": {
+      "run_id": 48042847634,
+      "tests_passed": 7,
+      "selected": "Q01",
+      "handled": true,
+      "scheduled": false
+    }
   }
 }
