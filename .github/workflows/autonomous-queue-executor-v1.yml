@@ -1,0 +1,18 @@
+name: Finite autonomous queue executor validation
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/autonomous-queue-executor-v1.yml', 'operations/autonomous-queue-executor-v1.mjs']
+permissions:
+  contents: read
+concurrency:
+  group: finite-autonomous-queue-validation
+  cancel-in-progress: false
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run deterministic selector and eligible handler
+        run: node operations/autonomous-queue-executor-v1.mjs
