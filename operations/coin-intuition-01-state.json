@@ -195,6 +195,52 @@
       "observed_jst": "2026-12-08T10:13:37+09:00",
       "quota_remaining": null,
       "writes": 0
+    },
+    "qa_v9": {
+      "focus_report_commit": "87dab61009a2654901e631d6e5301828a997f9a8",
+      "archive_id": "file_00000000709c8206ab2dc206749fb093",
+      "archive_sha256": "afa8123e9e4e20c5b38e7338e51de2280b4bcbe1ba89c723c057907213eaa577",
+      "review_clips": 13,
+      "critical_formula_scenes": {
+        "ja": [
+          10,
+          12
+        ],
+        "zh": [
+          10
+        ]
+      },
+      "prior_ja_model_reconciled": "small int8; no change of model size V7",
+      "workflow_commit": "c4bf66bdbb6e24d95128fd17efcf55442df80210",
+      "run_id": 47964010242,
+      "observed_jobs": [
+        {
+          "id": 147133258763,
+          "name": "screen (ja)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 147133259091,
+          "name": "screen (en)",
+          "status": "in_progress",
+          "conclusion": null
+        },
+        {
+          "id": 147133259230,
+          "name": "screen (zh)",
+          "status": "queued",
+          "conclusion": null
+        },
+        {
+          "id": 147133259266,
+          "name": "screen (es)",
+          "status": "queued",
+          "conclusion": null
+        }
+      ],
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false
     }
   },
   "live": {
@@ -218,10 +264,10 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Review 13 V7 flagged scenes; JA identical prior/current scores require prior model/config reconciliation; Chinese small ASR lower, retain both. Scene 9 across languages deserves numeric checks. Exact final media 59 inner-cue lexical alignments and actual listening remain blocked. No repeat completed V7.",
-    "V8 current OAuth fixed identity 4/4 verified; quota remaining and rights not verified. No upload/reservation before required gates. Existing Instagram reservations preserved.",
-    "Owner must enable Japanese YouTube live; both live endpoints currently 403 liveStreamingNotEnabled. KICK external playback remains unverified; no duplicate sender test or paid host.",
-    "Hourly read-only ledger/run reconciliation; MMT v11 synthetic results and draft preserved."
+    "Reconcile existing V9 run 47964010242; check TARGETED_ASR_V9 reports and model revision/SHA across 4 languages, especially JA10/12 and ZH10. No duplicate run; no actual listening inferred. V9 exact-final audio review pack 13 clips has SHA recorded; remaining native listening and 59 exact-final caption boundaries still required.",
+    "Four current fixed OAuth identities V8 verified. Confirm asset/voice rights and actual available quotas before any publication. Existing Instagram reservations unchanged; 12/11 10:00 JST candidate only.",
+    "Japanese YouTube live owner activation required per V8; KICK external playback unverified. No repeat sender trial.",
+    "Hourly read current ledger before checking existing run IDs, then save/readback; MMT v11 synthetic study and draft preserved."
   ],
   "historical": {
     "executable": false,
