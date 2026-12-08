@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "First verify scheduled-context access to private Drive and execute staging_v2 worker using the saved task instructions. If successful, preserve run-level evidence and advance to targeted remaining 6 outside-screen, 9 unresolved anchors and Japanese splits. If Drive or Python unavailable record exact tool/error, then immediately Q05 or next eligible task; do not repeat V1 candidate planner or manual staging as scheduled proof.",
+      "action": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -61,10 +61,39 @@
         "path": "operations/private-artifact-staging-v2-20261208.json",
         "commit": "7152dabfd9b441f2fc9e149fcc4ba06b176a69fe",
         "manual_pass": true,
-        "scheduled_pass": false,
+        "scheduled_pass": true,
         "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
         "script_sha256": "73b720000248f07bb35ad478613ea46c513250452be4519a58f282788eeffed6",
-        "acceptance": "One scheduled run materializes exact owner-only Drive archives and stage_release_v2.py, verifies SHA, executes with a fresh staging path, verifies receipt b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429 and saves independent receipt/run evidence. Then continue remaining lexical/timing work; do not rerun stage smoke test once accepted unless inputs change."
+        "acceptance": "One scheduled run materializes exact owner-only Drive archives and stage_release_v2.py, verifies SHA, executes with a fresh staging path, verifies receipt b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429 and saves independent receipt/run evidence. Then continue remaining lexical/timing work; do not rerun stage smoke test once accepted unless inputs change.",
+        "scheduled_evidence": {
+          "id": "SL-20261208T230330JST-Q01",
+          "trigger": "scheduled",
+          "start_jst": "2026-12-08T23:03:30+09:00",
+          "stage_completed_jst": "2026-12-08T23:04:07+09:00",
+          "selected": "Q01",
+          "result": "created_verified",
+          "source": "authorized private Drive; four exact SHA256 matches; ZIP CRC checked by pinned worker",
+          "videos": 8,
+          "files": 28,
+          "changed_cues": 42,
+          "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
+          "receipt_byte_match": true,
+          "publication_writes": 0,
+          "paid_operations": 0,
+          "all_release_gates": false,
+          "ci": {
+            "push": [
+              {
+                "id": 48057366499,
+                "name": "SCIENCE LAB half-hour research CI",
+                "status": "completed",
+                "conclusion": "success"
+              }
+            ],
+            "schedule": []
+          },
+          "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
+        }
       }
     },
     {
@@ -130,7 +159,7 @@
     "result": "all 4 jobs success; 59 boundaries screened; 23 within, 27 outside, 9 unresolved; not publication approval"
   },
   "proof_of_autonomy": {
-    "status": "scheduled_substantive_step_recorded_not_fully_reconciled",
+    "status": "scheduled_staging_executed_receipt_verified_pending_continuity",
     "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy.",
     "development_test": {
       "run_id": 48042847634,
@@ -140,20 +169,37 @@
       "scheduled": false
     },
     "first_evidence": "SL-20261208T195522JST-Q05",
-    "reconciliation": "Q05 protocol commit exists and queue attributes it to scheduled 19:55 run; state ledger still false. Do not claim end-to-end or repeatability until run-level proof is reconciled."
+    "reconciliation": "Q05 protocol commit exists and queue attributes it to scheduled 19:55 run; state ledger still false. Do not claim end-to-end or repeatability until run-level proof is reconciled.",
+    "staging_evidence": "SL-20261208T230330JST-Q01"
   },
   "last_execution": {
-    "id": "SL-20261208T195522JST-Q05",
-    "start_jst": "2026-12-08T19:55:22+09:00",
-    "end_jst": null,
-    "end_time_note": "Exact completion clock unavailable",
-    "selected": "Q05",
-    "q01": "blocked after two searches",
-    "result": "new frozen protocol saved and read back",
-    "evidence_commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
+    "id": "SL-20261208T230330JST-Q01",
+    "trigger": "scheduled",
+    "start_jst": "2026-12-08T23:03:30+09:00",
+    "stage_completed_jst": "2026-12-08T23:04:07+09:00",
+    "selected": "Q01",
+    "result": "created_verified",
+    "source": "authorized private Drive; four exact SHA256 matches; ZIP CRC checked by pinned worker",
+    "videos": 8,
+    "files": 28,
+    "changed_cues": 42,
+    "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
+    "receipt_byte_match": true,
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication."
+    "all_release_gates": false,
+    "ci": {
+      "push": [
+        {
+          "id": 48057366499,
+          "name": "SCIENCE LAB half-hour research CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "schedule": []
+    },
+    "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
   },
   "last_manual_execution": {
     "selected": "Q05",
@@ -178,6 +224,30 @@
     "timeout_minutes": 2,
     "runner": "public standard ubuntu-24.04",
     "billing": "standard public runner free per official GitHub policy; no paid API or artifact uploads; production use prohibited",
-    "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features"
+    "policy_url": "https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features",
+    "latest_observation": {
+      "push": [
+        {
+          "id": 48057366499,
+          "name": "SCIENCE LAB half-hour research CI",
+          "status": "completed",
+          "conclusion": "success"
+        }
+      ],
+      "schedule": []
+    }
+  },
+  "previous_scheduled_execution": {
+    "id": "SL-20261208T195522JST-Q05",
+    "start_jst": "2026-12-08T19:55:22+09:00",
+    "end_jst": null,
+    "end_time_note": "Exact completion clock unavailable",
+    "selected": "Q05",
+    "q01": "blocked after two searches",
+    "result": "new frozen protocol saved and read back",
+    "evidence_commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
+    "publication_writes": 0,
+    "paid_operations": 0,
+    "next": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication."
   }
 }
