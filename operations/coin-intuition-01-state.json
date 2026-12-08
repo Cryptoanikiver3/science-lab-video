@@ -259,7 +259,7 @@
     "release_requested": true,
     "current_blockers": [
       "Owner reports video quality checked; scope of actual listening by language/format not specified. Record only supported scope, do not infer native listening of all 8.",
-      "59 split subtitle boundaries exact lexical alignment still pending.",
+      "V11 applied 21 ASR timing candidates; 6 other outside-screen anchors, 9 unresolved anchors and Japanese word splits need further review; exact lexical alignment and listening not cleared.",
       "Asset/voice rights final provenance review pending; official general license and credits checked.",
       "Owner reports quota checked; exact mapped daily queries and video upload cap/usage, project-to-OAuth mapping and free conditions not fully verified.",
       "Platform processing and synchronized reservation not yet performed."
@@ -362,6 +362,20 @@
         "unresolved": 9,
         "total": 59
       }
+    },
+    "qa_v11_caption": {
+      "result_commit": "b33241ab77834d3bdf15cec8d6b7b3fe32f53bf8",
+      "applied": 21,
+      "held": 0,
+      "other_boundaries_unchanged": 38,
+      "archive_sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
+      "archive_id": "file_00000000d5b482068bae6bfb7bfb5d42",
+      "all_8_media_sha_verified": true,
+      "all_text_preserved": true,
+      "no_overlaps": true,
+      "actual_listening_verified": false,
+      "lexical_alignment_verified": false,
+      "scheduled": false
     }
   },
   "live": {
@@ -393,7 +407,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Read current work queue. Q01 deterministic candidate planner completed development test run 48042847634; 21 guarded candidate shifts, 38 held. Next apply/verify exact SRT using source mapping; no repeat planner or ASR without changed input. Scheduled autonomy not yet verified.",
+    "Q01 V11 exact candidate application 21/21 completed in current manual chat; review remaining anchors and word splits, use patch manifest b33241ab77834d3bdf15cec8d6b7b3fe32f53bf8, do not repeat planner. Scheduled environment access to source assets not demonstrated.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
@@ -613,7 +627,7 @@
   },
   "autonomous_queue": {
     "path": "operations/autonomous-work-queue.json",
-    "commit": "e8d6b6e55bba56283a2c4d153b1f53fa05df0c21",
+    "commit": "5e2b9e828866937a477ea2839e09883b52388c73",
     "scheduled_execution_verified": false,
     "executor": {
       "code_commit": "c1090421dbdca8c18d7eacec268f111fae0e5fbb",
