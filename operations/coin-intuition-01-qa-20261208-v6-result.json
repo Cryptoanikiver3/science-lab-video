@@ -1,0 +1,47 @@
+{
+  "schema": 1,
+  "run_id": 47946214507,
+  "job_id": 147072247936,
+  "repair_commit": "6efe1f38a6c3aecd926964f97fe48c549243c45e",
+  "result_time_utc": "2026-12-07T23:38:53.5577361Z",
+  "report": {
+    "source_sha_verified": true,
+    "model": "Systran/faster-whisper-small",
+    "model_revision": "536b0662742c02347bc0e980a01041f333bce120",
+    "model_bin_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "engine": "1.2.1",
+    "source_scene": 9,
+    "outputs": [
+      {
+        "beam": 1,
+        "1024_recognized": true,
+        "124_recognized": false,
+        "target_segments": [
+          {
+            "start": 0,
+            "end": 4.44,
+            "avg_logprob": -0.1623
+          }
+        ],
+        "words_with_timestamps": 44
+      },
+      {
+        "beam": 5,
+        "1024_recognized": true,
+        "124_recognized": false,
+        "target_segments": [
+          {
+            "start": 0,
+            "end": 7.62,
+            "avg_logprob": -0.1677
+          }
+        ],
+        "words_with_timestamps": 44
+      }
+    ],
+    "actual_listening": false,
+    "publish": false
+  },
+  "interpretation": "Both decoding configurations recognize 1024 and neither recognizes 124; evidence favors previous ASR error, not proof of actual native listening. No automatic re-render or publication.",
+  "publish": false
+}
