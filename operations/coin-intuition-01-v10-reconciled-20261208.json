@@ -1,0 +1,1135 @@
+{
+  "schema": 1,
+  "run_id": 48038814404,
+  "results": [
+    {
+      "job_id": 147382420532,
+      "observed_result_utc": "2026-12-08T10:25:28.2150730Z",
+      "language": "es",
+      "source_artifact": 16071011410,
+      "model_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "count": 23,
+      "rows": [
+        {
+          "format": "main",
+          "scene": 1,
+          "cue_start_ms": 0,
+          "cue_end_ms": 8775,
+          "existing_boundary_ms": 4390,
+          "left_normalized_chars": 66,
+          "score": 0.816514,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 4740,
+            "right_start_ms": 4740,
+            "distance_to_gap_ms": 350,
+            "candidate_mid_ms": 4740
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 2,
+          "cue_start_ms": 4550,
+          "cue_end_ms": 10600,
+          "existing_boundary_ms": 7525,
+          "left_normalized_chars": 40,
+          "score": 1,
+          "asr_words": 13,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 7850,
+            "right_start_ms": 7850,
+            "distance_to_gap_ms": 325,
+            "candidate_mid_ms": 7850
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 2,
+          "cue_start_ms": 13675,
+          "cue_end_ms": 22500,
+          "existing_boundary_ms": 17745,
+          "left_normalized_chars": 55,
+          "score": 0.991525,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 17695,
+            "right_start_ms": 17695,
+            "distance_to_gap_ms": 50,
+            "candidate_mid_ms": 17695
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 3,
+          "cue_start_ms": 7975,
+          "cue_end_ms": 15600,
+          "existing_boundary_ms": 12638,
+          "left_normalized_chars": 62,
+          "score": 1,
+          "asr_words": 18,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 12435,
+            "right_start_ms": 12775,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 12605
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 4,
+          "cue_start_ms": 2600,
+          "cue_end_ms": 8500,
+          "existing_boundary_ms": 6167,
+          "left_normalized_chars": 45,
+          "score": 1,
+          "asr_words": 13,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 5960,
+            "right_start_ms": 5960,
+            "distance_to_gap_ms": 207,
+            "candidate_mid_ms": 5960
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 4,
+          "cue_start_ms": 13125,
+          "cue_end_ms": 18275,
+          "existing_boundary_ms": 16137,
+          "left_normalized_chars": 37,
+          "score": 1,
+          "asr_words": 13,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 15785,
+            "right_start_ms": 15785,
+            "distance_to_gap_ms": 352,
+            "candidate_mid_ms": 15785
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 0,
+          "cue_end_ms": 5650,
+          "existing_boundary_ms": 2902,
+          "left_normalized_chars": 39,
+          "score": 0.66129,
+          "asr_words": 11,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 11050,
+          "cue_end_ms": 18950,
+          "existing_boundary_ms": 15132,
+          "left_normalized_chars": 52,
+          "score": 1,
+          "asr_words": 22,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 14950,
+            "right_start_ms": 14950,
+            "distance_to_gap_ms": 182,
+            "candidate_mid_ms": 14950
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 6,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7475,
+          "existing_boundary_ms": 3347,
+          "left_normalized_chars": 47,
+          "score": 1,
+          "asr_words": 19,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 3160,
+            "right_start_ms": 3160,
+            "distance_to_gap_ms": 187,
+            "candidate_mid_ms": 3160
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 6,
+          "cue_start_ms": 12250,
+          "cue_end_ms": 21250,
+          "existing_boundary_ms": 16812,
+          "left_normalized_chars": 60,
+          "score": 1,
+          "asr_words": 23,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 16510,
+            "right_start_ms": 16990,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 16750
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 4325,
+          "cue_end_ms": 13050,
+          "existing_boundary_ms": 9430,
+          "left_normalized_chars": 61,
+          "score": 0.92437,
+          "asr_words": 21,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 13150,
+          "cue_end_ms": 20425,
+          "existing_boundary_ms": 16540,
+          "left_normalized_chars": 48,
+          "score": 0.969697,
+          "asr_words": 18,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 16670,
+            "right_start_ms": 16670,
+            "distance_to_gap_ms": 130,
+            "candidate_mid_ms": 16670
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 8,
+          "cue_start_ms": 18175,
+          "cue_end_ms": 23775,
+          "existing_boundary_ms": 20287,
+          "left_normalized_chars": 26,
+          "score": 1,
+          "asr_words": 12,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 20075,
+            "right_start_ms": 20075,
+            "distance_to_gap_ms": 212,
+            "candidate_mid_ms": 20075
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 9,
+          "cue_start_ms": 3525,
+          "cue_end_ms": 10225,
+          "existing_boundary_ms": 6453,
+          "left_normalized_chars": 50,
+          "score": 1,
+          "asr_words": 21,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 7145,
+            "right_start_ms": 7145,
+            "distance_to_gap_ms": 692,
+            "candidate_mid_ms": 7145
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 9,
+          "cue_start_ms": 10325,
+          "cue_end_ms": 17100,
+          "existing_boundary_ms": 13548,
+          "left_normalized_chars": 45,
+          "score": 0.961326,
+          "asr_words": 19,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 10,
+          "cue_start_ms": 3425,
+          "cue_end_ms": 10700,
+          "existing_boundary_ms": 7328,
+          "left_normalized_chars": 50,
+          "score": 1,
+          "asr_words": 18,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 7005,
+            "right_start_ms": 7445,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 7225
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7650,
+          "existing_boundary_ms": 4905,
+          "left_normalized_chars": 67,
+          "score": 1,
+          "asr_words": 19,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 4700,
+            "right_start_ms": 5100,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 4900
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 7750,
+          "cue_end_ms": 14100,
+          "existing_boundary_ms": 10585,
+          "left_normalized_chars": 36,
+          "score": 0.994083,
+          "asr_words": 15,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 11090,
+            "right_start_ms": 11090,
+            "distance_to_gap_ms": 505,
+            "candidate_mid_ms": 11090
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 14200,
+          "cue_end_ms": 21425,
+          "existing_boundary_ms": 18255,
+          "left_normalized_chars": 53,
+          "score": 1,
+          "asr_words": 16,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 17980,
+            "right_start_ms": 18400,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 18190
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 14,
+          "cue_start_ms": 2600,
+          "cue_end_ms": 8950,
+          "existing_boundary_ms": 4997,
+          "left_normalized_chars": 39,
+          "score": 0.926829,
+          "asr_words": 15,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 5320,
+            "right_start_ms": 5320,
+            "distance_to_gap_ms": 323,
+            "candidate_mid_ms": 5320
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 14,
+          "cue_start_ms": 9050,
+          "cue_end_ms": 16050,
+          "existing_boundary_ms": 12542,
+          "left_normalized_chars": 49,
+          "score": 0.967742,
+          "asr_words": 17,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 13090,
+            "right_start_ms": 13090,
+            "distance_to_gap_ms": 548,
+            "candidate_mid_ms": 13090
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 15,
+          "cue_start_ms": 7200,
+          "cue_end_ms": 15775,
+          "existing_boundary_ms": 11587,
+          "left_normalized_chars": 55,
+          "score": 1,
+          "asr_words": 22,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 11520,
+            "right_start_ms": 11520,
+            "distance_to_gap_ms": 67,
+            "candidate_mid_ms": 11520
+          },
+          "alternatives": []
+        },
+        {
+          "format": "short",
+          "scene": 1,
+          "cue_start_ms": 0,
+          "cue_end_ms": 8775,
+          "existing_boundary_ms": 4390,
+          "left_normalized_chars": 66,
+          "score": 0.816514,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 4740,
+            "right_start_ms": 4740,
+            "distance_to_gap_ms": 350,
+            "candidate_mid_ms": 4740
+          },
+          "alternatives": []
+        }
+      ],
+      "screen_pass": 8,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    },
+    {
+      "job_id": 147382420883,
+      "observed_result_utc": "2026-12-08T10:23:59.1468757Z",
+      "language": "zh",
+      "source_artifact": 16070653894,
+      "model_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "count": 2,
+      "rows": [
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 0,
+          "cue_end_ms": 10675,
+          "existing_boundary_ms": 5240,
+          "left_normalized_chars": 22,
+          "score": 0.869565,
+          "asr_words": 43,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 5140,
+            "right_start_ms": 5140,
+            "distance_to_gap_ms": 100,
+            "candidate_mid_ms": 5140
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 11,
+          "cue_start_ms": 4150,
+          "cue_end_ms": 14500,
+          "existing_boundary_ms": 9112,
+          "left_normalized_chars": 23,
+          "score": 0.674699,
+          "asr_words": 31,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        }
+      ],
+      "screen_pass": 1,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    },
+    {
+      "job_id": 147382420950,
+      "observed_result_utc": "2026-12-08T10:23:08.7426507Z",
+      "language": "en",
+      "source_artifact": 16071610547,
+      "model_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "count": 24,
+      "rows": [
+        {
+          "format": "main",
+          "scene": 1,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7500,
+          "existing_boundary_ms": 2820,
+          "left_normalized_chars": 33,
+          "score": 0.829268,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 2560,
+            "right_start_ms": 3020,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 2790
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 2,
+          "cue_start_ms": 4475,
+          "cue_end_ms": 10800,
+          "existing_boundary_ms": 8028,
+          "left_normalized_chars": 37,
+          "score": 1,
+          "asr_words": 15,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 7675,
+            "right_start_ms": 7675,
+            "distance_to_gap_ms": 353,
+            "candidate_mid_ms": 7675
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 2,
+          "cue_start_ms": 13400,
+          "cue_end_ms": 20575,
+          "existing_boundary_ms": 17118,
+          "left_normalized_chars": 47,
+          "score": 1,
+          "asr_words": 17,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 16840,
+            "right_start_ms": 16840,
+            "distance_to_gap_ms": 278,
+            "candidate_mid_ms": 16840
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 3,
+          "cue_start_ms": 8400,
+          "cue_end_ms": 16400,
+          "existing_boundary_ms": 13608,
+          "left_normalized_chars": 56,
+          "score": 1,
+          "asr_words": 17,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 12500,
+            "right_start_ms": 13160,
+            "distance_to_gap_ms": 448,
+            "candidate_mid_ms": 12830
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 4,
+          "cue_start_ms": 11400,
+          "cue_end_ms": 20600,
+          "existing_boundary_ms": 14930,
+          "left_normalized_chars": 53,
+          "score": 1,
+          "asr_words": 22,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 15440,
+            "right_start_ms": 15440,
+            "distance_to_gap_ms": 510,
+            "candidate_mid_ms": 15440
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 0,
+          "cue_end_ms": 9925,
+          "existing_boundary_ms": 4150,
+          "left_normalized_chars": 56,
+          "score": 0.899563,
+          "asr_words": 20,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 10025,
+          "cue_end_ms": 18700,
+          "existing_boundary_ms": 14000,
+          "left_normalized_chars": 52,
+          "score": 1,
+          "asr_words": 21,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 14325,
+            "right_start_ms": 14325,
+            "distance_to_gap_ms": 325,
+            "candidate_mid_ms": 14325
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 6,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7325,
+          "existing_boundary_ms": 3085,
+          "left_normalized_chars": 41,
+          "score": 1,
+          "asr_words": 16,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 3420,
+            "right_start_ms": 3420,
+            "distance_to_gap_ms": 335,
+            "candidate_mid_ms": 3420
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 6,
+          "cue_start_ms": 11950,
+          "cue_end_ms": 20750,
+          "existing_boundary_ms": 16140,
+          "left_normalized_chars": 55,
+          "score": 1,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 15770,
+            "right_start_ms": 16250,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 16010
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 4525,
+          "cue_end_ms": 11850,
+          "existing_boundary_ms": 8383,
+          "left_normalized_chars": 46,
+          "score": 0.874251,
+          "asr_words": 19,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 7625,
+            "right_start_ms": 7625,
+            "distance_to_gap_ms": 758,
+            "candidate_mid_ms": 7625
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 11950,
+          "cue_end_ms": 19475,
+          "existing_boundary_ms": 15678,
+          "left_normalized_chars": 45,
+          "score": 1,
+          "asr_words": 19,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 15270,
+            "right_start_ms": 15270,
+            "distance_to_gap_ms": 408,
+            "candidate_mid_ms": 15270
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 8,
+          "cue_start_ms": 18100,
+          "cue_end_ms": 24225,
+          "existing_boundary_ms": 21283,
+          "left_normalized_chars": 38,
+          "score": 1,
+          "asr_words": 10,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 21000,
+            "right_start_ms": 21000,
+            "distance_to_gap_ms": 283,
+            "candidate_mid_ms": 21000
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 9,
+          "cue_start_ms": 3275,
+          "cue_end_ms": 10250,
+          "existing_boundary_ms": 6263,
+          "left_normalized_chars": 44,
+          "score": 1,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 6555,
+            "right_start_ms": 6555,
+            "distance_to_gap_ms": 292,
+            "candidate_mid_ms": 6555
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 9,
+          "cue_start_ms": 10350,
+          "cue_end_ms": 17450,
+          "existing_boundary_ms": 13603,
+          "left_normalized_chars": 45,
+          "score": 0.896552,
+          "asr_words": 16,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 13270,
+            "right_start_ms": 13830,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 13550
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 10,
+          "cue_start_ms": 3425,
+          "cue_end_ms": 9925,
+          "existing_boundary_ms": 6118,
+          "left_normalized_chars": 31,
+          "score": 1,
+          "asr_words": 15,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 5885,
+            "right_start_ms": 6305,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 6095
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 11,
+          "cue_start_ms": 2800,
+          "cue_end_ms": 12075,
+          "existing_boundary_ms": 6170,
+          "left_normalized_chars": 37,
+          "score": 0.802198,
+          "asr_words": 23,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 5800,
+            "right_start_ms": 6360,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 6080
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 12,
+          "cue_start_ms": 8850,
+          "cue_end_ms": 14825,
+          "existing_boundary_ms": 12060,
+          "left_normalized_chars": 45,
+          "score": 1,
+          "asr_words": 14,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 11610,
+            "right_start_ms": 12170,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 11890
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7675,
+          "existing_boundary_ms": 4610,
+          "left_normalized_chars": 57,
+          "score": 1,
+          "asr_words": 18,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 4320,
+            "right_start_ms": 4780,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 4550
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 7775,
+          "cue_end_ms": 14175,
+          "existing_boundary_ms": 10290,
+          "left_normalized_chars": 28,
+          "score": 1,
+          "asr_words": 14,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 10355,
+            "right_start_ms": 10715,
+            "distance_to_gap_ms": 65,
+            "candidate_mid_ms": 10535
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 14275,
+          "cue_end_ms": 21875,
+          "existing_boundary_ms": 18430,
+          "left_normalized_chars": 50,
+          "score": 1,
+          "asr_words": 18,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 17995,
+            "right_start_ms": 18475,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 18235
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 14,
+          "cue_start_ms": 2475,
+          "cue_end_ms": 8325,
+          "existing_boundary_ms": 5433,
+          "left_normalized_chars": 34,
+          "score": 1,
+          "asr_words": 15,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 4975,
+            "right_start_ms": 4975,
+            "distance_to_gap_ms": 458,
+            "candidate_mid_ms": 4975
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 14,
+          "cue_start_ms": 8425,
+          "cue_end_ms": 16550,
+          "existing_boundary_ms": 11938,
+          "left_normalized_chars": 38,
+          "score": 0.974359,
+          "asr_words": 17,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 11825,
+            "right_start_ms": 12345,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 12085
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 15,
+          "cue_start_ms": 7050,
+          "cue_end_ms": 14950,
+          "existing_boundary_ms": 10275,
+          "left_normalized_chars": 41,
+          "score": 1,
+          "asr_words": 22,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 9950,
+            "right_start_ms": 9950,
+            "distance_to_gap_ms": 325,
+            "candidate_mid_ms": 9950
+          },
+          "alternatives": []
+        },
+        {
+          "format": "short",
+          "scene": 1,
+          "cue_start_ms": 0,
+          "cue_end_ms": 7500,
+          "existing_boundary_ms": 2820,
+          "left_normalized_chars": 33,
+          "score": 0.829268,
+          "asr_words": 20,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 2560,
+            "right_start_ms": 3020,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 2790
+          },
+          "alternatives": []
+        }
+      ],
+      "screen_pass": 11,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    },
+    {
+      "job_id": 147382421047,
+      "observed_result_utc": "2026-12-08T10:22:40.1834479Z",
+      "language": "ja",
+      "source_artifact": 15992316964,
+      "model_sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "count": 10,
+      "rows": [
+        {
+          "format": "main",
+          "scene": 3,
+          "cue_start_ms": 9022,
+          "cue_end_ms": 16876,
+          "existing_boundary_ms": 12807,
+          "left_normalized_chars": 22,
+          "score": 0.804598,
+          "asr_words": 37,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": [
+            {
+              "normalized_split_index": 33,
+              "status": "unresolved_anchor"
+            }
+          ]
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 0,
+          "cue_end_ms": 12303,
+          "existing_boundary_ms": 6365,
+          "left_normalized_chars": 35,
+          "score": 0.84058,
+          "asr_words": 61,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 6240,
+            "right_start_ms": 6240,
+            "distance_to_gap_ms": 125,
+            "candidate_mid_ms": 6240
+          },
+          "alternatives": [
+            {
+              "normalized_split_index": 38,
+              "status": "unresolved_anchor"
+            }
+          ]
+        },
+        {
+          "format": "main",
+          "scene": 5,
+          "cue_start_ms": 12303,
+          "cue_end_ms": 20488,
+          "existing_boundary_ms": 16130,
+          "left_normalized_chars": 25,
+          "score": 1,
+          "asr_words": 37,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 16563,
+            "right_start_ms": 16563,
+            "distance_to_gap_ms": 433,
+            "candidate_mid_ms": 16563
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 6,
+          "cue_start_ms": 12349,
+          "cue_end_ms": 20897,
+          "existing_boundary_ms": 15733,
+          "left_normalized_chars": 20,
+          "score": 0.971429,
+          "asr_words": 40,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 4100,
+          "cue_end_ms": 11976,
+          "existing_boundary_ms": 7805,
+          "left_normalized_chars": 20,
+          "score": 0.817204,
+          "asr_words": 41,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 7,
+          "cue_start_ms": 11976,
+          "cue_end_ms": 19276,
+          "existing_boundary_ms": 16430,
+          "left_normalized_chars": 27,
+          "score": 0.954545,
+          "asr_words": 34,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 16356,
+            "right_start_ms": 16456,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 16406
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 10,
+          "cue_start_ms": 3076,
+          "cue_end_ms": 11059,
+          "existing_boundary_ms": 6095,
+          "left_normalized_chars": 17,
+          "score": 0.931818,
+          "asr_words": 40,
+          "existing": {
+            "status": "unresolved_anchor"
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 13,
+          "cue_start_ms": 0,
+          "cue_end_ms": 8484,
+          "existing_boundary_ms": 4642,
+          "left_normalized_chars": 26,
+          "score": 1,
+          "asr_words": 40,
+          "existing": {
+            "status": "screen_within_150ms",
+            "left_end_ms": 4480,
+            "right_start_ms": 4660,
+            "distance_to_gap_ms": 0,
+            "candidate_mid_ms": 4570
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 14,
+          "cue_start_ms": 7613,
+          "cue_end_ms": 15937,
+          "existing_boundary_ms": 12618,
+          "left_normalized_chars": 27,
+          "score": 0.967742,
+          "asr_words": 40,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 12153,
+            "right_start_ms": 12153,
+            "distance_to_gap_ms": 465,
+            "candidate_mid_ms": 12153
+          },
+          "alternatives": []
+        },
+        {
+          "format": "main",
+          "scene": 15,
+          "cue_start_ms": 8189,
+          "cue_end_ms": 16076,
+          "existing_boundary_ms": 12420,
+          "left_normalized_chars": 22,
+          "score": 1,
+          "asr_words": 36,
+          "existing": {
+            "status": "screen_outside_150ms",
+            "left_end_ms": 11889,
+            "right_start_ms": 11889,
+            "distance_to_gap_ms": 531,
+            "candidate_mid_ms": 11889
+          },
+          "alternatives": []
+        }
+      ],
+      "screen_pass": 3,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    }
+  ],
+  "jobs": [
+    {
+      "id": 147382420532,
+      "name": "screen (es)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 147382420883,
+      "name": "screen (zh)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 147382420950,
+      "name": "screen (en)",
+      "status": "completed",
+      "conclusion": "success"
+    },
+    {
+      "id": 147382421047,
+      "name": "screen (ja)",
+      "status": "completed",
+      "conclusion": "success"
+    }
+  ],
+  "observed_boundaries": 59,
+  "planned_boundaries": 59,
+  "counts": {
+    "within": 23,
+    "outside": 27,
+    "unresolved": 9
+  },
+  "all_languages_complete": true,
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "publish": false
+}
