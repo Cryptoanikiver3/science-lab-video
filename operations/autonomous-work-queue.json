@@ -14,10 +14,10 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Use verified exact source and V11 caption references in retrieval. Resolve remaining 6 outside-screen anchors, 9 unresolved anchors and Japanese word splits with targeted evidence, preserve final listening requirement. If scheduled chat cannot retrieve exact inputs, record concrete error and use authorized pinned reconstruction or next ready work.",
+      "action": "First verify scheduled-context access to private Drive and execute staging_v2 worker using the saved task instructions. If successful, preserve run-level evidence and advance to targeted remaining 6 outside-screen, 9 unresolved anchors and Japanese splits. If Drive or Python unavailable record exact tool/error, then immediately Q05 or next eligible task; do not repeat V1 candidate planner or manual staging as scheduled proof.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
-      "acceptance": "New exact SRT hashes, old/new cue timing report, preserved text and no overlaps; no final listening claim.",
+      "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
       "observed": {
         "within": 23,
         "outside": 27,
@@ -56,6 +56,15 @@
         },
         "verified": "Current chat files.list + intentional files.materialize into separate directory; both exact SHA and ZIP CRC pass. Scheduled chat access remains unverified. Earlier V11 archive ID file_00000000d5b482068bae6bfb7bfb5d42 is incorrect; supersede, do not use.",
         "method": "Try exact authorized references using Files materialize only if not mounted; verify SHA and CRC. If access fails, capture concrete error and use existing pinned source-artifact reconstruction route, or advance independent ready work. Do not expose unpublished media in public repository."
+      },
+      "staging_v2": {
+        "path": "operations/private-artifact-staging-v2-20261208.json",
+        "commit": "7152dabfd9b441f2fc9e149fcc4ba06b176a69fe",
+        "manual_pass": true,
+        "scheduled_pass": false,
+        "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
+        "script_sha256": "73b720000248f07bb35ad478613ea46c513250452be4519a58f282788eeffed6",
+        "acceptance": "One scheduled run materializes exact owner-only Drive archives and stage_release_v2.py, verifies SHA, executes with a fresh staging path, verifies receipt b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429 and saves independent receipt/run evidence. Then continue remaining lexical/timing work; do not rerun stage smoke test once accepted unless inputs change."
       }
     },
     {
