@@ -1,0 +1,86 @@
+name: SCIENCE LAB half-hour research CI
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/science-lab-half-hour-ci.yml'
+permissions:
+  contents: read
+  statuses: write
+concurrency:
+  group: science-lab-half-hour-research-ci
+  cancel-in-progress: false
+jobs:
+  regression:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.visibility == 'public'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - name: Resolve research branch and check existing result
+        id: resolve
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          sha=$(gh api repos/"$GITHUB_REPOSITORY"/git/ref/heads/live-research-v1 --jq '.object.sha')
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]]
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          # Do not repeat an unchanged commit's completed test, including failures.
+          prior=$(gh api "repos/$GITHUB_REPOSITORY/commits/$sha/statuses" --paginate --jq '.[] | select(.context == "science-lab/research-ci-v1") | .state' | head -n 1 || true)
+          if [[ "$GITHUB_EVENT_NAME" == workflow_dispatch || "$GITHUB_EVENT_NAME" == push || ( "$prior" != success && "$prior" != failure && "$prior" != error ) ]]; then
+            echo 'needed=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'needed=false' >> "$GITHUB_OUTPUT"
+            echo "Unchanged research commit $sha already tested: $prior"
+          fi
+      - name: Test exact research commit without credentials
+        id: test
+        if: steps.resolve.outputs.needed == 'true'
+        env:
+          RESEARCH_SHA: ${{ steps.resolve.outputs.sha }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          git init -q work
+          git -C work fetch -q --depth=1 https://github.com/Cryptoanikiver3/science-lab-video.git "$RESEARCH_SHA"
+          git -C work checkout -q --detach FETCH_HEAD
+          test "$(git -C work rev-parse HEAD)" = "$RESEARCH_SHA"
+          cd work
+          node --check research/economics/mmt-01/diagnostic-calibration-kernel-v13.mjs
+          node --input-type=module <<'NODE'
+          import assert from 'node:assert/strict';
+          import fs from 'node:fs';
+          import {calibrate} from './research/economics/mmt-01/diagnostic-calibration-kernel-v13.mjs';
+          const rows=Array.from({length:31},(_,i)=>({year:1994+i,gap:Math.sin(i*.8)+i*.02,deflator:Math.cos(i*.4)+i*.03,primary:-2+Math.sin(i*.5)+i*.05,debt:80+i*3+Math.cos(i)}));
+          const a=calibrate(rows),b=calibrate(rows.map(r=>r.year>=2020?{...r,gap:r.gap+100,deflator:r.deflator-50,primary:r.primary+25,debt:r.debt+500}:r));
+          assert.equal(a.length,3);
+          assert(a.every(x=>x.models.length===5));
+          assert(a.every(x=>x.models.every(m=>m.train.n===19&&m.validation.n===5&&m.test.n===5)));
+          assert(a.every((x,i)=>x.selected_by_validation===b[i].selected_by_validation&&x.models.every((m,j)=>JSON.stringify([m.intercept,m.beta,m.validation])===JSON.stringify([b[i].models[j].intercept,b[i].models[j].beta,b[i].models[j].validation]))));
+          assert(a.every(x=>x.models.every(m=>m.leave_one_out.length===19&&m.expanding_origin.length===19)));
+          assert.throws(()=>calibrate(rows.slice(1)));
+          assert.throws(()=>calibrate(rows.map((r,i)=>i===1?{...r,gap:NaN}:r)));
+          assert(a.every(x=>x.models.every(m=>Number.isFinite(m.test.rmse)&&Number.isFinite(m.validation.rmse))));
+          const q=JSON.parse(fs.readFileSync('operations/autonomous-work-queue.json','utf8'));
+          assert(Array.isArray(q.items)&&q.items.length>0);
+          assert.equal(new Set(q.items.map(x=>x.id)).size,q.items.length);
+          assert(q.items.every(x=>Number.isFinite(x.priority)&&['ready','blocked','waiting','done','running'].includes(x.status)));
+          console.log(JSON.stringify({scope:'synthetic regression and queue schema only',tests:11,real_data_calibrated:false,publish:false}));
+          NODE
+      - name: Record exact-commit regression status
+        if: always() && steps.resolve.outputs.needed == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RESEARCH_SHA: ${{ steps.resolve.outputs.sha }}
+          OUTCOME: ${{ steps.test.outcome }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          [[ "$RESEARCH_SHA" =~ ^[0-9a-f]{40}$ ]]
+          state=failure
+          if [[ "$OUTCOME" == success ]]; then state=success; fi
+          gh api --method POST "repos/$GITHUB_REPOSITORY/statuses/$RESEARCH_SHA" -f state="$state" -f context='science-lab/research-ci-v1' -f description='Synthetic regression and queue schema CI only' -f target_url="https://github.com/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID" --jq '{state,context,target_url}'
