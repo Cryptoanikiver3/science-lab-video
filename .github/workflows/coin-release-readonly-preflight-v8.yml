@@ -82,3 +82,4 @@ jobs:
                   live['read_verified']=all(live.get(k,{}).get('read_verified') for k in ('liveBroadcasts','liveStreams'))
           print('RELEASE_READONLY_V8 '+json.dumps({'channels':rows,'verified_count':sum(r['identity_verified'] for r in rows.values()),'youtube_live':live,'quota_remaining':None,'public_release_verified':False,'writes':0,'publish':False,'scope':'Current channel identity, channel statistics and live endpoint read access only. Neither quota balance nor publication or live playback proven. No video IDs, secrets or raw responses logged.'}),flush=True)
           PY
+# Owner requested live activation readback; repeat read-only preflight without behavior changes.
