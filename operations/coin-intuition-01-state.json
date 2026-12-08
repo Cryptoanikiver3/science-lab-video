@@ -393,7 +393,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Read current work queue at operations/autonomous-work-queue.json after state ledger. First eligible Q01: V10 all jobs completed, 59 anchors screened (23 within, 27 outside, 9 unresolved); make and verify supported subtitle timing candidates; no duplicate V10. Update queue and state via SHA compare/readback.",
+    "Read current work queue. Q01 deterministic candidate planner completed development test run 48042847634; 21 guarded candidate shifts, 38 held. Next apply/verify exact SRT using source mapping; no repeat planner or ASR without changed input. Scheduled autonomy not yet verified.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
@@ -613,7 +613,21 @@
   },
   "autonomous_queue": {
     "path": "operations/autonomous-work-queue.json",
-    "commit": "01fb2b4cb76c6a4f23b221ab86f224287de7185f",
-    "scheduled_execution_verified": false
+    "commit": "e8d6b6e55bba56283a2c4d153b1f53fa05df0c21",
+    "scheduled_execution_verified": false,
+    "executor": {
+      "code_commit": "c1090421dbdca8c18d7eacec268f111fae0e5fbb",
+      "workflow_commit": "ea568972598e2cba918c4e870c34dd5d9819a360",
+      "run_id": 48042847634,
+      "job_id": 147396356155,
+      "result_commit": "aaba76f4932c8a7ba585ca992006c2a5c9f7005a",
+      "tests": 7,
+      "selected": "Q01",
+      "proposed": 21,
+      "held": 38,
+      "trigger": "development push",
+      "scheduled_execution_verified": false,
+      "handler_scope": "Q01 candidate planning only; remaining handlers not implemented"
+    }
   }
 }
