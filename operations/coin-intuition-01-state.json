@@ -330,20 +330,20 @@
         {
           "id": 147382420532,
           "name": "screen (es)",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147382420883,
           "name": "screen (zh)",
-          "status": "queued",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147382420950,
           "name": "screen (en)",
-          "status": "in_progress",
-          "conclusion": null
+          "status": "completed",
+          "conclusion": "success"
         },
         {
           "id": 147382421047,
@@ -354,7 +354,14 @@
       ],
       "scope": "Exact final boundary waveforms compared locally to verified source audio; V10 remote checks anchored ASR tokens on source cues. No actual listening or strict lexical alignment pass.",
       "actual_listening_verified": false,
-      "lexical_alignment_verified": false
+      "lexical_alignment_verified": false,
+      "result_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
+      "caption_screen": {
+        "within": 23,
+        "outside": 27,
+        "unresolved": 9,
+        "total": 59
+      }
     }
   },
   "live": {
@@ -386,8 +393,8 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "V1.3: execute at least one feasible substantive operation and persist/readback; verify actual scheduled execution, not merely task complete.",
-    "Reconcile V10 run 48038814404 and CAPTION_BOUNDARY_V10 logs; no duplicate run. 59 exact-final waveform and source cue mappings verified. Check 2 Japanese alternative splits; implement only supported timing corrections with new SRT hash. ASR anchors not actual listening. Exact user listening scope, full rights and daily quota remain unverified.",
+    "Read current work queue at operations/autonomous-work-queue.json after state ledger. First eligible Q01: V10 all jobs completed, 59 anchors screened (23 within, 27 outside, 9 unresolved); make and verify supported subtitle timing candidates; no duplicate V10. Update queue and state via SHA compare/readback.",
+    "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
   ],
@@ -603,5 +610,10 @@
     "calibrated": false,
     "causal_identification": false,
     "publish": false
+  },
+  "autonomous_queue": {
+    "path": "operations/autonomous-work-queue.json",
+    "commit": "01fb2b4cb76c6a4f23b221ab86f224287de7185f",
+    "scheduled_execution_verified": false
   }
 }
