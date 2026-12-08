@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "source_package_sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+  "source_plan_commit": "aaba76f4932c8a7ba585ca992006c2a5c9f7005a",
+  "archive": {
+    "name": "SCIENCE_LAB_V11_caption_candidates.zip",
+    "file_id": "file_00000000d5b482068bae6bfb7bfb5d42",
+    "sha256": "4c07cd8e4d5d6b1c845627fd58204378db97fa74f9415218f3f799aaff4a2182",
+    "bytes": 20144,
+    "crc_verified": true
+  },
+  "applied": 21,
+  "held_from_plan": 0,
+  "other_boundaries_unchanged": 38,
+  "all_text_preserved": true,
+  "no_overlaps": true,
+  "all_8_media_sha_verified": true,
+  "modified_srt": {
+    "ja/main.ja.srt": "9c267d4459e0514da6a0ef99896707be5bc8e97ffedb1524513a6e62ebd491f2",
+    "en/main.en.srt": "fcd67c918b6cda25c22eda61d56c88e5964c627f082c3af8c25585e7e5549a79",
+    "es/main.es.srt": "56e4b58db4f147d9c9948bc03b28962ed25828e178957fb3af42c3a64e62f586"
+  },
+  "patches": [
+    {
+      "id": "es-main-9-1",
+      "old_ms": 49825,
+      "new_ms": 50150
+    },
+    {
+      "id": "es-main-17-1",
+      "old_ms": 90925,
+      "new_ms": 90718
+    },
+    {
+      "id": "es-main-20-1",
+      "old_ms": 100895,
+      "new_ms": 100543
+    },
+    {
+      "id": "es-main-24-1",
+      "old_ms": 123140,
+      "new_ms": 122958
+    },
+    {
+      "id": "es-main-25-1",
+      "old_ms": 130980,
+      "new_ms": 130793
+    },
+    {
+      "id": "es-main-35-1",
+      "old_ms": 190920,
+      "new_ms": 190708
+    },
+    {
+      "id": "es-main-37-1",
+      "old_ms": 201545,
+      "new_ms": 202237
+    },
+    {
+      "id": "es-main-56-1",
+      "old_ms": 289510,
+      "new_ms": 290015
+    },
+    {
+      "id": "en-main-9-1",
+      "old_ms": 48620,
+      "new_ms": 48267
+    },
+    {
+      "id": "en-main-11-1",
+      "old_ms": 57710,
+      "new_ms": 57432
+    },
+    {
+      "id": "en-main-14-1",
+      "old_ms": 75450,
+      "new_ms": 74672
+    },
+    {
+      "id": "en-main-19-1",
+      "old_ms": 96480,
+      "new_ms": 96990
+    },
+    {
+      "id": "en-main-21-1",
+      "old_ms": 116800,
+      "new_ms": 117125
+    },
+    {
+      "id": "en-main-22-1",
+      "old_ms": 125260,
+      "new_ms": 125595
+    },
+    {
+      "id": "en-main-27-1",
+      "old_ms": 159270,
+      "new_ms": 158862
+    },
+    {
+      "id": "en-main-32-1",
+      "old_ms": 185000,
+      "new_ms": 184717
+    },
+    {
+      "id": "en-main-34-1",
+      "old_ms": 194855,
+      "new_ms": 195147
+    },
+    {
+      "id": "en-main-52-1",
+      "old_ms": 297150,
+      "new_ms": 296692
+    },
+    {
+      "id": "en-main-57-1",
+      "old_ms": 323075,
+      "new_ms": 322750
+    },
+    {
+      "id": "ja-main-20-1",
+      "old_ms": 108055,
+      "new_ms": 108488
+    },
+    {
+      "id": "ja-main-56-1",
+      "old_ms": 313970,
+      "new_ms": 313439
+    }
+  ],
+  "method": "Match V10 boundary mapping by language, format, scene, old source-relative ms. Apply delta to exact adjacent final SRT timestamps only if both original texts match; guard duration >=1000ms and non-whitespace CPS not above max(advisory limit, original cue CPS). Preserve all texts, nonoverlap and media hashes. Archive includes exact SRT files, code and detailed report.",
+  "scope": "Manual current chat; source ZIP restored here, not proof of scheduled environment access. ASR candidate corrections; 6 other outside-screen and 9 unresolved anchors, Japanese word splits remain. Actual listening, rights, quota not cleared.",
+  "publish": false
+}
