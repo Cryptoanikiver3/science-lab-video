@@ -1,0 +1,120 @@
+name: Coin targeted speech screening V9
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/coin-targeted-speech-v9.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: coin-targeted-speech-v9
+  cancel-in-progress: false
+jobs:
+  screen:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        lang: [ja, en, zh, es]
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install free local tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg icu-devtools
+          python -m pip install --disable-pip-version-check -q 'faster-whisper==1.2.1'
+      - name: Verify fixed source and recheck flagged scenes
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANG_CODE: ${{ matrix.lang }}
+        run: |
+          python - <<'PY'
+          import os, json, zipfile, hashlib, subprocess, unicodedata, re, statistics, importlib.metadata
+          from pathlib import Path
+          from difflib import SequenceMatcher
+          from faster_whisper import WhisperModel
+          from huggingface_hub import snapshot_download
+          lang=os.environ['LANG_CODE']
+          selected={'ja':[1,4,5,9,10,12],'en':[9],'zh':[9,10,12],'es':[6,9,12]}[lang]
+          sources={
+              'ja':(15992316964,'c326b39e05e842adb437a833e61df8e592eb8ed9a8a60138f8ee6ba4f151bedd'),
+              'en':(16071610547,'bea9cba56b27508d26adcf829cbb81b9b99fcc3293230181fbe0b43fd02ae2d9'),
+              'zh':(16070653894,'d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a'),
+              'es':(16071011410,'1334771f866d5feb079265b187343206684862e187c6cabcfdeaba14cdb147be')}
+          artifact,expected=sources[lang]
+          def sha(data): return hashlib.sha256(data).hexdigest()
+          with open('source.zip','wb') as f:
+              subprocess.run(['gh','api',f'repos/Cryptoanikiver3/science-lab-video/actions/artifacts/{artifact}/zip'],stdout=f,check=True)
+          assert sha(Path('source.zip').read_bytes())==expected,'source ZIP digest mismatch'
+          z=zipfile.ZipFile('source.zip')
+          def get(name):
+              paths=[n for n in z.namelist() if n.rsplit('/',1)[-1]==name]
+              assert len(paths)==1,(name,len(paths))
+              return z.read(paths[0])
+          def obj(name): return json.loads(get(name))
+          if lang=='ja':
+              prior=obj('report.json')['scenes']
+              assert len(prior)==16
+              for i,s in enumerate(prior):
+                  assert s['scene']==i
+                  wav=get(f'scene-{i:02d}.wav')
+                  assert sha(wav)==s['sha256'],('scene SHA',i)
+                  Path(f'scene-{i:02d}.wav').write_bytes(wav)
+          else:
+              m=obj('manifest.json'); prior=obj('quality_audit.json')['scenes']
+              assert m['language']==lang and len(prior)==len(m['scene_timings'])==16
+              raw=get('main.mp4')
+              assert sha(raw)==m['metrics']['main']['sha256'],'media SHA'
+              Path('source.mp4').write_bytes(raw)
+              for i,t in enumerate(m['scene_timings']):
+                  assert t['scene']==prior[i]['scene']==i
+                  subprocess.run(['ffmpeg','-v','error','-ss',str(t['main_start']),'-i','source.mp4','-t',str(t['speech_seconds']),'-vn','-ac','1','-ar','16000','-y',f'scene-{i:02d}.wav'],check=True)
+          p=Path(snapshot_download('Systran/faster-whisper-medium',allow_patterns=['config.json','model.bin','tokenizer.json','vocabulary.*','preprocessor_config.json']))
+          model_sha=sha((p/'model.bin').read_bytes())
+          assert len(model_sha)==64
+          model=WhisperModel(str(p),device='cpu',compute_type='int8',cpu_threads=2,num_workers=1)
+          def norm(t):
+              if lang=='zh':
+                  t=subprocess.run(['uconv','-x','Hant-Hans'],input=t,text=True,capture_output=True,check=True).stdout
+              t=unicodedata.normalize('NFKC',t).casefold()
+              return ''.join(c for c in t if unicodedata.category(c)[0] in 'LMN')
+          rows=[]
+          for i,s in enumerate(prior):
+              if i+1 not in selected: continue
+              segs,_=model.transcribe(f'scene-{i:02d}.wav',language=lang,beam_size=5,temperature=0,word_timestamps=True,condition_on_previous_text=False,vad_filter=False)
+              segs=list(segs)
+              words=[w for seg in segs for w in (seg.words or [])]
+              got=' '.join(seg.text for seg in segs)
+              expected_text=s['reference']
+              old=s.get('recognized',s.get('asr',''))
+              ref=norm(expected_text); new=norm(got)
+              old_score=SequenceMatcher(None,ref,norm(old),autojunk=False).ratio()
+              score=SequenceMatcher(None,ref,new,autojunk=False).ratio()
+              numeric=None
+              if lang=='es' and i==8:
+                  txt=''.join(c for c in unicodedata.normalize('NFKD',got.lower()) if not unicodedata.combining(c))
+                  numeric={'1024':bool(re.search(r'(?<!\d)1[.,\s]?024(?!\d)|\bmil\s+veinticuatro\b',txt)), '124':bool(re.search(r'(?<![\d.])124(?!\d)|\bciento\s+veinticuatro\b',txt))}
+              # Conservative literal term probes, not semantic equivalence or listening.
+              targets={
+                ('ja',10):{'standard_deviation':['標準偏差'],'square_root':['平方根'],'divide':['割った','割る','割り']},
+                ('ja',12):{'sum_52_5':['52.5','五十二点五'],'not_50':['50回では','五十回では'],'addition':['足した','足す','プラス','加え']},
+                ('zh',10):{'standard_deviation':['标准差'],'square_root':['平方根'],'divide':['除以','除于']},
+                ('en',9):{'total_1024':['1024','1,024','1,000 and 24','one thousand and twenty four'],'count_252':['252','two hundred and fifty two']},
+                ('zh',9):{'total_1024':['1024','一千零二十四'],'count_252':['252','二百五十二']}}
+              comparable=unicodedata.normalize('NFKC',got).casefold()
+              if lang=='zh':
+                  comparable=subprocess.run(['uconv','-x','Hant-Hans'],input=comparable,text=True,capture_output=True,check=True).stdout
+              terms={k:any(v in comparable for v in variants) for k,variants in targets.get((lang,i+1),{}).items()}
+              monotone=all(w.start<=w.end and w.start>=0 for w in words) and all(a.start<=b.start for a,b in zip(words,words[1:]))
+              # Report only metrics and recognized-text digest, not review transcript or media.
+              rows.append({'scene':i+1,'old_normalized_similarity':round(old_score,6),'new_normalized_similarity':round(score,6),'words_with_timestamps':len(words),'timestamp_monotone':monotone,'recognized_sha256':sha(got.encode()),'numeric_screen':numeric,'literal_term_probes':terms,'needs_review':score<.9 or not words or not monotone or (numeric is not None and (not numeric['1024'] or numeric['124']))})
+          assert len(rows)==len(selected)
+          result={'language':lang,'source_artifact':artifact,'source_zip_sha256':sources[lang][1],'model_revision':p.name,'model_sha256':model_sha,'engine':importlib.metadata.version('faster-whisper'),'scenes':rows,'old_mean':statistics.mean(r['old_normalized_similarity'] for r in rows),'new_mean':statistics.mean(r['new_normalized_similarity'] for r in rows),'new_min':min(r['new_normalized_similarity'] for r in rows),'flagged_scenes':[r['scene'] for r in rows if r['needs_review']],'actual_listening':False,'lexical_alignment_verified':False,'publish':False,'scope':'Flagged source scenes only. Medium model revision and hash recorded after download, not pinned in advance. Same model family, literal term probes are incomplete screening, not actual listening or final-media lexical alignment.'}
+          print('TARGETED_ASR_V9 '+json.dumps(result,ensure_ascii=False),flush=True)
+          PY
