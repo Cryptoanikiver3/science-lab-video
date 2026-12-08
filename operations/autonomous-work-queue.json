@@ -5,8 +5,8 @@
   "rules": {
     "schedule": "existing SCIENCE LAB hourly automation only, JST",
     "user_trigger_required": false,
-    "selection": "Select first eligible item in priority order. If blocked by an external precondition, inspect the next eligible independent item. Never claim completion from read-only status; reconcile existing run before starting another; compare and update latest blob SHA; record new evidence and readback; no duplicate work or paid operations.",
-    "completion": "A task is done only with its acceptance evidence; a failed, queued, or read-only attempt is not completion. Each run records action, observation, disposition, next action and blocker.",
+    "selection": "Each scheduled invocation fetches this queue with GitHub fetch_file before any report. Attempt first eligible actionable item; if blocked, unavailable or no executable handler, record precise reason and continue to next independent eligible item in the SAME invocation. Do not repeatedly choose a known blocker without changed evidence. A scheduled read-only run is not substantive.",
+    "completion": "Require a new actual artifact, computation, code change, verification or platform operation with independent durable readback; no repeat protocol or report counted. A single substantive step need not finish whole item. Record trigger, run ID, before/after evidence, remaining gate and next action. No claim of complete autonomy from manual work.",
     "retry": "Do not start an identical run again; after a transient failure try a bounded official alternative, then record blocked reason. No bypass of quality, rights, quota, or owner controls."
   },
   "items": [
@@ -62,13 +62,23 @@
       "id": "Q05",
       "priority": 5,
       "status": "ready",
-      "action": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication.",
-      "acceptance": "New versioned protocol or actual verified data/calibration result; no causal claims from simulation.",
+      "action": "Reconstruct exact FY1994–2024 inputs from pinned official sources and prior V06–V09 extraction scripts; verify all 19 derived hashes and units per frozen V13 protocol. Execute diagnostic-calibration-kernel-v13.mjs on verified rows only; independently reproduce scores and report all models. If source acquisition is unavailable, record blocker and immediately proceed to Q06 in same run; no synthetic substitution or duplicate protocol.",
+      "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
         "commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
         "readback": true,
-        "calibrated": false
+        "calibrated": false,
+        "kernel": {
+          "path": "research/economics/mmt-01/diagnostic-calibration-kernel-v13.mjs",
+          "commit": "80dc9d864ecaac1c0367f948d4a5143128f891ea",
+          "blob": "6e6b376399b6065c247d36cde934b02069d0944c",
+          "readback": true,
+          "synthetic_tests_passed": 7,
+          "trigger": "manual development",
+          "real_data_executed": false,
+          "independent_score_check": false
+        }
       }
     },
     {
@@ -87,7 +97,7 @@
     "result": "all 4 jobs success; 59 boundaries screened; 23 within, 27 outside, 9 unresolved; not publication approval"
   },
   "proof_of_autonomy": {
-    "status": "first_scheduled_substantive_action_verified",
+    "status": "scheduled_substantive_step_recorded_not_fully_reconciled",
     "criterion": "At least one scheduled run without user message performs a substantive eligible action and independently reads back durable evidence; then audit consecutive 24h/7d/30d. Manual action does not count as scheduled autonomy.",
     "development_test": {
       "run_id": 48042847634,
@@ -96,7 +106,8 @@
       "handled": true,
       "scheduled": false
     },
-    "first_evidence": "SL-20261208T195522JST-Q05"
+    "first_evidence": "SL-20261208T195522JST-Q05",
+    "reconciliation": "Q05 protocol commit exists and queue attributes it to scheduled 19:55 run; state ledger still false. Do not claim end-to-end or repeatability until run-level proof is reconciled."
   },
   "last_execution": {
     "id": "SL-20261208T195522JST-Q05",
@@ -110,5 +121,13 @@
     "publication_writes": 0,
     "paid_operations": 0,
     "next": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication."
+  },
+  "last_manual_execution": {
+    "selected": "Q05",
+    "result": "New descriptive regression kernel committed and read back; seven synthetic tests passed; not real data calibration",
+    "evidence_commit": "80dc9d864ecaac1c0367f948d4a5143128f891ea",
+    "publication_writes": 0,
+    "paid_operations": 0,
+    "next": "Reconstruct exact FY1994–2024 inputs from pinned official sources and prior V06–V09 extraction scripts; verify all 19 derived hashes and units per frozen V13 protocol. Execute diagnostic-calibration-kernel-v13.mjs on verified rows only; independently reproduce scores and report all models. If source acquisition is unavailable, record blocker and immediately proceed to Q06 in same run; no synthetic substitution or duplicate protocol."
   }
 }
