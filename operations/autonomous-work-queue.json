@@ -209,9 +209,9 @@
     {
       "id": "Q03",
       "priority": 3,
-      "status": "ready",
+      "status": "blocked",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "Owner reports live enabled. Recheck fixed Japanese channel identity and official YouTube live endpoint with existing authorized OAuth read-only route now. If eligible, advance independently of blocked initial edited video to a bounded non-public actual research stream preflight on approved zero-extra-cost runtime, verify stream health and independent viewer playback, and terminate. No public transmission until required content, platform, authority, quota, billing and approval conditions pass. If credentials/runtime unavailable, record actual error and advance independent ready work. Do not use development CI for production broadcast.",
+      "action": "Live endpoint and four identities verified on manual run 48215850932. Do not repeat activation read unless material change. Next: establish approved no-extra-cost production live runtime and verify current free capacity, fixed destination, bounded non-public stream with actual independent playback and termination. Do not use CI as stream host; if unavailable record blocker and advance independent research.",
       "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
       "owner_report": {
         "date_jst": "2026-12-09",
@@ -222,10 +222,23 @@
       },
       "readonly_recheck": {
         "commit": "9730d922c00f8e8f502392803ee72e9b77700b2a",
+        "run_id": 48215850932,
+        "job_id": 148003336042,
+        "observed_utc": "2026-12-09T02:47:25.1682422Z",
         "trigger": "manual",
-        "scope": "read-only, no uploads or stream",
-        "result_verified": false
-      }
+        "result_verified": true,
+        "channel_identity_count": 4,
+        "liveBroadcasts_read": true,
+        "liveStreams_read": true,
+        "liveBroadcasts_count": 0,
+        "liveStreams_count": 0,
+        "quota_remaining": null,
+        "actual_stream": false,
+        "external_playback": false,
+        "writes": 0,
+        "publish": false
+      },
+      "blocked_on": "Production live runtime and verified no-extra-cost capacity; no actual transmission yet."
     },
     {
       "id": "Q04",
