@@ -26,11 +26,11 @@
       "label_ja": "着想",
       "role": "question_and_motivation",
       "research_state": "research_preview_observed",
-      "production_state": "localized_script_drafts_and_visual_reviews_exist",
+      "production_state": "six overseas review videos exist; latest three Shorts V5; JA approved male narration and ZH main extension synthesis blocked by unverified current compute allowance",
       "youtube": {
         "ja": {
           "main": {
-            "state": "script_draft",
+            "state": "approved_male_narration_synthesis_pending",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -38,7 +38,7 @@
             "metrics": null
           },
           "short": {
-            "state": "silent_visual_review",
+            "state": "approved_male_narration_synthesis_pending",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -48,7 +48,7 @@
         },
         "en": {
           "main": {
-            "state": "script_draft",
+            "state": "v4_review_candidate_unpublished",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -56,7 +56,7 @@
             "metrics": null
           },
           "short": {
-            "state": "silent_visual_review",
+            "state": "v5_review_candidate_unpublished",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -66,7 +66,7 @@
         },
         "zh": {
           "main": {
-            "state": "script_draft",
+            "state": "v4_review_duration_below_target",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -74,7 +74,7 @@
             "metrics": null
           },
           "short": {
-            "state": "silent_visual_review",
+            "state": "v5_review_candidate_unpublished",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -84,7 +84,7 @@
         },
         "es": {
           "main": {
-            "state": "script_draft",
+            "state": "v4_review_candidate_unpublished",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -92,7 +92,7 @@
             "metrics": null
           },
           "short": {
-            "state": "silent_visual_review",
+            "state": "v5_review_candidate_unpublished",
             "platform_id": null,
             "public_url": null,
             "scheduled_jst": null,
@@ -158,13 +158,13 @@
         "ja": null,
         "en": null
       },
-      "next_gate": "approved private TTS runtime, actual audio, full media, listening, rights, quota, publish readback"
+      "next_gate": "Verify current free Actions compute/storage allowance and zero-budget enforcement; synthesize JA105+7 and ZH7 privately, then remaining release gates. No reapproval of Kurono."
     },
     {
       "id": "MMT-01-EP02",
       "label_ja": "先行研究",
       "role": "literature_and_competing_explanations",
-      "research_state": "three_sources_methods_compared_partial_uncertainty_review",
+      "research_state": "published 2018 article excerpts Table 1 and Figure 4 verified; four HAC vs AR decisions independently checked, not full text or structural calibration",
       "production_state": "not_started",
       "youtube": {
         "ja": {
@@ -297,7 +297,12 @@
         "ja": null,
         "en": null
       },
-      "next_gate": "Obtain 2018 published full text or verified version; extract compatible estimands and uncertainty, verify quarterly source availability. Do not apply point estimates to annual forecasting diagnostic."
+      "next_gate": "Obtain complete article and replication data lawfully; verify sample, uncertainty, fiscal shock definition and applicability; no annual parameter adoption from partial evidence",
+      "literature_evidence": {
+        "path": "research/economics/mmt-01/literature-table1-inference-audit-v14.json",
+        "commit": "b49327da453af36bed39ab044aab9a918775b400",
+        "publish": false
+      }
     },
     {
       "id": "MMT-01-EP03",
