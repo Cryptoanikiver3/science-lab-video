@@ -1,0 +1,31 @@
+{
+  "date_jst": "2026-12-09",
+  "official_reference": "https://developers.google.com/youtube/data/determine_quota_cost",
+  "revision_reference": "https://developers.google.com/youtube/data/revision_history",
+  "planned_videos": 8,
+  "default_upload_bucket_daily": 100,
+  "default_upload_bucket_per_call": 1,
+  "default_other_bucket_daily": 10000,
+  "shared_project_conservative_budget": {
+    "uploads": 8,
+    "captions_insert": 3200,
+    "captions_list": 800,
+    "captions_download": 1600,
+    "thumbnails_set_max": 400,
+    "videos_update": 400,
+    "read_allowance": 100,
+    "total_other": 6500,
+    "optional_rollback_reserve_other": 400,
+    "total_with_reserve": 6900
+  },
+  "notes": [
+    "Defaults are not account-specific limits or current remaining quota.",
+    "No forced retries; recalculate on actual confirmed remaining units and current official costs.",
+    "Actual project usage/limits must be read from the authorized project console or monitoring route; never infer from successful reads.",
+    "Eight thumbnails is conservative budget only; respect Shorts thumbnail capability.",
+    "Separate per-project upload bucket applies according to current official docs; daily reset Pacific Time.",
+    "No quota increase, no paid operations, no new credential scope or public media transfer."
+  ],
+  "actual_remaining_verified": false,
+  "publish": false
+}
