@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Japanese V3 accepted and generated; fixed Japanese video files and eight-item private staging verified. Never resynthesize or reopen superseded Japanese boundaries for this episode. Next: independently resolve 5 timing residuals and 5 unresolved anchors in remaining three languages, actual listening and exact rights. Retrieve authorized private stage V3 by task-pinned reference; if required runtime unavailable, record concrete error and advance independent eligible work in same invocation.",
+      "action": "Use fixed private stage V3, no JA edits. Focus audit V4 extracted 10 final-media clips with exact cue matches; seven current boundaries inside measured pauses, two outside and one no nearby pause. ES repeated main/short boundary audio correlation 0.9999991, nine unique source boundaries. No lexical clearance or timing edits. Next run must use a new authorized local/private speech-alignment model or actual listening; do not repeat same RMS or old ASR screening. If unavailable advance another eligible task. Reject simple AVC3-to-AVC1 remux that loses parameter sets or packet durations; use verified re-encoding only if needed.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -250,6 +250,29 @@
         "paid_operations": 0,
         "publish": false,
         "private_refs": "Retained only in authorized task and private Drive."
+      },
+      "focus_audit_v4": {
+        "trigger": "manual",
+        "source_stage_sha_verified": true,
+        "exact_cue_matches": 10,
+        "acoustic_pause_contains_boundary": 7,
+        "remaining_outside_pause": 2,
+        "remaining_no_nearby_pause": 1,
+        "unique_source_boundaries": 9,
+        "duplicate_audio_correlation": 0.9999991176338231,
+        "focus_archive_drive_readback_sha_match": true,
+        "private_refs": "Task only",
+        "lexical_alignment_verified": false,
+        "actual_listening": false,
+        "patches_applied": 0,
+        "remux_trial": {
+          "language": "en",
+          "audio_identical": true,
+          "video_parameter_sets_differ": true,
+          "video_packet_duration_differ": true,
+          "accepted": false
+        },
+        "publish": false
       }
     },
     {
@@ -406,10 +429,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "Private 4-language 8-item stage V3 built and independently read back from Drive; see Q01.private_stage_v3. 10 remaining non-Japanese boundaries, no new lexical alignment claim.",
+    "result": "New final-media acoustic focus audit, 10 exact cue pairs, 7 inside pauses, 9 unique source boundaries, private archive verified. Unsafe remux rejected. No lexical pass.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Resolve EN 2, ZH 1, ES 7 remaining boundaries. Do not regenerate JA."
+    "next": "Use fixed private stage V3, no JA edits. Focus audit V4 extracted 10 final-media clips with exact cue matches; seven current boundaries inside measured pauses, two outside and one no nearby pause. ES repeated main/short boundary audio correlation 0.9999991, nine unique source boundaries. No lexical clearance or timing edits. Next run must use a new authorized local/private speech-alignment model or actual listening; do not repeat same RMS or old ASR screening. If unavailable advance another eligible task. Reject simple AVC3-to-AVC1 remux that loses parameter sets or packet durations; use verified re-encoding only if needed."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
