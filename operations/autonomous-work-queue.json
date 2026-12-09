@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Use latest private runtime-pinned V2 kit (exact locator in task). Kurono Takehiro already approved, no reapproval. JA main105/Shorts7 and ZH extension7. Original ZH model revision, five file hashes, Kokoro/Misaki/Torch versions must match existing audio receipt; fail before model initialization on mismatch. Offline tests 4/4 and fixture119/119 passed; no actual synthesis. Verify current zero-cost allowance and authorized private runtime before bounded real synthesis; never launch unknown-cost job. Then merge ZH preserving original 70 PCM and Shorts, measure 600–1200s excluding OP, integrate media and verify all release gates. If blocked, continue independent eligible QA/research/live tasks. No coin or retired female work, no duplicate fixture tests, no paid processing.",
+      "action": "Kurono Takehiro approved; use private runtime-pinned V2 kit for JA105+7 and ZH7 after verified current no-extra-cost allowance. Local runtime lacks Voicevox/Kokoro/onnxruntime and DNS access; no unknown-cost launch. Overseas V5 Shorts review candidates now have exact source narration caption in graph scene, unchanged 4835 audio packets and durations, decode pass 3/3; do not repeat generation. Private locator in scheduled task. Continue full visual/lexical/listening/rights and device QA, ZH main extension, JA actual synthesis, then synchronized eight releases only after all gates. Do not count offline review as formal release. If no free synthesis environment, report concrete blocker and do independent eligible research/live or quality work. No coin or retired female work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Use latest private runtime-pinned V2 kit (exact locator in task). Kurono Takehiro already approved, no reapproval. JA main105/Shorts7 and ZH extension7. Original ZH model revision, five file hashes, Kokoro/Misaki/Torch versions must match existing audio receipt; fail before model initialization on mismatch. Offline tests 4/4 and fixture119/119 passed; no actual synthesis. Verify current zero-cost allowance and authorized private runtime before bounded real synthesis; never launch unknown-cost job. Then merge ZH preserving original 70 PCM and Shorts, measure 600–1200s excluding OP, integrate media and verify all release gates. If blocked, continue independent eligible QA/research/live tasks. No coin or retired female work, no duplicate fixture tests, no paid processing.",
+        "action": "Kurono Takehiro approved; use private runtime-pinned V2 kit for JA105+7 and ZH7 after verified current no-extra-cost allowance. Local runtime lacks Voicevox/Kokoro/onnxruntime and DNS access; no unknown-cost launch. Overseas V5 Shorts review candidates now have exact source narration caption in graph scene, unchanged 4835 audio packets and durations, decode pass 3/3; do not repeat generation. Private locator in scheduled task. Continue full visual/lexical/listening/rights and device QA, ZH main extension, JA actual synthesis, then synchronized eight releases only after all gates. Do not count offline review as formal release. If no free synthesis environment, report concrete blocker and do independent eligible research/live or quality work. No coin or retired female work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1176,6 +1176,30 @@
           "actual_synthesis": false,
           "paid_operations": 0,
           "publish": false
+        },
+        "overseas_shorts_v5": {
+          "date_jst": "2026-12-10",
+          "review_videos": 3,
+          "source_visual_samples_checked": 27,
+          "graph_caption_corrections": 3,
+          "all_audio_packets_identical": 4835,
+          "all_decode_pass": true,
+          "source_audio_alignment_test_offsets_samples": [
+            0,
+            0,
+            0
+          ],
+          "minimum_correlation": 0.9982874680958835,
+          "private_zip_sha256": "61ba79ec9309c868022fc85ddf47cee1fbd66896062f591611e431ee6260909e",
+          "owner_only_verified": true,
+          "durations_seconds": {
+            "en": 35.291667,
+            "es": 31.333333,
+            "zh": 36.458333
+          },
+          "actual_listening": false,
+          "publish": false,
+          "paid_operations": 0
         }
       },
       "story_registry": {
