@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Highest priority MMT-01 EP01: proceed from actual 4 visual trailer drafts + JA main script and four short narration scripts; no duplicate visual render unless evidence requires. Produce approved licensed voice audio, EN/ZH/ES main localizations, full 10–20 minute videos and 30–60 second trailers/excerpts. Verify all gates before publication. Continue real research and verified calculation live independently, no paid operations or coin production.",
+      "action": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "visual_trailers_generated_and_private_readback",
-        "action": "Retrieve private operations specification latest MMT-01 EP01 実制作 V1; use verified four visual drafts and Japanese main narration, localize EN/ZH/ES full mains, render authorized TTS and align timing/captions; verify actual 10–20 minute mains and 30–60 second trailers, scientific/rights/listening/actual free quota gates, then synchronized booking. No silent draft publication. Real calculation live independently when runtime and viewer playback verified; no coin production.",
+        "status": "localized_v2_editorial_plan_and_trailer_scripts_verified",
+        "action": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently. Retrieve private production Doc V2 appendix via private operation spec. V1 assets are prototypes only. Preserve V13a evidence and no new coin work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -809,7 +809,17 @@
         },
         "main_videos_generated": 0,
         "narration_generated": false,
-        "subtitle_sync_verified": false
+        "subtitle_sync_verified": false,
+        "localization_v2": {
+          "four_distinct_main_outlines": true,
+          "four_trailer_scripts": true,
+          "private_doc_readback": true,
+          "real_audience_preferences_verified": false,
+          "local_institutional_claims_verified": false,
+          "old_visual_drafts_approved_for_release": false,
+          "new_visuals_generated": false,
+          "full_localized_scripts_complete": false
+        }
       }
     },
     {
@@ -962,7 +972,8 @@
         30,
         60
       ],
-      "live": "publish real calculation when authorized free production runtime and actual viewer playback are verified; do not wait for paper completion"
+      "live": "publish real calculation when authorized free production runtime and actual viewer playback are verified; do not wait for paper completion",
+      "localization": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently."
     }
   },
   "coin_cleanup": {
