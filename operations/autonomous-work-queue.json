@@ -664,7 +664,7 @@
       "priority": 2,
       "status": "blocked",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "MMT real calculation live: establish authorized no-extra-cost production host and verify live viewer playback; recorded real calculation labeled recorded as fallback, no false live. Keep unrelated research.",
+      "action": "MMT real calculation live: publish when ready independently of paper and edited video completion. Verify authorized fixed destination, no-extra-cost production runtime, finite actual calculation, real ingest and external viewer playback. Display execution ID, JST, actual computation and errors; no replay labeled live. KICK only after its own viewer proof. If unavailable use explicitly labeled recorded calculation.",
       "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
       "owner_report": {
         "date_jst": "2026-12-09",
@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Highest priority MMT-01 EP01: generate 4-language mains of approximately 10–20 minutes each and independent original 30–60 second vertical Shorts with their own scripts, narration, scenes and captions (not main excerpts). Maintain shared evidence and scientific limits; only qualified synchronized release. Continue independent research and live verification; no coin production or paid operations.",
+      "action": "MMT-01 EP01 highest priority. Produce four localized mains (10–20 minutes each), four 30–60 second trailers or main excerpts designed to drive full-episode viewing. Use verified evidence, licensed approved voices, accurate captions, rights and free quota checks, synchronized release. Continue actual research and publish verified calculation live independently as soon as authorized production runtime and viewer playback are confirmed. No coin work except outstanding exact deletion, no paid operations.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "draft_created_verified",
-        "action": "Write complete localized scripts; independent original Shorts; produce approved licensed narration and visuals; measure actual duration, no padding; verify audio, captions, rights, channel identities and quota; synchronized release after gates. Earliest 12/11 10 JST is conditional only.",
+        "action": "Write complete localized main scripts, generate narration/visuals/captions, select trailer or excerpt hooks and full-episode CTA, use verified actual main URL or supported related video feature once available, measure real duration; release only after gates and exact channel readback. Do not wait for paper completion. 12/11 10 JST conditional only.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -779,7 +779,7 @@
           30,
           60
         ],
-        "short_format": "independent_original_not_excerpt"
+        "short_format": "trailer_or_main_excerpt_to_full_episode"
       }
     },
     {
@@ -921,7 +921,7 @@
         10,
         20
       ],
-      "shorts": "original independent scenes, script, narration and captions; not excerpts",
+      "shorts": "trailer or excerpt from main; optimize qualified transition to full episode; no independent-only restriction",
       "languages": [
         "ja",
         "en",
@@ -931,7 +931,8 @@
       "short_seconds": [
         30,
         60
-      ]
+      ],
+      "live": "publish real calculation when authorized free production runtime and actual viewer playback are verified; do not wait for paper completion"
     }
   },
   "coin_cleanup": {
