@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Kurono Takehiro approved; use private runtime-pinned V2 kit for JA105+7 and ZH7 after verified current no-extra-cost allowance. Local runtime lacks Voicevox/Kokoro/onnxruntime and DNS access; no unknown-cost launch. Overseas V5 Shorts review candidates now have exact source narration caption in graph scene, unchanged 4835 audio packets and durations, decode pass 3/3; do not repeat generation. Private locator in scheduled task. Continue full visual/lexical/listening/rights and device QA, ZH main extension, JA actual synthesis, then synchronized eight releases only after all gates. Do not count offline review as formal release. If no free synthesis environment, report concrete blocker and do independent eligible research/live or quality work. No coin or retired female work.",
+      "action": "Owner supplied current billing evidence and approved Kurono. Bounded private real synthesis run 48428031464 is already in progress (JA105+7 and ZH7); retrieve its job states and preserve any completed artifacts to owner-only Drive before one-day expiry, independently verify exact kit, actual audio and receipts, then merge ZH preserving 70 original utterances and Shorts, measure duration and integrate. Do NOT launch a duplicate job. No paid work or budget change. If failed identify exact cause and re-evaluate current cost gate before any retry. Maintain all quality and simultaneous 8-video release gates; no coin work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Kurono Takehiro approved; use private runtime-pinned V2 kit for JA105+7 and ZH7 after verified current no-extra-cost allowance. Local runtime lacks Voicevox/Kokoro/onnxruntime and DNS access; no unknown-cost launch. Overseas V5 Shorts review candidates now have exact source narration caption in graph scene, unchanged 4835 audio packets and durations, decode pass 3/3; do not repeat generation. Private locator in scheduled task. Continue full visual/lexical/listening/rights and device QA, ZH main extension, JA actual synthesis, then synchronized eight releases only after all gates. Do not count offline review as formal release. If no free synthesis environment, report concrete blocker and do independent eligible research/live or quality work. No coin or retired female work.",
+        "action": "Owner supplied current billing evidence and approved Kurono. Bounded private real synthesis run 48428031464 is already in progress (JA105+7 and ZH7); retrieve its job states and preserve any completed artifacts to owner-only Drive before one-day expiry, independently verify exact kit, actual audio and receipts, then merge ZH preserving 70 original utterances and Shorts, measure duration and integrate. Do NOT launch a duplicate job. No paid work or budget change. If failed identify exact cause and re-evaluate current cost gate before any retry. Maintain all quality and simultaneous 8-video release gates; no coin work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1160,7 +1160,7 @@
             "base_utterances": 70,
             "real_synthesis": false
           },
-          "current_billing_allowance_verified": false,
+          "current_billing_allowance_verified": true,
           "formal_release_verified": false
         },
         "runtime_pin_v2": {
@@ -1200,6 +1200,24 @@
           "actual_listening": false,
           "publish": false,
           "paid_operations": 0
+        },
+        "current_synthesis": {
+          "date_jst": "2026-12-10",
+          "run": 48428031464,
+          "head": "5df3ae88ae517a2a42f78969f8872decc34ad9ec",
+          "jobs": {
+            "ja": 148746824592,
+            "zh": 148746825020
+          },
+          "status": "in_progress",
+          "approval_and_private_kit_pass_both": true,
+          "max_jobs": 2,
+          "max_minutes_each": 25,
+          "max_artifact_bytes_each": 64000000,
+          "retention_days": 1,
+          "additional_budget_usd": 0,
+          "actual_audio_verified": false,
+          "publish": false
         }
       },
       "story_registry": {
