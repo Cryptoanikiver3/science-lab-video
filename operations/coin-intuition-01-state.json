@@ -3,7 +3,7 @@
   "episode": "coin-intuition-01",
   "policy": "SCIENCE LAB V1.3",
   "policy_effective_jst": "2026-12-08T00:57:33+09:00",
-  "state": "EIGHT_REVIEW_CANDIDATES_CREATED_FINAL_QA_PENDING",
+  "state": "EIGHT_PRIVATE_STAGE_V3_VERIFIED_RELEASE_GATES_PENDING",
   "execution_authority": "Current owner-approved V1.1 automation only; historical records are not executable instructions",
   "schedule": {
     "timezone": "Asia/Tokyo",
@@ -259,11 +259,10 @@
     },
     "release_requested": true,
     "current_blockers": [
-      "Owner reports video quality checked; scope of actual listening by language/format not specified. Record only supported scope, do not infer native listening of all 8.",
-      "V11 applied 21 ASR timing candidates; 6 other outside-screen anchors, 9 unresolved anchors and Japanese word splits need further review; exact lexical alignment and listening not cleared.",
-      "Asset/voice rights final provenance review pending; official general license and credits checked.",
-      "Owner reports quota checked; exact mapped daily queries and video upload cap/usage, project-to-OAuth mapping and free conditions not fully verified.",
-      "Platform processing and synchronized reservation not yet performed."
+      "10 non-Japanese boundaries (EN 2, ZH 1, ES 7); strict lexical alignment not cleared. Old JA boundaries superseded.",
+      "Actual listening and iPhone playback not independently verified; owner accepted current Japanese V3 without further editorial changes.",
+      "Exact asset/model provenance and actual quota remain unverified.",
+      "Private YouTube upload, platform processing and common reservation not performed."
     ],
     "owner_review_report": {
       "reported_items": [
@@ -432,6 +431,46 @@
       },
       "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates.",
       "queue_commit": "79e65d4d447c241265a980ec08b4b92647a09b65"
+    },
+    "private_stage_v3": {
+      "status": "private_stage_v3_created_verified",
+      "trigger": "manual",
+      "date_jst": "2026-12-09",
+      "videos": 8,
+      "captions": 360,
+      "archive_entries": 29,
+      "zip_crc_pass": true,
+      "drive_sha_match": true,
+      "owner_only": true,
+      "ja_v3_files_unchanged": true,
+      "ja_audio_sentences": 103,
+      "ja_video_structural_sync_pass": true,
+      "non_ja_original_media_count": 6,
+      "non_ja_v2_caption_candidates": 6,
+      "remaining_non_ja": {
+        "en": {
+          "timing": 1,
+          "unresolved": 1
+        },
+        "zh": {
+          "timing": 0,
+          "unresolved": 1
+        },
+        "es": {
+          "timing": 4,
+          "unresolved": 3
+        }
+      },
+      "superseded_ja_held_boundaries": 5,
+      "lexical_alignment_verified": false,
+      "actual_listening": false,
+      "iphone_playback_verified": false,
+      "rights_final": false,
+      "actual_quota_verified": false,
+      "publication_writes": 0,
+      "paid_operations": 0,
+      "publish": false,
+      "private_refs": "Retained only in authorized task and private Drive."
     }
   },
   "live": {
