@@ -998,6 +998,31 @@
             }
           },
           "next": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps."
+        },
+        "visual_cue_review_v1": {
+          "status": "private_draft_assets_generated_and_verified",
+          "main_chapter_cards": {
+            "ja": 13,
+            "en": 10,
+            "zh": 10,
+            "es": 11
+          },
+          "short_segment_cards": {
+            "ja": 6,
+            "en": 7,
+            "zh": 6,
+            "es": 6
+          },
+          "total": 69,
+          "source_segments": 413,
+          "decode_pass": 69,
+          "source_sha256": "e7c8c938e8e458e65f5a18be9c9c32baad2c2afe93af71ebc44e1effc45ad84e",
+          "zip_sha256": "5bce41c363f2a1aef99e1bc516a98291e71d5943add2fca6554b5bdf60894030",
+          "private_storage_verified": true,
+          "private_ref": "MMT_EP01_VISUAL_CUE_REVIEW_V1.zip in existing private draft folder",
+          "actual_audio_timing_assigned": false,
+          "final_visual_quality": false,
+          "publish": false
         }
       },
       "story_registry": {
