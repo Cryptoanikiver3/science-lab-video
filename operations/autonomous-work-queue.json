@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Private runtime remains blocked for autonomous synthesis. Interactive free CPU Colab fallback notebook is prepared and private saved; owner authorization/start needed if selected, no paid runtime. On genuine output receipt verify 103 rows, actual engine, hashes and independent structure; preserve listening and sync gates. Do not repeat public smoke or fixture. If unable, advance other eligible work; do not block the whole queue on owner response.",
+      "action": "Japanese V3 accepted and generated; fixed Japanese video files and eight-item private staging verified. Never resynthesize or reopen superseded Japanese boundaries for this episode. Next: independently resolve 5 timing residuals and 5 unresolved anchors in remaining three languages, actual listening and exact rights. Retrieve authorized private stage V3 by task-pinned reference; if required runtime unavailable, record concrete error and advance independent eligible work in same invocation.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -136,7 +136,7 @@
         "next": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation."
       },
       "ja_short_v3": {
-        "status": "generic_engine_pass_private_runtime_blocked",
+        "status": "actual_synthesis_and_structural_video_sync_complete_owner_accepted",
         "observed_date_jst": "2026-12-09",
         "source_sha256": "6f555a110cced54ef54cdefc22ea71b40bd53144414c03363e211d45bcc2914a",
         "worker_sha256": "42332708a78dcf61dd1c06c20e277a12b53c5cf0ba981410d09a696d9924a7b4",
@@ -151,12 +151,12 @@
           "docker": "not_installed",
           "github_download": "dns_resolution_failed"
         },
-        "actual_synthesis": false,
-        "video_synced": false,
+        "actual_synthesis": true,
+        "video_synced": true,
         "actual_listening": false,
         "publish": false,
         "trigger": "manual",
-        "next": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked.",
+        "next": "Frozen for this episode. No more editorial revisions; listening and release gates remain separate.",
         "public_runtime_smoke": {
           "run_id": 48214263054,
           "job_id": 147997950934,
@@ -204,20 +204,60 @@
           "code_cells_parsed": 4,
           "private_drive_hash_match": true,
           "owner_only": true,
-          "actual_runtime_test": false,
-          "actual_synthesis": false,
-          "owner_runtime_mount_required": true,
+          "actual_runtime_test": true,
+          "actual_synthesis": true,
+          "owner_runtime_mount_required": false,
           "production_live_host": false,
           "publish": false
         }
+      },
+      "private_stage_v3": {
+        "status": "private_stage_v3_created_verified",
+        "trigger": "manual",
+        "date_jst": "2026-12-09",
+        "videos": 8,
+        "captions": 360,
+        "archive_entries": 29,
+        "zip_crc_pass": true,
+        "drive_sha_match": true,
+        "owner_only": true,
+        "ja_v3_files_unchanged": true,
+        "ja_audio_sentences": 103,
+        "ja_video_structural_sync_pass": true,
+        "non_ja_original_media_count": 6,
+        "non_ja_v2_caption_candidates": 6,
+        "remaining_non_ja": {
+          "en": {
+            "timing": 1,
+            "unresolved": 1
+          },
+          "zh": {
+            "timing": 0,
+            "unresolved": 1
+          },
+          "es": {
+            "timing": 4,
+            "unresolved": 3
+          }
+        },
+        "superseded_ja_held_boundaries": 5,
+        "lexical_alignment_verified": false,
+        "actual_listening": false,
+        "iphone_playback_verified": false,
+        "rights_final": false,
+        "actual_quota_verified": false,
+        "publication_writes": 0,
+        "paid_operations": 0,
+        "publish": false,
+        "private_refs": "Retained only in authorized task and private Drive."
       }
     },
     {
       "id": "Q02",
       "priority": 2,
       "status": "blocked",
-      "action": "Require new JA V3 narration, independent pronunciation and scene synchronization evidence, actual listening, caption synchronization for all languages, precise asset rights, channel authority and actual quota before private uploads. Do not use superseded Japanese audio.",
-      "blocked_on": "Q01 and remaining external evidence; owner already reported checking three items, no duplicate activation request.",
+      "action": "Use fixed V3 Japanese main/Shorts and six non-Japanese candidates in private stage V3; require remaining non-Japanese alignment, actual listening, precise rights, verified quota and channel identity before private uploads.",
+      "blocked_on": "10 non-Japanese boundary issues; listening, rights, quota and platform gates not cleared.",
       "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required."
     },
     {
@@ -365,12 +405,11 @@
     "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
   },
   "last_manual_execution": {
-    "selected": "Q05",
-    "result": "New descriptive regression kernel committed and read back; seven synthetic tests passed; not real data calibration",
-    "evidence_commit": "80dc9d864ecaac1c0367f948d4a5143128f891ea",
+    "selected": "Q01",
+    "result": "Private 4-language 8-item stage V3 built and independently read back from Drive; see Q01.private_stage_v3. 10 remaining non-Japanese boundaries, no new lexical alignment claim.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Reconstruct exact FY1994–2024 inputs from pinned official sources and prior V06–V09 extraction scripts; verify all 19 derived hashes and units per frozen V13 protocol. Execute diagnostic-calibration-kernel-v13.mjs on verified rows only; independently reproduce scores and report all models. If source acquisition is unavailable, record blocker and immediately proceed to Q06 in same run; no synthetic substitution or duplicate protocol."
+    "next": "Resolve EN 2, ZH 1, ES 7 remaining boundaries. Do not regenerate JA."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
