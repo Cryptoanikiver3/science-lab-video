@@ -664,7 +664,7 @@
       "priority": 2,
       "status": "blocked",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "MMT real calculation live: publish when ready independently of paper and edited video completion. Verify authorized fixed destination, no-extra-cost production runtime, finite actual calculation, real ingest and external viewer playback. Display execution ID, JST, actual computation and errors; no replay labeled live. KICK only after its own viewer proof. If unavailable use explicitly labeled recorded calculation.",
+      "action": "Fresh JA live API read succeeded 2026-12-10 run48433010856 (both endpoints, zero items). Activation read blocker cleared; verify eligible no-extra-cost actual computation runtime, create/verify fixed authorized broadcast and stream only when safe, prove real ingest and external viewer playback. No replay labeled live, no paid work, no repeated permission-only tests. KICK independently requires external playback proof.",
       "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
       "owner_report": {
         "date_jst": "2026-12-09",
@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "All eight V5 review videos now at 24fps: JA/ZH/EN/ES main and four Shorts. EN/ES reconstructed from 213 source utterances and 66 existing diagrams, A opening; 2/2 full decode, 24 frame and 10 audio sample checks passed. No new synthesis. Use exact private Drive locators in task; no duplicate rendering unless concrete QA defect. Next perform complete visual and lexical review, actual listening, credits/license review, fixed-channel OAuth/quota and private staging verification. Release only after all mandatory gates. Do not count review assets as public. No paid work, budget changes, or coin production.",
+      "action": "All 8 V5 review media exist. Main visual source comparison 395/395 passed midpoint RGB mean error <=6, max4.011. Fresh fixed-channel identity/inventory 4/4 and JA live API read 2/2 verified 48433010856, no writes; actual quota and publication not verified. Voice credit metadata prepared for 8, official VOICEVOX/Kokoro terms checked. Remaining real listening/lexical QA, short visual checks, non-voice asset rights, secure private media handoff to authenticated uploader, actual quota, private stage and synchronized release. Do not expose raw media or secrets to public repository, duplicate renders, or count audit as publication. No paid work or coin. Exact private metadata bundle in automation.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "All eight V5 review videos now at 24fps: JA/ZH/EN/ES main and four Shorts. EN/ES reconstructed from 213 source utterances and 66 existing diagrams, A opening; 2/2 full decode, 24 frame and 10 audio sample checks passed. No new synthesis. Use exact private Drive locators in task; no duplicate rendering unless concrete QA defect. Next perform complete visual and lexical review, actual listening, credits/license review, fixed-channel OAuth/quota and private staging verification. Release only after all mandatory gates. Do not count review assets as public. No paid work, budget changes, or coin production.",
+        "action": "All 8 V5 review media exist. Main visual source comparison 395/395 passed midpoint RGB mean error <=6, max4.011. Fresh fixed-channel identity/inventory 4/4 and JA live API read 2/2 verified 48433010856, no writes; actual quota and publication not verified. Voice credit metadata prepared for 8, official VOICEVOX/Kokoro terms checked. Remaining real listening/lexical QA, short visual checks, non-voice asset rights, secure private media handoff to authenticated uploader, actual quota, private stage and synchronized release. Do not expose raw media or secrets to public repository, duplicate renders, or count audit as publication. No paid work or coin. Exact private metadata bundle in automation.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1292,6 +1292,23 @@
           "owner_only_verified": true,
           "actual_listening": false,
           "publish": false
+        },
+        "release_gate_v5": {
+          "date_jst": "2026-12-10",
+          "channel_check_run": 48433010856,
+          "channel_identity_pass": 4,
+          "inventory_read_pass": 4,
+          "live_api_read_pass": 2,
+          "live_stream_started": false,
+          "main_utterance_visual_checks": 395,
+          "max_rgb_mean_error": 4.010503472222222,
+          "voice_credits_prepared": 8,
+          "rights_final": false,
+          "actual_listening": false,
+          "quota_remaining": null,
+          "private_media_handoff_verified": false,
+          "private_upload_verified": false,
+          "public_release_verified": false
         }
       },
       "story_registry": {
