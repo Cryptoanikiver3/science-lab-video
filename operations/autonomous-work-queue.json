@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked.",
+      "action": "Do not repeat successful public smoke or fixture. Obtain a permitted zero-cost private runtime with VOICEVOX 0.26.2, fetch pinned private Drive source/worker, synthesize actual 103 sentences, independently verify audio/captions and preserve hashes. If unavailable, explicitly record runtime blocker and advance non-JA Q01 work or Q03/Q05/Q06/Q07; no public private inputs.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -136,7 +136,7 @@
         "next": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation."
       },
       "ja_short_v3": {
-        "status": "private_inputs_verified_engine_blocked",
+        "status": "generic_engine_pass_private_runtime_blocked",
         "observed_date_jst": "2026-12-09",
         "source_sha256": "6f555a110cced54ef54cdefc22ea71b40bd53144414c03363e211d45bcc2914a",
         "worker_sha256": "42332708a78dcf61dd1c06c20e277a12b53c5cf0ba981410d09a696d9924a7b4",
@@ -156,7 +156,46 @@
         "actual_listening": false,
         "publish": false,
         "trigger": "manual",
-        "next": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked."
+        "next": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked.",
+        "public_runtime_smoke": {
+          "run_id": 48214263054,
+          "job_id": 147997950934,
+          "commit": "956ed6bc542eda8e2eb8a2aad9abcd91597d0fb0",
+          "verified_log": true,
+          "engine": "0.26.2",
+          "speaker": "春日部つむぎ",
+          "tests": [
+            {
+              "speech": "にぶんのいちです。",
+              "moras": "ニブンノイチデス",
+              "duration": 1.216,
+              "sha256": "f123fe67b612ead4184f5d0cc14a18dcd6f5f55afef5987ef5320345b44b9935",
+              "rms": 1457.575598970176
+            },
+            {
+              "speech": "あたいをもとめます。",
+              "moras": "アタイオモトメマス",
+              "duration": 1.344,
+              "sha256": "15cda158aafe4f3948000879050a1d99830f54eeee58169ae5339fd6caa6acc8",
+              "rms": 2216.7598631192795
+            }
+          ],
+          "private_inputs": false,
+          "actual_listening": false,
+          "publish": false
+        },
+        "resume_fixture": {
+          "manual": true,
+          "synthetic_only": true,
+          "real_speech": false,
+          "interrupted_after": 37,
+          "remaining_processed": 66,
+          "rows_verified": 103,
+          "captions_verified": 103,
+          "unchanged_rerun_synthesis_calls": 0,
+          "corrupt_cache_rejected": true,
+          "fixture_audio_not_delivered": true
+        }
       }
     },
     {
@@ -180,6 +219,12 @@
         "platform": "YouTube (interpreted from existing activation context)",
         "independent_api_verified": false,
         "external_playback_verified": false
+      },
+      "readonly_recheck": {
+        "commit": "9730d922c00f8e8f502392803ee72e9b77700b2a",
+        "trigger": "manual",
+        "scope": "read-only, no uploads or stream",
+        "result_verified": false
       }
     },
     {
