@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "LATEST 2026-12-10: Use private MMT_EP01_deadline_preparation.zip and MMT_EP01_ZH_extension_review.zip (see private automation details); do not repeat old female repair. Generic public male probe 48421974689: inspect and recover only generic samples, verify checksums, present to owner. Once male choice and current zero-cost gate verified, use prepared JA 105+7 rows and ZH seven new rows; splice ZH after zh-main-043 preserving original 70 rows; rebuild subtitle/video timing. V4 overseas six previews remain. Need actual listening, rights, channel identity and quota before simultaneous release; target 09:00 JST, no false completion. MMT EP01 current critical path: prepare Japanese male narration comparison using approved free lawful runtime; require owner voice approval before full JA synthesis. Preserve accepted pronunciation and editorial patches; do not rerun retired female voice V2 repair. Diagnose failed V2 locally if relevant to reusable source preparation; no runner without confirmed current zero-cost gate. Independently extend ZH main by at least 73.205 seconds of substantive source-grounded explanation; target measured narration 600–1200s without padding. Reuse approved A opening and latest saved overseas V4 review media, 33 scenes each; preserve originals. Complete final AV, listening, rights, actual quota, fixed channel verification, formal 8-video staging and synchronized release. Current owner target 2026-12-10 09:00 JST, not reservation or assurance; if missed report exact per-video state and blockers. Continue independent eligible live/research/SNS steps if blocked. Do not count read-only or mock tests as production. No duplicate jobs, paid operations, or coin production.",
+      "action": "MMT EP01: Japanese male comparison samples already generated and independently retrieved; do not regenerate. Await owner selection A/B before full JA synthesis. In parallel prioritize ZH extension using saved private preparation kit and 7 added utterances after zh-main-043; preserve original 70 segments, check current zero-cost allowance before real synthesis, verify duration 600–1200s excluding opening, exact unchanged PCM, captions and visual integration. Private exact input locators retained in automation only. If no verified current allowance, do not launch; proceed with independent eligible QA or research/live tasks. Preserve V4 overseas previews, approved A opening, all release gates and synchronized 8-video publication. 12/10 09:00 JST target only; report actual status if missed.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "overseas_v4_review_saved_ja_male_and_zh_extension_pending",
-        "action": "LATEST 2026-12-10: Use private MMT_EP01_deadline_preparation.zip and MMT_EP01_ZH_extension_review.zip (see private automation details); do not repeat old female repair. Generic public male probe 48421974689: inspect and recover only generic samples, verify checksums, present to owner. Once male choice and current zero-cost gate verified, use prepared JA 105+7 rows and ZH seven new rows; splice ZH after zh-main-043 preserving original 70 rows; rebuild subtitle/video timing. V4 overseas six previews remain. Need actual listening, rights, channel identity and quota before simultaneous release; target 09:00 JST, no false completion. MMT EP01 current critical path: prepare Japanese male narration comparison using approved free lawful runtime; require owner voice approval before full JA synthesis. Preserve accepted pronunciation and editorial patches; do not rerun retired female voice V2 repair. Diagnose failed V2 locally if relevant to reusable source preparation; no runner without confirmed current zero-cost gate. Independently extend ZH main by at least 73.205 seconds of substantive source-grounded explanation; target measured narration 600–1200s without padding. Reuse approved A opening and latest saved overseas V4 review media, 33 scenes each; preserve originals. Complete final AV, listening, rights, actual quota, fixed channel verification, formal 8-video staging and synchronized release. Current owner target 2026-12-10 09:00 JST, not reservation or assurance; if missed report exact per-video state and blockers. Continue independent eligible live/research/SNS steps if blocked. Do not count read-only or mock tests as production. No duplicate jobs, paid operations, or coin production.",
+        "status": "male_comparison_samples_verified_owner_selection_pending_zh_kit_metadata_verified",
+        "action": "MMT EP01: Japanese male comparison samples already generated and independently retrieved; do not regenerate. Await owner selection A/B before full JA synthesis. In parallel prioritize ZH extension using saved private preparation kit and 7 added utterances after zh-main-043; preserve original 70 segments, check current zero-cost allowance before real synthesis, verify duration 600–1200s excluding opening, exact unchanged PCM, captions and visual integration. Private exact input locators retained in automation only. If no verified current allowance, do not launch; proceed with independent eligible QA or research/live tasks. Preserve V4 overseas previews, approved A opening, all release gates and synchronized 8-video publication. 12/10 09:00 JST target only; report actual status if missed.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1141,6 +1141,25 @@
           "private_preparation_kit_verified": true,
           "fixture_pass": true,
           "release_allowed": false
+        },
+        "current_checkpoint": {
+          "date_jst": "2026-12-10",
+          "male_candidate_trial": {
+            "run": 48421974689,
+            "job": 148725372274,
+            "conclusion": "success",
+            "two_mp3_readback": true,
+            "owner_approval": false
+          },
+          "zh_extension": {
+            "input_metadata_sha_matches": 2,
+            "private_storage_verified": true,
+            "added_utterances": 7,
+            "base_utterances": 70,
+            "real_synthesis": false
+          },
+          "current_billing_allowance_verified": false,
+          "formal_release_verified": false
         }
       },
       "story_registry": {
