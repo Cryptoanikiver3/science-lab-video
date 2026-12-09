@@ -1,0 +1,18 @@
+name: MMT-01 pinned FY diagnostic V13a
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-diagnostic-calibration-v13a.yml']
+permissions:
+  contents: read
+jobs:
+  diagnostic:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: python3 -m pip install --disable-pip-version-check openpyxl==3.1.5 numpy==2.2.6
+      - run: python3 research/economics/mmt-01/diagnostic_calibration_v13a.py
