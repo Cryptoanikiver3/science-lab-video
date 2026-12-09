@@ -724,7 +724,7 @@
       "worker_commit": "f0134b829e7d4ca666cf84f5313d3c4d8c8047ca",
       "workflow_commit": "1d3d0aadb642561977abc595e176fd8c68624ab3",
       "run_id": 48281835606,
-      "observed_status": "queued",
+      "observed_status": "completed",
       "targets": [
         "ES5",
         "ZH11"
@@ -735,13 +735,42 @@
       },
       "model_selection": "Preselected alternate fine-tuned checkpoints, same CTC family, not human or independent ground truth. Resolve immutable revision, check declared license and LFS SHA, safetensors only, trust_remote_code false; no private stage transfer.",
       "gates": "V14 thresholds unchanged; 0.90 CTC/0.80 Whisper and anchor/time/readability gates; compare baseline, no post hoc relaxed release.",
-      "actual_inference_verified": false,
+      "actual_inference_verified": true,
       "patches_applied": 0,
       "actual_listening": false,
       "lexical_alignment_verified": false,
       "publish": false,
       "paid_operations": 0,
-      "next": "Retrieve existing run jobs and ALT_MODEL_V15 / RESPLIT_RESULT_V15 logs; do not rerun while queued or in progress; save and read back. A pass is candidate evidence only. If no useful evidence, advance other eligible tasks without repeated ASR fishing."
+      "next": "Retrieve existing run jobs and ALT_MODEL_V15 / RESPLIT_RESULT_V15 logs; do not rerun while queued or in progress; save and read back. A pass is candidate evidence only. If no useful evidence, advance other eligible tasks without repeated ASR fishing.",
+      "conclusion": "success",
+      "result_path": "operations/coin-caption-alt-ctc-v15-result.json",
+      "result_commit": "3db6756c7c41c012431c569535a2c94fe8011162",
+      "result_readback_exact": true,
+      "es_candidates": 2,
+      "es_preferred_cut_ms": 1670,
+      "es_preferred_split": 19,
+      "es_min_ctc": 0.975439,
+      "zh_min_ctc": 0,
+      "zh_model_rejected": true
+    },
+    "zh_v16": {
+      "trigger": "manual",
+      "worker_commit": "84eec29a8b33efe78df2d8f1368f0481e9420f8e",
+      "workflow_commit": "f50d0884abf68a2123bc97a9f81566f18267fc44",
+      "run_id": 48282471518,
+      "observed_status": "in_progress",
+      "target": "ZH11",
+      "model_id": "jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn",
+      "model_revision": "87ddee02b32f2fd3e11780d308efbd9bffa7342d",
+      "model_sha256": "30cb9fb8c9e2f6b8782bd115fcdd206cbbb9e390cfbf78e56450005fb2d537c3",
+      "model_license": "apache-2.0",
+      "gates": "same V14/V15 gates plus >=1000 Han vocabulary entries; pinned weights; no new private stage transfer",
+      "actual_inference_verified": false,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "paid_operations": 0,
+      "next": "Retrieve V16 existing run, verify result and save/readback. If no candidate passes, stop repeated model fishing and advance other eligible work. ES5 1670ms provisional candidate; exact V5 private stage not found by Drive or Library search, do not overwrite old source or infer release."
     }
   },
   "live": {
@@ -773,7 +802,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Q01: V14 completed both jobs, no candidate passed strict gates; result saved/read back. V15 run 48281835606 queued; retrieve existing run and logs before another inference. Preserve V5, Japanese accepted V3, mandatory release gates and private storage.",
+    "Q01: V15 both jobs completed and saved/readback; ES5 candidate 1670ms preferred; ZH alternate rejected. V16 run 48282471518 in progress, retrieve existing logs before any new test. V5 exact private archive reference unavailable, do not overwrite. Preserve all other gates.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
