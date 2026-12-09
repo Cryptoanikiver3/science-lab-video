@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation.",
+      "action": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -134,13 +134,36 @@
         "publish": false,
         "scheduled_access_verified": false,
         "next": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation."
+      },
+      "ja_short_v3": {
+        "status": "private_inputs_verified_engine_blocked",
+        "observed_date_jst": "2026-12-09",
+        "source_sha256": "6f555a110cced54ef54cdefc22ea71b40bd53144414c03363e211d45bcc2914a",
+        "worker_sha256": "42332708a78dcf61dd1c06c20e277a12b53c5cf0ba981410d09a696d9924a7b4",
+        "scenes": 16,
+        "sentences": 103,
+        "private_drive_metadata_sha_matches": 2,
+        "private_drive_raw_restore_sha_matches": 2,
+        "owner_only_verified": true,
+        "private_refs": "Retained in task prompt, not this public repository.",
+        "runtime_preflight": {
+          "localhost_voicevox": "connection_refused",
+          "docker": "not_installed",
+          "github_download": "dns_resolution_failed"
+        },
+        "actual_synthesis": false,
+        "video_synced": false,
+        "actual_listening": false,
+        "publish": false,
+        "trigger": "manual",
+        "next": "Retrieve both exact private inputs from task-pinned Drive refs; verify hashes; use a permitted free VOICEVOX 0.26.2 runtime with private input/output handling. If unavailable, record failure and proceed with non-Japanese Q01 residuals or other ready research in same invocation. No repeated obsolete JA boundary repairs or fabricated synthesis; keep old JA video blocked."
       }
     },
     {
       "id": "Q02",
       "priority": 2,
       "status": "blocked",
-      "action": "Resolve actual listening scope, caption synchronization, precise asset rights, mapped daily quota and current free capacity before private upload.",
+      "action": "Require new JA V3 narration, independent pronunciation and scene synchronization evidence, actual listening, caption synchronization for all languages, precise asset rights, channel authority and actual quota before private uploads. Do not use superseded Japanese audio.",
       "blocked_on": "Q01 and remaining external evidence; owner already reported checking three items, no duplicate activation request.",
       "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required."
     },
