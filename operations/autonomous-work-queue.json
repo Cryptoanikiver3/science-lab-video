@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Initial release priority. Source lineage V7 verified 3 original ZIPs, 48 complete speech spans and exact 3 Shorts. Read existing CTC V7 run 48241657620 final results (do not restart active jobs). ZH APT install failed; fix mirror refresh/available ffmpeg only if safe model weights available; ES model repository currently lacks safetensors, stop if unavailable and select legitimate alternative rather than bypass weight safety. Compare CTC timing against verified final audio mapping and prior ASR, no forced patch on weak evidence. Original intro/model rights still unresolved; no repeats or release gate bypass.",
+      "action": "Initial release priority. Inspect existing CTC V8 run 48242704281, do not duplicate active run. V7 all three failed apt HTTP404 before inference; V8 uses packaged FFmpeg and safe licensed models. If V8 fails, inspect exact logs and repair only concrete cause within bounded free compute. Compare candidates with prior ASR and verified source/final waveform lineage; no automatic patch based on weak evidence. Prior conversation only describes original opening brush sound, not exact source evidence; rights gate remains incomplete. Maintain final release gates and fixed Japanese V3.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -354,7 +354,7 @@
         "worker_commit": "c9c9240ee88334863dfcce559891433572422981",
         "workflow_commit": "dd5dc770ea05bb98575c53af2934ced94a16f831",
         "run": 48241657620,
-        "status": "in_progress",
+        "status": "completed",
         "jobs": {
           "en": {
             "id": 148089928222,
@@ -378,6 +378,25 @@
         "new_artifact_upload": false,
         "actual_listening": false,
         "lexical_alignment_verified": false,
+        "publish": false,
+        "conclusion": "failure",
+        "all_three_inference_not_reached": true,
+        "diagnosis": "All three jobs failed APT libsndfile mirror HTTP 404 exit 100."
+      },
+      "ctc_v8": {
+        "run": 48242704281,
+        "worker_commit": "b38100a308f3dea79502836b6fc5dabb6bbee230",
+        "workflow_commit": "e29cf35751594a4b814271715fe26300384a7854",
+        "jobs": {
+          "en": 148093452494,
+          "es": 148093452927,
+          "zh": 148093453278
+        },
+        "status": "in_progress",
+        "repair": "Remove APT FFmpeg; use pinned imageio-ffmpeg 0.6.0 bundled executable; use official Meta Spanish model pinned revision and Chinese wbbbbb model with revision resolution and safetensors gate; pin English revision. No private stage media transfer.",
+        "actual_inference_verified": false,
+        "lexical_alignment_verified": false,
+        "actual_listening": false,
         "publish": false
       }
     },
@@ -624,10 +643,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "Source lineage V7 verified 48 full speech spans, 3 Shorts exact, 3 source ZIPs, private receipt readback. New independent CTC run launched, partial install failure, no inference result yet.",
+    "result": "V7 final failures diagnosed, V8 repaired code persisted and run observed in progress. No new inference results or release clearance.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Initial release priority. Source lineage V7 verified 3 original ZIPs, 48 complete speech spans and exact 3 Shorts. Read existing CTC V7 run 48241657620 final results (do not restart active jobs). ZH APT install failed; fix mirror refresh/available ffmpeg only if safe model weights available; ES model repository currently lacks safetensors, stop if unavailable and select legitimate alternative rather than bypass weight safety. Compare CTC timing against verified final audio mapping and prior ASR, no forced patch on weak evidence. Original intro/model rights still unresolved; no repeats or release gate bypass."
+    "next": "Initial release priority. Inspect existing CTC V8 run 48242704281, do not duplicate active run. V7 all three failed apt HTTP404 before inference; V8 uses packaged FFmpeg and safe licensed models. If V8 fails, inspect exact logs and repair only concrete cause within bounded free compute. Compare candidates with prior ASR and verified source/final waveform lineage; no automatic patch based on weak evidence. Prior conversation only describes original opening brush sound, not exact source evidence; rights gate remains incomplete. Maintain final release gates and fixed Japanese V3."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
