@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "trigger": "manual",
+  "observed_date_jst": "2026-12-09",
+  "source_package_sha256": "374498d7a90727ab0dc0aee047a913b208763916ebed250a2a6dd0316a35055f",
+  "source_v11_patch_blob": "893391e1a9fc9189362c7167e3f670ae4703544b",
+  "v11_reconstructed": {
+    "es": {
+      "sha256": "56e4b58db4f147d9c9948bc03b28962ed25828e178957fb3af42c3a64e62f586",
+      "timing_boundaries": 8,
+      "exact_match": true
+    },
+    "en": {
+      "sha256": "fcd67c918b6cda25c22eda61d56c88e5964c627f082c3af8c25585e7e5549a79",
+      "timing_boundaries": 11,
+      "exact_match": true
+    },
+    "ja": {
+      "sha256": "9c267d4459e0514da6a0ef99896707be5bc8e97ffedb1524513a6e62ebd491f2",
+      "timing_boundaries": 2,
+      "exact_match": true
+    }
+  },
+  "ja_rebased": {
+    "sha256": "0f75f5d08efcd808a03151f290860248fd95d4709bbaf558b1d9a495e71f1ff0",
+    "changed_cues": [
+      14,
+      15,
+      20,
+      21
+    ],
+    "all_v11_times_preserved": true,
+    "unchanged_cues": 63,
+    "text_preserved": true
+  },
+  "media_hashes_verified": 8,
+  "caption_nonoverlap_verified": 8,
+  "metadata_caption_hashes_verified": 8,
+  "source_archives_crc_pass": true,
+  "candidate_archive_crc_pass": true,
+  "candidate_archive_sha256": "28e7cc7d56103aacd841d4c6a5a77dc09032b8b20f275ae924a60b11613e3b6c",
+  "candidate_archive_bytes": 23120,
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "publish": false,
+  "scope": "Actual local reconstruction from source ZIP and 21 pinned timestamp deltas. All three previously changed V11 SRTs reproduced byte-for-byte. Japanese text-only repairs rebased without changing V11 timings. Candidate contains 8 SRT and metadata pairs, not video binaries. Remaining six timing residuals, nine unresolved anchors and lexical verification of word-boundary fixes remain. No claim of scheduled execution or private receipt recovery. Private artifact reference only in task, not public repo.",
+  "next": "Reuse verified V2 candidate if accessible or reconstruct from fixed inputs; focus on independent alignment of 15 residuals and two repaired Japanese lexical boundaries; no repeat of completed V11 reconstruction unless input hash differs. Preserve final listening, rights, quota and private upload gates."
+}
