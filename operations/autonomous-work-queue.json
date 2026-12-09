@@ -94,6 +94,30 @@
           },
           "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
         }
+      },
+      "avqc_v1": {
+        "worker": "operations/avqc-v1.py",
+        "commit": "114cda308f908324f9540d7f146faec164968516",
+        "blob": "aaaaf978defdce2498f415e860f022e9906b105e",
+        "trigger": "manual",
+        "original_release_archive_sha_verified": true,
+        "source_srt_sha256": "d8a8c3c181547481e644b9ad3ea1f5b6ee6c4e289a5d4bf3a6fccecc979d682c",
+        "candidate_srt_sha256": "7080c4a62dea681516ad5756efbc414a9c1edf0a84c43b1c403829eece9d8f9e",
+        "candidate_archive_sha256": "fc2c80867473fdb411278fe36492b03430749fb32ee850f7141146cbbe3a004f",
+        "candidate_archive_crc_pass": true,
+        "cues": 67,
+        "changed_cues": 4,
+        "unchanged_cues": 63,
+        "word_split_candidates": 2,
+        "all_text_preserved": true,
+        "all_timecodes_unchanged": true,
+        "wrong_sha_rejected": true,
+        "duplicate_patch_rejected": true,
+        "deterministic_replay": true,
+        "all_required_evidence_missing_blocks": true,
+        "scope": "Text-only correction candidates on original Japanese SRT, not latest V11. Rebase onto current verified SRT before accepting; real lexical alignment and listening remain open. Candidate archive is private; retrieve using authorized task references. No automatic publication; advisory readiness only.",
+        "publish": false,
+        "next": "Restore V11, rebase two candidate repairs with exact cue preconditions; verify affected word timing and regression. For six timing residuals and nine unresolved anchors, require new independent alignment evidence; do not lower thresholds simply to close. Missing genuine listening or rights/quota evidence keeps release blocked."
       }
     },
     {
