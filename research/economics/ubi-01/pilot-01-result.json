@@ -1,0 +1,142 @@
+{
+  "id": "UBI-01-PILOT-01",
+  "mode": "synthetic",
+  "publish": false,
+  "trigger": "manual current chat",
+  "frozen_runner": {
+    "commit": "6cd2694ac5a5aa38151050b22f79d212db42bab1",
+    "blob": "abc01881c154ffdddb2464e49e9a8b9055073811"
+  },
+  "spec_sha256": "1949ed35f70ef03b620420f9299fa42e9c4dc808ef6b7496368da9bf8e2a919d",
+  "local_python_result_sha256": "17b87b760175dd5debd9f288633d8ef749c449bdc4a765d85b533725badc42ff",
+  "rows": [
+    {
+      "profile": "equal",
+      "transfer": 0,
+      "tax_rate": 0,
+      "gini": 0,
+      "poverty": 0,
+      "mean_net": 40,
+      "budget_residual": 0
+    },
+    {
+      "profile": "equal",
+      "transfer": 5,
+      "tax_rate": 0.125,
+      "gini": 0,
+      "poverty": 0,
+      "mean_net": 40,
+      "budget_residual": 0
+    },
+    {
+      "profile": "equal",
+      "transfer": 10,
+      "tax_rate": 0.25,
+      "gini": 0,
+      "poverty": 0,
+      "mean_net": 40,
+      "budget_residual": 0
+    },
+    {
+      "profile": "equal",
+      "transfer": 15,
+      "tax_rate": 0.375,
+      "gini": 0,
+      "poverty": 0,
+      "mean_net": 40,
+      "budget_residual": 0
+    },
+    {
+      "profile": "moderate",
+      "transfer": 0,
+      "tax_rate": 0,
+      "gini": 0.36046511627906974,
+      "poverty": 0.2,
+      "mean_net": 43,
+      "budget_residual": 0
+    },
+    {
+      "profile": "moderate",
+      "transfer": 5,
+      "tax_rate": 0.11627906976744186,
+      "gini": 0.3185505678745268,
+      "poverty": 0.2,
+      "mean_net": 43,
+      "budget_residual": 0
+    },
+    {
+      "profile": "moderate",
+      "transfer": 10,
+      "tax_rate": 0.23255813953488372,
+      "gini": 0.2766360194699838,
+      "poverty": 0.1,
+      "mean_net": 43,
+      "budget_residual": 0
+    },
+    {
+      "profile": "moderate",
+      "transfer": 15,
+      "tax_rate": 0.3488372093023256,
+      "gini": 0.23472147106544078,
+      "poverty": 0,
+      "mean_net": 43,
+      "budget_residual": 0
+    },
+    {
+      "profile": "unequal",
+      "transfer": 0,
+      "tax_rate": 0,
+      "gini": 0.576,
+      "poverty": 0.4,
+      "mean_net": 50,
+      "budget_residual": 0
+    },
+    {
+      "profile": "unequal",
+      "transfer": 5,
+      "tax_rate": 0.1,
+      "gini": 0.5184,
+      "poverty": 0.4,
+      "mean_net": 50,
+      "budget_residual": 0
+    },
+    {
+      "profile": "unequal",
+      "transfer": 10,
+      "tax_rate": 0.2,
+      "gini": 0.4608,
+      "poverty": 0.3,
+      "mean_net": 50,
+      "budget_residual": 0
+    },
+    {
+      "profile": "unequal",
+      "transfer": 15,
+      "tax_rate": 0.3,
+      "gini": 0.4032,
+      "poverty": 0.2,
+      "mean_net": 50,
+      "budget_residual": 0
+    }
+  ],
+  "checks": {
+    "budget_conservation": true,
+    "nonnegative": true,
+    "gini_identity": true,
+    "frozen_grid_monotonicity": true,
+    "deterministic_replay": true,
+    "row_count": true
+  },
+  "independent": {
+    "commit": "7d0b78c1c0d33266b7bdc4a04af85b99b5597cc7",
+    "blob": "bdc709ce752cfa1fae79b6399e5a1547698d78bd",
+    "implementation": "Node sorted-rank Gini and integer numerators",
+    "rows": 12,
+    "metrics": 60,
+    "max_abs_diff": 0,
+    "tolerance": 1e-12,
+    "pass": true
+  },
+  "limitations": "Fixed incomes, equal weights, flat tax, no behavioral, price, administrative or existing welfare effects; method test only, no external empirical validation, optimal benefit or causal policy conclusion. No data or network costs. No change of MMT first / UBI second paper order.",
+  "next": "After higher priority work, freeze empirical data and eligibility requirements for UBI; do not repeat this pilot unless code/input changes. Add a reviewed handler for next approved calculation, compare baseline and alternative, independent check, save/readback. Do not substitute synthetic for required real data."
+}
