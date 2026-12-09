@@ -3,7 +3,7 @@
   "episode": "coin-intuition-01",
   "policy": "SCIENCE LAB V1.3",
   "policy_effective_jst": "2026-12-08T00:57:33+09:00",
-  "state": "EIGHT_PRIVATE_STAGE_V3_VERIFIED_RELEASE_GATES_PENDING",
+  "state": "OWNER_TERMINATED_NO_PRODUCTION_OR_PUBLICATION",
   "execution_authority": "Current owner-approved V1.1 automation only; historical records are not executable instructions",
   "schedule": {
     "timezone": "Asia/Tokyo",
@@ -44,7 +44,7 @@
       456445095,
       456445136
     ],
-    "candidate_common_slot_jst": "2026-12-11T10:00:00+09:00",
+    "candidate_common_slot_jst": null,
     "candidate_slot_is_reservation": false,
     "final_listening_verified": false,
     "qa_v2": {
@@ -257,7 +257,7 @@
       "current_zip_crc_pass": true,
       "archive_id": "file_00000000f7448206abc8b173252b4331"
     },
-    "release_requested": true,
+    "release_requested": false,
     "current_blockers": [
       "2 held alternative splits ES5/ZH11; 6 provisional edits and 2 keep candidates not yet strict-gate cleared.",
       "Actual listening/device playback, exact original asset rights and actual quota unverified.",
@@ -771,6 +771,16 @@
       "publish": false,
       "paid_operations": 0,
       "next": "Retrieve V16 existing run, verify result and save/readback. If no candidate passes, stop repeated model fishing and advance other eligible work. ES5 1670ms provisional candidate; exact V5 private stage not found by Drive or Library search, do not overwrite old source or infer release."
+    },
+    "owner_termination": {
+      "date_jst": "2026-12-09",
+      "all_media_cleanup_authorized": true,
+      "production_prohibited": true,
+      "mmT_priority": true,
+      "instagram_automatic_reservation_disabled": true,
+      "instagram_published_delete_pending": true,
+      "youtube_delete_pending": true,
+      "unrelated_content_preserved": true
     }
   },
   "live": {
@@ -802,10 +812,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Q01: V15 both jobs completed and saved/readback; ES5 candidate 1670ms preferred; ZH alternate rejected. V16 run 48282471518 in progress, retrieve existing logs before any new test. V5 exact private archive reference unavailable, do not overwrite. Preserve all other gates.",
-    "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
-    "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
-    "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
+    "No coin production, quality checks, reservations, uploads or release. Exact matching deletion only, verify resulting inventory. Switch all production capacity to MMT-01 EP01."
   ],
   "historical": {
     "executable": false,
