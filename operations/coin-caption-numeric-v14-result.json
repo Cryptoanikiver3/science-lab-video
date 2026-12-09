@@ -1,0 +1,460 @@
+{
+  "run_id": 48281180815,
+  "workflow_commit": "76cf17f26698f4b5aeeaf20fae2d0e7290bc2e39",
+  "worker_commit": "3dfce6d17887c64e5c90f514b7a2a7f0f86cafea",
+  "trigger": "manual",
+  "conclusion": "success",
+  "results": [
+    {
+      "job_id": 148223862433,
+      "observed_utc": "2026-12-09T10:27:42.9218228Z",
+      "language": "es",
+      "source_sha256": "1334771f866d5feb079265b187343206684862e187c6cabcfdeaba14cdb147be",
+      "rows": [
+        {
+          "language": "es",
+          "format": "main",
+          "scene": 5,
+          "old_ms": 2902,
+          "cue_start_ms": 0,
+          "cue_end_ms": 5650,
+          "alternatives": [
+            {
+              "split_normalized_chars": 19,
+              "left_chars": 22,
+              "right_chars": 68,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.905579,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 219,
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.979592,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 243,
+                    "left_end_ms": 1480,
+                    "right_start_ms": 1800,
+                    "mid_ms": 1640
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.837209,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 115,
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 140,
+                    "left_end_ms": 1480,
+                    "right_start_ms": 1760,
+                    "mid_ms": 1620
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.747967,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 47,
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 72,
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1760,
+                    "mid_ms": 1630
+                  }
+                }
+              },
+              "status": "hold",
+              "model_interval_gap_ms": 0,
+              "ctc_midpoint_change_ms": 0,
+              "cut_ms": 1670,
+              "max_cps": 17.085427
+            },
+            {
+              "split_normalized_chars": 28,
+              "left_chars": 32,
+              "right_chars": 58,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.905579,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 219,
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2380,
+                    "mid_ms": 2360
+                  },
+                  "whisper": {
+                    "similarity": 0.979592,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 243,
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.837209,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 115,
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2380,
+                    "mid_ms": 2360
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 140,
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.747967,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 47,
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2380,
+                    "mid_ms": 2360
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 72,
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                }
+              },
+              "status": "hold",
+              "model_interval_gap_ms": 20,
+              "ctc_midpoint_change_ms": 0,
+              "cut_ms": 2360,
+              "max_cps": 17.629179
+            },
+            {
+              "split_normalized_chars": 46,
+              "left_chars": 54,
+              "right_chars": 36,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.905579,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 247,
+                    "recognized_chars": 219
+                  },
+                  "whisper": {
+                    "similarity": 0.979592,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 247,
+                    "recognized_chars": 243
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.837209,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 143,
+                    "recognized_chars": 115
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 143,
+                    "recognized_chars": 140
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.747967,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 76,
+                    "recognized_chars": 47
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 76,
+                    "recognized_chars": 72
+                  }
+                }
+              },
+              "status": "hold"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "ctc_sha": "e4c1fba968f49ecc5b3dc62d37643248ce0129a68bd2776df857708d05bbcb3a",
+      "whisper_sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    },
+    {
+      "job_id": 148223862448,
+      "observed_utc": "2026-12-09T10:27:46.8862485Z",
+      "language": "zh",
+      "source_sha256": "d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a",
+      "rows": [
+        {
+          "language": "zh",
+          "format": "main",
+          "scene": 11,
+          "old_ms": 9112,
+          "cue_start_ms": 4150,
+          "cue_end_ms": 14500,
+          "alternatives": [
+            {
+              "split_normalized_chars": 12,
+              "left_chars": 13,
+              "right_chars": 35,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0.895349,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 6860,
+                    "right_start_ms": 7140,
+                    "mid_ms": 7000
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 6920,
+                    "right_start_ms": 7120,
+                    "mid_ms": 7020
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0.895349,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 6860,
+                    "right_start_ms": 7140,
+                    "mid_ms": 7000
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 6920,
+                    "right_start_ms": 7120,
+                    "mid_ms": 7020
+                  }
+                },
+                "target": {
+                  "start_ms": 4150,
+                  "end_ms": 14500,
+                  "ctc": {
+                    "similarity": 0.909091,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "left_end_ms": 6870,
+                    "right_start_ms": 7150,
+                    "mid_ms": 7010
+                  },
+                  "whisper": {
+                    "similarity": 1,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "left_end_ms": 6890,
+                    "right_start_ms": 7130,
+                    "mid_ms": 7010
+                  }
+                }
+              },
+              "status": "hold",
+              "model_interval_gap_ms": 0,
+              "ctc_midpoint_change_ms": 10,
+              "cut_ms": 7000,
+              "max_cps": 4.666667
+            },
+            {
+              "split_normalized_chars": 32,
+              "left_chars": 34,
+              "right_chars": 14,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0.895349,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 10840,
+                    "right_start_ms": 11180,
+                    "mid_ms": 11010
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 10960,
+                    "right_start_ms": 11140,
+                    "mid_ms": 11050
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0.895349,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 10840,
+                    "right_start_ms": 11180,
+                    "mid_ms": 11010
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "left_end_ms": 10960,
+                    "right_start_ms": 11140,
+                    "mid_ms": 11050
+                  }
+                },
+                "target": {
+                  "start_ms": 4150,
+                  "end_ms": 14500,
+                  "ctc": {
+                    "similarity": 0.909091,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "left_end_ms": 10830,
+                    "right_start_ms": 11170,
+                    "mid_ms": 11000
+                  },
+                  "whisper": {
+                    "similarity": 1,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "left_end_ms": 10970,
+                    "right_start_ms": 11170,
+                    "mid_ms": 11070
+                  }
+                }
+              },
+              "status": "hold",
+              "model_interval_gap_ms": 0,
+              "ctc_midpoint_change_ms": 10,
+              "cut_ms": 11010,
+              "max_cps": 4.956268
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "ctc_sha": "40dc8eaaef20377a3ed6bd97b0a61daf10f6499d1f27994f8a0f1ce9cf70cfec",
+      "whisper_sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    }
+  ],
+  "comparisons": [
+    {
+      "language": "es",
+      "source_hash_matches": true,
+      "ctc_hash_matches": true,
+      "whisper_hash_matches": true,
+      "full_whisper_before": 0.899358,
+      "full_whisper_after": 0.979592,
+      "ctc_min": 0.747967,
+      "target_whisper": 0.932432
+    },
+    {
+      "language": "zh",
+      "source_hash_matches": true,
+      "ctc_hash_matches": true,
+      "whisper_hash_matches": true,
+      "full_whisper_before": 0.814371,
+      "full_whisper_after": 0.988372,
+      "ctc_min": 0.895349,
+      "target_whisper": 1
+    }
+  ],
+  "accepted": 0,
+  "held": [
+    "ES5",
+    "ZH11"
+  ],
+  "all_candidates": 5,
+  "overlapping_intervals_all_windows": 3,
+  "nonoverlapping_20ms_gap": 1,
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "patches_applied": 0,
+  "publish": false,
+  "next": "Investigate CTC lexical discrepancy with exact numerical-form and token-boundary diagnosis. Do not repeat identical inference; no lowering threshold. If unavailable, advance independent Q05 research."
+}
