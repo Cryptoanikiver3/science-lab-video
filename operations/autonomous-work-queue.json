@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Read actual private production run 48312304181, not repeat successful synthetic probes. For successful languages retrieve private artifacts before 1-day expiration, preserve privately, inspect receipts and independently verify waveform, actual listening, rights, lexical timing and duration before rendering. No public raw draft or audio. Budget screenshot evidence is point-in-time only; no unbounded reruns. Do not require owner Colab operations. If failed diagnose exact phase, proceed independent research/live work. No publication before quality gates.",
+      "action": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "private_actual_audio_review_queued",
-        "action": "Read actual private production run 48312304181, not repeat successful synthetic probes. For successful languages retrieve private artifacts before 1-day expiration, preserve privately, inspect receipts and independently verify waveform, actual listening, rights, lexical timing and duration before rendering. No public raw draft or audio. Budget screenshot evidence is point-in-time only; no unbounded reruns. Do not require owner Colab operations. If failed diagnose exact phase, proceed independent research/live work. No publication before quality gates.",
+        "status": "private_actual_audio_review_running_independent_qa_ready",
+        "action": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -874,7 +874,7 @@
           "synthetic_fixture_pass": true,
           "actual_audio_generated": false,
           "actual_runtime_verified": false,
-          "owner_launch_required": true,
+          "owner_launch_required": false,
           "paid_operations": 0,
           "publish": false
         },
@@ -942,12 +942,12 @@
             "actual_episode_audio": false
           },
           "private_production": {
-            "status": "actual_audio_review_queued",
+            "status": "actual_audio_review_running",
             "existing_science_repo_visibility": "public",
             "unrelated_private_repo_reuse": false,
             "private_repo_creation_available": false,
             "secret_setup_available": false,
-            "verified_remaining_allowance": false,
+            "verified_remaining_allowance": true,
             "actual_audio_generated": false,
             "planned_repo": "Cryptoanikiver3/science-lab-production",
             "runner_kit_prepared": true,
@@ -976,9 +976,28 @@
             "private_workflow_commit": "0d6a6f8a65ade07ef2b6e20a1954f0fb69ff0582",
             "approval_commit": "dc7cc70f7e12e6e9ed7275002ef86669156593e1",
             "run_id": 48312304181,
-            "run_status": "queued"
+            "run_status": "in_progress",
+            "job_states": {
+              "ja": "in_progress",
+              "en": "queued",
+              "zh": "queued",
+              "es": "queued"
+            },
+            "completed_artifacts": 0,
+            "qa": {
+              "commit": "3ceedd9d3003d00af56d42ae132563003de8fb58",
+              "path": "qa/verify_review.py",
+              "blob_sha": "54458b6bc4cfaea0344f6171776129975f2dfe0b",
+              "fixture_outputs_checked": 8,
+              "fixture_segments_checked": 413,
+              "negative_controls_passed": 2,
+              "actual_artifacts_checked": 0,
+              "listening_verified": false,
+              "lexical_alignment_verified": false,
+              "rights_verified": false
+            }
           },
-          "next": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work."
+          "next": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps."
         }
       },
       "story_registry": {
