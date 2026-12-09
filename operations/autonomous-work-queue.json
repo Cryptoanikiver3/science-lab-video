@@ -151,6 +151,27 @@
       "acceptance": "Versioned executable changes and tests; per-language source/licence and listening evidence, baseline/candidate hashes and metrics, decision and independent readback. No claim of listening or improved quality absent evidence.",
       "reference_status": "user-specified YouTube URL inaccessible via web in initial check; audio not inspected",
       "scope": "ja/en/zh/es; existing narration for new videos, Shorts, narrated Reels and permitted live explanations"
+    },
+    {
+      "id": "Q07",
+      "priority": 7,
+      "status": "ready",
+      "action": "Bounded experiment development fallback only after higher-priority eligible work has been attempted. UBI-01-PILOT-01 already executed; do not rerun unchanged. Next: retrieve authorized public aggregate income/tax/benefit sources for UBI, document units and comparability, freeze a new testable specification, implement a reviewed handler, run actual computation and independent check, then save/readback. If empirical inputs unavailable, record blocker and select a separate approved safe synthetic method test; never label it empirical. Maintain MMT then UBI paper order and first-video/live priorities.",
+      "acceptance": "New executable result with frozen protocol, input provenance/hash, code version, baseline/alternative, bounded execution, independent check, limitations, durable readback. No manual result counts as scheduled; no publishing, private data, payment or hosting changes.",
+      "observed": {
+        "pilot": "research/economics/ubi-01/pilot-01-result.json",
+        "commit": "71c58d45d9097fdb9e9c486e07055332da3803cf",
+        "rows": 12,
+        "independent_metrics": 60,
+        "max_abs_diff": 0,
+        "trigger": "manual",
+        "empirical": false,
+        "publish": false,
+        "runner": "research/engine/experiment-runner-v1.py",
+        "runner_commit": "6cd2694ac5a5aa38151050b22f79d212db42bab1",
+        "verifier": "research/engine/independent-check-v1.mjs",
+        "verifier_commit": "7d0b78c1c0d33266b7bdc4a04af85b99b5597cc7"
+      }
     }
   ],
   "last_reconciled": {
