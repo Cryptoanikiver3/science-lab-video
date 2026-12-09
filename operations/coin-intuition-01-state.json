@@ -659,6 +659,26 @@
       "rights_final": false,
       "publish": false,
       "private_refs": "Task only"
+    },
+    "held_caption_waveform_audit": {
+      "trigger": "manual_new_chat_continuation",
+      "date_jst": "2026-12-09",
+      "result_path": "operations/coin-caption-held-waveform-audit-20261209.json",
+      "result_commit": "a6ada1f0fb89e8c5c59a458911f5b2b05909d0c5",
+      "result_readback_exact": true,
+      "source_stage": "V3, V5 bytes not independently retrieved",
+      "manifest_pairs_matched": 8,
+      "held": [
+        "ES5",
+        "ZH11"
+      ],
+      "es5_preferred_recheck_ms": 1670,
+      "zh11_existing_boundary_preferred_acoustically": true,
+      "patches_applied": 0,
+      "lexical_alignment_verified": false,
+      "actual_listening": false,
+      "publish": false,
+      "next": "Target new recognition of ES5 and ZH11; no duplicate waveform audit, no threshold relaxation; recover latest V5 before changes."
     }
   },
   "live": {
