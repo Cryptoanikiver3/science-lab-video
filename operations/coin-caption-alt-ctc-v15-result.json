@@ -1,0 +1,882 @@
+{
+  "run_id": 48281835606,
+  "conclusion": "success",
+  "worker_commit": "f0134b829e7d4ca666cf84f5313d3c4d8c8047ca",
+  "workflow_commit": "1d3d0aadb642561977abc595e176fd8c68624ab3",
+  "results": [
+    {
+      "job_id": 148226159994,
+      "model": {
+        "language": "es",
+        "id": "carlosdanielhernandezmena/wav2vec2-large-xlsr-53-spanish-ep5-944h",
+        "revision": "29953ade6e739e3b7d9e69e0fefde6dc3e790268",
+        "sha256": "eeb3e86ecd64f9c18f79d35d4d379f34d6e791e6d994efe11fac1eb44f9a9333",
+        "license": "cc-by-4.0"
+      },
+      "language": "es",
+      "source_sha256": "1334771f866d5feb079265b187343206684862e187c6cabcfdeaba14cdb147be",
+      "rows": [
+        {
+          "language": "es",
+          "format": "main",
+          "scene": 5,
+          "old_ms": 2902,
+          "cue_start_ms": 0,
+          "cue_end_ms": 5650,
+          "alternatives": [
+            {
+              "split_normalized_chars": 19,
+              "left_chars": 22,
+              "right_chars": 68,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.979675,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 245,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.96945,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 244,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 1480,
+                    "right_start_ms": 1800,
+                    "mid_ms": 1640
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.975439,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 142,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      }
+                    ],
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 140,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 1480,
+                    "right_start_ms": 1760,
+                    "mid_ms": 1620
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.980132,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 75,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 1500,
+                    "right_start_ms": 1840,
+                    "mid_ms": 1670
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 72,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      }
+                    ],
+                    "left_end_ms": 1480,
+                    "right_start_ms": 1760,
+                    "mid_ms": 1620
+                  }
+                }
+              },
+              "status": "candidate_only",
+              "model_interval_gap_ms": 0,
+              "ctc_midpoint_change_ms": 0,
+              "cut_ms": 1670,
+              "max_cps": 17.085427
+            },
+            {
+              "split_normalized_chars": 28,
+              "left_chars": 32,
+              "right_chars": 58,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.979675,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 245,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2400,
+                    "mid_ms": 2370
+                  },
+                  "whisper": {
+                    "similarity": 0.96945,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 244,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.975439,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 142,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      }
+                    ],
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2400,
+                    "mid_ms": 2370
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 140,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.980132,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 75,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 2340,
+                    "right_start_ms": 2400,
+                    "mid_ms": 2370
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "candidate",
+                    "reference_chars": 76,
+                    "recognized_chars": 72,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      }
+                    ],
+                    "left_end_ms": 2320,
+                    "right_start_ms": 2320,
+                    "mid_ms": 2320
+                  }
+                }
+              },
+              "status": "candidate_only",
+              "model_interval_gap_ms": 20,
+              "ctc_midpoint_change_ms": 0,
+              "cut_ms": 2370,
+              "max_cps": 17.682927
+            },
+            {
+              "split_normalized_chars": 46,
+              "left_chars": 54,
+              "right_chars": 36,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 18950,
+                  "ctc": {
+                    "similarity": 0.979675,
+                    "status": "candidate",
+                    "reference_chars": 247,
+                    "recognized_chars": 245,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 3540,
+                    "right_start_ms": 3660,
+                    "mid_ms": 3600
+                  },
+                  "whisper": {
+                    "similarity": 0.96945,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 247,
+                    "recognized_chars": 244,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ]
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 10950,
+                  "ctc": {
+                    "similarity": 0.975439,
+                    "status": "candidate",
+                    "reference_chars": 143,
+                    "recognized_chars": 142,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "insert",
+                        "ref_chars": 0,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      },
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      }
+                    ],
+                    "left_end_ms": 3540,
+                    "right_start_ms": 3660,
+                    "mid_ms": 3600
+                  },
+                  "whisper": {
+                    "similarity": 0.946996,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 143,
+                    "recognized_chars": 140,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 2
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ]
+                  }
+                },
+                "target": {
+                  "start_ms": 0,
+                  "end_ms": 5650,
+                  "ctc": {
+                    "similarity": 0.980132,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 76,
+                    "recognized_chars": 75,
+                    "edit_spans": [
+                      {
+                        "op": "delete",
+                        "ref_chars": 1,
+                        "got_chars": 0
+                      },
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 0.932432,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 76,
+                    "recognized_chars": 72,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 7,
+                        "got_chars": 3
+                      }
+                    ]
+                  }
+                }
+              },
+              "status": "hold"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "ctc_sha": "eeb3e86ecd64f9c18f79d35d4d379f34d6e791e6d994efe11fac1eb44f9a9333",
+      "whisper_sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    },
+    {
+      "job_id": 148226160460,
+      "model": {
+        "language": "zh",
+        "id": "zainulhakim/240615-wav2vec2-ASR-Chinese",
+        "revision": "df7f9c6c3bba2eb150ebb8498a30e458af74cf16",
+        "sha256": "2cd4a92a863acff5c5ec19184f27c441443cfe5b20d4126acc53a915ec950339",
+        "license": "apache-2.0"
+      },
+      "language": "zh",
+      "source_sha256": "d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a",
+      "rows": [
+        {
+          "language": "zh",
+          "format": "main",
+          "scene": 11,
+          "old_ms": 9112,
+          "cue_start_ms": 4150,
+          "cue_end_ms": 14500,
+          "alternatives": [
+            {
+              "split_normalized_chars": 12,
+              "left_chars": 13,
+              "right_chars": 35,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 86,
+                    "recognized_chars": 336,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 86,
+                        "got_chars": 336
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 6920,
+                    "right_start_ms": 7120,
+                    "mid_ms": 7020
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 86,
+                    "recognized_chars": 336,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 86,
+                        "got_chars": 336
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 6920,
+                    "right_start_ms": 7120,
+                    "mid_ms": 7020
+                  }
+                },
+                "target": {
+                  "start_ms": 4150,
+                  "end_ms": 14500,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 44,
+                    "recognized_chars": 190,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 44,
+                        "got_chars": 190
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 1,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "edit_spans": [],
+                    "left_end_ms": 6890,
+                    "right_start_ms": 7130,
+                    "mid_ms": 7010
+                  }
+                }
+              },
+              "status": "hold"
+            },
+            {
+              "split_normalized_chars": 32,
+              "left_chars": 34,
+              "right_chars": 14,
+              "windows": {
+                "full": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 86,
+                    "recognized_chars": 336,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 86,
+                        "got_chars": 336
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 10960,
+                    "right_start_ms": 11140,
+                    "mid_ms": 11050
+                  }
+                },
+                "adjacent": {
+                  "start_ms": 0,
+                  "end_ms": 21450,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 86,
+                    "recognized_chars": 336,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 86,
+                        "got_chars": 336
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 0.988372,
+                    "status": "candidate",
+                    "reference_chars": 86,
+                    "recognized_chars": 86,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 1,
+                        "got_chars": 1
+                      }
+                    ],
+                    "left_end_ms": 10960,
+                    "right_start_ms": 11140,
+                    "mid_ms": 11050
+                  }
+                },
+                "target": {
+                  "start_ms": 4150,
+                  "end_ms": 14500,
+                  "ctc": {
+                    "similarity": 0,
+                    "status": "unresolved_anchor",
+                    "reference_chars": 44,
+                    "recognized_chars": 190,
+                    "edit_spans": [
+                      {
+                        "op": "replace",
+                        "ref_chars": 44,
+                        "got_chars": 190
+                      }
+                    ]
+                  },
+                  "whisper": {
+                    "similarity": 1,
+                    "status": "candidate",
+                    "reference_chars": 44,
+                    "recognized_chars": 44,
+                    "edit_spans": [],
+                    "left_end_ms": 10970,
+                    "right_start_ms": 11170,
+                    "mid_ms": 11070
+                  }
+                }
+              },
+              "status": "hold"
+            }
+          ]
+        }
+      ],
+      "count": 1,
+      "ctc_sha": "2cd4a92a863acff5c5ec19184f27c441443cfe5b20d4126acc53a915ec950339",
+      "whisper_sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false
+    }
+  ],
+  "comparisons": [
+    {
+      "language": "es",
+      "source_match": true,
+      "whisper_hash_match": true,
+      "alternate_ctc_hash_differs": true,
+      "model_hash_match": true,
+      "old_min_ctc": 0.747967,
+      "new_min_ctc": 0.975439,
+      "candidates": [
+        {
+          "split": 19,
+          "cut": 1670
+        },
+        {
+          "split": 28,
+          "cut": 2370
+        }
+      ]
+    },
+    {
+      "language": "zh",
+      "source_match": true,
+      "whisper_hash_match": true,
+      "alternate_ctc_hash_differs": true,
+      "model_hash_match": true,
+      "old_min_ctc": 0.895349,
+      "new_min_ctc": 0,
+      "candidates": []
+    }
+  ],
+  "preferred_es5": {
+    "split": 19,
+    "cut_ms": 1670,
+    "reason": "zero interval gap, CTC stable across 3 windows, earlier V3 waveform audit supports lower 100/200ms RMS than 2370 alternative proximity; provisional only"
+  },
+  "zh11": "Alternate model produced zero character similarity; reject for character-level task, cause not yet verified.",
+  "candidates": 2,
+  "cases_with_candidates": 1,
+  "patches_applied": 0,
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "publish": false
+}
