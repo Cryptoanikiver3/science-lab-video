@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Owner supplied current billing evidence and approved Kurono. Bounded private real synthesis run 48428031464 is already in progress (JA105+7 and ZH7); retrieve its job states and preserve any completed artifacts to owner-only Drive before one-day expiry, independently verify exact kit, actual audio and receipts, then merge ZH preserving 70 original utterances and Shorts, measure duration and integrate. Do NOT launch a duplicate job. No paid work or budget change. If failed identify exact cause and re-evaluate current cost gate before any retry. Maintain all quality and simultaneous 8-video release gates; no coin work.",
+      "action": "Real synthesis run 48428031464 succeeded both jobs; JA actual 105+7 verified and preserved; main 648.624s, short 28.6707s below target, extend with suitable actual main excerpt or non-padding CTA without new synthesis. ZH actual extension merged, original 70 PCM preserved, main narration 625.23s, V5 review video 634.25s 720p24fps 36 scenes, full decode and 8 frame/5 audio sample checks passed; preserve latest. Private exact asset locators in task. Next render JA using approved existing V3 scenes and opening A, fix short duration, visual/lexical/listening/rights and fixed channel quota gates; no duplicate synthesis or budget change. Publish all 8 only when gates pass. No coin work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Owner supplied current billing evidence and approved Kurono. Bounded private real synthesis run 48428031464 is already in progress (JA105+7 and ZH7); retrieve its job states and preserve any completed artifacts to owner-only Drive before one-day expiry, independently verify exact kit, actual audio and receipts, then merge ZH preserving 70 original utterances and Shorts, measure duration and integrate. Do NOT launch a duplicate job. No paid work or budget change. If failed identify exact cause and re-evaluate current cost gate before any retry. Maintain all quality and simultaneous 8-video release gates; no coin work.",
+        "action": "Real synthesis run 48428031464 succeeded both jobs; JA actual 105+7 verified and preserved; main 648.624s, short 28.6707s below target, extend with suitable actual main excerpt or non-padding CTA without new synthesis. ZH actual extension merged, original 70 PCM preserved, main narration 625.23s, V5 review video 634.25s 720p24fps 36 scenes, full decode and 8 frame/5 audio sample checks passed; preserve latest. Private exact asset locators in task. Next render JA using approved existing V3 scenes and opening A, fix short duration, visual/lexical/listening/rights and fixed channel quota gates; no duplicate synthesis or budget change. Publish all 8 only when gates pass. No coin work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1209,14 +1209,44 @@
             "ja": 148746824592,
             "zh": 148746825020
           },
-          "status": "in_progress",
+          "status": "completed_success_both",
           "approval_and_private_kit_pass_both": true,
           "max_jobs": 2,
           "max_minutes_each": 25,
           "max_artifact_bytes_each": 64000000,
           "retention_days": 1,
           "additional_budget_usd": 0,
-          "actual_audio_verified": false,
+          "actual_audio_verified": true,
+          "publish": false,
+          "ja": {
+            "main_seconds": 648.624,
+            "short_seconds": 28.670666666666666,
+            "segments_verified": 112,
+            "private_sha256": "023e5542348b274590f1fbdce1eba54783d3eca4387511d44dfe3d81f2fd8a4d",
+            "short_duration_in_target": false
+          },
+          "zh": {
+            "addition_seconds": 98.255,
+            "merged_seconds": 625.23,
+            "base_pcm_preserved": 70,
+            "short_files_preserved": 3,
+            "merged_sha256": "8f1cd83e58476528d5848c4a44f9775b2391703cb9d13aef654f61beb2d8a839",
+            "duration_in_target": true
+          }
+        },
+        "zh_main_v5": {
+          "video_seconds": 634.25,
+          "audio_track_seconds": 634.232,
+          "scene_count": 36,
+          "utterances": 77,
+          "resolution": "1280x720",
+          "fps": 24,
+          "decode_pass": true,
+          "frame_samples_checked": 8,
+          "audio_samples_checked": 5,
+          "min_audio_correlation": 0.9998494175858909,
+          "private_bundle_sha256": "b2c773f18e0b098c6940958037524daaa878e6e8f97a53bf76f96262ce2c0d3d",
+          "actual_listening": false,
           "publish": false
         }
       },
