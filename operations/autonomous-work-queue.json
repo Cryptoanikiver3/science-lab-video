@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Highest priority MMT-01: produce EP01 4 language main and Shorts from verified research and private draft, actual media creation and QC, then synchronized upload/reservation after all gates. Continue scientific Q05 source/structural parameter work in parallel; preserve negative V13a findings and causal limitations. No coin production. No paid operations.",
+      "action": "Highest priority MMT-01 EP01: generate 4-language mains of approximately 10–20 minutes each and independent original 30–60 second vertical Shorts with their own scripts, narration, scenes and captions (not main excerpts). Maintain shared evidence and scientific limits; only qualified synchronized release. Continue independent research and live verification; no coin production or paid operations.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,13 +764,22 @@
       },
       "publication_acceleration": {
         "status": "draft_created_verified",
-        "action": "Parallelize MMT EP01 production and research. Private operating specification appended with four-language Shorts drafts, main outline and V13a factual research summary; generate complete 4-language main scripts, matched shorts, original/localized visuals, approved licensed audio and subtitles, verify all release gates and exact channel/status readback before common reservation. Do not wait for full paper or repeated coin ASR. Earliest 12/11 10 JST only conditional candidate, not promised or booked; preserve existing confirmed reservations. Live independently require verified no-extra-cost host and viewer-side playback, otherwise honest recorded real computation.",
+        "action": "Write complete localized scripts; independent original Shorts; produce approved licensed narration and visuals; measure actual duration, no padding; verify audio, captions, rights, channel identities and quota; synchronized release after gates. Earliest 12/11 10 JST is conditional only.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
         "publish": false,
         "priority": "highest",
-        "coin_terminated": true
+        "coin_terminated": true,
+        "main_minutes": [
+          10,
+          20
+        ],
+        "short_seconds": [
+          30,
+          60
+        ],
+        "short_format": "independent_original_not_excerpt"
       }
     },
     {
@@ -906,7 +915,24 @@
     "coin_intuition_01": "terminated_no_new_production_or_publication",
     "mmT": "highest priority",
     "old_coin_slot": "withdrawn",
-    "mmt_slot": "2026-12-11T10:00:00+09:00 conditional only"
+    "mmt_slot": "2026-12-11T10:00:00+09:00 conditional only",
+    "latest_video_format": {
+      "main_minutes": [
+        10,
+        20
+      ],
+      "shorts": "original independent scenes, script, narration and captions; not excerpts",
+      "languages": [
+        "ja",
+        "en",
+        "zh",
+        "es"
+      ],
+      "short_seconds": [
+        30,
+        60
+      ]
+    }
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
