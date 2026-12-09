@@ -1,0 +1,83 @@
+name: MMT audio runtime smoke (public synthetic text only)
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-audio-runtime-smoke-v1.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-audio-runtime-smoke-v1
+  cancel-in-progress: false
+jobs:
+  public-test:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 18
+    steps:
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Japanese synthetic smoke
+        shell: bash
+        run: |
+          set -euo pipefail
+          image=ghcr.io/voicevox/voicevox_engine:cpu-0.26.2
+          docker pull "$image"
+          docker image inspect "$image" --format '{{json .RepoDigests}}'
+          docker run -d --rm --name mmt-smoke -p 127.0.0.1:50021:50021 "$image"
+          for n in $(seq 1 90); do
+            if curl -fsS http://127.0.0.1:50021/version; then break; fi
+            sleep 2
+          done
+          python - <<'PY'
+          import urllib.request as u, urllib.parse as p, json, io, wave, hashlib, math, struct
+          base='http://127.0.0.1:50021/'
+          def get(path): return json.load(u.urlopen(base+path,timeout=30))
+          speakers=get('speakers')
+          sid=next(s['id'] for v in speakers if v['name']=='春日部つむぎ' for s in v['styles'] if s['name']=='ノーマル')
+          req=u.Request(base+'audio_query?'+p.urlencode({'text':'これは音声合成の動作確認です。','speaker':sid}),data=b'',method='POST')
+          q=json.load(u.urlopen(req,timeout=60))
+          q.update(speedScale=0.96,pitchScale=0, intonationScale=1,outputSamplingRate=24000,outputStereo=False)
+          req=u.Request(base+'synthesis?'+p.urlencode({'speaker':sid}),data=json.dumps(q).encode(),headers={'Content-Type':'application/json'},method='POST')
+          b=u.urlopen(req,timeout=120).read()
+          with wave.open(io.BytesIO(b)) as f:
+              n=f.getnframes(); rate=f.getframerate(); raw=f.readframes(n)
+              assert f.getsampwidth()==2 and f.getnchannels()==1
+          samples=struct.unpack('<'+'h'*(len(raw)//2),raw)
+          rms=math.sqrt(sum(x*x for x in samples)/len(samples))/32768
+          assert 0.2<n/rate<30 and rms>0.001
+          print(json.dumps({'language':'ja','engine':get('version'),'speaker_id':sid,'seconds':n/rate,'rms':rms,'wav_sha256':hashlib.sha256(b).hexdigest(),'synthetic_text_only':True,'pass':True}))
+          PY
+      - name: Stop Japanese runtime
+        if: always()
+        run: docker stop mmt-smoke || true
+      - name: Install Kokoro CPU
+        if: always()
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y espeak-ng
+          python -m pip install --index-url https://download.pytorch.org/whl/cpu torch
+          python -m pip install 'kokoro==0.9.4' 'misaki[zh]' soundfile
+      - name: Three language synthetic smoke
+        if: always()
+        run: |
+          python - <<'PY'
+          import json, hashlib, numpy as np, io, soundfile as sf
+          from kokoro import KPipeline
+          from importlib.metadata import version
+          cases=[('en','a','af_heart','This is a short speech synthesis test.'),('zh','z','zf_xiaoxiao','这是一段语音合成测试。'),('es','e','ef_dora','Esta es una prueba de síntesis de voz.')]
+          failed=[]
+          for lang,code,voice,txt in cases:
+              try:
+                  pipe=KPipeline(lang_code=code,repo_id='hexgrad/Kokoro-82M',device='cpu')
+                  chunks=[np.asarray(a,dtype=np.float32) for _,_,a in pipe(txt,voice=voice,speed=0.95) if a is not None]
+                  a=np.concatenate(chunks); seconds=len(a)/24000
+                  assert np.isfinite(a).all() and .2<seconds<30
+                  rms=float(np.sqrt(np.mean(a*a))); assert rms>.001
+                  b=io.BytesIO(); sf.write(b,a,24000,format='WAV',subtype='PCM_16')
+                  print(json.dumps({'language':lang,'engine':version('kokoro'),'voice':voice,'seconds':seconds,'rms':rms,'wav_sha256':hashlib.sha256(b.getvalue()).hexdigest(),'synthetic_text_only':True,'pass':True}),flush=True)
+              except Exception as exc:
+                  failed.append(lang); print(json.dumps({'language':lang,'pass':False,'error_type':type(exc).__name__}),flush=True)
+          assert not failed, failed
+          PY
