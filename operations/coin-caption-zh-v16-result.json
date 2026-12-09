@@ -1,0 +1,488 @@
+{
+  "run_id": 48282471518,
+  "job_id": 148228379289,
+  "conclusion": "success",
+  "model": {
+    "language": "zh",
+    "id": "jonatasgrosman/wav2vec2-large-xlsr-53-chinese-zh-cn",
+    "revision": "87ddee02b32f2fd3e11780d308efbd9bffa7342d",
+    "sha256": "30cb9fb8c9e2f6b8782bd115fcdd206cbbb9e390cfbf78e56450005fb2d537c3",
+    "license": "apache-2.0"
+  },
+  "vocab": {
+    "han_tokens": 3439,
+    "vocab_size": 3503
+  },
+  "result": {
+    "language": "zh",
+    "source_sha256": "d1daf0b7a03be4148273b5e2b67c1357ad09a99a80eec33e3cf11a2e32986b8a",
+    "rows": [
+      {
+        "language": "zh",
+        "format": "main",
+        "scene": 11,
+        "old_ms": 9112,
+        "cue_start_ms": 4150,
+        "cue_end_ms": 14500,
+        "alternatives": [
+          {
+            "split_normalized_chars": 12,
+            "left_chars": 13,
+            "right_chars": 35,
+            "windows": {
+              "full": {
+                "start_ms": 0,
+                "end_ms": 21450,
+                "ctc": {
+                  "similarity": 0.877193,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 85,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "delete",
+                      "ref_chars": 1,
+                      "got_chars": 0
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 2,
+                      "got_chars": 2
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 6800,
+                  "right_start_ms": 7100,
+                  "mid_ms": 6950
+                },
+                "whisper": {
+                  "similarity": 0.988372,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 86,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 6920,
+                  "right_start_ms": 7120,
+                  "mid_ms": 7020
+                }
+              },
+              "adjacent": {
+                "start_ms": 0,
+                "end_ms": 21450,
+                "ctc": {
+                  "similarity": 0.877193,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 85,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "delete",
+                      "ref_chars": 1,
+                      "got_chars": 0
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 2,
+                      "got_chars": 2
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 6800,
+                  "right_start_ms": 7100,
+                  "mid_ms": 6950
+                },
+                "whisper": {
+                  "similarity": 0.988372,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 86,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 6920,
+                  "right_start_ms": 7120,
+                  "mid_ms": 7020
+                }
+              },
+              "target": {
+                "start_ms": 4150,
+                "end_ms": 14500,
+                "ctc": {
+                  "similarity": 0.863636,
+                  "status": "candidate",
+                  "reference_chars": 44,
+                  "recognized_chars": 44,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 6790,
+                  "right_start_ms": 7110,
+                  "mid_ms": 6950
+                },
+                "whisper": {
+                  "similarity": 1,
+                  "status": "candidate",
+                  "reference_chars": 44,
+                  "recognized_chars": 44,
+                  "edit_spans": [],
+                  "left_end_ms": 6910,
+                  "right_start_ms": 7130,
+                  "mid_ms": 7020
+                }
+              }
+            },
+            "status": "hold",
+            "model_interval_gap_ms": 0,
+            "ctc_midpoint_change_ms": 0,
+            "cut_ms": 6950,
+            "max_cps": 4.642857
+          },
+          {
+            "split_normalized_chars": 32,
+            "left_chars": 34,
+            "right_chars": 14,
+            "windows": {
+              "full": {
+                "start_ms": 0,
+                "end_ms": 21450,
+                "ctc": {
+                  "similarity": 0.877193,
+                  "status": "unresolved_anchor",
+                  "reference_chars": 86,
+                  "recognized_chars": 85,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "delete",
+                      "ref_chars": 1,
+                      "got_chars": 0
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 2,
+                      "got_chars": 2
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ]
+                },
+                "whisper": {
+                  "similarity": 0.988372,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 86,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 10960,
+                  "right_start_ms": 11160,
+                  "mid_ms": 11060
+                }
+              },
+              "adjacent": {
+                "start_ms": 0,
+                "end_ms": 21450,
+                "ctc": {
+                  "similarity": 0.877193,
+                  "status": "unresolved_anchor",
+                  "reference_chars": 86,
+                  "recognized_chars": 85,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "delete",
+                      "ref_chars": 1,
+                      "got_chars": 0
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 2,
+                      "got_chars": 2
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ]
+                },
+                "whisper": {
+                  "similarity": 0.988372,
+                  "status": "candidate",
+                  "reference_chars": 86,
+                  "recognized_chars": 86,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ],
+                  "left_end_ms": 10960,
+                  "right_start_ms": 11160,
+                  "mid_ms": 11060
+                }
+              },
+              "target": {
+                "start_ms": 4150,
+                "end_ms": 14500,
+                "ctc": {
+                  "similarity": 0.863636,
+                  "status": "unresolved_anchor",
+                  "reference_chars": 44,
+                  "recognized_chars": 44,
+                  "edit_spans": [
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    },
+                    {
+                      "op": "replace",
+                      "ref_chars": 1,
+                      "got_chars": 1
+                    }
+                  ]
+                },
+                "whisper": {
+                  "similarity": 1,
+                  "status": "candidate",
+                  "reference_chars": 44,
+                  "recognized_chars": 44,
+                  "edit_spans": [],
+                  "left_end_ms": 10970,
+                  "right_start_ms": 11170,
+                  "mid_ms": 11070
+                }
+              }
+            },
+            "status": "hold"
+          }
+        ]
+      }
+    ],
+    "count": 1,
+    "ctc_sha": "30cb9fb8c9e2f6b8782bd115fcdd206cbbb9e390cfbf78e56450005fb2d537c3",
+    "whisper_sha": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+    "actual_listening": false,
+    "lexical_alignment_verified": false,
+    "publish": false
+  },
+  "candidate_count": 0,
+  "decision": "No candidate passed; do not perform more unchanged model screening. Preserve coin assets for possible later restoration. No actual patch or publication.",
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "publish": false
+}
