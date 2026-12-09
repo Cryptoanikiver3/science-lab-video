@@ -1,0 +1,67 @@
+name: MMT release read-only gate 2026-12-10
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-release-readonly-20261210.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-release-readonly-20261210
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify fixed-channel identity and live read permission only
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          python3 live-v2/four_channel_oauth.py selftest
+          python3 live-v2/four_channel_operations_audit.py selftest
+          python3 - <<'PY'
+          import os,sys,json,datetime
+          from urllib.error import HTTPError
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlencode
+          sys.path.insert(0,'live-v2')
+          import four_channel_oauth as auth
+          from four_channel_operations_audit import EXPECTED,fixed_auth,get,safe_error
+          out={'utc':datetime.datetime.now(datetime.timezone.utc).isoformat(),'channels':{},'live':{},'writes':0,'quota_remaining':None,'publish':False}
+          for lang in EXPECTED:
+              row={'identity_verified':False,'inventory_read_verified':False}
+              out['channels'][lang]=row
+              try:
+                  channel,token=fixed_auth(lang,os.environ.get(auth.SECRET_NAMES[lang],''))
+                  row['identity_verified']=True
+                  result=get('channels',token,part='id,statistics',mine='true')
+                  assert [x.get('id') for x in result.get('items',[])]==[channel] and not result.get('nextPageToken')
+                  row['inventory_read_verified']=True
+              except Exception as e:
+                  row['error']=safe_error(e)
+                  continue
+              if lang=='ja':
+                  for endpoint in ('liveBroadcasts','liveStreams'):
+                      try:
+                          url='https://youtube.googleapis.com/youtube/v3/'+endpoint+'?'+urlencode({'part':'id,status','mine':'true','maxResults':50})
+                          with urlopen(Request(url,headers={'Authorization':'Bearer '+token,'Accept':'application/json'}),timeout=20) as r:
+                              response=json.load(r)
+                          out['live'][endpoint]={'read_verified':True,'items':len(response.get('items',[]))}
+                      except HTTPError as e:
+                          try:
+                              reasons=[v.get('reason') for v in json.load(e).get('error',{}).get('errors',[])]
+                              allowed={'liveStreamingNotEnabled','livePermissionBlocked','insufficientPermissions','quotaExceeded','forbidden','rateLimitExceeded','dailyLimitExceeded','invalidCredentials'}
+                              reason=next((v for v in reasons if v in allowed),'unknown')
+                          except Exception: reason='unknown'
+                          out['live'][endpoint]={'read_verified':False,'http_status':e.code,'reason':reason}
+                      except Exception:
+                          out['live'][endpoint]={'read_verified':False,'reason':'unverified'}
+          print('MMT_RELEASE_READONLY '+json.dumps(out),flush=True)
+          PY
