@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "MMT EP01: Japanese male comparison samples already generated and independently retrieved; do not regenerate. Await owner selection A/B before full JA synthesis. In parallel prioritize ZH extension using saved private preparation kit and 7 added utterances after zh-main-043; preserve original 70 segments, check current zero-cost allowance before real synthesis, verify duration 600–1200s excluding opening, exact unchanged PCM, captions and visual integration. Private exact input locators retained in automation only. If no verified current allowance, do not launch; proceed with independent eligible QA or research/live tasks. Preserve V4 overseas previews, approved A opening, all release gates and synchronized 8-video publication. 12/10 09:00 JST target only; report actual status if missed.",
+      "action": "MMT EP01: Owner formally approved A / Kurono Takehiro as Japanese narrator on 2026-12-10 JST. No further voice selection or comparison required. Use existing private preparation kit for JA main 105 utterances and Shorts 7; preserve accepted reading and editorial corrections. Verify current no-extra-cost allowance before any private runner; only bounded real synthesis, independent audio checks, actual duration and final AV integration. In parallel ZH extension 7 utterances after zh-main-043; preserve original 70 PCM segments, verify 600–1200s narration excluding opening, captions and visuals. Reuse approved A opening and overseas V4 review materials. Maintain rights, listening, quality, quota, fixed four channels, synchronized 8-video release. No paid jobs, no coin production, no old female repair. If billing unverified, proceed with offline preparation and independent eligible tasks; report precise blocker.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "male_comparison_samples_verified_owner_selection_pending_zh_kit_metadata_verified",
-        "action": "MMT EP01: Japanese male comparison samples already generated and independently retrieved; do not regenerate. Await owner selection A/B before full JA synthesis. In parallel prioritize ZH extension using saved private preparation kit and 7 added utterances after zh-main-043; preserve original 70 segments, check current zero-cost allowance before real synthesis, verify duration 600–1200s excluding opening, exact unchanged PCM, captions and visual integration. Private exact input locators retained in automation only. If no verified current allowance, do not launch; proceed with independent eligible QA or research/live tasks. Preserve V4 overseas previews, approved A opening, all release gates and synchronized 8-video publication. 12/10 09:00 JST target only; report actual status if missed.",
+        "status": "ja_kurono_owner_approved_real_synthesis_pending",
+        "action": "MMT EP01: Owner formally approved A / Kurono Takehiro as Japanese narrator on 2026-12-10 JST. No further voice selection or comparison required. Use existing private preparation kit for JA main 105 utterances and Shorts 7; preserve accepted reading and editorial corrections. Verify current no-extra-cost allowance before any private runner; only bounded real synthesis, independent audio checks, actual duration and final AV integration. In parallel ZH extension 7 utterances after zh-main-043; preserve original 70 PCM segments, verify 600–1200s narration excluding opening, captions and visuals. Reuse approved A opening and overseas V4 review materials. Maintain rights, listening, quality, quota, fixed four channels, synchronized 8-video release. No paid jobs, no coin production, no old female repair. If billing unverified, proceed with offline preparation and independent eligible tasks; report precise blocker.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1149,7 +1149,9 @@
             "job": 148725372274,
             "conclusion": "success",
             "two_mp3_readback": true,
-            "owner_approval": false
+            "owner_approval": true,
+            "selected": "A_Kurono_Takehiro",
+            "approval_date_jst": "2026-12-10"
           },
           "zh_extension": {
             "input_metadata_sha_matches": 2,
@@ -1335,7 +1337,7 @@
       "live": "publish real calculation when authorized free production runtime and actual viewer playback are verified; do not wait for paper completion",
       "localization": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently."
     },
-    "ja_narration": "male; owner voice approval required; preserve accepted pronunciation and editorial corrections; female draft private only",
+    "ja_narration": "A / Kurono Takehiro officially approved by owner, 2026-12-10 JST; no recurring voice approval for same speaker; preserve editorial corrections; female draft private only",
     "overseas_voice": "unchanged",
     "opening": "approved A"
   },
