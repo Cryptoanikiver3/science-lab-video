@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work.",
+      "action": "Private runner kit port fixture 8/8, 413 segments, private source preserved. Await one-time private repo creation and billing evidence; no Colab retries or public source. Before any actual execution inspect repo visibility and budget. See private operating spec for kit reference. Advance eligible MMT research/live work independently.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "github_actions_four_language_synthetic_runtime_passed_private_production_blocked",
-        "action": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work.",
+        "status": "private_runner_port_fixture_passed_pending_owner_repo_and_budget",
+        "action": "Private runner kit port fixture 8/8, 413 segments, private source preserved. Await one-time private repo creation and billing evidence; no Colab retries or public source. Before any actual execution inspect repo visibility and budget. See private operating spec for kit reference. Advance eligible MMT research/live work independently.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -948,7 +948,20 @@
             "private_repo_creation_available": false,
             "secret_setup_available": false,
             "verified_remaining_allowance": false,
-            "actual_audio_generated": false
+            "actual_audio_generated": false,
+            "planned_repo": "Cryptoanikiver3/science-lab-production",
+            "runner_kit_prepared": true,
+            "kit_sha256": "67b3c0db06740a71abe886bf4584a9b44f6882ba9a8a49400f8d4c326452062b",
+            "source_sha256": "e7c8c938e8e458e65f5a18be9c9c32baad2c2afe93af71ebc44e1effc45ad84e",
+            "fixture_outputs": 8,
+            "fixture_segments": 413,
+            "private_kit_saved": true,
+            "actual_production_run": false,
+            "timeout_per_job_minutes": 25,
+            "max_jobs": 4,
+            "automatic_schedule": false,
+            "gate": "private exact repository and explicit ZERO_COST_APPROVED latch after actual billing verification; latch not billing control",
+            "next_owner_step": "Create empty private science-lab-production repository under existing GitHub account Cryptoanikiver3 with README; allow connector access if required. Do not upload source until private access verified. Check remaining allowance and enforced zero additional charge before launch."
           },
           "next": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work."
         }
