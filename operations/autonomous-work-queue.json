@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "First release priority. V12 full/adjacent scene audit completed, 4 ES shifts corroborated by both models but old cuts lower energy; 2 keep candidates, 4 held remain. Do not rerun unchanged. Next, generate alternative split candidates at natural word/phrase boundaries, preserve exact normalized complete text, test both models with local original audio and actual staged cue ranges and readability; do not force timing or lower strict gate. V4 remains provisional and V3 fallback. Seek actual listening evidence or authorized private review. Exact source rights and actual quota unresolved.",
+      "action": "Use provisional private V5 stage, preserve V4 fallback and accepted Japanese V3. Four held cases screened via 13 natural alternative splits, 3 candidates, 2 applied provisionally. EN7 new cut lower energy, ES7 new cut higher energy: keep explicit conflicting evidence. ES5 and ZH11 remain held; no repeat unchanged model tests. For these two, investigate actual source text discrepancies (numbers, punctuation and TTS pronunciation) with authorized local evidence, or use verified sentence-level segmentation or a new independent ASR if feasible. Actual listening/rights/real project quota and formal uploads still required. Prioritize first release without weakening gate.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -499,14 +499,72 @@
         "actual_listening": false,
         "lexical_alignment_verified": false,
         "publish": false
+      },
+      "resplit_v13": {
+        "trigger": "manual",
+        "run": 48251813133,
+        "jobs": {
+          "en": 148123785049,
+          "es": 148123785337,
+          "zh": 148123785494
+        },
+        "worker_commit": "0019fbcd038042da3be34a4167cd2751cedfa299",
+        "workflow_commit": "4dabb9d9b41f0ab0ad00b773aaa44f99a6d81111",
+        "result_commit": "48afca7236380bafddff67bcd0dac669bfcec0cd",
+        "conclusion": "success",
+        "alternatives_tested": 13,
+        "candidate_only": 3,
+        "cases_with_candidate": 2,
+        "applied_provisional": 2,
+        "held": [
+          "ES5",
+          "ZH11"
+        ],
+        "prior_timing_candidates_still_provisional": 4,
+        "prior_keep_candidates": 2,
+        "patches": [
+          {
+            "lang": "en",
+            "scene": 7,
+            "delta_ms": 1357,
+            "model_gap_ms": 0,
+            "source_final_corr": 0.9999679240214915,
+            "old_rms": 0.007693086450485527,
+            "new_rms": 0.0012689034616023263
+          },
+          {
+            "lang": "es",
+            "scene": 7,
+            "delta_ms": -50,
+            "model_gap_ms": 60,
+            "source_final_corr": 0.9999991724393998,
+            "old_rms": 0.00540165723270321,
+            "new_rms": 0.021075787774027775
+          }
+        ],
+        "max_cps": 16.617211,
+        "max_line_chars": 42,
+        "max_lines": 2,
+        "all_video_hashes_unchanged": 8,
+        "all_punctuation_and_words_preserved": true,
+        "cues": 360,
+        "entries": 29,
+        "zip_crc_verified": true,
+        "drive_sha_verified": true,
+        "owner_only": true,
+        "actual_listening": false,
+        "lexical_alignment_verified": false,
+        "rights_final": false,
+        "publish": false,
+        "private_refs": "Task only"
       }
     },
     {
       "id": "Q02",
       "priority": 2,
       "status": "blocked",
-      "action": "Use V4 private candidate caption staging, fixed eight media hashes; preserve V3 fallback and existing six legacy private videos. No new upload until release gates pass.",
-      "blocked_on": "Context audit completed; 4 held and 4 provisional shifts plus 2 keeps remain strict-gate unverified. Actual listening, rights, account quota, final processing and reservation remain pending.",
+      "action": "Use V5 private provisional caption candidate, fixed eight video hashes, preserve existing trial uploads; all release gates required before formal uploads and common reservation.",
+      "blocked_on": "2 held alternative splits; 6 provisional edits and 2 keep candidates still require strict lexical and listening verification; rights, device playback and actual project quota unresolved. Formal uploads and reservation not executed.",
       "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required.",
       "inventory_v1": {
         "trigger": "manual finite read-only verification",
@@ -753,11 +811,11 @@
     "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
   },
   "last_manual_execution": {
-    "selected": "Q01/Q02",
-    "result": "V12 completed 3/3 context jobs, 10 cases; 4 timing shifts context-corroborated but old acoustic cuts quieter; no new patch. Official granular quota budget recorded. Private energy audit verified.",
+    "selected": "Q01",
+    "result": "V13 completed 3/3, 13 alternatives tested, 3 candidates across two cases. V5 private candidate created with 2 resplits, all 8 video hashes and complete punctuation/word sequences unchanged, 360 cues, Drive readback verified. Two held remain; ES new cut higher RMS, no strict clearance.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "First release priority. V12 full/adjacent scene audit completed, 4 ES shifts corroborated by both models but old cuts lower energy; 2 keep candidates, 4 held remain. Do not rerun unchanged. Next, generate alternative split candidates at natural word/phrase boundaries, preserve exact normalized complete text, test both models with local original audio and actual staged cue ranges and readability; do not force timing or lower strict gate. V4 remains provisional and V3 fallback. Seek actual listening evidence or authorized private review. Exact source rights and actual quota unresolved."
+    "next": "Use provisional private V5 stage, preserve V4 fallback and accepted Japanese V3. Four held cases screened via 13 natural alternative splits, 3 candidates, 2 applied provisionally. EN7 new cut lower energy, ES7 new cut higher energy: keep explicit conflicting evidence. ES5 and ZH11 remain held; no repeat unchanged model tests. For these two, investigate actual source text discrepancies (numbers, punctuation and TTS pronunciation) with authorized local evidence, or use verified sentence-level segmentation or a new independent ASR if feasible. Actual listening/rights/real project quota and formal uploads still required. Prioritize first release without weakening gate."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
