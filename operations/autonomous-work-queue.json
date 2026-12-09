@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates.",
+      "action": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -118,6 +118,22 @@
         "scope": "Text-only correction candidates on original Japanese SRT, not latest V11. Rebase onto current verified SRT before accepting; real lexical alignment and listening remain open. Candidate archive is private; retrieve using authorized task references. No automatic publication; advisory readiness only.",
         "publish": false,
         "next": "Restore V11, rebase two candidate repairs with exact cue preconditions; verify affected word timing and regression. For six timing residuals and nine unresolved anchors, require new independent alignment evidence; do not lower thresholds simply to close. Missing genuine listening or rights/quota evidence keeps release blocked."
+      },
+      "avqc_v2": {
+        "result_path": "operations/avqc-v2-rebase-result-20261209.json",
+        "result_commit": "9233625119f2030c765c0c69abe700835df68a19",
+        "blob": "a1c8ade33730055d37ead7a8d21ab60db9a80b03",
+        "trigger": "manual",
+        "v11_exact_hash_matches": 3,
+        "timing_patches_preserved": 21,
+        "word_split_candidates_integrated": 2,
+        "media_hashes_verified": 8,
+        "caption_nonoverlap_verified": 8,
+        "metadata_caption_hashes_verified": 8,
+        "candidate_sha256": "28e7cc7d56103aacd841d4c6a5a77dc09032b8b20f275ae924a60b11613e3b6c",
+        "publish": false,
+        "scheduled_access_verified": false,
+        "next": "Retrieve private V2 candidate by exact hash using saved task references or authorized storage. Do not require missing V11 archive if its SRT reconstruction evidence matches. Next targeted actual work: 6 timing residuals and 9 unresolved anchors; independently verify 2 repaired Japanese lexical boundaries. No repeat old reconstruction, no inferred listening, no release until all gates pass. If blocked, record concrete attempted tool/error and advance Q05/Q06/Q07 in same invocation."
       }
     },
     {
