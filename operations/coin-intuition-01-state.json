@@ -259,10 +259,9 @@
     },
     "release_requested": true,
     "current_blockers": [
-      "10 non-Japanese boundaries (EN 2, ZH 1, ES 7); strict lexical alignment not cleared. Old JA boundaries superseded.",
-      "Actual listening and iPhone playback not independently verified; owner accepted current Japanese V3 without further editorial changes.",
-      "Exact asset/model provenance and actual quota remain unverified.",
-      "Private YouTube upload, platform processing and common reservation not performed."
+      "4 unresolved/conflicting boundaries plus final verification of 4 candidate shifts and 2 keep candidates; strict lexical gate remains incomplete.",
+      "Actual listening, device playback, original asset rights and actual quota unverified.",
+      "Formal YouTube uploads and common reservation not performed."
     ],
     "owner_review_report": {
       "reported_items": [
@@ -521,6 +520,50 @@
       "writes": 0,
       "publish": false,
       "log_note": "GitHub log redacts braces; aggregate fields directly inspected, not parsed as valid JSON. No video IDs or descriptions persisted."
+    },
+    "private_stage_v4": {
+      "trigger": "manual",
+      "reconciliation_commit": "067f2402826a6c8b33259eae9e0178ce6cf19df7",
+      "v9": {
+        "run": 48243151077,
+        "zh_job": 148094952887,
+        "zh": "success_unresolved",
+        "en_es": "failed_filtered_decoder_text_assertion"
+      },
+      "v10": {
+        "run": 48243491125,
+        "jobs": [
+          148096097243,
+          148096097402
+        ],
+        "worker_commit": "793c8e45a913b079c255e1c46eb32d1ad499521d",
+        "workflow_commit": "60e95863d8a8ab91171339acad2e17981e3b6091",
+        "conclusion": "success"
+      },
+      "corrected_raw_frame_checks": 10,
+      "ctc_candidates": 8,
+      "keep_candidates": 2,
+      "candidate_patches": 4,
+      "held": 4,
+      "patch_deltas_ms": [
+        420,
+        420,
+        353,
+        588
+      ],
+      "cross_model_max_interval_distance_ms": 20,
+      "max_changed_cue_cps": 17.906683480453975,
+      "all_video_hashes_preserved": 8,
+      "cue_texts_preserved": 360,
+      "changed_srt_files": 2,
+      "zip_crc_verified": true,
+      "drive_sha_verified": true,
+      "owner_only": true,
+      "private_refs": "Task only",
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "rights_final": false,
+      "publish": false
     }
   },
   "live": {
