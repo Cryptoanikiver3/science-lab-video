@@ -398,9 +398,10 @@
       "evidence_commit": "7152dabfd9b441f2fc9e149fcc4ba06b176a69fe",
       "evidence_path": "operations/private-artifact-staging-v2-20261208.json",
       "manual_pass": true,
-      "scheduled_pass": false,
+      "scheduled_pass": true,
       "receipt_sha256": "b4f78db3ff7cd68163fd7ee96eb2b1d568dce06ef12929e683d931bbdf976429",
-      "publish": false
+      "publish": false,
+      "scheduled_pass_scope": "Recorded in queue and state; matched scheduled run window and GitHub commit timestamp; independent retrieval of private receipt bytes not confirmed during this repair. Not a publication gate pass."
     },
     "staging_v2_scheduled": {
       "id": "SL-20261208T230330JST-Q01",
@@ -462,7 +463,7 @@
     "approved_opening_seconds": 4.8
   },
   "next": [
-    "Use private Drive restoration and staging_v2 from Q01; exact private file refs in saved task. Manual restore+stage and failure tests passed, scheduled proof outstanding. Then targeted remaining caption issues. Do not repeat V1 planner.",
+    "Q01: scheduled staging recorded; do not repeat smoke test unless input changes or receipt integrity fails. Resume six outside-screen boundaries, nine unresolved anchors and two Japanese word splits. If exact source/permissions unavailable, attempt authorized alternate then advance Q05/Q06 in same invocation. Private receipt independent retrieval remains pending. Preserve all release gates.",
     "No user 'continue' instruction required by existing hourly authorization. Log actual action, acceptance evidence, blocked reason and next eligible task. Manual actions do not count as scheduled autonomy.",
     "YouTube owner requested activation 12/8 11:18 JST; no repeat request or early check; after 12/9 11:18 recheck fixed channel live endpoints. KICK page inaccessible; authorized dashboard or VOD evidence needed, no resend.",
     "MMT V12 independent Python recreation of V11 agrees across 28 metrics; next empirical calibration, not another identical replay. Maintain other research and existing reservations."
@@ -682,7 +683,7 @@
   },
   "autonomous_queue": {
     "path": "operations/autonomous-work-queue.json",
-    "commit": "7272b3031c58f92d29da952dbfa62a42705eb6d3",
+    "commit": "79e65d4d447c241265a980ec08b4b92647a09b65",
     "scheduled_execution_verified": false,
     "executor": {
       "code_commit": "c1090421dbdca8c18d7eacec268f111fae0e5fbb",
@@ -697,7 +698,9 @@
       "trigger": "development push",
       "scheduled_execution_verified": false,
       "handler_scope": "Q01 candidate planning only; remaining handlers not implemented"
-    }
+    },
+    "scheduled_staging_recorded": true,
+    "verification_scope": "Prior scheduled staging record corroborated by two ledgers and run timing; independent private receipt byte retrieval pending. Executor remains unverified; do not rerun completed staging merely because broad autonomy flag is false."
   },
   "x_community_growth": {
     "policy_path": "operations/x-community-growth-v1.json",
