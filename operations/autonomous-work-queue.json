@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Use provisional private V5 stage, preserve V4 fallback and accepted Japanese V3. Four held cases screened via 13 natural alternative splits, 3 candidates, 2 applied provisionally. EN7 new cut lower energy, ES7 new cut higher energy: keep explicit conflicting evidence. ES5 and ZH11 remain held; no repeat unchanged model tests. For these two, investigate actual source text discrepancies (numbers, punctuation and TTS pronunciation) with authorized local evidence, or use verified sentence-level segmentation or a new independent ASR if feasible. Actual listening/rights/real project quota and formal uploads still required. Prioritize first release without weakening gate.",
+      "action": "Retrieve V15 existing run 48281835606 jobs and ALT_MODEL_V15 / RESPLIT_RESULT_V15 logs. V14 completed both jobs; exact source and model hashes matched V13; numerical-form equivalence improved Whisper, but zero candidates passed strict CTC gates. V14 record operations/coin-caption-numeric-v14-result.json commit 33bfe0edb048d0cbdf8f15414bc044f04a9aa8af. No duplicate inference while V15 queued/running. On completion compare alternate CTC results against V14 without lowering gates; persist evidence/readback; if no useful evidence, advance independent eligible task rather than repeated ASR fishing. Recover exact V5 private stage before edits; preserve Japanese approved V3, all release gates, existing reservations and other research.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -557,6 +557,25 @@
         "rights_final": false,
         "publish": false,
         "private_refs": "Task only"
+      },
+      "numeric_v14": {
+        "run": 48281180815,
+        "conclusion": "success",
+        "accepted": 0,
+        "held": [
+          "ES5",
+          "ZH11"
+        ],
+        "result_commit": "33bfe0edb048d0cbdf8f15414bc044f04a9aa8af",
+        "readback_exact": true
+      },
+      "alt_ctc_v15": {
+        "run": 48281835606,
+        "status": "queued",
+        "workflow_commit": "1d3d0aadb642561977abc595e176fd8c68624ab3",
+        "worker_commit": "f0134b829e7d4ca666cf84f5313d3c4d8c8047ca",
+        "publish": false,
+        "actual_inference_verified": false
       }
     },
     {
