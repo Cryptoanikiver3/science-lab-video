@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+      "action": "Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "private_actual_audio_review_running_independent_qa_ready",
-        "action": "Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+        "action": "Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1023,6 +1023,17 @@
           "actual_audio_timing_assigned": false,
           "final_visual_quality": false,
           "publish": false
+        },
+        "owner_qa_feedback": {
+          "status": "corrections_specified_private_patch_saved_release_blocked",
+          "patch_commit": "c5a63f2c0bbf989e562f1cf398e2964db7cda329",
+          "patch_path": "qa/ja-editorial-patch-v1.json",
+          "affected_main_segments": 6,
+          "affected_short_segments": 1,
+          "internal_title_labels": 3,
+          "actual_repaired_audio": false,
+          "actual_repaired_video": false,
+          "release_allowed": false
         }
       },
       "story_registry": {
