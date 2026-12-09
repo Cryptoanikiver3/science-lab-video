@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Initial release priority. Inspect existing CTC V8 run 48242704281, do not duplicate active run. V7 all three failed apt HTTP404 before inference; V8 uses packaged FFmpeg and safe licensed models. If V8 fails, inspect exact logs and repair only concrete cause within bounded free compute. Compare candidates with prior ASR and verified source/final waveform lineage; no automatic patch based on weak evidence. Prior conversation only describes original opening brush sound, not exact source evidence; rights gate remains incomplete. Maintain final release gates and fixed Japanese V3.",
+      "action": "Initial release priority. V8 3/3 inference succeeded, 10 boundaries screened, 8 proposed offsets anomalously early (1317–3485 ms), 2 unresolved. Hold all edits. Read existing V9 run 48243151077; inspect synthetic blank test, original-frame and library crosscheck, all 10 outputs, compare with prior Whisper and acoustic/final media evidence. Never rerun unchanged or adopt weak timing; preserve all rights/listening/quotas/release gates.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -392,9 +392,27 @@
           "es": 148093452927,
           "zh": 148093453278
         },
-        "status": "in_progress",
+        "status": "completed",
         "repair": "Remove APT FFmpeg; use pinned imageio-ffmpeg 0.6.0 bundled executable; use official Meta Spanish model pinned revision and Chinese wbbbbb model with revision resolution and safetensors gate; pin English revision. No private stage media transfer.",
-        "actual_inference_verified": false,
+        "actual_inference_verified": true,
+        "lexical_alignment_verified": false,
+        "actual_listening": false,
+        "publish": false,
+        "conclusion": "success",
+        "rows": 10,
+        "candidate_only": 8,
+        "unresolved": 2,
+        "result_commit": "e4c2e585b5eb484bcd1ec632e2bb4926ef2657dc",
+        "offset_audit_required": true,
+        "patches_applied": 0
+      },
+      "ctc_v9": {
+        "run": 48243151077,
+        "worker_commit": "1ffd1aedbaa6308d48ce13840b163eddab208c6b",
+        "workflow_commit": "afde55f6405962f04c62be574a02df4fd75eb893",
+        "status": "in_progress",
+        "purpose": "Check original logits frame positions including blank frames against unfiltered library decoder; pin all 3 model revisions and weight digests, synthetic blank test.",
+        "patches_applied": 0,
         "lexical_alignment_verified": false,
         "actual_listening": false,
         "publish": false
@@ -643,10 +661,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "V7 final failures diagnosed, V8 repaired code persisted and run observed in progress. No new inference results or release clearance.",
+    "result": "V8 dependency repair verified by three completed inference jobs. Ten boundaries screened; timing anomaly held, V9 independent raw frame audit launched.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Initial release priority. Inspect existing CTC V8 run 48242704281, do not duplicate active run. V7 all three failed apt HTTP404 before inference; V8 uses packaged FFmpeg and safe licensed models. If V8 fails, inspect exact logs and repair only concrete cause within bounded free compute. Compare candidates with prior ASR and verified source/final waveform lineage; no automatic patch based on weak evidence. Prior conversation only describes original opening brush sound, not exact source evidence; rights gate remains incomplete. Maintain final release gates and fixed Japanese V3."
+    "next": "Initial release priority. V8 3/3 inference succeeded, 10 boundaries screened, 8 proposed offsets anomalously early (1317–3485 ms), 2 unresolved. Hold all edits. Read existing V9 run 48243151077; inspect synthetic blank test, original-frame and library crosscheck, all 10 outputs, compare with prior Whisper and acoustic/final media evidence. Never rerun unchanged or adopt weak timing; preserve all rights/listening/quotas/release gates."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
