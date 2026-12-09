@@ -834,7 +834,34 @@
           "script_readback_exact": true,
           "duration_verified": false,
           "narration_generated": false
+        },
+        "runtime_probe": {
+          "status": "blocked",
+          "local_kokoro": false,
+          "local_onnxruntime": false,
+          "docker_available": false,
+          "network": "DNS resolution failed for PyPI, Hugging Face and GitHub in local container",
+          "audio_generated": false,
+          "next": "Use authorized private free TTS environment; do not repeat failed local downloads without changed environment; preserve approved voices and private drafts."
         }
+      },
+      "story_registry": {
+        "path": "operations/mmt-01-story-registry-v1.json",
+        "commit": "b66bcb01f298ac3467828f4d7af7ea421e356296",
+        "readback": true,
+        "stages": 8,
+        "youtube_slots": 64,
+        "w11_complete": false,
+        "action": "At substantive progress, update matching stage and medium evidence, actual IDs/URLs, states and dates; never invent publication. Verify readback. Keep 8-stage format and December 15 18 JST target for registry+manuscript revision, not all videos."
+      },
+      "literature_review": {
+        "status": "partial",
+        "sources": [
+          "10.1257/mac.20170131",
+          "10.5089/9798400279003.001"
+        ],
+        "parameter_adopted": false,
+        "next": "Obtain full texts via authorized source; verify shock definition, estimation window, horizon, uncertainty and transferability before structural calibration."
       }
     },
     {
