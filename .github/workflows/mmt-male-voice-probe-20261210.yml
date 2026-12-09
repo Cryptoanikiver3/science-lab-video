@@ -1,0 +1,58 @@
+name: Public generic male narration QA
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-male-voice-probe-20261210.yml']
+permissions:
+  contents: read
+concurrency:
+  group: generic-male-voice-probe-20261210
+  cancel-in-progress: false
+jobs:
+  generic:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - name: Start pinned free engine
+        run: |
+          set -euo pipefail
+          docker run -d --rm --name probe -p 127.0.0.1:50021:50021 ghcr.io/voicevox/voicevox_engine@sha256:5bab72a79a45f2ad899a531200042800e149670d3b2ad7a5a1d66e5671ddfd3b
+          for i in $(seq 1 75); do
+            if curl -fsS http://127.0.0.1:50021/version; then exit 0; fi
+            sleep 2
+          done
+          exit 1
+      - name: Compare generic public test sentences
+        run: |
+          python - <<'PY'
+          import json,urllib.request,urllib.parse,subprocess,hashlib,base64,wave,io
+          from pathlib import Path
+          base='http://127.0.0.1:50021/'
+          def req(path,params={},data=None):
+              q=urllib.request.Request(base+path+'?'+urllib.parse.urlencode(params),data=data,headers={'Content-Type':'application/json'})
+              return urllib.request.urlopen(q,timeout=120).read()
+          assert json.loads(req('version'))=='0.26.2'
+          speakers=json.loads(req('speakers'))
+          for n in ['玄野武宏','麒ヶ島宗麟']:
+              sid=next(s['id'] for v in speakers if v['name']==n for s in v['styles'] if s['name']=='ノーマル')
+              text='データのあたいを比較します。考え方を説明するための例です。'
+              query=json.loads(req('audio_query',{'text':text,'speaker':sid},b''))
+              kana=''.join(m['text'] for a in query['accent_phrases'] for m in a['moras'])
+              assert 'アタイ' in kana
+              query.update(speedScale=.96,pitchScale=0,intonationScale=1,outputSamplingRate=24000,outputStereo=False)
+              b=req('synthesis',{'speaker':sid},json.dumps(query).encode())
+              with wave.open(io.BytesIO(b),'rb') as w:
+                  assert w.getnframes()>0
+                  seconds=w.getnframes()/w.getframerate()
+              p=Path('/tmp/probe.wav');p.write_bytes(b)
+              subprocess.run(['ffmpeg','-y','-loglevel','error','-i',str(p),'-b:a','48k','/tmp/probe.mp3'],check=True)
+              mp=Path('/tmp/probe.mp3').read_bytes()
+              print(json.dumps({'name':n,'speaker':sid,'seconds':seconds,'sha256':hashlib.sha256(mp).hexdigest(),'credit':'VOICEVOX:'+n},ensure_ascii=False))
+              # Public generic test audio only; no private episode text, no artifact storage.
+              encoded=base64.b64encode(mp).decode()
+              for i in range(0,len(encoded),120): print('GENERIC_AUDIO_'+str(sid)+' '+encoded[i:i+120])
+          PY
+      - name: Stop
+        if: always()
+        run: docker stop probe || true
