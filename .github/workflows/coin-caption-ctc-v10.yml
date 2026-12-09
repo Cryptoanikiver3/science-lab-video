@@ -1,0 +1,39 @@
+name: Coin caption independent CTC V10
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/coin-caption-ctc-v10.yml']
+permissions:
+  contents: read
+  actions: read
+concurrency:
+  group: coin-caption-independent-ctc-v10
+  cancel-in-progress: false
+jobs:
+  screen:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    strategy:
+      fail-fast: false
+      max-parallel: 3
+      matrix:
+        lang: [en, es]
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install bounded local inference runtime
+        run: |
+          python -m pip install --disable-pip-version-check --index-url https://download.pytorch.org/whl/cpu torch==2.6.0
+          python -m pip install --disable-pip-version-check transformers==4.51.3 huggingface-hub==0.31.4 numpy==2.2.6 safetensors==0.5.3 imageio-ffmpeg==0.6.0
+      - name: Screen existing source only
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LANG_CODE: ${{ matrix.lang }}
+          HF_HUB_DISABLE_TELEMETRY: '1'
+          HF_HUB_DISABLE_XET: '1'
+        run: python live-v2/coin_caption_ctc_v10.py
