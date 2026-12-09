@@ -679,6 +679,30 @@
       "actual_listening": false,
       "publish": false,
       "next": "Target new recognition of ES5 and ZH11; no duplicate waveform audit, no threshold relaxation; recover latest V5 before changes."
+    },
+    "numeric_v14": {
+      "trigger": "manual",
+      "date_jst": "2026-12-09",
+      "worker_path": "live-v2/coin_caption_numeric_v14.py",
+      "worker_commit": "3dfce6d17887c64e5c90f514b7a2a7f0f86cafea",
+      "workflow_path": ".github/workflows/coin-caption-numeric-v14.yml",
+      "workflow_commit": "76cf17f26698f4b5aeeaf20fae2d0e7290bc2e39",
+      "run_id": 48281180815,
+      "observed_status": "in_progress",
+      "conclusion": null,
+      "targets": [
+        "ES5",
+        "ZH11"
+      ],
+      "method": "Fixed literal number equivalence 1974 and 95/47.5/52.5/50/5; preserve exact values and whole numeric token spans; full/adjacent/target windows; original CTC 0.90 and Whisper 0.80 gates unchanged. Same pinned ASR models, new normalization and target-window experiment, not independent model or actual listening.",
+      "source": "Existing pinned original source artifacts only; V5 stage retrieval not established in this chat.",
+      "cost_basis": "Public repo standard Ubuntu runner; no paid API or new artifact upload; billing account not inspected.",
+      "actual_inference_verified": false,
+      "patches_applied": 0,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "publish": false,
+      "next": "Fetch existing run 48281180815 jobs and RESPLIT_RESULT_V14 logs on completion; verify synthetic checks, numerical equivalence, both language source and model hashes, compare raw V13 and V14, save/readback; no duplicate run while in progress. Keep V5 and Japanese accepted files unchanged."
     }
   },
   "live": {
