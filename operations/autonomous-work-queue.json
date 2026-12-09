@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Private production repo created and connector push/readback verified. Do not request repo creation again. Await actual billing/remaining allowance evidence and hard zero-spend gate, then install verified private runner source and execute bounded jobs. No manual Colab retries or repeat synthetic tests; independent MMT research remains eligible.",
+      "action": "Read actual private production run 48312304181, not repeat successful synthetic probes. For successful languages retrieve private artifacts before 1-day expiration, preserve privately, inspect receipts and independently verify waveform, actual listening, rights, lexical timing and duration before rendering. No public raw draft or audio. Budget screenshot evidence is point-in-time only; no unbounded reruns. Do not require owner Colab operations. If failed diagnose exact phase, proceed independent research/live work. No publication before quality gates.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "private_repository_verified_billing_gate_pending",
-        "action": "Private production repo created and connector push/readback verified. Do not request repo creation again. Await actual billing/remaining allowance evidence and hard zero-spend gate, then install verified private runner source and execute bounded jobs. No manual Colab retries or repeat synthetic tests; independent MMT research remains eligible.",
+        "status": "private_actual_audio_review_queued",
+        "action": "Read actual private production run 48312304181, not repeat successful synthetic probes. For successful languages retrieve private artifacts before 1-day expiration, preserve privately, inspect receipts and independently verify waveform, actual listening, rights, lexical timing and duration before rendering. No public raw draft or audio. Budget screenshot evidence is point-in-time only; no unbounded reruns. Do not require owner Colab operations. If failed diagnose exact phase, proceed independent research/live work. No publication before quality gates.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -942,7 +942,7 @@
             "actual_episode_audio": false
           },
           "private_production": {
-            "status": "blocked_pending_authorized_private_source_and_output_route_and_zero_cost_verification",
+            "status": "actual_audio_review_queued",
             "existing_science_repo_visibility": "public",
             "unrelated_private_repo_reuse": false,
             "private_repo_creation_available": false,
@@ -956,18 +956,27 @@
             "fixture_outputs": 8,
             "fixture_segments": 413,
             "private_kit_saved": true,
-            "actual_production_run": false,
+            "actual_production_run": true,
             "timeout_per_job_minutes": 25,
             "max_jobs": 4,
             "automatic_schedule": false,
             "gate": "private exact repository and explicit ZERO_COST_APPROVED latch after actual billing verification; latch not billing control",
-            "next_owner_step": "Open GitHub personal billing overview for Cryptoanikiver3; verify Actions included usage and hard zero additional spend controls, including storage. No launch or source upload before gates.",
+            "next_owner_step": null,
             "repo_created": true,
             "repo_visibility_verified": "private",
             "repo_id": "1489921736",
             "connector_push_verified": true,
             "gitignore_commit": "281a0d1e69924aaa9c37ee697e23ebbc0e9c80c3",
-            "billing_verified": false
+            "billing_verified": true,
+            "billing_evidence": "Owner screenshots 2026-12-09 22:21–22:24 JST: zero additional Actions budget and Usage blocked, 12 USD included compute with 2.22 USD applied; exact current storage headroom unknown",
+            "max_compute_minutes": 100,
+            "retention_days": 1,
+            "max_review_bytes": 256000000,
+            "private_bundle_commit": "b14c44ed654185c75051a3eafaa56ab278c9fe88",
+            "private_workflow_commit": "0d6a6f8a65ade07ef2b6e20a1954f0fb69ff0582",
+            "approval_commit": "dc7cc70f7e12e6e9ed7275002ef86669156593e1",
+            "run_id": 48312304181,
+            "run_status": "queued"
           },
           "next": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work."
         }
