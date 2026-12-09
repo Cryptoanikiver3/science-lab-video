@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently.",
+      "action": "MMT localized V2 actual four visual reviews and four main narration drafts saved/readback. Do not repeat silent visual production; establish authorized no-extra-cost private approved TTS runtime and synthesize actual audio, QC, full main video rendering and release. Live independently when qualified. No coin work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "localized_v2_editorial_plan_and_trailer_scripts_verified",
-        "action": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently. Retrieve private production Doc V2 appendix via private operation spec. V1 assets are prototypes only. Preserve V13a evidence and no new coin work.",
+        "status": "localized_v2_visuals_and_main_script_drafts_generated",
+        "action": "Use newest private operations specification MMT-01 EP01 地域別制作 V2 実行結果 and localized main scripts. Do not repeat silent visuals. Highest priority authorized free private VOICEVOX/Kokoro audio runtime, actual synthesis, naturalness, rights, duration and subtitle alignment; adjust meaningful content if needed. No unapproved voice substitute or public private assets. Then render four main videos, real CTA, verify release gates. Live independent when ready; no coin production.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -817,8 +817,23 @@
           "real_audience_preferences_verified": false,
           "local_institutional_claims_verified": false,
           "old_visual_drafts_approved_for_release": false,
-          "new_visuals_generated": false,
-          "full_localized_scripts_complete": false
+          "new_visuals_generated": true,
+          "visuals": 4,
+          "decode_pass": 4,
+          "zip_sha256": "da5512bf63a178c2f9bc2a0895f01ab3fd2120ea45a3bee6652607cbf7f3217c",
+          "zip_readback_exact": true,
+          "private_owner_only": true,
+          "full_localized_scripts_drafted": true,
+          "full_localized_scripts_complete": false,
+          "main_script_counts": {
+            "ja": "V1 12 chapters + V2 three replacements/insertion 753 chars",
+            "en": "10 chapters, 1481 words",
+            "zh": "10 chapters, 2268 chars",
+            "es": "11 chapters, 1496 words"
+          },
+          "script_readback_exact": true,
+          "duration_verified": false,
+          "narration_generated": false
         }
       }
     },
