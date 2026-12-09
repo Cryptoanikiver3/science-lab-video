@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "All 8 V5 review media exist. Main visual source comparison 395/395 passed midpoint RGB mean error <=6, max4.011. Fresh fixed-channel identity/inventory 4/4 and JA live API read 2/2 verified 48433010856, no writes; actual quota and publication not verified. Voice credit metadata prepared for 8, official VOICEVOX/Kokoro terms checked. Remaining real listening/lexical QA, short visual checks, non-voice asset rights, secure private media handoff to authenticated uploader, actual quota, private stage and synchronized release. Do not expose raw media or secrets to public repository, duplicate renders, or count audit as publication. No paid work or coin. Exact private metadata bundle in automation.",
+      "action": "Eight exact latest media hashes verified, JA/EN/ES V5, ZH V6 audio level correction. Four owner-only language-specific handoff ZIPs with videos, title/description/tags and manifest verified in Drive; no further duplicate rendering or packaging. Official YouTube docs current default uploads bucket 100/day per project (actual remaining unknown; 8 calls required), compliance audit no longer a general public-upload prerequisite. Existing read-only fixed OAuth 4/4, Metricool only JA, Buffer X only. Main remaining gates: authorized private media transfer to fixed-channel uploader, actual listening/lexical QA, outstanding asset rights, actual quota, private staging and release. Do not upload private assets to public repo or share publicly, do not expose credentials, no paid work. Only stage/publish after required gates, verify IDs and simultaneous release. No coin work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "All 8 V5 review media exist. Main visual source comparison 395/395 passed midpoint RGB mean error <=6, max4.011. Fresh fixed-channel identity/inventory 4/4 and JA live API read 2/2 verified 48433010856, no writes; actual quota and publication not verified. Voice credit metadata prepared for 8, official VOICEVOX/Kokoro terms checked. Remaining real listening/lexical QA, short visual checks, non-voice asset rights, secure private media handoff to authenticated uploader, actual quota, private stage and synchronized release. Do not expose raw media or secrets to public repository, duplicate renders, or count audit as publication. No paid work or coin. Exact private metadata bundle in automation.",
+        "action": "Eight exact latest media hashes verified, JA/EN/ES V5, ZH V6 audio level correction. Four owner-only language-specific handoff ZIPs with videos, title/description/tags and manifest verified in Drive; no further duplicate rendering or packaging. Official YouTube docs current default uploads bucket 100/day per project (actual remaining unknown; 8 calls required), compliance audit no longer a general public-upload prerequisite. Existing read-only fixed OAuth 4/4, Metricool only JA, Buffer X only. Main remaining gates: authorized private media transfer to fixed-channel uploader, actual listening/lexical QA, outstanding asset rights, actual quota, private staging and release. Do not upload private assets to public repo or share publicly, do not expose credentials, no paid work. Only stage/publish after required gates, verify IDs and simultaneous release. No coin work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1309,6 +1309,23 @@
           "private_media_handoff_verified": false,
           "private_upload_verified": false,
           "public_release_verified": false
+        },
+        "private_handoff": {
+          "date_jst": "2026-12-10",
+          "media_verified": 8,
+          "channels": 4,
+          "ja_en_es": "V5",
+          "zh": "V6",
+          "language_packages_verified": 4,
+          "private_owner_only": true,
+          "combined_zip_upload_failed_size": true,
+          "auth_uploader_handoff_verified": false,
+          "actual_listening": false,
+          "rights_final": false,
+          "actual_api_quota_remaining": null,
+          "default_video_insert_daily": 100,
+          "private_stage_count": 0,
+          "public_count": 0
         }
       },
       "story_registry": {
