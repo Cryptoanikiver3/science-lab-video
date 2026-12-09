@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "MMT localized V2 actual four visual reviews and four main narration drafts saved/readback. Do not repeat silent visual production; establish authorized no-extra-cost private approved TTS runtime and synthesize actual audio, QC, full main video rendering and release. Live independently when qualified. No coin work.",
+      "action": "Private MMT V2 notebook and source prepared with synthetic preflight, saved/readback. Do not regenerate or repeat silent videos. Owner must launch free CPU Colab and authorize Drive. Retrieve output receipts from private spec; verify actual audio, hashes, duration, listening, rights, subtitles, then render MMT. If output absent, independently advance eligible MMT research without redoing setup. No coin production. Live independently when qualified.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "localized_v2_visuals_and_main_script_drafts_generated",
-        "action": "Use newest private operations specification MMT-01 EP01 地域別制作 V2 実行結果 and localized main scripts. Do not repeat silent visuals. Highest priority authorized free private VOICEVOX/Kokoro audio runtime, actual synthesis, naturalness, rights, duration and subtitle alignment; adjust meaningful content if needed. No unapproved voice substitute or public private assets. Then render four main videos, real CTA, verify release gates. Live independent when ready; no coin production.",
+        "status": "private_four_language_audio_notebook_preflight_passed",
+        "action": "Private MMT V2 notebook and source prepared with synthetic preflight, saved/readback. Do not regenerate or repeat silent videos. Owner must launch free CPU Colab and authorize Drive. Retrieve output receipts from private spec; verify actual audio, hashes, duration, listening, rights, subtitles, then render MMT. If output absent, independently advance eligible MMT research without redoing setup. No coin production. Live independently when qualified.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -843,6 +843,40 @@
           "network": "DNS resolution failed for PyPI, Hugging Face and GitHub in local container",
           "audio_generated": false,
           "next": "Use authorized private free TTS environment; do not repeat failed local downloads without changed environment; preserve approved voices and private drafts."
+        },
+        "audio_notebook": {
+          "source_sha256": "e7c8c938e8e458e65f5a18be9c9c32baad2c2afe93af71ebc44e1effc45ad84e",
+          "notebook_sha256": "67671018f71e0398d5b4df2e6d995d058399dbbc51f0217e242e7596abbc1a3c",
+          "preflight_sha256": "adde1d2ba1e63153581f9f5d51ff68559a53532939c5bd7fcc1237dee2748be0",
+          "private_refs": "Latest private operating specification MMT EP01 V2 非公開4言語音声生成ノートブック実装",
+          "segments": {
+            "ja": {
+              "main": 105,
+              "short": 6
+            },
+            "en": {
+              "main": 114,
+              "short": 7
+            },
+            "zh": {
+              "main": 70,
+              "short": 6
+            },
+            "es": {
+              "main": 99,
+              "short": 6
+            }
+          },
+          "total_segments": 413,
+          "expected_outputs": 8,
+          "private_owner_only": true,
+          "readback_exact": true,
+          "synthetic_fixture_pass": true,
+          "actual_audio_generated": false,
+          "actual_runtime_verified": false,
+          "owner_launch_required": true,
+          "paid_operations": 0,
+          "publish": false
         }
       },
       "story_registry": {
