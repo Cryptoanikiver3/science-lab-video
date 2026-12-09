@@ -259,8 +259,8 @@
     },
     "release_requested": true,
     "current_blockers": [
-      "4 held boundaries plus 4 provisional shifts and 2 keep candidates remain strict lexical/actual listening unverified; V4 retained.",
-      "Original asset provenance, device playback and actual project quota unverified.",
+      "2 held alternative splits ES5/ZH11; 6 provisional edits and 2 keep candidates not yet strict-gate cleared.",
+      "Actual listening/device playback, exact original asset rights and actual quota unverified.",
       "Formal 8-video upload and common reservation not performed."
     ],
     "owner_review_report": {
@@ -601,6 +601,64 @@
       "actual_listening": false,
       "lexical_alignment_verified": false,
       "publish": false
+    },
+    "private_stage_v5": {
+      "trigger": "manual",
+      "run": 48251813133,
+      "jobs": {
+        "en": 148123785049,
+        "es": 148123785337,
+        "zh": 148123785494
+      },
+      "worker_commit": "0019fbcd038042da3be34a4167cd2751cedfa299",
+      "workflow_commit": "4dabb9d9b41f0ab0ad00b773aaa44f99a6d81111",
+      "result_commit": "48afca7236380bafddff67bcd0dac669bfcec0cd",
+      "conclusion": "success",
+      "alternatives_tested": 13,
+      "candidate_only": 3,
+      "cases_with_candidate": 2,
+      "applied_provisional": 2,
+      "held": [
+        "ES5",
+        "ZH11"
+      ],
+      "prior_timing_candidates_still_provisional": 4,
+      "prior_keep_candidates": 2,
+      "patches": [
+        {
+          "lang": "en",
+          "scene": 7,
+          "delta_ms": 1357,
+          "model_gap_ms": 0,
+          "source_final_corr": 0.9999679240214915,
+          "old_rms": 0.007693086450485527,
+          "new_rms": 0.0012689034616023263
+        },
+        {
+          "lang": "es",
+          "scene": 7,
+          "delta_ms": -50,
+          "model_gap_ms": 60,
+          "source_final_corr": 0.9999991724393998,
+          "old_rms": 0.00540165723270321,
+          "new_rms": 0.021075787774027775
+        }
+      ],
+      "max_cps": 16.617211,
+      "max_line_chars": 42,
+      "max_lines": 2,
+      "all_video_hashes_unchanged": 8,
+      "all_punctuation_and_words_preserved": true,
+      "cues": 360,
+      "entries": 29,
+      "zip_crc_verified": true,
+      "drive_sha_verified": true,
+      "owner_only": true,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
+      "rights_final": false,
+      "publish": false,
+      "private_refs": "Task only"
     }
   },
   "live": {
