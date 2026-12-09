@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Use fixed private stage V3, no JA edits. Focus audit V4 extracted 10 final-media clips with exact cue matches; seven current boundaries inside measured pauses, two outside and one no nearby pause. ES repeated main/short boundary audio correlation 0.9999991, nine unique source boundaries. No lexical clearance or timing edits. Next run must use a new authorized local/private speech-alignment model or actual listening; do not repeat same RMS or old ASR screening. If unavailable advance another eligible task. Reject simple AVC3-to-AVC1 remux that loses parameter sets or packet durations; use verified re-encoding only if needed.",
+      "action": "Fixed Japanese V3 and stage V3 remain unchanged. Compatibility V5 produced 3 candidate non-Japanese mains, exact AAC and frame counts, max PTS drift 16.667ms, complete decode and 42 sampled visual comparisons passed. Do not repeat same encoding. Keep originals until actual playback/quality verified; 10 lexical boundary issues remain. Local speech-recognition models unavailable and no authorized external speech connector found; avoid repeating known blockers without changed evidence. Advance independent rights/provenance or research work in same invocation, with remaining release gates unchanged.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -273,6 +273,28 @@
           "accepted": false
         },
         "publish": false
+      },
+      "compatibility_v5": {
+        "trigger": "manual",
+        "source_stage_unchanged": true,
+        "source_sha_verified": true,
+        "candidates": 3,
+        "frames": 24949,
+        "all_frames_count_preserved": true,
+        "max_pts_delta_ms": 16.667,
+        "exact_aac_packet_payload_and_timing": true,
+        "full_decode_pass": 3,
+        "visual_samples": 42,
+        "minimum_sample_psnr_db": 51.457,
+        "format": "avc1 Constrained Baseline 960x540 yuv420p AAC faststart",
+        "subtitle_sidecars_unchanged": true,
+        "drive_sha_readback": true,
+        "owner_only": true,
+        "actual_iphone_playback": false,
+        "actual_listening": false,
+        "lexical_alignment_verified": false,
+        "private_refs": "Task only",
+        "publish": false
       }
     },
     {
@@ -429,10 +451,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "New final-media acoustic focus audit, 10 exact cue pairs, 7 inside pauses, 9 unique source boundaries, private archive verified. Unsafe remux rejected. No lexical pass.",
+    "result": "Three non-Japanese main compatibility candidates created and verified with private storage readback; actual device playback not tested.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Use fixed private stage V3, no JA edits. Focus audit V4 extracted 10 final-media clips with exact cue matches; seven current boundaries inside measured pauses, two outside and one no nearby pause. ES repeated main/short boundary audio correlation 0.9999991, nine unique source boundaries. No lexical clearance or timing edits. Next run must use a new authorized local/private speech-alignment model or actual listening; do not repeat same RMS or old ASR screening. If unavailable advance another eligible task. Reject simple AVC3-to-AVC1 remux that loses parameter sets or packet durations; use verified re-encoding only if needed."
+    "next": "Fixed Japanese V3 and stage V3 remain unchanged. Compatibility V5 produced 3 candidate non-Japanese mains, exact AAC and frame counts, max PTS drift 16.667ms, complete decode and 42 sampled visual comparisons passed. Do not repeat same encoding. Keep originals until actual playback/quality verified; 10 lexical boundary issues remain. Local speech-recognition models unavailable and no authorized external speech connector found; avoid repeating known blockers without changed evidence. Advance independent rights/provenance or research work in same invocation, with remaining release gates unchanged."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
