@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "MMT EP01: Owner formally approved A / Kurono Takehiro as Japanese narrator on 2026-12-10 JST. No further voice selection or comparison required. Use existing private preparation kit for JA main 105 utterances and Shorts 7; preserve accepted reading and editorial corrections. Verify current no-extra-cost allowance before any private runner; only bounded real synthesis, independent audio checks, actual duration and final AV integration. In parallel ZH extension 7 utterances after zh-main-043; preserve original 70 PCM segments, verify 600–1200s narration excluding opening, captions and visuals. Reuse approved A opening and overseas V4 review materials. Maintain rights, listening, quality, quota, fixed four channels, synchronized 8-video release. No paid jobs, no coin production, no old female repair. If billing unverified, proceed with offline preparation and independent eligible tasks; report precise blocker.",
+      "action": "Use latest private runtime-pinned V2 kit (exact locator in task). Kurono Takehiro already approved, no reapproval. JA main105/Shorts7 and ZH extension7. Original ZH model revision, five file hashes, Kokoro/Misaki/Torch versions must match existing audio receipt; fail before model initialization on mismatch. Offline tests 4/4 and fixture119/119 passed; no actual synthesis. Verify current zero-cost allowance and authorized private runtime before bounded real synthesis; never launch unknown-cost job. Then merge ZH preserving original 70 PCM and Shorts, measure 600–1200s excluding OP, integrate media and verify all release gates. If blocked, continue independent eligible QA/research/live tasks. No coin or retired female work, no duplicate fixture tests, no paid processing.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "MMT EP01: Owner formally approved A / Kurono Takehiro as Japanese narrator on 2026-12-10 JST. No further voice selection or comparison required. Use existing private preparation kit for JA main 105 utterances and Shorts 7; preserve accepted reading and editorial corrections. Verify current no-extra-cost allowance before any private runner; only bounded real synthesis, independent audio checks, actual duration and final AV integration. In parallel ZH extension 7 utterances after zh-main-043; preserve original 70 PCM segments, verify 600–1200s narration excluding opening, captions and visuals. Reuse approved A opening and overseas V4 review materials. Maintain rights, listening, quality, quota, fixed four channels, synchronized 8-video release. No paid jobs, no coin production, no old female repair. If billing unverified, proceed with offline preparation and independent eligible tasks; report precise blocker.",
+        "action": "Use latest private runtime-pinned V2 kit (exact locator in task). Kurono Takehiro already approved, no reapproval. JA main105/Shorts7 and ZH extension7. Original ZH model revision, five file hashes, Kokoro/Misaki/Torch versions must match existing audio receipt; fail before model initialization on mismatch. Offline tests 4/4 and fixture119/119 passed; no actual synthesis. Verify current zero-cost allowance and authorized private runtime before bounded real synthesis; never launch unknown-cost job. Then merge ZH preserving original 70 PCM and Shorts, measure 600–1200s excluding OP, integrate media and verify all release gates. If blocked, continue independent eligible QA/research/live tasks. No coin or retired female work, no duplicate fixture tests, no paid processing.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1162,6 +1162,20 @@
           },
           "current_billing_allowance_verified": false,
           "formal_release_verified": false
+        },
+        "runtime_pin_v2": {
+          "date_jst": "2026-12-10",
+          "scope": "offline regression, no real synthesis",
+          "private_kit_sha256": "0690c6c5b7238e5b8ccbd3ec0264aec9a8aaf06861ecd95af11d5b183147bc08",
+          "private_storage_owner_only_verified": true,
+          "original_zh_runtime_pinned": true,
+          "runtime_tests_passed": 4,
+          "negative_cases_rejected_before_model_init": 3,
+          "fixture_ja": 112,
+          "fixture_zh": 7,
+          "actual_synthesis": false,
+          "paid_operations": 0,
+          "publish": false
         }
       },
       "story_registry": {
