@@ -97,14 +97,14 @@
       "rights_final": false
     },
     "quota_plan": {
-      "default_upload_bucket": 100,
-      "default_other_daily_units": 10000,
-      "planned_upload_calls": 8,
-      "estimated_other_units": 4220,
-      "proposed_other_reserve": 1000,
-      "actual_remaining": null,
-      "source": "https://developers.google.com/youtube/data/determine_quota_cost",
-      "source_updated": "2026-12-03"
+      "commit": "977f2eb3c6e11003bcbab90e64010b29c1af02c9",
+      "default_daily_upload_slots": 100,
+      "default_other_units": 10000,
+      "plan_upload_slots": 8,
+      "plan_other_units": 6500,
+      "reserve_other_units": 400,
+      "actual_project_remaining_verified": false,
+      "paid_operations": 0
     },
     "qa_v6": {
       "workflow": ".github/workflows/coin-es-numeric-reaudit-v6.yml",
@@ -259,9 +259,9 @@
     },
     "release_requested": true,
     "current_blockers": [
-      "4 unresolved/conflicting boundaries plus final verification of 4 candidate shifts and 2 keep candidates; strict lexical gate remains incomplete.",
-      "Actual listening, device playback, original asset rights and actual quota unverified.",
-      "Formal YouTube uploads and common reservation not performed."
+      "4 held boundaries plus 4 provisional shifts and 2 keep candidates remain strict lexical/actual listening unverified; V4 retained.",
+      "Original asset provenance, device playback and actual project quota unverified.",
+      "Formal 8-video upload and common reservation not performed."
     ],
     "owner_review_report": {
       "reported_items": [
@@ -563,6 +563,43 @@
       "actual_listening": false,
       "lexical_alignment_verified": false,
       "rights_final": false,
+      "publish": false
+    },
+    "context_v12": {
+      "trigger": "manual",
+      "run": 48250172783,
+      "jobs": {
+        "en": 148118317476,
+        "zh": 148118316993,
+        "es": 148118317460
+      },
+      "conclusion": "success",
+      "previous_v11_run": 48249921038,
+      "previous_v11_failure": "overlapping anchor uniqueness self-test",
+      "worker_commit": "8d3542e5ca48b3f50b5dcdd53ef608ee7e3ddcc3",
+      "workflow_commit": "1453dbbe6a58db28d154055243d240ed15fed766",
+      "result_commit": "c2253feb35b6ac2acfe30ebb65b65409add90c43",
+      "rows": 10,
+      "ctc_full_candidates": 8,
+      "whisper_full_candidates": 5,
+      "shift_candidates_context_corroborated": 4,
+      "shift_candidates_full_and_adjacent_model_interval_gap_ms_max": 60,
+      "shift_candidates_old_cut_lower_20ms_rms": 4,
+      "shift_candidates_old_cut_lower_100ms_rms": 4,
+      "energy_audit_sha_readback": true,
+      "energy_audit_owner_only": true,
+      "keep_candidates": 2,
+      "held": [
+        "EN7",
+        "ZH11",
+        "ES5",
+        "ES7"
+      ],
+      "en7_model_interval_gap_ms": 240,
+      "unchanged_v4": true,
+      "patches_applied": 0,
+      "actual_listening": false,
+      "lexical_alignment_verified": false,
       "publish": false
     }
   },
