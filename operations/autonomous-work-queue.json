@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "MMT-01 EP01 highest priority. Produce four localized mains (10–20 minutes each), four 30–60 second trailers or main excerpts designed to drive full-episode viewing. Use verified evidence, licensed approved voices, accurate captions, rights and free quota checks, synchronized release. Continue actual research and publish verified calculation live independently as soon as authorized production runtime and viewer playback are confirmed. No coin work except outstanding exact deletion, no paid operations.",
+      "action": "Highest priority MMT-01 EP01: proceed from actual 4 visual trailer drafts + JA main script and four short narration scripts; no duplicate visual render unless evidence requires. Produce approved licensed voice audio, EN/ZH/ES main localizations, full 10–20 minute videos and 30–60 second trailers/excerpts. Verify all gates before publication. Continue real research and verified calculation live independently, no paid operations or coin production.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "draft_created_verified",
-        "action": "Write complete localized main scripts, generate narration/visuals/captions, select trailer or excerpt hooks and full-episode CTA, use verified actual main URL or supported related video feature once available, measure real duration; release only after gates and exact channel readback. Do not wait for paper completion. 12/11 10 JST conditional only.",
+        "status": "visual_trailers_generated_and_private_readback",
+        "action": "Retrieve private operations specification latest MMT-01 EP01 実制作 V1; use verified four visual drafts and Japanese main narration, localize EN/ZH/ES full mains, render authorized TTS and align timing/captions; verify actual 10–20 minute mains and 30–60 second trailers, scientific/rights/listening/actual free quota gates, then synchronized booking. No silent draft publication. Real calculation live independently when runtime and viewer playback verified; no coin production.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -779,7 +779,37 @@
           30,
           60
         ],
-        "short_format": "trailer_or_main_excerpt_to_full_episode"
+        "short_format": "trailer_or_main_excerpt_to_full_episode",
+        "visual_trailers": 4,
+        "visual_trailer_duration_seconds": 40,
+        "dimensions": [
+          720,
+          1280
+        ],
+        "decoded": 4,
+        "zip_sha256": "db95f805d2996c5dd90f0bcc4499b7fbe7354bded96b27afc7a33b2961a3cd7c",
+        "zip_readback_exact": true,
+        "private_owner_only": true,
+        "private_refs": "See newest private operations specification section MMT-01 EP01 実制作 V1; do not expose IDs",
+        "ja_main_script": {
+          "sections": 12,
+          "characters": 4126,
+          "readback": true,
+          "duration_verified": false
+        },
+        "shorts_narration_scripts": {
+          "languages": [
+            "ja",
+            "en",
+            "zh",
+            "es"
+          ],
+          "scenes_per_language": 6,
+          "readback": true
+        },
+        "main_videos_generated": 0,
+        "narration_generated": false,
+        "subtitle_sync_verified": false
       }
     },
     {
