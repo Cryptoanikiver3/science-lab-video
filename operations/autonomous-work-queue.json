@@ -331,9 +331,59 @@
       "id": "Q02",
       "priority": 2,
       "status": "blocked",
-      "action": "Use fixed V3 Japanese main/Shorts and six non-Japanese candidates in private stage V3; require remaining non-Japanese alignment, actual listening, precise rights, verified quota and channel identity before private uploads.",
-      "blocked_on": "10 non-Japanese boundary issues; listening, rights, quota and platform gates not cleared.",
-      "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required."
+      "action": "Preserve existing private inventory; do not delete, overwrite or publish older test assets. Before new upload require exact final asset-marker reconciliation (not simply count), fixed channel and all release gates. Prioritize first release; seek genuinely new evidence for remaining gates, avoid repeats. 2026-12-11 10:00 JST target only.",
+      "blocked_on": "4-channel complete inventory read verified: 6 existing processed private videos, none scheduled/public, 2 JA legacy V9 markers. No exact V3 match verified. Strict lexical alignment, actual listening, provenance, actual quota and formal asset upload remain blocked.",
+      "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required.",
+      "inventory_v1": {
+        "trigger": "manual finite read-only verification",
+        "run": 48240531956,
+        "job": 148086187984,
+        "workflow_commit": "c196b9cf3effcc35152bb91c933a5ce20382c91f",
+        "worker_commit": "83ae6899fc6391c8ba0f2d615cee358d19f1355c",
+        "observed_jst": "2026-12-09T15:02:11+09:00",
+        "complete_channels": 4,
+        "channels": {
+          "ja": {
+            "total": 3,
+            "private": 3,
+            "legacy_v9_markers": 2,
+            "hash_markers": 2,
+            "scheduled": 0,
+            "processed": 3
+          },
+          "en": {
+            "total": 1,
+            "private": 1,
+            "legacy_v9_markers": 0,
+            "hash_markers": 0,
+            "scheduled": 0,
+            "processed": 1
+          },
+          "zh": {
+            "total": 1,
+            "private": 1,
+            "legacy_v9_markers": 0,
+            "hash_markers": 0,
+            "scheduled": 0,
+            "processed": 1
+          },
+          "es": {
+            "total": 1,
+            "private": 1,
+            "legacy_v9_markers": 0,
+            "hash_markers": 0,
+            "scheduled": 0,
+            "processed": 1
+          }
+        },
+        "quota_remaining": null,
+        "exact_v3_match_verified": false,
+        "public_count": 0,
+        "scheduled_count": 0,
+        "writes": 0,
+        "publish": false,
+        "log_note": "GitHub log redacts braces; aggregate fields directly inspected, not parsed as valid JSON. No video IDs or descriptions persisted."
+      }
     },
     {
       "id": "Q03",
@@ -519,12 +569,11 @@
     "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
   },
   "last_manual_execution": {
-    "selected": "Q05",
-    "result": "V13a real fiscal-year diagnostic, 5 source and 19 series hashes, 1062 independent numeric checks and 285 future-prediction invariance checks passed. Negative out-of-sample findings retained.",
-    "evidence_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+    "selected": "Q02",
+    "result": "New complete read-only four-channel upload inventory verified; all 6 existing uploads private, no scheduled/public video; 2 legacy V9 markers in JA. No exact V3 match or quota confirmation.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "V13a pinned empirical diagnostic succeeded; do not rerun unchanged. Next: verify full-text methods and numerical uncertainty of two protocol-pinned external fiscal multiplier studies, reconcile shock definitions, horizons and Japan/regime applicability, and freeze defensible structural parameter ranges or explicitly retain scenario-only assumptions. Preserve all V13a negative findings, distinguish descriptive prediction from causal identification; no structural forecast or policy ranking. If source unavailable advance independent eligible research. No raw-data redistribution."
+    "next": "Preserve existing private inventory; do not delete, overwrite or publish older test assets. Before new upload require exact final asset-marker reconciliation (not simply count), fixed channel and all release gates. Prioritize first release; seek genuinely new evidence for remaining gates, avoid repeats. 2026-12-11 10:00 JST target only."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
