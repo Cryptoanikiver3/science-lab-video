@@ -1,0 +1,84 @@
+name: MMT four-channel read-only identity preflight
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-release-readonly-preflight-20261210.yml']
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: mmt-release-readonly-preflight-20261210
+  cancel-in-progress: false
+jobs:
+  preflight:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Test existing fixed-channel safeguards
+        run: |
+          python live-v2/four_channel_oauth.py selftest
+          python live-v2/four_channel_operations_audit.py selftest
+      - name: Read identities, channel status and live capability
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          python - <<'PY'
+          import os, sys, json, re
+          from urllib.parse import urlencode
+          from urllib.request import Request, urlopen
+          from urllib.error import HTTPError
+          sys.path.insert(0,'live-v2')
+          import four_channel_oauth as auth
+          from four_channel_operations_audit import EXPECTED, fixed_auth, get, safe_error
+          rows={}
+          live={'read_verified':False,'live_started':False}
+          for lang in EXPECTED:
+              row={'identity_verified':False,'inventory_read_verified':False}
+              rows[lang]=row
+              try:
+                  channel,token=fixed_auth(lang,os.environ.get(auth.SECRET_NAMES[lang],''))
+                  row['identity_verified']=True
+              except Exception as e:
+                  row['identity_error']=safe_error(e)
+                  continue
+              try:
+                  rr=get('channels',token,part='id,status,statistics',mine='true')
+                  items=rr.get('items',[])
+                  assert len(items)==1 and items[0]['id']==channel and not rr.get('nextPageToken')
+                  item=items[0]
+                  row.update(inventory_read_verified=True,channel_video_count=int(item.get('statistics',{}).get('videoCount',0)),channel_privacy=item.get('status',{}).get('privacyStatus'))
+              except Exception as e:
+                  row['inventory_error']=safe_error(e)
+              if lang=='ja':
+                  for endpoint in ('liveBroadcasts','liveStreams'):
+                      try:
+                          params={'part':'id,status','mine':'true','maxResults':50}
+                          url='https://youtube.googleapis.com/youtube/v3/'+endpoint+'?'+urlencode(params)
+                          with urlopen(Request(url,headers={'Authorization':'Bearer '+token,'Accept':'application/json'}),timeout=25) as resp:
+                              result=json.load(resp)
+                          items=result.get('items',[])
+                          live[endpoint]={'read_verified':True,'items':len(items),'more_pages':bool(result.get('nextPageToken')),'active':sum(x.get('status',{}).get('lifeCycleStatus')=='live' or x.get('status',{}).get('streamStatus')=='active' for x in items)}
+                      except HTTPError as e:
+                          reason='unknown'
+                          try:
+                              reasons=[v.get('reason') for v in json.load(e).get('error',{}).get('errors',[])]
+                              allowed={'liveStreamingNotEnabled','livePermissionBlocked','insufficientPermissions','quotaExceeded','forbidden','rateLimitExceeded','dailyLimitExceeded','invalidCredentials'}
+                              reason=next((v for v in reasons if v in allowed),'unknown')
+                          except Exception:
+                              pass
+                          live[endpoint]={'read_verified':False,'http_status':e.code,'reason':reason}
+                      except Exception:
+                          live[endpoint]={'read_verified':False,'reason':'unverified'}
+                  live['read_verified']=all(live.get(k,{}).get('read_verified') for k in ('liveBroadcasts','liveStreams'))
+          print('MMT_RELEASE_READONLY '+json.dumps({'channels':rows,'verified_count':sum(r['identity_verified'] for r in rows.values()),'youtube_live':live,'quota_remaining':None,'public_release_verified':False,'writes':0,'publish':False,'scope':'Current channel identity, channel statistics and live endpoint read access only. Neither quota balance nor publication or live playback proven. No video IDs, secrets or raw responses logged.'}),flush=True)
+          PY
