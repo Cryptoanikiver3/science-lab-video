@@ -170,10 +170,17 @@
     {
       "id": "Q03",
       "priority": 3,
-      "status": "waiting",
+      "status": "ready",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "Recheck Japanese channel live endpoints after estimated activation.",
-      "acceptance": "Fixed channel identity and live endpoint result; not actual playback."
+      "action": "Owner reports live enabled. Recheck fixed Japanese channel identity and official YouTube live endpoint with existing authorized OAuth read-only route now. If eligible, advance independently of blocked initial edited video to a bounded non-public actual research stream preflight on approved zero-extra-cost runtime, verify stream health and independent viewer playback, and terminate. No public transmission until required content, platform, authority, quota, billing and approval conditions pass. If credentials/runtime unavailable, record actual error and advance independent ready work. Do not use development CI for production broadcast.",
+      "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
+      "owner_report": {
+        "date_jst": "2026-12-09",
+        "live_enabled_reported": true,
+        "platform": "YouTube (interpreted from existing activation context)",
+        "independent_api_verified": false,
+        "external_playback_verified": false
+      }
     },
     {
       "id": "Q04",
