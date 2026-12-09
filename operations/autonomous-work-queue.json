@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Private MMT V2 notebook and source prepared with synthetic preflight, saved/readback. Do not regenerate or repeat silent videos. Owner must launch free CPU Colab and authorize Drive. Retrieve output receipts from private spec; verify actual audio, hashes, duration, listening, rights, subtitles, then render MMT. If output absent, independently advance eligible MMT research without redoing setup. No coin production. Live independently when qualified.",
+      "action": "MMT V2 localized scripts and visuals preserved. Read GitHub Actions synthetic runtime run 48308991101; validate actual per-language output and record evidence; resolve private production transport and no-extra-cost constraints before actual audio. Colab manual retry suspended. No duplicate silent videos, no coin production, no public disclosure of private drafts, real calculation live independently when eligible.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "private_four_language_audio_notebook_preflight_passed",
-        "action": "Private MMT V2 notebook and source prepared with synthetic preflight, saved/readback. Do not regenerate or repeat silent videos. Owner must launch free CPU Colab and authorize Drive. Retrieve output receipts from private spec; verify actual audio, hashes, duration, listening, rights, subtitles, then render MMT. If output absent, independently advance eligible MMT research without redoing setup. No coin production. Live independently when qualified.",
+        "status": "github_actions_synthetic_runtime_probe_in_progress",
+        "action": "MMT V2 localized scripts and visuals preserved. Read GitHub Actions synthetic runtime run 48308991101; validate actual per-language output and record evidence; resolve private production transport and no-extra-cost constraints before actual audio. Colab manual retry suspended. No duplicate silent videos, no coin production, no public disclosure of private drafts, real calculation live independently when eligible.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -877,6 +877,32 @@
           "owner_launch_required": true,
           "paid_operations": 0,
           "publish": false
+        },
+        "runtime_migration": {
+          "from": "manual Colab",
+          "reason": "2026-12-09 owner screenshots: Drive mount failed; version mismatch resolved by CPU 2026.07 Python 3.12.13 over Wi-Fi; subsequent session interruption and empty current execution history. Actual MMT audio not established.",
+          "colab_manual_retry": false,
+          "public_probe": {
+            "commit": "27a5200b9a298313043d95c6b64ef998f333ec30",
+            "run_id": 48308991101,
+            "status": "in_progress",
+            "workflow": ".github/workflows/mmt-audio-runtime-smoke-v1.yml",
+            "synthetic_only": true,
+            "standard_public_runner": true,
+            "timeout_minutes": 18,
+            "private_content": false,
+            "artifacts_uploaded": false
+          },
+          "private_production": {
+            "status": "blocked_pending_authorized_private_source_and_output_route_and_zero_cost_verification",
+            "existing_science_repo_visibility": "public",
+            "unrelated_private_repo_reuse": false,
+            "private_repo_creation_available": false,
+            "secret_setup_available": false,
+            "verified_remaining_allowance": false,
+            "actual_audio_generated": false
+          },
+          "next": "Read actual run 48308991101 job result and per-language metrics, do not rerun unchanged. If passed, establish authorized private input/output with zero-cost boundary; no private scripts or audio in public commits, logs, caches or public artifacts. Do not use unrelated lottery repo. No paid operation. If blocked advance MMT research and independently eligible live tasks. No recurring owner Colab instructions."
         }
       },
       "story_registry": {
