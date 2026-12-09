@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Owner accepted atai; preserve V1 accepted segments. V2 two-sentence repair run 48320010517 failed AssertionError; identify precise assertion locally with mocked engine before any additional runner, do not repeat unchanged. Visual V3 33 scenes generated and privately saved; integrate only after corrected audio and captions. All four original language artifacts preserved. No external AI transfer or paid subscription authorized. Use latest repaired JA audio and visual V2 only. Japanese revised main 696.016s and short preview 30.836s with real main excerpt ja-main-006, private previews saved and hash checked; actual listening and rights still required. Chinese main 526.795s below target; add substantive localized context and verify research facts, no padding; short 36.45s. Retrieve ES when ready, preserve and check. No duplicate synthesis or public release before gates. Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+      "action": "MMT EP01 current critical path: prepare Japanese male narration comparison using approved free lawful runtime; require owner voice approval before full JA synthesis. Preserve accepted pronunciation and editorial patches; do not rerun retired female voice V2 repair. Diagnose failed V2 locally if relevant to reusable source preparation; no runner without confirmed current zero-cost gate. Independently extend ZH main by at least 73.205 seconds of substantive source-grounded explanation; target measured narration 600–1200s without padding. Reuse approved A opening and latest saved overseas V4 review media, 33 scenes each; preserve originals. Complete final AV, listening, rights, actual quota, fixed channel verification, formal 8-video staging and synchronized release. Current owner target 2026-12-10 09:00 JST, not reservation or assurance; if missed report exact per-video state and blockers. Continue independent eligible live/research/SNS steps if blocked. Do not count read-only or mock tests as production. No duplicate jobs, paid operations, or coin production.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "all_original_audio_preserved_ja_visual_v3_ready_v2_repair_failed",
-        "action": "Owner accepted atai; preserve V1 accepted segments. V2 two-sentence repair run 48320010517 failed AssertionError; identify precise assertion locally with mocked engine before any additional runner, do not repeat unchanged. Visual V3 33 scenes generated and privately saved; integrate only after corrected audio and captions. All four original language artifacts preserved. No external AI transfer or paid subscription authorized. Use latest repaired JA audio and visual V2 only. Japanese revised main 696.016s and short preview 30.836s with real main excerpt ja-main-006, private previews saved and hash checked; actual listening and rights still required. Chinese main 526.795s below target; add substantive localized context and verify research facts, no padding; short 36.45s. Retrieve ES when ready, preserve and check. No duplicate synthesis or public release before gates. Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+        "status": "overseas_v4_review_saved_ja_male_and_zh_extension_pending",
+        "action": "MMT EP01 current critical path: prepare Japanese male narration comparison using approved free lawful runtime; require owner voice approval before full JA synthesis. Preserve accepted pronunciation and editorial patches; do not rerun retired female voice V2 repair. Diagnose failed V2 locally if relevant to reusable source preparation; no runner without confirmed current zero-cost gate. Independently extend ZH main by at least 73.205 seconds of substantive source-grounded explanation; target measured narration 600–1200s without padding. Reuse approved A opening and latest saved overseas V4 review media, 33 scenes each; preserve originals. Complete final AV, listening, rights, actual quota, fixed channel verification, formal 8-video staging and synchronized release. Current owner target 2026-12-10 09:00 JST, not reservation or assurance; if missed report exact per-video state and blockers. Continue independent eligible live/research/SNS steps if blocked. Do not count read-only or mock tests as production. No duplicate jobs, paid operations, or coin production.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1092,7 +1092,33 @@
             "actual_video_integrated": false
           },
           "release_allowed": false
-        }
+        },
+        "current_release_checkpoint": {
+          "date_jst": "2026-12-10",
+          "target_jst": "2026-12-10T09:00:00+09:00",
+          "basis": "latest saved automation instructions and 07:00 scheduled report; media not independently read in this reconciliation",
+          "overseas_review": {
+            "en": {
+              "main_seconds": 711.238,
+              "short_seconds": 35.292
+            },
+            "zh": {
+              "main_seconds": 535.823,
+              "short_seconds": 36.458,
+              "narration_seconds": 526.795
+            },
+            "es": {
+              "main_seconds": 657.313,
+              "short_seconds": 31.333
+            }
+          },
+          "visual_scenes_per_language": 33,
+          "ja_male_approved": false,
+          "formal_release_verified": false,
+          "all_gates_pass": false,
+          "old_ja_v2_retry": false
+        },
+        "previous_action_archive": "Owner accepted atai; preserve V1 accepted segments. V2 two-sentence repair run 48320010517 failed AssertionError; identify precise assertion locally with mocked engine before any additional runner, do not repeat unchanged. Visual V3 33 scenes generated and privately saved; integrate only after corrected audio and captions. All four original language artifacts preserved. No external AI transfer or paid subscription authorized. Use latest repaired JA audio and visual V2 only. Japanese revised main 696.016s and short preview 30.836s with real main excerpt ja-main-006, private previews saved and hash checked; actual listening and rights still required. Chinese main 526.795s below target; add substantive localized context and verify research facts, no padding; short 36.45s. Retrieve ES when ready, preserve and check. No duplicate synthesis or public release before gates. Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps."
       },
       "story_registry": {
         "path": "operations/mmt-01-story-registry-v1.json",
@@ -1247,7 +1273,7 @@
     "coin_intuition_01": "terminated_no_new_production_or_publication",
     "mmT": "highest priority",
     "old_coin_slot": "withdrawn",
-    "mmt_slot": "2026-12-11T10:00:00+09:00 conditional only",
+    "mmt_slot": "2026-12-10T09:00:00+09:00 conditional target only; supersedes 2026-12-11",
     "latest_video_format": {
       "main_minutes": [
         10,
@@ -1266,7 +1292,10 @@
       ],
       "live": "publish real calculation when authorized free production runtime and actual viewer playback are verified; do not wait for paper completion",
       "localization": "Distinct audience-specific editorial design, not literal translation: JA household budget/tax relief/transfers; EN global monetary and household analogy; ZH global Mandarin demand, factories and jobs; ES Spain and Latin America purchasing power, supply and imports. These are editorial hypotheses, not stereotypes. Same Japanese V13a evidence and limitations; verify real country-specific facts with primary sources before use. Four distinct openings, examples, main chapter sequences, visual designs, titles, CTAs. No publication of V1 generic visual drafts. Produce V2 local scripts and media; measure actual duration, verify rights, audio, captions and synchronized release. Main 10–20 minutes, trailer/excerpt 30–60 sec; no coin production; verified live independently."
-    }
+    },
+    "ja_narration": "male; owner voice approval required; preserve accepted pronunciation and editorial corrections; female draft private only",
+    "overseas_voice": "unchanged",
+    "opening": "approved A"
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
@@ -1310,5 +1339,14 @@
         }
       }
     }
+  },
+  "current_reconciliation": {
+    "date_jst": "2026-12-10",
+    "trigger": "manual",
+    "scope": "queue and latest task reconciliation; no new rendering, publication or paid jobs",
+    "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
+    "old_deadline_superseded": true,
+    "old_female_repair_retired": true,
+    "scheduled_production_proof": false
   }
 }
