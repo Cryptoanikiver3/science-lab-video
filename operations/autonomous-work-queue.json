@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Private runner kit port fixture 8/8, 413 segments, private source preserved. Await one-time private repo creation and billing evidence; no Colab retries or public source. Before any actual execution inspect repo visibility and budget. See private operating spec for kit reference. Advance eligible MMT research/live work independently.",
+      "action": "Private production repo created and connector push/readback verified. Do not request repo creation again. Await actual billing/remaining allowance evidence and hard zero-spend gate, then install verified private runner source and execute bounded jobs. No manual Colab retries or repeat synthetic tests; independent MMT research remains eligible.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "private_runner_port_fixture_passed_pending_owner_repo_and_budget",
-        "action": "Private runner kit port fixture 8/8, 413 segments, private source preserved. Await one-time private repo creation and billing evidence; no Colab retries or public source. Before any actual execution inspect repo visibility and budget. See private operating spec for kit reference. Advance eligible MMT research/live work independently.",
+        "status": "private_repository_verified_billing_gate_pending",
+        "action": "Private production repo created and connector push/readback verified. Do not request repo creation again. Await actual billing/remaining allowance evidence and hard zero-spend gate, then install verified private runner source and execute bounded jobs. No manual Colab retries or repeat synthetic tests; independent MMT research remains eligible.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -961,7 +961,13 @@
             "max_jobs": 4,
             "automatic_schedule": false,
             "gate": "private exact repository and explicit ZERO_COST_APPROVED latch after actual billing verification; latch not billing control",
-            "next_owner_step": "Create empty private science-lab-production repository under existing GitHub account Cryptoanikiver3 with README; allow connector access if required. Do not upload source until private access verified. Check remaining allowance and enforced zero additional charge before launch."
+            "next_owner_step": "Open GitHub personal billing overview for Cryptoanikiver3; verify Actions included usage and hard zero additional spend controls, including storage. No launch or source upload before gates.",
+            "repo_created": true,
+            "repo_visibility_verified": "private",
+            "repo_id": "1489921736",
+            "connector_push_verified": true,
+            "gitignore_commit": "281a0d1e69924aaa9c37ee697e23ebbc0e9c80c3",
+            "billing_verified": false
           },
           "next": "No repeat of successful synthetic test. Establish separate private SCIENCE LAB production repository or authenticated private transfer route, verify remaining allowance and hard zero spending boundary before runner use. Connector has no create repo or secrets action; never reuse numbers-research. User may need a one-time authorized setup, not recurring Colab. Continue independent eligible research/live work."
         }
