@@ -23,6 +23,11 @@ jobs:
             sleep 2
           done
           exit 1
+      - name: Install required audio encoder
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y --no-install-recommends ffmpeg
+          ffmpeg -version | head -n 1
       - name: Compare generic public test sentences
         run: |
           python - <<'PY'
