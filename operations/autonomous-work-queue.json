@@ -968,7 +968,7 @@
             "connector_push_verified": true,
             "gitignore_commit": "281a0d1e69924aaa9c37ee697e23ebbc0e9c80c3",
             "billing_verified": true,
-            "billing_evidence": "Owner screenshots 2026-12-09 22:21–22:24 JST: zero additional Actions budget and Usage blocked, 12 USD included compute with 2.22 USD applied; exact current storage headroom unknown",
+            "billing_evidence": "Owner supplied current billing evidence; additional spending blocked and included compute sufficient for bounded trial; exact storage headroom unknown. Details retained in private production approval.",
             "max_compute_minutes": 100,
             "retention_days": 1,
             "max_review_bytes": 256000000,
