@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Initial release priority. V8 3/3 inference succeeded, 10 boundaries screened, 8 proposed offsets anomalously early (1317–3485 ms), 2 unresolved. Hold all edits. Read existing V9 run 48243151077; inspect synthetic blank test, original-frame and library crosscheck, all 10 outputs, compare with prior Whisper and acoustic/final media evidence. Never rerun unchanged or adopt weak timing; preserve all rights/listening/quotas/release gates.",
+      "action": "First-release priority: private stage V4 is the latest caption candidate, 8 video bytes unchanged, 4 ES timing candidate edits and 2 keep candidates supported by corrected CTC/Whisper or CTC/pause. Four boundary cases held (EN7, ES5, ES7, ZH11); strict actual listening and lexical gate remain false for entire package. Do not repeat V7–V10 checks unchanged. Investigate held boundaries with context-aware new evidence; audit any conflicting acoustic pauses at shifted boundaries; preserve V3 fallback. Seek precise source rights and actual project quota; no release until established conditions pass.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -410,11 +410,57 @@
         "run": 48243151077,
         "worker_commit": "1ffd1aedbaa6308d48ce13840b163eddab208c6b",
         "workflow_commit": "afde55f6405962f04c62be574a02df4fd75eb893",
-        "status": "in_progress",
+        "status": "completed",
         "purpose": "Check original logits frame positions including blank frames against unfiltered library decoder; pin all 3 model revisions and weight digests, synthetic blank test.",
         "patches_applied": 0,
         "lexical_alignment_verified": false,
         "actual_listening": false,
+        "publish": false,
+        "conclusion": "partial_failure",
+        "reason": "ZH inference succeeded but anchor unresolved; EN and ES failed filtered decoder text assertion."
+      },
+      "ctc_v10": {
+        "trigger": "manual",
+        "reconciliation_commit": "067f2402826a6c8b33259eae9e0178ce6cf19df7",
+        "v9": {
+          "run": 48243151077,
+          "zh_job": 148094952887,
+          "zh": "success_unresolved",
+          "en_es": "failed_filtered_decoder_text_assertion"
+        },
+        "v10": {
+          "run": 48243491125,
+          "jobs": [
+            148096097243,
+            148096097402
+          ],
+          "worker_commit": "793c8e45a913b079c255e1c46eb32d1ad499521d",
+          "workflow_commit": "60e95863d8a8ab91171339acad2e17981e3b6091",
+          "conclusion": "success"
+        },
+        "corrected_raw_frame_checks": 10,
+        "ctc_candidates": 8,
+        "keep_candidates": 2,
+        "candidate_patches": 4,
+        "held": 4,
+        "patch_deltas_ms": [
+          420,
+          420,
+          353,
+          588
+        ],
+        "cross_model_max_interval_distance_ms": 20,
+        "max_changed_cue_cps": 17.906683480453975,
+        "all_video_hashes_preserved": 8,
+        "cue_texts_preserved": 360,
+        "changed_srt_files": 2,
+        "zip_crc_verified": true,
+        "drive_sha_verified": true,
+        "owner_only": true,
+        "private_refs": "Task only",
+        "actual_listening": false,
+        "lexical_alignment_verified": false,
+        "rights_final": false,
         "publish": false
       }
     },
@@ -422,8 +468,8 @@
       "id": "Q02",
       "priority": 2,
       "status": "blocked",
-      "action": "Preserve existing private inventory; do not delete, overwrite or publish older test assets. Before new upload require exact final asset-marker reconciliation (not simply count), fixed channel and all release gates. Prioritize first release; seek genuinely new evidence for remaining gates, avoid repeats. 2026-12-11 10:00 JST target only.",
-      "blocked_on": "4-channel complete inventory read verified: 6 existing processed private videos, none scheduled/public, 2 JA legacy V9 markers. No exact V3 match verified. Strict lexical alignment, actual listening, provenance, actual quota and formal asset upload remain blocked.",
+      "action": "Use V4 private candidate caption staging, fixed eight media hashes; preserve V3 fallback and existing six legacy private videos. No new upload until release gates pass.",
+      "blocked_on": "4 unresolved/conflicting boundary cases plus verification of 4 corrected candidates and 2 keep candidates, actual listening, rights, quota, final processing and reservation.",
       "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required.",
       "inventory_v1": {
         "trigger": "manual finite read-only verification",
@@ -661,10 +707,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "V8 dependency repair verified by three completed inference jobs. Ten boundaries screened; timing anomaly held, V9 independent raw frame audit launched.",
+    "result": "Corrected raw-frame CTC checks all 10, 4 cross-model ES timing candidates applied to private V4 stage, 2 keep candidates, 4 held. All 8 media hashes and 360 cue texts preserved; Drive readback verified.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Initial release priority. V8 3/3 inference succeeded, 10 boundaries screened, 8 proposed offsets anomalously early (1317–3485 ms), 2 unresolved. Hold all edits. Read existing V9 run 48243151077; inspect synthetic blank test, original-frame and library crosscheck, all 10 outputs, compare with prior Whisper and acoustic/final media evidence. Never rerun unchanged or adopt weak timing; preserve all rights/listening/quotas/release gates."
+    "next": "First-release priority: private stage V4 is the latest caption candidate, 8 video bytes unchanged, 4 ES timing candidate edits and 2 keep candidates supported by corrected CTC/Whisper or CTC/pause. Four boundary cases held (EN7, ES5, ES7, ZH11); strict actual listening and lexical gate remain false for entire package. Do not repeat V7–V10 checks unchanged. Investigate held boundaries with context-aware new evidence; audit any conflicting acoustic pauses at shifted boundaries; preserve V3 fallback. Seek precise source rights and actual project quota; no release until established conditions pass."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
