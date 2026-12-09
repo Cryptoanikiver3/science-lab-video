@@ -12,9 +12,9 @@
   "items": [
     {
       "id": "Q01",
-      "priority": 1,
+      "priority": 90,
       "status": "blocked",
-      "action": "V16 concluded, no passing ZH11 candidate; stop repeated ASR testing. Preserve all coin materials, V5 and accepted Japanese files. Resume only with new evidence and exact private V5 archive. No cancellation/deletion or changes to existing reservations; owner is considering deprioritization. Independently advance MMT EP01 production immediately under existing request for early publication.",
+      "action": "CANCELLED BY OWNER. No further coin production, QA, uploads, reservation or release. Only identify exact coin posts and delete/cancel under owner authorization; verify resulting inventory. Preserve unrelated content and minimal audit evidence.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -589,14 +589,14 @@
         "result_commit": "d2759857611f209d4e660078d408e4990f5cb5cd",
         "readback_exact": true
       },
-      "blocked_on": "V16 negative; exact V5 archive, actual listening, rights and quota unverified."
+      "blocked_on": "Owner terminated episode; no production restart. Deletion of published posts and trial uploads not yet verified."
     },
     {
       "id": "Q02",
-      "priority": 2,
+      "priority": 90,
       "status": "blocked",
-      "action": "Use V5 private provisional caption candidate, fixed eight video hashes, preserve existing trial uploads; all release gates required before formal uploads and common reservation.",
-      "blocked_on": "2 held alternative splits; 6 provisional edits and 2 keep candidates still require strict lexical and listening verification; rights, device playback and actual project quota unresolved. Formal uploads and reservation not executed.",
+      "action": "CANCELLED BY OWNER. No further coin production, QA, uploads, reservation or release. Only identify exact coin posts and delete/cancel under owner authorization; verify resulting inventory. Preserve unrelated content and minimal audit evidence.",
+      "blocked_on": "Owner terminated episode; no production restart. Deletion of published posts and trial uploads not yet verified.",
       "acceptance": "Evidence for every mandatory release gate, exact media SHA. On pass, create exact 8 private uploads, verify processing and captions, set common publishAt, read back each video ID and status/publishAt; YouTube uses video IDs, not separate reservation IDs. At scheduled time verify actual public status and URL. Notify owner once on verified reservation and verified public release, and notify if target slot cannot be met; no owner 'continue' required.",
       "inventory_v1": {
         "trigger": "manual finite read-only verification",
@@ -661,10 +661,10 @@
     },
     {
       "id": "Q03",
-      "priority": 3,
+      "priority": 2,
       "status": "blocked",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "Live endpoint and four identities verified on manual run 48215850932. Do not repeat activation read unless material change. Next: establish approved no-extra-cost production live runtime and verify current free capacity, fixed destination, bounded non-public stream with actual independent playback and termination. Do not use CI as stream host; if unavailable record blocker and advance independent research.",
+      "action": "MMT real calculation live: establish authorized no-extra-cost production host and verify live viewer playback; recorded real calculation labeled recorded as fallback, no false live. Keep unrelated research.",
       "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
       "owner_report": {
         "date_jst": "2026-12-09",
@@ -703,9 +703,9 @@
     },
     {
       "id": "Q05",
-      "priority": 5,
+      "priority": 1,
       "status": "ready",
-      "action": "V13a pinned empirical diagnostic succeeded; do not rerun unchanged. Next: verify full-text methods and numerical uncertainty of two protocol-pinned external fiscal multiplier studies, reconcile shock definitions, horizons and Japan/regime applicability, and freeze defensible structural parameter ranges or explicitly retain scenario-only assumptions. Preserve all V13a negative findings, distinguish descriptive prediction from causal identification; no structural forecast or policy ranking. If source unavailable advance independent eligible research. No raw-data redistribution.",
+      "action": "Highest priority MMT-01: produce EP01 4 language main and Shorts from verified research and private draft, actual media creation and QC, then synchronized upload/reservation after all gates. Continue scientific Q05 source/structural parameter work in parallel; preserve negative V13a findings and causal limitations. No coin production. No paid operations.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -768,7 +768,9 @@
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
-        "publish": false
+        "publish": false,
+        "priority": "highest",
+        "coin_terminated": true
       }
     },
     {
@@ -897,5 +899,25 @@
     "publication_writes": 0,
     "paid_operations": 0,
     "next": "Implement V13 descriptive FY calibration using pinned sources and tests; no causal inference or publication."
+  },
+  "active_episode": "MMT-01-EP01",
+  "owner_override": {
+    "date_jst": "2026-12-09",
+    "coin_intuition_01": "terminated_no_new_production_or_publication",
+    "mmT": "highest priority",
+    "old_coin_slot": "withdrawn",
+    "mmt_slot": "2026-12-11T10:00:00+09:00 conditional only"
+  },
+  "coin_cleanup": {
+    "instagram_draft_id": 460624542,
+    "old_id": 456444970,
+    "draft": true,
+    "autoPublish": false,
+    "readback": true,
+    "published_ig_post_delete_pending": true,
+    "buffer_posts_checked": 3,
+    "buffer_coin_matches": 0,
+    "youtube_delete_verified": false,
+    "other_reservations_unchanged": true
   }
 }
