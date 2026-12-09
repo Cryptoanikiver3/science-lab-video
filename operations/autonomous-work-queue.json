@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Retrieve V15 existing run 48281835606 jobs and ALT_MODEL_V15 / RESPLIT_RESULT_V15 logs. V14 completed both jobs; exact source and model hashes matched V13; numerical-form equivalence improved Whisper, but zero candidates passed strict CTC gates. V14 record operations/coin-caption-numeric-v14-result.json commit 33bfe0edb048d0cbdf8f15414bc044f04a9aa8af. No duplicate inference while V15 queued/running. On completion compare alternate CTC results against V14 without lowering gates; persist evidence/readback; if no useful evidence, advance independent eligible task rather than repeated ASR fishing. Recover exact V5 private stage before edits; preserve Japanese approved V3, all release gates, existing reservations and other research.",
+      "action": "V15 completed and saved/readback (operations/coin-caption-alt-ctc-v15-result.json commit 3db6756c7c41c012431c569535a2c94fe8011162). ES5 preferred provisional candidate split 19, cut 1670ms; exact private V5 archive not recovered in this chat; no actual patch. ZH15 model rejected. Retrieve existing V16 Mandarin-only run 48282471518 and HAN_VOCAB_V16, ALT_MODEL_V16, RESPLIT_RESULT_V16 logs. Do not duplicate active run. Save/readback; if no useful result, stop repeated model fishing and advance Q05. Preserve accepted Japanese V3, V5 private package and all mandatory release gates; no publication until qualified.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -571,9 +571,21 @@
       },
       "alt_ctc_v15": {
         "run": 48281835606,
-        "status": "queued",
+        "status": "completed",
         "workflow_commit": "1d3d0aadb642561977abc595e176fd8c68624ab3",
         "worker_commit": "f0134b829e7d4ca666cf84f5313d3c4d8c8047ca",
+        "publish": false,
+        "actual_inference_verified": true,
+        "conclusion": "success",
+        "result_commit": "3db6756c7c41c012431c569535a2c94fe8011162",
+        "es_preferred_cut_ms": 1670,
+        "zh_model_rejected": true
+      },
+      "zh_v16": {
+        "run": 48282471518,
+        "status": "in_progress",
+        "worker_commit": "84eec29a8b33efe78df2d8f1368f0481e9420f8e",
+        "workflow_commit": "f50d0884abf68a2123bc97a9f81566f18267fc44",
         "publish": false,
         "actual_inference_verified": false
       }
