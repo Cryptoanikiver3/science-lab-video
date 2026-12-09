@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Do not repeat successful public smoke or fixture. Obtain a permitted zero-cost private runtime with VOICEVOX 0.26.2, fetch pinned private Drive source/worker, synthesize actual 103 sentences, independently verify audio/captions and preserve hashes. If unavailable, explicitly record runtime blocker and advance non-JA Q01 work or Q03/Q05/Q06/Q07; no public private inputs.",
+      "action": "Private runtime remains blocked for autonomous synthesis. Interactive free CPU Colab fallback notebook is prepared and private saved; owner authorization/start needed if selected, no paid runtime. On genuine output receipt verify 103 rows, actual engine, hashes and independent structure; preserve listening and sync gates. Do not repeat public smoke or fixture. If unable, advance other eligible work; do not block the whole queue on owner response.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -195,6 +195,20 @@
           "unchanged_rerun_synthesis_calls": 0,
           "corrupt_cache_rejected": true,
           "fixture_audio_not_delivered": true
+        },
+        "interactive_cpu_fallback": {
+          "provider": "Google Colab free interactive CPU",
+          "notebook_sha256": "25d0b9e342935fa21323f915c50c05bcf03c1ff57ff23b3c4eeacdbcd0026083",
+          "official_engine_archive_sha256": "483633de02700cd918731538543a22ce895877aeb09450a990ff38af6e4c26c0",
+          "notebook_schema_valid": true,
+          "code_cells_parsed": 4,
+          "private_drive_hash_match": true,
+          "owner_only": true,
+          "actual_runtime_test": false,
+          "actual_synthesis": false,
+          "owner_runtime_mount_required": true,
+          "production_live_host": false,
+          "publish": false
         }
       }
     },
