@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+      "action": "Use latest repaired JA audio and visual V2 only. Japanese revised main 696.016s and short preview 30.836s with real main excerpt ja-main-006, private previews saved and hash checked; actual listening and rights still required. Chinese main 526.795s below target; add substantive localized context and verify research facts, no padding; short 36.45s. Retrieve ES when ready, preserve and check. No duplicate synthesis or public release before gates. Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "private_actual_audio_review_running_independent_qa_ready",
-        "action": "Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
+        "status": "ja_repair_preview_ready_zh_editorial_expansion_required_es_running",
+        "action": "Use latest repaired JA audio and visual V2 only. Japanese revised main 696.016s and short preview 30.836s with real main excerpt ja-main-006, private previews saved and hash checked; actual listening and rights still required. Chinese main 526.795s below target; add substantive localized context and verify research facts, no padding; short 36.45s. Retrieve ES when ready, preserve and check. No duplicate synthesis or public release before gates. Retrieve private targeted repair run 48317192835 and original run 48312304181. Preserve completed artifacts; use corrected visual package MMT_EP01_VISUAL_EDITORIAL_V2.zip only. Verify seven new utterances, untouched 104 samples, listen and check subtitle timing. Japanese short duration still needs substantive improvement; no duplicate or unbounded reruns. Keep publication blocked until all gates. Apply owner editorial feedback from private QA patch: targeted Japanese pronunciation repair and clean viewer-facing titles; preserve captions and unchanged waveform samples. Rebuild timing, inspect actual pronunciation, prohibit internal editing labels across all languages. Finish and preserve current run; no duplicate or unbounded paid jobs; verify cost gate for additional synthesis. All release gates remain. Private repo and bounded billing gate established for current run. Read run 48312304181; preserve each completed private artifact before expiry in verified owner-only Drive; independently check actual artifact using qa/verify_review.py and fixed source.json, then listening/lexical sync/rights and duration; no repeated runs or public raw audio. Do not confuse synthetic checks with actual outputs. No owner Colab steps.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -978,12 +978,12 @@
             "run_id": 48312304181,
             "run_status": "in_progress",
             "job_states": {
-              "ja": "success_original_needs_repair",
+              "ja": "success_repaired",
               "en": "success",
-              "zh": "in_progress",
-              "es": "queued"
+              "zh": "success_main_too_short",
+              "es": "in_progress"
             },
-            "completed_artifacts": 2,
+            "completed_artifacts": 3,
             "qa": {
               "commit": "3ceedd9d3003d00af56d42ae132563003de8fb58",
               "path": "qa/verify_review.py",
@@ -1025,28 +1025,39 @@
           "publish": false
         },
         "owner_qa_feedback": {
-          "status": "title_assets_corrected_targeted_audio_repair_running",
+          "status": "repair_audio_and_preview_video_verified_listening_pending",
           "patch_commit": "c5a63f2c0bbf989e562f1cf398e2964db7cda329",
           "patch_path": "qa/ja-editorial-patch-v1.json",
           "affected_main_segments": 6,
           "affected_short_segments": 1,
           "internal_title_labels": 3,
-          "actual_repaired_audio": false,
-          "actual_repaired_video": false,
+          "actual_repaired_audio": true,
+          "actual_repaired_video": true,
           "release_allowed": false,
           "repair_run_id": 48317192835,
           "repair_approval_commit": "93698ae4692401f58b674621febb1267d44ceab2",
           "repair_max_minutes": 10,
           "corrected_visuals": 3,
           "visual_package_sha256": "d849bb9cb0a3116a937697c2fd6280a0e021c9ea2ec09e89d6fb0d32d5ec6317",
-          "visual_private_saved": true
+          "visual_private_saved": true,
+          "changed_segments": 7,
+          "unchanged_pcm_verified": 104,
+          "engine_mora_reading_checked": true,
+          "actual_listening": false,
+          "private_preview_saved": true
         },
         "actual_audio_review": {
           "ja": {
             "private_saved": true,
-            "main_seconds": 693,
-            "short_seconds": 26.1,
-            "needs_repair": true
+            "main_seconds": 696.016,
+            "short_seconds": 26.3153333333,
+            "short_preview_seconds": 30.836,
+            "short_inserted_main_segment": "ja-main-006",
+            "needs_repair": false,
+            "integrity_pass": true,
+            "actual_listening": false,
+            "preview_mechanical_av_verified": true,
+            "release_allowed": false
           },
           "en": {
             "private_saved": true,
@@ -1055,7 +1066,15 @@
             "integrity_pass": true,
             "actual_listening": false
           },
-          "release_allowed": false
+          "release_allowed": false,
+          "zh": {
+            "private_saved": true,
+            "main_seconds": 526.795,
+            "short_seconds": 36.45,
+            "integrity_pass": true,
+            "main_duration_in_target": false,
+            "actual_listening": false
+          }
         }
       },
       "story_registry": {
