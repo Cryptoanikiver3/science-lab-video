@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 90,
       "status": "blocked",
-      "action": "CANCELLED BY OWNER. No further coin production, QA, uploads, reservation or release. Only identify exact coin posts and delete/cancel under owner authorization; verify resulting inventory. Preserve unrelated content and minimal audit evidence.",
+      "action": "TERMINATED. No coin production. Cleanup only: read existing YouTube retirement run 48284471439 and verify results; identify remaining exact matches without guessing; Instagram direct deletion unavailable, draft autoPublish false confirmed, X Buffer no matches. MMT priority remains highest.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -918,6 +918,14 @@
     "buffer_posts_checked": 3,
     "buffer_coin_matches": 0,
     "youtube_delete_verified": false,
-    "other_reservations_unchanged": true
+    "other_reservations_unchanged": true,
+    "youtube_retire_v1": {
+      "run": 48284471439,
+      "status": "queued",
+      "workflow_commit": "0e583370461e7f20567b43e39052eb8da50a2e52",
+      "worker_commit": "7e274de51e1a9953c8db9dd9e37ceddea336ef63",
+      "scope": "exact episode-specific V9 markers only; preserve unmatched videos; no log of private video IDs",
+      "next": "Read existing run jobs and COIN_RETIRE_V1 aggregate logs, verify absence and unrelated preservation; do not duplicate. Identify remaining unmarked trials only with positive episode evidence. Continue MMT in parallel."
+    }
   }
 }
