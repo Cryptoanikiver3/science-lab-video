@@ -13,8 +13,8 @@
     {
       "id": "Q01",
       "priority": 1,
-      "status": "ready",
-      "action": "V15 completed and saved/readback (operations/coin-caption-alt-ctc-v15-result.json commit 3db6756c7c41c012431c569535a2c94fe8011162). ES5 preferred provisional candidate split 19, cut 1670ms; exact private V5 archive not recovered in this chat; no actual patch. ZH15 model rejected. Retrieve existing V16 Mandarin-only run 48282471518 and HAN_VOCAB_V16, ALT_MODEL_V16, RESPLIT_RESULT_V16 logs. Do not duplicate active run. Save/readback; if no useful result, stop repeated model fishing and advance Q05. Preserve accepted Japanese V3, V5 private package and all mandatory release gates; no publication until qualified.",
+      "status": "blocked",
+      "action": "V16 concluded, no passing ZH11 candidate; stop repeated ASR testing. Preserve all coin materials, V5 and accepted Japanese files. Resume only with new evidence and exact private V5 archive. No cancellation/deletion or changes to existing reservations; owner is considering deprioritization. Independently advance MMT EP01 production immediately under existing request for early publication.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -583,12 +583,13 @@
       },
       "zh_v16": {
         "run": 48282471518,
-        "status": "in_progress",
-        "worker_commit": "84eec29a8b33efe78df2d8f1368f0481e9420f8e",
-        "workflow_commit": "f50d0884abf68a2123bc97a9f81566f18267fc44",
-        "publish": false,
-        "actual_inference_verified": false
-      }
+        "status": "completed",
+        "conclusion": "success",
+        "candidate_count": 0,
+        "result_commit": "d2759857611f209d4e660078d408e4990f5cb5cd",
+        "readback_exact": true
+      },
+      "blocked_on": "V16 negative; exact V5 archive, actual listening, rights and quota unverified."
     },
     {
       "id": "Q02",
@@ -760,6 +761,14 @@
         "publish": false,
         "publication_writes": 0,
         "paid_operations": 0
+      },
+      "publication_acceleration": {
+        "status": "draft_created_verified",
+        "action": "Parallelize MMT EP01 production and research. Private operating specification appended with four-language Shorts drafts, main outline and V13a factual research summary; generate complete 4-language main scripts, matched shorts, original/localized visuals, approved licensed audio and subtitles, verify all release gates and exact channel/status readback before common reservation. Do not wait for full paper or repeated coin ASR. Earliest 12/11 10 JST only conditional candidate, not promised or booked; preserve existing confirmed reservations. Live independently require verified no-extra-cost host and viewer-side playback, otherwise honest recorded real computation.",
+        "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+        "draft_readback": true,
+        "video_generated": false,
+        "publish": false
       }
     },
     {
