@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Real synthesis run 48428031464 succeeded both jobs; JA actual 105+7 verified and preserved; main 648.624s, short 28.6707s below target, extend with suitable actual main excerpt or non-padding CTA without new synthesis. ZH actual extension merged, original 70 PCM preserved, main narration 625.23s, V5 review video 634.25s 720p24fps 36 scenes, full decode and 8 frame/5 audio sample checks passed; preserve latest. Private exact asset locators in task. Next render JA using approved existing V3 scenes and opening A, fix short duration, visual/lexical/listening/rights and fixed channel quota gates; no duplicate synthesis or budget change. Publish all 8 only when gates pass. No coin work.",
+      "action": "All 8 actual review videos now exist: JA V5 main/short, ZH V5 main, EN/ES V4 main, overseas V5 Shorts. JA V5 main 657.666667s 720p24fps 33 scenes, short 36.708333s 540x96024fps with actual main excerpt ja-main-101; full decode 2/2, sampled visual20/audio10 pass. Reuse exact private files; no duplicate synthesis. Priority: upgrade EN/ES main low fps review to publication quality using existing actual audio and visuals, audit opening color range and all timings across all eight, full visual inspection and actual listening, rights credits, channel OAuth/quota and platform staging, then simultaneous release only after all gates. No paid work, no coin, no fabricated publish status. Exact private locators in task.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Real synthesis run 48428031464 succeeded both jobs; JA actual 105+7 verified and preserved; main 648.624s, short 28.6707s below target, extend with suitable actual main excerpt or non-padding CTA without new synthesis. ZH actual extension merged, original 70 PCM preserved, main narration 625.23s, V5 review video 634.25s 720p24fps 36 scenes, full decode and 8 frame/5 audio sample checks passed; preserve latest. Private exact asset locators in task. Next render JA using approved existing V3 scenes and opening A, fix short duration, visual/lexical/listening/rights and fixed channel quota gates; no duplicate synthesis or budget change. Publish all 8 only when gates pass. No coin work.",
+        "action": "All 8 actual review videos now exist: JA V5 main/short, ZH V5 main, EN/ES V4 main, overseas V5 Shorts. JA V5 main 657.666667s 720p24fps 33 scenes, short 36.708333s 540x96024fps with actual main excerpt ja-main-101; full decode 2/2, sampled visual20/audio10 pass. Reuse exact private files; no duplicate synthesis. Priority: upgrade EN/ES main low fps review to publication quality using existing actual audio and visuals, audit opening color range and all timings across all eight, full visual inspection and actual listening, rights credits, channel OAuth/quota and platform staging, then simultaneous release only after all gates. No paid work, no coin, no fabricated publish status. Exact private locators in task.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1247,6 +1247,25 @@
           "min_audio_correlation": 0.9998494175858909,
           "private_bundle_sha256": "b2c773f18e0b098c6940958037524daaa878e6e8f97a53bf76f96262ce2c0d3d",
           "actual_listening": false,
+          "publish": false
+        },
+        "ja_v5": {
+          "main_seconds": 657.666667,
+          "main_audio_seconds": 657.624,
+          "short_seconds": 36.708333,
+          "short_audio_seconds": 36.701,
+          "main_scenes": 33,
+          "main_utterances": 105,
+          "short_utterances": 8,
+          "short_insert": "ja-main-101",
+          "decode_pass": 2,
+          "frame_checks": 20,
+          "audio_checks": 10,
+          "min_audio_correlation": 0.999317576553105,
+          "private_bundle_sha256": "f6cdb1dd091dad34a85e9d7109dafb65a883a35368995c2420f2b40c979e1fcd",
+          "owner_only_verified": true,
+          "actual_listening": false,
+          "rights_final": false,
           "publish": false
         }
       },
