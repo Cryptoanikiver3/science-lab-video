@@ -14,7 +14,7 @@
       "id": "Q01",
       "priority": 1,
       "status": "ready",
-      "action": "Fixed Japanese V3 and stage V3 remain unchanged. Compatibility V5 produced 3 candidate non-Japanese mains, exact AAC and frame counts, max PTS drift 16.667ms, complete decode and 42 sampled visual comparisons passed. Do not repeat same encoding. Keep originals until actual playback/quality verified; 10 lexical boundary issues remain. Local speech-recognition models unavailable and no authorized external speech connector found; avoid repeating known blockers without changed evidence. Advance independent rights/provenance or research work in same invocation, with remaining release gates unchanged.",
+      "action": "Preserve accepted JA V3 and 8-item private staging; V5 compatibility candidates held. V6 verified exact eight metadata/voice credit/AI disclosure/DOI and four thumbnail hashes, new Japanese Noto caption font license and opening approval record; exact other model revisions and original artwork/opening sound rights remain unverified. Do not repeat unchanged metadata or general license audits. Seek original production manifests and exact asset evidence; if unavailable, advance independent eligible research. 10 lexical boundaries and existing release gates remain.",
       "input": "operations/coin-intuition-01-v10-reconciled-20261208.json",
       "input_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
       "acceptance": "Scheduled staging evidence then remaining caption candidate corrections and final verification; all release gates preserved.",
@@ -295,6 +295,31 @@
         "lexical_alignment_verified": false,
         "private_refs": "Task only",
         "publish": false
+      },
+      "rights_v6": {
+        "trigger": "manual",
+        "media_hashes_verified": 8,
+        "srt_hashes_verified": 8,
+        "thumbnail_hashes_verified": 4,
+        "voice_credits": 8,
+        "ai_disclosure": 8,
+        "doi_present": 8,
+        "voice_terms_general_checked": true,
+        "actual_model_hashes_verified": false,
+        "individual_voice_detail_pending": true,
+        "opening_approval_record_verified": true,
+        "opening_source_rights_verified": false,
+        "intro_audio_measured": {
+          "ja": "silent",
+          "en": "nonzero",
+          "zh": "nonzero",
+          "es": "nonzero"
+        },
+        "new_ja_font_license": "SIL-1.1",
+        "old_asset_provenance_verified": false,
+        "private_receipt_readback": true,
+        "rights_final": false,
+        "publish": false
       }
     },
     {
@@ -451,10 +476,10 @@
   },
   "last_manual_execution": {
     "selected": "Q01",
-    "result": "Three non-Japanese main compatibility candidates created and verified with private storage readback; actual device playback not tested.",
+    "result": "V6 actual-file rights and credit audit, private receipt verified; no release clearance or media edits.",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Fixed Japanese V3 and stage V3 remain unchanged. Compatibility V5 produced 3 candidate non-Japanese mains, exact AAC and frame counts, max PTS drift 16.667ms, complete decode and 42 sampled visual comparisons passed. Do not repeat same encoding. Keep originals until actual playback/quality verified; 10 lexical boundary issues remain. Local speech-recognition models unavailable and no authorized external speech connector found; avoid repeating known blockers without changed evidence. Advance independent rights/provenance or research work in same invocation, with remaining release gates unchanged."
+    "next": "Preserve accepted JA V3 and 8-item private staging; V5 compatibility candidates held. V6 verified exact eight metadata/voice credit/AI disclosure/DOI and four thumbnail hashes, new Japanese Noto caption font license and opening approval record; exact other model revisions and original artwork/opening sound rights remain unverified. Do not repeat unchanged metadata or general license audits. Seek original production manifests and exact asset evidence; if unavailable, advance independent eligible research. 10 lexical boundaries and existing release gates remain."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
