@@ -1,0 +1,1188 @@
+{
+  "schema": 1,
+  "research_id": "MMT-01",
+  "date_jst": "2026-12-09",
+  "scope": "operational evidence registry, not completed videos or publication",
+  "milestone": "W11",
+  "due_jst": "2026-12-15T18:00:00+09:00",
+  "main_minutes": [
+    10,
+    20
+  ],
+  "shorts_seconds": [
+    30,
+    60
+  ],
+  "languages": [
+    "ja",
+    "en",
+    "zh",
+    "es"
+  ],
+  "publication_policy": "localized edits with shared research evidence, trailer or excerpt driving full episode, synchronized four-channel release only after mandatory gates; real calculation live independently when ready; no coin production, no paid operations",
+  "stages": [
+    {
+      "id": "MMT-01-EP01",
+      "label_ja": "着想",
+      "role": "question_and_motivation",
+      "research_state": "research_preview_observed",
+      "production_state": "localized_script_drafts_and_visual_reviews_exist",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "script_draft",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "silent_visual_review",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "script_draft",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "silent_visual_review",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "script_draft",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "silent_visual_review",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "script_draft",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "silent_visual_review",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "preview_sent_and_owner_screen_observed",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": "2026-12-09T10:01:39+09:00"
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "approved private TTS runtime, actual audio, full media, listening, rights, quota, publish readback"
+    },
+    {
+      "id": "MMT-01-EP02",
+      "label_ja": "先行研究",
+      "role": "literature_and_competing_explanations",
+      "research_state": "partial_source_review",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "full-text methods and uncertainty verification"
+    },
+    {
+      "id": "MMT-01-EP03",
+      "label_ja": "仮説",
+      "role": "hypotheses_and_fixed_design",
+      "research_state": "initial_diagnostic_protocol_exists",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "predeclared next experiment"
+    },
+    {
+      "id": "MMT-01-EP04",
+      "label_ja": "実計算",
+      "role": "actual_computation",
+      "research_state": "descriptive_diagnostic_executed",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "authorized free runtime, actual ingest and viewer-side playback"
+    },
+    {
+      "id": "MMT-01-EP05",
+      "label_ja": "途中結果",
+      "role": "interim_result_and_failure",
+      "research_state": "negative_forecast_comparison_recorded",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "clearly labeled interim evidence"
+    },
+    {
+      "id": "MMT-01-EP06",
+      "label_ja": "再検証",
+      "role": "reproduction_and_model_revision",
+      "research_state": "independent_numerical_comparison_complete_for_v13a_only",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "new independent tests"
+    },
+    {
+      "id": "MMT-01-EP07",
+      "label_ja": "研究結果",
+      "role": "findings_and_limits",
+      "research_state": "final_causal_and_structural_results_not_established",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": null,
+        "en": null
+      },
+      "next_gate": "scientific conclusions with scope and limits"
+    },
+    {
+      "id": "MMT-01-EP08",
+      "label_ja": "論文",
+      "role": "bilingual_manuscript_and_next_question",
+      "research_state": "final_manuscript_not_complete",
+      "production_state": "not_started",
+      "youtube": {
+        "ja": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "en": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "zh": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        },
+        "es": {
+          "main": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          },
+          "short": {
+            "state": "not_started",
+            "platform_id": null,
+            "public_url": null,
+            "scheduled_jst": null,
+            "verified_public_jst": null,
+            "metrics": null
+          }
+        }
+      },
+      "instagram": {
+        "feed": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "reel": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "story": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "x": {
+        "state": "not_started",
+        "platform_id": null,
+        "public_url": null,
+        "scheduled_jst": null,
+        "verified_public_jst": null,
+        "metrics": null,
+        "observed_sent_jst": null
+      },
+      "live": {
+        "youtube": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        },
+        "kick": {
+          "state": "not_started",
+          "platform_id": null,
+          "public_url": null,
+          "scheduled_jst": null,
+          "verified_public_jst": null,
+          "metrics": null
+        }
+      },
+      "manuscript": {
+        "ja": "final_not_complete",
+        "en": "final_not_complete"
+      },
+      "next_gate": "human author review; no automatic submission"
+    }
+  ],
+  "evidence": {
+    "diagnostic": {
+      "commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+      "run": 48235864287,
+      "independent_comparisons": 1062,
+      "future_invariance": 285,
+      "structural_calibration": false,
+      "causal_identification": false
+    },
+    "production": {
+      "queue_evidence_commit": "a17708581b6c0794feed845a444583b040ba0a0d",
+      "visual_reviews": 4,
+      "voice_generated": false,
+      "main_videos": 0,
+      "confirmed_reservations": 0
+    },
+    "literature": [
+      {
+        "doi": "10.1257/mac.20170131",
+        "year": 2018,
+        "source": "https://pubs.aeaweb.org/doi/10.1257/mac.20170131",
+        "verified_scope": "publisher abstract and selected reproduced method excerpt",
+        "findings": {
+          "on_impact_output_multiplier_ZLB": 1.5,
+          "on_impact_output_multiplier_other": 0.6
+        },
+        "method_excerpt": "government spending surprise identified using forecast information; horizon-specific regressions and instrumented cumulative expenditure in selected equation",
+        "uncertainty_extraction_complete": false,
+        "parameter_adopted": false
+      },
+      {
+        "doi": "10.5089/9798400279003.001",
+        "year": 2024,
+        "source": "https://www.imf.org/en/publications/wp/issues/2024/06/07/policy-multipliers-in-japan-under-qqe-549954",
+        "verified_scope": "IMF publication summary and indexed method description; full article access failed",
+        "method": "augmented structural VAR",
+        "finding": "estimated expenditure and tax multipliers declined after QQE",
+        "uncertainty_extraction_complete": false,
+        "parameter_adopted": false
+      }
+    ]
+  },
+  "limitations": [
+    "manual creation; recurring execution unverified",
+    "no public link invented",
+    "old stage evidence does not establish new output",
+    "audio runtime not available locally; package and model endpoints DNS failed",
+    "not complete W11: paper revision and real cross-media publication linkage pending"
+  ],
+  "publish": false,
+  "paid_operations": 0
+}
