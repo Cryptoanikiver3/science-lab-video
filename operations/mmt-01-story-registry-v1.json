@@ -164,7 +164,7 @@
       "id": "MMT-01-EP02",
       "label_ja": "先行研究",
       "role": "literature_and_competing_explanations",
-      "research_state": "partial_source_review",
+      "research_state": "three_sources_methods_compared_partial_uncertainty_review",
       "production_state": "not_started",
       "youtube": {
         "ja": {
@@ -297,7 +297,7 @@
         "ja": null,
         "en": null
       },
-      "next_gate": "full-text methods and uncertainty verification"
+      "next_gate": "Obtain 2018 published full text or verified version; extract compatible estimands and uncertainty, verify quarterly source availability. Do not apply point estimates to annual forecasting diagnostic."
     },
     {
       "id": "MMT-01-EP03",
@@ -1168,13 +1168,39 @@
         "doi": "10.5089/9798400279003.001",
         "year": 2024,
         "source": "https://www.imf.org/en/publications/wp/issues/2024/06/07/policy-multipliers-in-japan-under-qqe-549954",
-        "verified_scope": "IMF publication summary and indexed method description; full article access failed",
-        "method": "augmented structural VAR",
+        "verified_scope": "Official IMF PDF methods and results pp.6-13; Figure 2 visual checked; no exact chart digitization",
+        "method": "First-differenced augmented SVAR, one lag, five endogenous variables, nonlinear debt-ratio identity; structural break in debt-ratio coefficients at 2013Q1, rather than separately estimated disjoint samples",
         "finding": "estimated expenditure and tax multipliers declined after QQE",
         "uncertainty_extraction_complete": false,
+        "parameter_adopted": false,
+        "pdf": "https://www.imf.org/-/media/files/publications/wp/2024/english/wpiea2024113-print-pdf.pdf",
+        "sample": "1981Q3–2020Q3",
+        "identification": "Quarterly expenditure contemporaneous GDP-response restriction, tax elasticity 1.18, other contemporaneous restrictions and orthogonal shocks",
+        "outcome": "Real GDP per capita percent deviation from baseline after one-time percentage-point expenditure shock, 12 quarters; not cumulative GDP / cumulative spending",
+        "robustness": "2016Q4 alternative break preserves qualitative conclusion; authors report debt coefficient break Wald 18.5, p-value rounded to zero. Figure 2 shows point paths, not confidence bands."
+      },
+      {
+        "id": "FRBSF-2021-14",
+        "year": 2021,
+        "source": "https://www.frbsf.org/research-and-insights/publications/economic-letter/2021/05/fiscal-multiplier-at-zero-bound-evidence-from-japan/",
+        "verified_scope": "Full HTML article, method and reported point estimates",
+        "sample": "Japan quarterly 1980–2019",
+        "method": "Forecast-adjusted spending shock, no within-quarter response of spending to GDP, projections up to ten quarters",
+        "findings": {
+          "impact_ZLB": 1.25,
+          "impact_normal": 0.62,
+          "cumulative_ZLB_about_four_quarters": ">2",
+          "normal_about_four_quarters": "approximately zero"
+        },
+        "uncertainty": "68% bands, exact endpoints not extracted; overlapping authors with 2018 study, not independent replication",
         "parameter_adopted": false
       }
-    ]
+    ],
+    "literature_comparison": {
+      "decision": "Keep scenario-only parameters; separate interest-rate regime, debt feedback, business-cycle and shock definitions; do not pool the different estimands.",
+      "next_test": "Design quarterly data feasibility audit before any causal estimation. Compare nested specifications with/without debt feedback and common shocks/horizons if data and identification permit.",
+      "causal_result": false
+    }
   },
   "limitations": [
     "manual creation; recurring execution unverified",
