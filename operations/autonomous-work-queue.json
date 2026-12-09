@@ -320,6 +320,11 @@
         "private_receipt_readback": true,
         "rights_final": false,
         "publish": false
+      },
+      "provenance_followup": {
+        "trigger": "manual",
+        "outcome": "Prior production-record search did not locate exact foreign model hashes or original opening/visual asset provenance. Rights gate remains incomplete; do not repeat identical search absent new evidence.",
+        "publish": false
       }
     },
     {
@@ -376,7 +381,7 @@
       "id": "Q05",
       "priority": 5,
       "status": "ready",
-      "action": "Reconstruct exact FY1994–2024 inputs from pinned official sources and prior V06–V09 extraction scripts; verify all 19 derived hashes and units per frozen V13 protocol. Execute diagnostic-calibration-kernel-v13.mjs on verified rows only; independently reproduce scores and report all models. If source acquisition is unavailable, record blocker and immediately proceed to Q06 in same run; no synthetic substitution or duplicate protocol.",
+      "action": "V13a pinned empirical diagnostic succeeded; do not rerun unchanged. Next: verify full-text methods and numerical uncertainty of two protocol-pinned external fiscal multiplier studies, reconcile shock definitions, horizons and Japan/regime applicability, and freeze defensible structural parameter ranges or explicitly retain scenario-only assumptions. Preserve all V13a negative findings, distinguish descriptive prediction from causal identification; no structural forecast or policy ranking. If source unavailable advance independent eligible research. No raw-data redistribution.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -393,6 +398,45 @@
           "real_data_executed": false,
           "independent_score_check": false
         }
+      },
+      "v13a": {
+        "status": "descriptive_empirical_diagnostic_complete",
+        "trigger": "manual_bounded_research",
+        "run": 48235864287,
+        "job": 148070680579,
+        "completed_jst": "2026-12-09T14:25:24+09:00",
+        "result_path": "research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+        "result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+        "result_blob": "fd7928aec13a3799463701153e5e3bd76773fc99",
+        "kernel_commit": "7e807453c474b48e9296d4c22fc346f4bba9989e",
+        "audit_commit": "056358c8351fd8d976da9f4b6f26a45b3640e4ff",
+        "workflow_commit": "b98bc50526ea9a210290b4a398cb108f5c774075",
+        "source_hashes": 5,
+        "prior_series_hashes": 19,
+        "source_code_and_protocol_blobs": 10,
+        "independent_comparisons": 1062,
+        "max_abs_diff": 2.6645352591003757e-15,
+        "future_invariance": 285,
+        "synthetic_guard_tests": 6,
+        "prior_v08_scores_reproduced": true,
+        "fy1994_deflator_growth": null,
+        "imputed": false,
+        "validation_selected": {
+          "gap": "persistence",
+          "deflator": "ridge_10",
+          "primary": "persistence"
+        },
+        "test_rmse_gain_vs_persistence": {
+          "gap": 0,
+          "deflator": -0.01577448818478011,
+          "primary": 0
+        },
+        "structural_calibration": false,
+        "causal_identification": false,
+        "raw_observations_disclosed": false,
+        "publish": false,
+        "publication_writes": 0,
+        "paid_operations": 0
       }
     },
     {
@@ -475,11 +519,12 @@
     "next": "Resolve six outside-screen boundaries, nine unresolved anchors and Japanese splits; preserve all publication gates."
   },
   "last_manual_execution": {
-    "selected": "Q01",
-    "result": "V6 actual-file rights and credit audit, private receipt verified; no release clearance or media edits.",
+    "selected": "Q05",
+    "result": "V13a real fiscal-year diagnostic, 5 source and 19 series hashes, 1062 independent numeric checks and 285 future-prediction invariance checks passed. Negative out-of-sample findings retained.",
+    "evidence_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
     "publication_writes": 0,
     "paid_operations": 0,
-    "next": "Preserve accepted JA V3 and 8-item private staging; V5 compatibility candidates held. V6 verified exact eight metadata/voice credit/AI disclosure/DOI and four thumbnail hashes, new Japanese Noto caption font license and opening approval record; exact other model revisions and original artwork/opening sound rights remain unverified. Do not repeat unchanged metadata or general license audits. Seek original production manifests and exact asset evidence; if unavailable, advance independent eligible research. 10 lexical boundaries and existing release gates remain."
+    "next": "V13a pinned empirical diagnostic succeeded; do not rerun unchanged. Next: verify full-text methods and numerical uncertainty of two protocol-pinned external fiscal multiplier studies, reconcile shock definitions, horizons and Japan/regime applicability, and freeze defensible structural parameter ranges or explicitly retain scenario-only assumptions. Preserve all V13a negative findings, distinguish descriptive prediction from causal identification; no structural forecast or policy ranking. If source unavailable advance independent eligible research. No raw-data redistribution."
   },
   "half_hour_ci": {
     "workflow": ".github/workflows/science-lab-half-hour-ci.yml",
