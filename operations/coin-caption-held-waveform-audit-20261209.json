@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "trigger": "manual_new_chat_continuation",
+  "date_jst": "2026-12-09",
+  "source_stage": "V3 library original, not latest V5 ZIP",
+  "source_zip_sha256": "e533c1cb93743532b2d9fb17198b9366f723eb10822a3d76304acae4b5f36ec5",
+  "zip_crc_pass": true,
+  "manifest_video_and_srt_hash_pairs_matched": 8,
+  "source_resplit_result_commit": "48afca7236380bafddff67bcd0dac669bfcec0cd",
+  "method": "Decode actual V3 main AAC to 16kHz mono float32 with ffmpeg; centered RMS over 20/100/200ms windows, scene offset derived from V3 SRT and V13 held boundary. Existing ledger records V5 video hashes unchanged; V5 bytes not independently fetched in this run.",
+  "rows": [
+    {
+      "lang": "es",
+      "scene": 5,
+      "scene_offset_ms": 108008,
+      "old_ms": 2902,
+      "old_rms": [
+        0.00091694,
+        0.03332438,
+        0.07822833
+      ],
+      "alternatives": [
+        {
+          "ms": 1670,
+          "rms": [
+            0.00259412,
+            0.00250144,
+            0.00232346
+          ],
+          "ctc_whisper_interval_gap_ms": 0,
+          "ctc_adjacent_similarity": 0.837209,
+          "whisper_adjacent_similarity": 0.818533
+        },
+        {
+          "ms": 2360,
+          "rms": [
+            0.14377886,
+            0.17089152,
+            0.14667216
+          ]
+        }
+      ],
+      "decision": "1670ms preferred for targeted re-recognition only; CTC adjacent similarity below existing 0.90 threshold; no patch"
+    },
+    {
+      "lang": "zh",
+      "scene": 11,
+      "scene_offset_ms": 241758,
+      "old_ms": 9112,
+      "old_rms": [
+        0.00021124,
+        0.00106875,
+        0.03103177
+      ],
+      "alternatives": [
+        {
+          "ms": 7000,
+          "rms": [
+            0.00063516,
+            0.0119525,
+            0.04902368
+          ]
+        },
+        {
+          "ms": 11010,
+          "rms": [
+            0.00024424,
+            0.00750919,
+            0.0376569
+          ]
+        }
+      ],
+      "decision": "Both alternative cuts have higher RMS at all measured windows; preserve existing provisional boundary, Whisper anchors unresolved; no patch"
+    }
+  ],
+  "actual_listening": false,
+  "lexical_alignment_verified": false,
+  "patches_applied": 0,
+  "rights_final": false,
+  "quota_verified": false,
+  "publish": false,
+  "paid_operations": 0,
+  "next": "ES5 test targeted context with independent anchored recognition preserving 0.90/0.80 thresholds; ZH11 resolve Mandarin anchor mismatch without changing text or lowering gate. Reuse this audit rather than repeating old waveform tests. Confirm exact latest private V5 archive before edits. Existing Japanese version and release schedule unchanged."
+}
