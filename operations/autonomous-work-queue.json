@@ -2939,6 +2939,15 @@
         "asset_registry_commit": "f962db87d06c9acca1423715b90985c3b4ee7d0e",
         "next": "Check naturalness and exact Mandarin spoken threshold and Japanese technical terms using independent audio review; finalize rights inventory for approved intro and other final assets, then continue full-length production. Do not restart pilot or duplicate scheduled SNS. Title first uses plain-language questions, not undefined terms.",
         "public": false
+      },
+      "ja_gdp_pronunciation_v5": {
+        "rule": "In JA use continuous ジーディーピー for synthesis, unspaced GDP for screen and captions.",
+        "scope": "Japanese pilot replacement; use the same in main; no final listening pass implied.",
+        "private_receipt": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-ja-gdp-pronunciation-v5-20261211.json",
+          "commit": "a1e72f8a24821f5058350e04f0ba60be11951888"
+        }
       }
     },
     {
