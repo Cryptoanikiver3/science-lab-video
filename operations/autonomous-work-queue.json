@@ -1735,6 +1735,42 @@
         "actual_deletions": 0,
         "actual_publications": 0,
         "paid_operations": 0
+      },
+      "private_transport_journal_progress_20261211": {
+        "date_jst": "2026-12-11",
+        "trigger": "manual",
+        "private_transport_adapter_commit": "b6b87dcfe88bf51bef16f8c68f61ede4eb1fbac8",
+        "blob": "c774dfd74330a29765aded9392583d924e92287d",
+        "readback_exact": true,
+        "synthetic_tests_passed": 17,
+        "initial_fixture_failure": "URL global not available in test isolate; strict origin/path validation implemented; rerun 17/17",
+        "actual_journal_fixture": {
+          "commit": "0743da3449d56bb02762bb679e47dcf4ed16aa2d",
+          "blob": "6760c93f46a1e9c52a46cd2bfbc6857ec26491e2",
+          "scope": "isolated nonproduction private repository fixture",
+          "create_verified": true,
+          "duplicate_rejected_http": 422,
+          "original_unchanged": true,
+          "production_reservation": false
+        },
+        "transport": "single resumable session POST and one media PUT; manual redirects, allowlisted Google host, exact hash required; uncertain result blocks retry, no automatic resume",
+        "quota_access": {
+          "source": "https://docs.cloud.google.com/docs/quotas/view-manage?hl=en",
+          "required": "authorized project mapping, quota viewing and monitoring usage permissions; no existing verified route",
+          "actual_quota_verified": false
+        },
+        "remaining": [
+          "Integrate coordinator with concrete authorized runtime, trusted gate evidence, actual byte assembler and readback adapter; verify no-cost runtime and journal permissions",
+          "Actual project quota mapping and fresh counters",
+          "Exact rights, final attribution, actual listening and device playback"
+        ],
+        "next": "Use pinned private manifest and existing delivery index; do not retransmit or repeat journal fixture. Wire remaining adapters without activating writes; obtain independently verified gate evidence. Escalate only if Cloud owner-only consent/access is required, no secrets requested. If Q05 blocked, execute eligible independent EP02 work; no repeated static reports.",
+        "actual_youtube_writes": 0,
+        "actual_uploads": 0,
+        "actual_deletions": 0,
+        "actual_publications": 0,
+        "paid_operations": 0,
+        "production_wiring_verified": false
       }
     },
     {
