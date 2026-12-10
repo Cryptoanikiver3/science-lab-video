@@ -2626,7 +2626,7 @@
         ],
         "conditional": true,
         "reservation_confirmed": false,
-        "production": "not started",
+        "production": "internal_four_language_workprints_rendered_not_release_QA",
         "main_runtime_minutes": {
           "target": [
             20,
@@ -2902,7 +2902,31 @@
         ],
         "consumption_note": "Use v2 package for Studio; English, Chinese and Spanish covers unchanged. Use plain headlines identifying the viewer's question; leave statistical jargon to the video."
       },
-      "viewer_comprehension_rule": "rules.video_viewer_comprehension_v1_1"
+      "viewer_comprehension_rule": "rules.video_viewer_comprehension_v1_1",
+      "viewer_comprehension_pilot_20261211": {
+        "stage": "four internal narrated MP4 workprints exported and full-decoded, 56.85–59.96s; not approved for public release",
+        "private_handoff": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-viewer-comprehension-pilot-v3-20261211.json",
+          "commit": "22cb89dd9126e1a13d1dbf13cdfedab55d7e2afc"
+        },
+        "main_runtime_rule": "rules.video_viewer_comprehension_v1_1",
+        "chapter_outline_count": 7,
+        "term_design_includes": [
+          "fiscal policy",
+          "fiscal multiplier",
+          "government spending shock",
+          "interest rates and ZLB",
+          "statistical significance and thresholds",
+          "HAC and Anderson–Rubin"
+        ],
+        "current_blocker": "AI independent listening/pronunciation and sentence-aligned captions, then exact manifest rights validation including the approved full opening. Full mains/Shorts are not complete.",
+        "operations": {
+          "paid": 0,
+          "platform_writes": 0,
+          "reservations_changed": false
+        }
+      }
     },
     {
       "id": "OPEN-RESEARCH-SITE",
