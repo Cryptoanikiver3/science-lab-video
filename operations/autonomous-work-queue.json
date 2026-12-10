@@ -1471,6 +1471,26 @@
         "publication_writes": 0,
         "paid_operations": 0,
         "next": "Preserve exact validated compatibility candidates and their source hashes in authorized private storage, review remaining language playback, update latest-only manifest and upload executor only after acceptance and remaining release gates. Use compatibility standard for EP02 and later; do not repeat old visual or audio generation."
+      },
+      "iphone_candidate_persistence_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "private_manifest_commit": "225e352606a12c84b8793989ec3b6e3b4c91fb49",
+        "blob": "a58761fa7dceab630e12261c77a61f11dc62bfb1",
+        "readback_exact": true,
+        "compatible_main_saved": 4,
+        "sha256_readback_match": 4,
+        "owner_only": 4,
+        "independent_audio_bitstream_matches": 4,
+        "unchanged_avc1_shorts": 4,
+        "unique_candidate_markers": 8,
+        "production_adoption": false,
+        "actual_all_device_playback_verified": false,
+        "rights_final": false,
+        "quota_verified": false,
+        "actual_platform_writes": 0,
+        "paid_operations": 0,
+        "next": "Use separate private compatibility manifest for review, not upload permission. Complete remaining release gates and safe runner integration. Preserve original media. No duplicate generation."
       }
     },
     {
