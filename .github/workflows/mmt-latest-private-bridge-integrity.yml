@@ -14,43 +14,58 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 4
     steps:
-      - name: Check five restored videos without storing or printing media
+      - name: Check eight compatible videos without storing or printing media
         env:
           MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
         run: |
           python3 - <<'PY'
-          import os,json,base64,hashlib,re
+          import os,json,base64,hashlib,re,concurrent.futures
           from urllib.request import Request,build_opener,HTTPRedirectHandler
           class NoRedirect(HTTPRedirectHandler):
               def redirect_request(self,*args,**kwargs):return None
-          op=build_opener(NoRedirect())
           B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
-          C='f129e284711a461b80b28e456a1d6989323f700d'
+          C='dacbffb9c1c55d6d38aff89fdb7bceda74649a49'
+          M='225e352606a12c84b8793989ec3b6e3b4c91fb49'
           def gh(p):
-              with op.open(Request(B+p,headers={'Authorization':'Bearer '+os.environ['MEDIA_READER_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'SCIENCE-LAB-private-integrity'}),timeout=20) as r:return json.load(r)
+              with build_opener(NoRedirect()).open(Request(B+p,headers={'Authorization':'Bearer '+os.environ['MEDIA_READER_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'SCIENCE-LAB-private-integrity'}),timeout=30) as r:return json.load(r)
           def need(v):
               if not v:raise ValueError('integrity_gate')
-          out={'verified':0,'bytes':0,'parts':0,'rows':[],'youtube_writes':0,'publish':False}
+          def document(path,ref,sha):
+              x=gh('/contents/'+path+'?ref='+ref)
+              need(x['sha']==sha)
+              return json.loads(base64.b64decode(x['content'],validate=False))
+          out={'verified':0,'bytes':0,'parts':0,'rows':[],'youtube_writes':0,'publish':False,'paid_operations':0}
           try:
               need(gh('')['private'] is True)
-              x=gh('/contents/latest/manifest.json?ref='+C)
-              need(x['sha']=='66d1cb3e2cfe75d383f7e804d833727d24c408df')
-              m=json.loads(base64.b64decode(x['content']))
-              need(m['publish'] is False and m['youtube_writes']==0)
-              exp={('ja','short'),('en','short'),('zh','short'),('es','short'),('zh','main')}
-              need(len(m['files'])==5 and {(r['language'],r['kind']) for r in m['files']}==exp)
-              for r in m['files']:
-                  h=hashlib.sha256(); n=0; parts=r.get('parts',[r])
-                  need(1<=len(parts)<=12)
+              idx=document('delivery-index.json',C,'9b52facfc6e6b48d6ebdc42286fda0bffbec6709')
+              m=document('release/mmt-ep01-iphone-compatible-candidates-20261210.json',M,'a58761fa7dceab630e12261c77a61f11dc62bfb1')
+              need(m['publish'] is False and m['new_upload_allowed'] is False)
+              exp={(l,k) for l in ('ja','en','zh','es') for k in ('main','short')}
+              key=lambda r:(r['language'],r['kind'])
+              need(len(idx['rows'])==len(m['files'])==8 and {key(r) for r in idx['rows']}=={key(r) for r in m['files']}==exp)
+              manifest={key(r):r for r in m['files']}
+              tree=gh('/git/trees/'+C+'?recursive=1')
+              need(not tree.get('truncated'))
+              blobs={r['path']:r for r in tree['tree'] if r['type']=='blob'}
+              def verify(r):
+                  src=manifest[key(r)]
+                  need(r['expected_sha256']==src['media_sha256'] and r['size_bytes']==src['size_bytes'])
+                  h=hashlib.sha256();n=0;parts=r.get('parts',[r])
+                  need(1<=len(parts)<=64 and len({p['path'] for p in parts})==len(parts))
                   for p in parts:
-                      need(re.fullmatch(r'[0-9a-f]{40}',p['blob']) and 0<p['size']<=3000000)
-                      v=gh('/git/blobs/'+p['blob'])
+                      sha=p['git_blob']; path=p['path']
+                      need(re.fullmatch(r'[0-9a-f]{40}',sha) and blobs[path]['sha']==sha and 0<blobs[path]['size']<=4*1024*1024)
+                      v=gh('/git/blobs/'+sha)
                       raw=base64.b64decode(v['content'])
-                      need(v['sha']==p['blob'] and len(raw)==p['size'] and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\x00'+raw).hexdigest()==p['blob'])
-                      h.update(raw);n+=len(raw);out['parts']+=1
-                  need(n==r['size'] and h.hexdigest()==r['sha256'])
-                  out['rows'].append({'language':r['language'],'kind':r['kind'],'bytes':n,'sha256_match':True})
-                  out['verified']+=1;out['bytes']+=n
+                      need(v['sha']==sha and len(raw)==blobs[path]['size'] and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\x00'+raw).hexdigest()==sha)
+                      h.update(raw);n+=len(raw)
+                  need(n==src['size_bytes'] and h.hexdigest()==src['media_sha256'])
+                  return {'language':r['language'],'kind':r['kind'],'bytes':n,'parts':len(parts),'sha256_match':True}
+              with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                  futures=[pool.submit(verify,r) for r in idx['rows']]
+                  for f in concurrent.futures.as_completed(futures):
+                      row=f.result();out['rows'].append(row);out['verified']+=1;out['bytes']+=row['bytes'];out['parts']+=row['parts']
+              need(out['verified']==8)
               print('MMT_LATEST_BRIDGE '+json.dumps(out),flush=True)
           except Exception:
               print('MMT_LATEST_BRIDGE '+json.dumps(out),flush=True);raise SystemExit(1)
