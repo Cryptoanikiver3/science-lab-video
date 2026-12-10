@@ -1,0 +1,1 @@
+Single corrected read-only diagnostic after IndentationError. Compile-check before media reads. No media writes or publication.
