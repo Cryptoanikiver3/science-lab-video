@@ -1,0 +1,57 @@
+name: MMT latest private bridge integrity check
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-latest-private-bridge-verify.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-latest-private-bridge-integrity
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Check five restored videos without storing or printing media
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,json,base64,hashlib,re
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):return None
+          op=build_opener(NoRedirect())
+          B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
+          C='f129e284711a461b80b28e456a1d6989323f700d'
+          def gh(p):
+              with op.open(Request(B+p,headers={'Authorization':'Bearer '+os.environ['MEDIA_READER_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'SCIENCE-LAB-private-integrity'}),timeout=20) as r:return json.load(r)
+          def need(v):
+              if not v:raise ValueError('integrity_gate')
+          out={'verified':0,'bytes':0,'parts':0,'rows':[],'youtube_writes':0,'publish':False}
+          try:
+              need(gh('')['private'] is True)
+              x=gh('/contents/latest/manifest.json?ref='+C)
+              need(x['sha']=='66d1cb3e2cfe75d383f7e804d833727d24c408df')
+              m=json.loads(base64.b64decode(x['content']))
+              need(m['publish'] is False and m['youtube_writes']==0)
+              exp={('ja','short'),('en','short'),('zh','short'),('es','short'),('zh','main')}
+              need(len(m['files'])==5 and {(r['language'],r['kind']) for r in m['files']}==exp)
+              for r in m['files']:
+                  h=hashlib.sha256(); n=0; parts=r.get('parts',[r])
+                  need(1<=len(parts)<=12)
+                  for p in parts:
+                      need(re.fullmatch(r'[0-9a-f]{40}',p['blob']) and 0<p['size']<=3000000)
+                      v=gh('/git/blobs/'+p['blob'])
+                      raw=base64.b64decode(v['content'])
+                      need(v['sha']==p['blob'] and len(raw)==p['size'] and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\x00'+raw).hexdigest()==p['blob'])
+                      h.update(raw);n+=len(raw);out['parts']+=1
+                  need(n==r['size'] and h.hexdigest()==r['sha256'])
+                  out['rows'].append({'language':r['language'],'kind':r['kind'],'bytes':n,'sha256_match':True})
+                  out['verified']+=1;out['bytes']+=n
+              print('MMT_LATEST_BRIDGE '+json.dumps(out),flush=True)
+          except Exception:
+              print('MMT_LATEST_BRIDGE '+json.dumps(out),flush=True);raise SystemExit(1)
+          PY
