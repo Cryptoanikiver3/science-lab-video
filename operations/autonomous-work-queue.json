@@ -2104,6 +2104,37 @@
       "source_terms_verified": true,
       "rights_final": false,
       "publish": false
+    },
+    "automation_recovery_20261210": {
+      "trigger": "manual",
+      "scheduled_slots_failed_jst": [
+        "2026-12-10T17:00:00+09:00",
+        "2026-12-10T18:00:00+09:00"
+      ],
+      "failure": "instructions too long",
+      "old_prompt_characters": 51438,
+      "new_prompt_characters": 760,
+      "old_prompt_archived_privately": true,
+      "archive_readback_equal": true,
+      "settings_update_success": true,
+      "scheduled_recovery_verified": false,
+      "weekly_plan_preserved": true,
+      "next": "Verify next scheduled execution independently; continue EP01 rights, actual listening/device/quota work. Do not count manual repair as scheduled completion."
+    },
+    "error_concentration_20261210": {
+      "trigger": "manual",
+      "path": "research/economics/mmt-01/diagnostic-error-concentration-20261210.json",
+      "commit": "8082c1dba5d253fcb1ba311ac4badd40b0e40ebb",
+      "blob": "b16bc88193d13608c0dc02cfe1903e6949121225",
+      "readback": true,
+      "models": 5,
+      "n": 5,
+      "mae_change_pct": -19.22244347166988,
+      "rmse_change_pct": 0.8608772729865155,
+      "abs_error_sd_change_pct": 26.655579141290087,
+      "independent_raw_sample": false,
+      "publication_writes": 0,
+      "paid_operations": 0
     }
   }
 }
