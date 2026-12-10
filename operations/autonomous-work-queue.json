@@ -1697,6 +1697,19 @@
         "parameter_adopted": false,
         "next": "Obtain full texts via authorized source; verify shock definition, estimation window, horizon, uncertainty and transferability before structural calibration.",
         "registry_commit": "33e683650c66eaf8105716c073622802ba7a68ab"
+      },
+      "data_attribution_v2": {
+        "path": "research/economics/mmt-01/ep01-data-attribution-v2-20261210.json",
+        "commit": "e0790b575a41e51669492e54ca1d71b21416bd7b",
+        "blob": "6bc8124c706888312d721cb087d4e0ec5e21e45e",
+        "readback": true,
+        "pinned_inputs_traced": 5,
+        "languages": 4,
+        "actual_video_use_reviewed": false,
+        "actual_youtube_updates": 0,
+        "rights_final": false,
+        "publish": false,
+        "next": "Inspect actual approved final video visuals and narration against source attribution candidate; verify no commercial BOJ reproduction or seek consultation if applicable. Prioritize cinematic.wav creation evidence and exact fonts/figures provenance. Do not repeat five-source lineage audit absent changed evidence. Existing private uploads unchanged; no gate waiver."
       }
     },
     {
