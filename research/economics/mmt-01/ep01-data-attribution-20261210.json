@@ -1,0 +1,34 @@
+{
+  "schema": 1,
+  "episode": "MMT-01-EP01",
+  "date_jst": "2026-12-10",
+  "purpose": "Data provenance and additive description credit candidate for all existing eight private uploads; not release approval; no raw data redistribution",
+  "source_result": {
+    "commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+    "blob": "fd7928aec13a3799463701153e5e3bd76773fc99",
+    "selected": "ridge_10",
+    "n": 5,
+    "persistence_rmse": 1.8323736355655011,
+    "ridge_10_rmse": 1.8481481237502813,
+    "rounding_verified": true,
+    "test_is_retrospective": true,
+    "causal_claim": false
+  },
+  "source": {
+    "deflator_workbook": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx",
+    "deflator_sha256": "dc0c6009fe38413e4da47fc4d54f930035b830fd1ec307a080fdce7b44285d5c",
+    "cabinet_office_terms": "https://www.cao.go.jp/notice/rule.html",
+    "pdl": "https://www.digital.go.jp/resources/open_data/public_data_license_v1.0",
+    "conditions": "PDL permits commercial reuse for covered material; source and edits identified, no misrepresentation, exceptions and third-party rights remain. BOJ commercial direct reproduction requires advance consultation; do not treat BOJ material as PDL or assert complete data clearance.",
+    "boj_terms": "https://www.boj.or.jp/about/copyright.htm"
+  },
+  "additions": {
+    "ja": "統計出典（一部）：内閣府 経済社会総合研究所「2024年度国民経済計算年次推計」GDPデフレーター。SCIENCE LABによる独自加工・予測誤差計算。https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\n計算結果：https://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "en": "Statistical source (partial): Cabinet Office, ESRI, Annual Report on National Accounts for FY2024, GDP deflator. Independently processed and forecast errors calculated by SCIENCE LAB. https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nCalculation results: https://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "zh": "统计来源（部分）：日本内阁府经济社会综合研究所《2024财年国民经济核算年度估计》，GDP平减指数。由SCIENCE LAB独立处理并计算预测误差。https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\n计算结果：https://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "es": "Fuente estadística (parcial): Oficina del Gabinete de Japón, ESRI, estimaciones anuales de cuentas nacionales del ejercicio 2024, deflactor del PIB. Procesamiento y cálculo de errores de pronóstico propios de SCIENCE LAB. https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nResultados del cálculo: https://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json"
+  },
+  "actual_youtube_updates": 0,
+  "all_rights_verified": false,
+  "publish": false
+}
