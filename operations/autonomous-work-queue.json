@@ -2127,6 +2127,39 @@
         "publish": false,
         "paid_operations": 0,
         "next": "Apply method audit to four localized pilot scripts and verify actual assets before production."
+      },
+      "pilot_storyboard_v2_20261211": {
+        "path": "research/economics/mmt-01/ep02-four-language-pilot-storyboards-v2.json",
+        "commit": "f6a8b38c84d3b10791b4893170e1ba34df21e17e",
+        "blob": "a9d5ac8663a2e1a97cc012ecf57f4a1471959d2a",
+        "readback_exact": true,
+        "languages": 4,
+        "scenes": 16,
+        "government_spending_scope_corrected": true,
+        "actual_render": false,
+        "rights_final": false
+      },
+      "x_teaser_20261211": {
+        "platform": "X",
+        "account": "ScienceLab_HAI",
+        "buffer_post_id": "6b1ac5cce968c730bc5ddd42",
+        "status": "scheduled",
+        "scheduled_jst": "2026-12-11T10:00:00+09:00",
+        "sent_at": null,
+        "public_url": null,
+        "duplicate_check_completed": true,
+        "readback_verified": true,
+        "languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "source_doi": "10.34989/swp-2017-40",
+        "channel_links": 4,
+        "media": "original text only",
+        "cost_additional": 0,
+        "decision": "Choose 10:00 JST within authorized Dec 11 target; not audience-optimized or verified sent. Instagram still pending eligible rights-cleared media; calculate 48–72h from later actual sent timestamp, not reservation."
       }
     }
   ],
