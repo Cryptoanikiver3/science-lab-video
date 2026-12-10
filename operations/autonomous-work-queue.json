@@ -138,7 +138,23 @@
         "art_commit": "9488366ddb0cacea4ffbe6d60ffe6e8df038bbc3",
         "next": "Read actual Instagram feed/story publication status before any retry; no duplicates. Establish clickable profile or story links only via supported authorized route; independently produce rights-cleared Reel if feasible."
       },
-      "paid_operations": 0
+      "paid_operations": 0,
+      "global_promotion_standard": {
+        "version": "2.0",
+        "effective_jst": "2026-12-10",
+        "scope": "All SCIENCE LAB research announcements and episode promotions, not only MMT; EP02 onward",
+        "languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "copy": "Prepare native-quality localized headlines, concise teaser copy, captions, keywords and calls to action in each of four languages. Same evidence and caveats, culturally understandable examples only if verified. Do not treat English or Japanese as the universal default. Use consolidated multilingual posts or distinct language posts according to actual platform character limits, free capacity, audience data and anti-spam rules; do not duplicate unchanged posts.",
+        "visuals": "Use approved brand and original or verified licensed materials; localize key labels for four languages; captions and narration complementary; no release of unverified episode material.",
+        "distribution": "X and Instagram feed/reels/stories as eligible with verified assets and authorized zero-cost paths; prioritize actual SNS teaser 48–72 hours before synchronized four-language YouTube release (EP01 existing exception). Schedule using available audience time zone analytics, record in JST; no unverified optimal-time claims. Link each language to its own channel before release and its actual episode after release; use authorized clickable Instagram link route or direct clearly to X link list, never pretend captions are clickable.",
+        "audit": "Record actual per-language copy/asset coverage, platform ID, status, JST, URL where available and errors. Compare reach, clicks and YouTube traffic by language/platform when available; iterate based on evidence; no invented metrics. If limits block, select next eligible path without duplicate posting or paid upgrade. Owner routine intervention target zero; no repeated approval requests.",
+        "status": "Policy saved; platform-specific link implementation and future scheduled execution require verification"
+      }
     }
   },
   "items": [
@@ -1633,7 +1649,7 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate.",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage.",
       "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
@@ -1842,7 +1858,8 @@
     "autonomy_priority_20261210": {
       "owner_statement": "あくまでも目標は、自立型PDCAサイクルを使用してのコンテンツ作成だから、そこを崩されると、私の生活に支障が出る。",
       "scope": "All SCIENCE LAB authorized workflows; do not introduce routine human gates for EP02 audiovisual improvements."
-    }
+    },
+    "global_promotion_direction_20261210": "All future announcements must be designed for global distribution in Japanese, English, Chinese and Spanish, with language-specific YouTube navigation and evidence-based improvement; zero additional cost and no routine owner intervention."
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
