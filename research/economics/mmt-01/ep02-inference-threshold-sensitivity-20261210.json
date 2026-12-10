@@ -1,0 +1,223 @@
+{
+  "research_id": "MMT-01",
+  "episode": "MMT-01-EP02",
+  "date_jst": "2026-12-10",
+  "trigger": "manual continuation after chat length limit",
+  "source": {
+    "path": "research/economics/mmt-01/literature-table1-inference-audit-v14.json",
+    "blob": "84781b28de104a8316c08d89f2a3ceae571523b6",
+    "doi": "10.1257/mac.20170131",
+    "publisher_abstract": "https://pubs.aeaweb.org/doi/10.1257/mac.20170131",
+    "full_text_verified": false
+  },
+  "method": "Exploratory sensitivity on reported rounded p-values, not original model re-estimation. Strict p<alpha point thresholds; Holm and Bonferroni at family alpha=.05 separately for four horizons per reported method, conventional <= comparison. Rounding robustness assumes nearest .01; exact p values unavailable. This family definition is post hoc, not a predeclared primary test.",
+  "rows": [
+    {
+      "quarter": 0,
+      "hac": 0.02,
+      "ar": 0.09,
+      "decisions": [
+        {
+          "alpha": 0.01,
+          "hac": false,
+          "ar": false
+        },
+        {
+          "alpha": 0.05,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.1,
+          "hac": true,
+          "ar": true
+        }
+      ]
+    },
+    {
+      "quarter": 1,
+      "hac": 0.01,
+      "ar": 0.06,
+      "decisions": [
+        {
+          "alpha": 0.01,
+          "hac": false,
+          "ar": false
+        },
+        {
+          "alpha": 0.05,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.1,
+          "hac": true,
+          "ar": true
+        }
+      ]
+    },
+    {
+      "quarter": 4,
+      "hac": 0,
+      "ar": 0.06,
+      "decisions": [
+        {
+          "alpha": 0.01,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.05,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.1,
+          "hac": true,
+          "ar": true
+        }
+      ]
+    },
+    {
+      "quarter": 8,
+      "hac": 0,
+      "ar": 0.08,
+      "decisions": [
+        {
+          "alpha": 0.01,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.05,
+          "hac": true,
+          "ar": false
+        },
+        {
+          "alpha": 0.1,
+          "hac": true,
+          "ar": true
+        }
+      ]
+    }
+  ],
+  "families": {
+    "hac": [
+      {
+        "quarter": 4,
+        "p": 0,
+        "rounding_range_conditional": [
+          0,
+          0.005
+        ],
+        "bonferroni_point": true,
+        "bonferroni_robust": true,
+        "bonferroni_ambiguous": false,
+        "holm_point": true,
+        "holm_robust": true
+      },
+      {
+        "quarter": 8,
+        "p": 0,
+        "rounding_range_conditional": [
+          0,
+          0.005
+        ],
+        "bonferroni_point": true,
+        "bonferroni_robust": true,
+        "bonferroni_ambiguous": false,
+        "holm_point": true,
+        "holm_robust": true
+      },
+      {
+        "quarter": 1,
+        "p": 0.01,
+        "rounding_range_conditional": [
+          0.005,
+          0.015
+        ],
+        "bonferroni_point": true,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": true,
+        "holm_point": true,
+        "holm_robust": true
+      },
+      {
+        "quarter": 0,
+        "p": 0.02,
+        "rounding_range_conditional": [
+          0.015,
+          0.025
+        ],
+        "bonferroni_point": false,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": false,
+        "holm_point": true,
+        "holm_robust": true
+      }
+    ],
+    "ar": [
+      {
+        "quarter": 1,
+        "p": 0.06,
+        "rounding_range_conditional": [
+          0.055,
+          0.065
+        ],
+        "bonferroni_point": false,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": false,
+        "holm_point": false,
+        "holm_robust": false
+      },
+      {
+        "quarter": 4,
+        "p": 0.06,
+        "rounding_range_conditional": [
+          0.055,
+          0.065
+        ],
+        "bonferroni_point": false,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": false,
+        "holm_point": false,
+        "holm_robust": false
+      },
+      {
+        "quarter": 8,
+        "p": 0.08,
+        "rounding_range_conditional": [
+          0.075,
+          0.085
+        ],
+        "bonferroni_point": false,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": false,
+        "holm_point": false,
+        "holm_robust": false
+      },
+      {
+        "quarter": 0,
+        "p": 0.09,
+        "rounding_range_conditional": [
+          0.085,
+          0.095
+        ],
+        "bonferroni_point": false,
+        "bonferroni_robust": false,
+        "bonferroni_ambiguous": false,
+        "holm_point": false,
+        "holm_robust": false
+      }
+    ]
+  },
+  "independent_integer_threshold_checks": {
+    "passed": 24,
+    "total": 24
+  },
+  "interpretation": "At reported p values HAC passes 4/4 at 5%, AR 0/4 at 5% and 4/4 at 10%. Holm 5% HAC 4/4 even under assumed rounding, AR 0/4; Bonferroni HAC 3/4 point, 2 definite and 1 rounding-sensitive, AR 0/4. Do not interpret 10% sensitivity as confirmatory or nonrejection as equivalence. No annual structural parameter adoption. Published abstract reports impact multipliers 1.5 and 0.6; point differences do not establish universal fiscal effectiveness.",
+  "actual_new_empirical_fit": false,
+  "publish": false,
+  "platform_writes": 0,
+  "paid_operations": 0
+}
