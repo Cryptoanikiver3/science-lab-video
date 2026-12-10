@@ -1,0 +1,84 @@
+{
+  "schema": 1,
+  "episode": "MMT-01-EP01",
+  "date_jst": "2026-12-10",
+  "trigger": "manual",
+  "scope": "Research-input source lineage extension and candidate description text. No video rights approval.",
+  "source_code_blobs": {
+    "boj_annual_v04b.py": "8477e1fff86c5ec99e3e6ccf89a00f331025ef70",
+    "fy_calibration_v08.py": "63e1133712ee7eac27e7f52bcb5da1a5f4a969b7",
+    "fiscal_proxy_v06.py": "7aed87a34ea79166777e21af33eda5397170d471",
+    "diagnostic_calibration_v13a.py": "0fef24332665bd1a78481191ae4faeac0b598bd0",
+    "ep01-data-attribution-20261210.json": "44b4a8f55ce0eaf2001f21fb54dcfed269993a9e"
+  },
+  "sources": [
+    {
+      "id": "boj_gap",
+      "url": "https://www.boj.or.jp/research/research_data/gap/gap.xlsx",
+      "sha256": "924afcdfbd6f4ac58601963306455a0b239375c969ddb524e401b03bbf23ea8c",
+      "method": "FY output gap: mean of Apr-Jun, Jul-Sep, Oct-Dec and following Jan-Mar quarterly estimates; potential growth: mean of two FY half-year estimates (proxy); only gap used in V13a regression rows",
+      "direct_reproduction_permission": "not established"
+    },
+    {
+      "id": "gfs",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s6_2_jp.xlsx",
+      "sha256": "362f28742ebef20bb4e97036bb080f246e69c42d7856012b1a2d84356bcb6aad",
+      "method": "General government GFS six debt components and net interest-adjusted primary balance"
+    },
+    {
+      "id": "gdp",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024a1_jp.xlsx",
+      "sha256": "08580f5fbe1b2472c759d0979fbb4c1e1ae6652cb3d6413087096707a412fac1",
+      "method": "Nominal GDP denominator"
+    },
+    {
+      "id": "real_gdp",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx",
+      "sha256": "feb8277f0eb59513c8b0e6fbdd00da77401da0739c91d6c2cc729295029390f0",
+      "method": "Real GDP and nominal/real deflator identity check"
+    },
+    {
+      "id": "deflator",
+      "url": "https://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx",
+      "sha256": "dc0c6009fe38413e4da47fc4d54f930035b830fd1ec307a080fdce7b44285d5c",
+      "method": "Annual GDP deflator growth"
+    }
+  ],
+  "prior_result": {
+    "commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+    "blob": "fd7928aec13a3799463701153e5e3bd76773fc99",
+    "selected": "ridge_10",
+    "n": 5,
+    "persistence_rmse": 1.8323736355655011,
+    "ridge_10_rmse": 1.8481481237502813,
+    "rounding_verified": true,
+    "test_is_retrospective": true,
+    "causal_claim": false
+  },
+  "checks": {
+    "five_unique_pinned_input_hashes": true,
+    "fy_gap_transformation_traced": true,
+    "v13a_gap_link_traced": true,
+    "actual_workbooks_refetched": false,
+    "raw_observations_published": false,
+    "actual_video_frames_and_script_reviewed": false
+  },
+  "terms": {
+    "boj_specific": "https://www.boj.or.jp/research/research_data/gap/index.htm",
+    "boj_general": "https://www.boj.or.jp/about/copyright.htm",
+    "cabinet": "https://www.cao.go.jp/notice/rule.html",
+    "review": "BOJ specific page excludes quotation from prior consultation for commercial reproduction; source identification required for quotations/reproductions; general site requires prior consultation for commercial reproduction and prohibits unauthorized modification. Independent analysis is not automatically clearance for final video; inspect exact excerpts, graphs, narration and any third-party content. Cabinet Office PDL applies unless exceptions.",
+    "consultation_if_needed": true,
+    "permission_received": false
+  },
+  "additions": {
+    "ja": "研究の入力資料：内閣府経済社会総合研究所「2024年度国民経済計算年次推計」（GDP・デフレーター・一般政府財政統計）、日本銀行調査統計局「需給ギャップ・潜在成長率」推計値。SCIENCE LABによる年度集計・回帰分析・予測誤差計算。日銀推計値には不確実性があり、検証は過去データによる5年度の比較で因果関係を示しません。\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s6_2_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024a1_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nhttps://www.boj.or.jp/research/research_data/gap/index.htm\nhttps://www.boj.or.jp/research/research_data/gap/gap.xlsx\nhttps://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "en": "Research inputs: Cabinet Office ESRI, Annual Report on National Accounts for FY2024 (GDP, deflator and general government finance statistics); Bank of Japan Research and Statistics Department, output gap and potential growth estimates. Fiscal-year aggregation, regression and forecast-error calculations by SCIENCE LAB. BOJ estimates are uncertain; the retrospective five-year test does not establish causality.\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s6_2_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024a1_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nhttps://www.boj.or.jp/research/research_data/gap/index.htm\nhttps://www.boj.or.jp/research/research_data/gap/gap.xlsx\nhttps://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "zh": "研究输入资料：日本内阁府经济社会综合研究所《2024财年国民经济核算年度估计》（GDP、平减指数及一般政府财政统计）；日本银行调查统计局的产出缺口及潜在增长率估计值。财年汇总、回归分析及预测误差由SCIENCE LAB计算。日本银行估计值存在不确定性；五个财年的回顾性检验不能证明因果关系。\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s6_2_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024a1_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nhttps://www.boj.or.jp/research/research_data/gap/index.htm\nhttps://www.boj.or.jp/research/research_data/gap/gap.xlsx\nhttps://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "es": "Fuentes de investigación: Oficina del Gabinete de Japón, ESRI, cuentas nacionales del ejercicio 2024 (PIB, deflactor y estadísticas de finanzas públicas); Departamento de Estudios y Estadísticas del Banco de Japón, estimaciones de brecha de producción y crecimiento potencial. Agregación por ejercicio fiscal, regresión y errores de pronóstico calculados por SCIENCE LAB. Las estimaciones tienen incertidumbre; la prueba retrospectiva de cinco ejercicios no demuestra causalidad.\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024s6_2_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024a1_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1rn_jp.xlsx\nhttps://www.esri.cao.go.jp/jp/sna/data/data_list/kakuhou/files/2024/tables/2024ffm1dn_jp.xlsx\nhttps://www.boj.or.jp/research/research_data/gap/index.htm\nhttps://www.boj.or.jp/research/research_data/gap/gap.xlsx\nhttps://github.com/Cryptoanikiver3/science-lab-video/blob/245f87c03b132277d424a4fc7d92f5ae8931118e/research/economics/mmt-01/diagnostic-calibration-v13a-result.json"
+  },
+  "actual_youtube_updates": 0,
+  "rights_final": false,
+  "publish": false,
+  "paid_operations": 0
+}
