@@ -1575,6 +1575,27 @@
         "actual_platform_writes": 0,
         "paid_operations": 0,
         "next": "Transfer four compatible mains in bounded chunks to separate private delivery tree. Read-only runner verifies exact SHA256 for all eight against pinned private manifest, and only then consume verified bytes. Do not infer remote SHA256 from metadata or count. No publication/deletion until all applicable gates established."
+      },
+      "compatible_main_media_bridge_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual owner release-now instruction",
+        "private_branch": "mmt-compatible-shorts-bridge-20261210",
+        "private_delivery_commit": "cc70cdcf269b11dc98697bfee96d049bf9c8e3c9",
+        "private_index_blob": "06200bafd2fc3035bed3d717f5df0c3de86bf774",
+        "private_index_readback": true,
+        "main_files_transferred": 1,
+        "short_files_transferred": 4,
+        "zh_main_source_local_sha256_matches_manifest": true,
+        "ja_main_source_local_sha256_match": true,
+        "ja_main_transfer_attempts": [
+          "call count exceeded; no committed index entry",
+          "HTTP/2 body read error; no committed index entry confirmed unless branch readback shows it"
+        ],
+        "remote_reconstructed_sha256_verified": false,
+        "actual_platform_writes": 0,
+        "paid_operations": 0,
+        "owner_release_now_authorization": true,
+        "next": "Continue remaining compatible mains with bounded checkpoint per language or per small batch; do not repeat full uncheckpointed JA attempt. Verify private repository and exact SHA256 of all eight actual reconstructed files. Rights, actual playback, actual project quota, attribution and authorized executor gates remain mandatory. Record owner publication authorization, not an assertion of all gates. Only matched old eight may be deleted after latest private processing. No fee, no old versions, no duplicate upload."
       }
     },
     {
