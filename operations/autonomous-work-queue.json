@@ -7,7 +7,17 @@
     "user_trigger_required": false,
     "selection": "Each scheduled invocation fetches this queue with GitHub fetch_file before any report. Attempt first eligible actionable item; if blocked, unavailable or no executable handler, record precise reason and continue to next independent eligible item in the SAME invocation. Do not repeatedly choose a known blocker without changed evidence. A scheduled read-only run is not substantive.",
     "completion": "Require a new actual artifact, computation, code change, verification or platform operation with independent durable readback; no repeat protocol or report counted. A single substantive step need not finish whole item. Record trigger, run ID, before/after evidence, remaining gate and next action. No claim of complete autonomy from manual work.",
-    "retry": "Do not start an identical run again; after a transient failure try a bounded official alternative, then record blocked reason. No bypass of quality, rights, quota, or owner controls."
+    "retry": "Do not start an identical run again; after a transient failure try a bounded official alternative, then record blocked reason. No bypass of quality, rights, quota, or owner controls.",
+    "preproduction_rights_gate": {
+      "version": "1",
+      "effective": "all future MMT and other authorized episodes; coin remains terminated",
+      "validator": "operations/preproduction-rights-gate-v1.mjs",
+      "validator_commit": "03d852811dabe999e67aaf726c9f46cd07ca9a1c",
+      "validator_blob": "e940efbd77ddeb2d9b171095e78b53d39582b03b",
+      "requirements": "Before rendering or synthesis for new content, identify all intended script, data, voice/model, font, visual, thumbnail, opening, music and SFX assets as applicable. Obtain actual source/version, SHA256 of exact asset and evidence, commercial and intended use permission, conditions and credit, third-party review and zero additional cost. Independently derive inventory from actual inputs and evidence bytes. Run validator with manifest and inventory, reject missing, changed, unverified or unlisted assets. Do not fabricate a clearance; retain private evidence securely. If missing, use a verified substitute or omit optional asset; revalidate. Verify actual render inputs/output attribution against approved inventory and existing release gates. No mandatory recreation of existing private EP01 uploads, no waiver of existing rights or quality gates.",
+      "status": "validator saved/read back; 22 synthetic tests passed in manual JS execution; renderer wiring and actual asset manifest/inventory not yet verified; not production enforcement",
+      "priority": "Q05 existing EP01 rights and release remain first; apply gate to new episode assets before production; no paid operations"
+    }
   },
   "items": [
     {
