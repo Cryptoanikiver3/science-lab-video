@@ -2613,6 +2613,28 @@
         },
         "paid_operations": 0
       }
+    },
+    {
+      "id": "OPEN-RESEARCH-SITE",
+      "priority": 1.7,
+      "status": "in_progress",
+      "owner": "Mochimochi",
+      "action": "Keep existing open-research-site-v3 docs. Prefer no-cost repository-specific hosting without changing other projects. After all eight exact videos per episode are independently public and playable, update only docs/episodes.json by current blob SHA, increment revision and verify against docs/validate.js; reject reservations, private links and partial groups. Read back GitHub and verify the public page in four locales, direct links and embeds. Reuse the established hourly operation and EP01 release check, no duplicate scheduled task. Add only the verified public site URL to authorized YouTube (all four channels), X, Instagram and KICK destinations after inspecting current profile links, with no removals/duplicates; verify each surface after write.",
+      "source": {
+        "branch": "open-research-site-v3",
+        "root": "docs"
+      },
+      "observed": {
+        "repo_visibility": "public",
+        "github_pages_enabled": false,
+        "public_site_verified": false,
+        "media_integration_verified": false
+      },
+      "policy": {
+        "published_only": true,
+        "zero_additional_cost": true,
+        "no_va_or_private_payload": true
+      }
     }
   ],
   "last_reconciled": {
