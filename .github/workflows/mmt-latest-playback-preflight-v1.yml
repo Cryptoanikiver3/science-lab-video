@@ -1,0 +1,89 @@
+name: MMT exact-candidate decode and seek preflight
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-latest-playback-preflight-v1.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-latest-playback-preflight-v1
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - name: Reassemble exact candidates in ephemeral workspace and test decode and seek
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,json,base64,hashlib,re,concurrent.futures,tempfile,subprocess,shutil,math
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs):return None
+          B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
+          C='dacbffb9c1c55d6d38aff89fdb7bceda74649a49'
+          M='225e352606a12c84b8793989ec3b6e3b4c91fb49'
+          def gh(p):
+              with build_opener(NoRedirect()).open(Request(B+p,headers={'Authorization':'Bearer '+os.environ['MEDIA_READER_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'SCIENCE-LAB-private-integrity'}),timeout=30) as r:return json.load(r)
+          def need(v):
+              if not v:raise ValueError('integrity_gate')
+          def document(path,ref,sha):
+              x=gh('/contents/'+path+'?ref='+ref)
+              need(x['sha']==sha)
+              return json.loads(base64.b64decode(x['content'],validate=False))
+          out={'verified':0,'bytes':0,'parts':0,'rows':[],'youtube_writes':0,'publish':False,'paid_operations':0}
+          try:
+              need(gh('')['private'] is True and shutil.which('ffmpeg') and shutil.which('ffprobe'))
+              idx=document('delivery-index.json',C,'9b52facfc6e6b48d6ebdc42286fda0bffbec6709')
+              m=document('release/mmt-ep01-iphone-compatible-candidates-20261210.json',M,'a58761fa7dceab630e12261c77a61f11dc62bfb1')
+              need(m['publish'] is False and m['new_upload_allowed'] is False)
+              exp={(l,k) for l in ('ja','en','zh','es') for k in ('main','short')}
+              key=lambda r:(r['language'],r['kind'])
+              need(len(idx['rows'])==len(m['files'])==8 and {key(r) for r in idx['rows']}=={key(r) for r in m['files']}==exp)
+              manifest={key(r):r for r in m['files']}
+              tree=gh('/git/trees/'+C+'?recursive=1')
+              need(not tree.get('truncated'))
+              blobs={r['path']:r for r in tree['tree'] if r['type']=='blob'}
+              def verify(r):
+                  src=manifest[key(r)]
+                  need(r['expected_sha256']==src['media_sha256'] and r['size_bytes']==src['size_bytes'])
+                  h=hashlib.sha256();n=0;parts=r.get('parts',[r]); media=bytearray()
+                  need(1<=len(parts)<=64 and len({p['path'] for p in parts})==len(parts))
+                  for p in parts:
+                      sha=p['git_blob']; path=p['path']
+                      need(re.fullmatch(r'[0-9a-f]{40}',sha) and blobs[path]['sha']==sha and 0<blobs[path]['size']<=4*1024*1024)
+                      v=gh('/git/blobs/'+sha)
+                      raw=base64.b64decode(v['content'])
+                      need(v['sha']==sha and len(raw)==blobs[path]['size'] and hashlib.sha1(b'blob '+str(len(raw)).encode()+b'\x00'+raw).hexdigest()==sha)
+                      h.update(raw);n+=len(raw);media.extend(raw)
+                  need(n==src['size_bytes'] and h.hexdigest()==src['media_sha256'])
+                  with tempfile.TemporaryDirectory() as td:
+                      path=os.path.join(td,'candidate.mp4')
+                      with open(path,'wb') as f:f.write(media)
+                      del media
+                      def run(args,timeout):
+                          p=subprocess.run(args,stdout=subprocess.PIPE,stderr=subprocess.PIPE,timeout=timeout)
+                          need(p.returncode==0)
+                          return p.stdout
+                      meta=json.loads(run(['ffprobe','-v','error','-show_streams','-show_format','-of','json',path],20))
+                      vv=[x for x in meta['streams'] if x['codec_type']=='video'];aa=[x for x in meta['streams'] if x['codec_type']=='audio']
+                      need(len(vv)==len(aa)==1)
+                      v=vv[0];a=aa[0];duration=float(meta['format']['duration'])
+                      need(math.isfinite(duration) and duration>5 and v['codec_name']=='h264' and a['codec_name']=='aac' and v['pix_fmt']=='yuv420p')
+                      run(['ffmpeg','-nostdin','-v','error','-xerror','-threads','2','-i',path,'-map','0:v:0','-map','0:a:0','-f','null','-'],180)
+                      for t in (0,duration/2,max(0,duration-3)):
+                          frame=run(['ffmpeg','-nostdin','-v','error','-xerror','-ss',str(t),'-i',path,'-map','0:v:0','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],20)
+                          need(len(frame)==int(v['width'])*int(v['height'])*3)
+                      return {'language':r['language'],'kind':r['kind'],'bytes':n,'parts':len(parts),'sha256_match':True,'full_av_decode':True,'seek_frames':3,'duration_s':round(duration,3),'width':v['width'],'height':v['height'],'video_codec':v['codec_name'],'audio_codec':a['codec_name']}
+              with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
+                  futures=[pool.submit(verify,r) for r in idx['rows']]
+                  for f in concurrent.futures.as_completed(futures):
+                      row=f.result();out['rows'].append(row);out['verified']+=1;out['bytes']+=row['bytes'];out['parts']+=row['parts']
+              need(out['verified']==8)
+              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True)
+          except Exception:
+              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True);raise SystemExit(1)
+          PY
