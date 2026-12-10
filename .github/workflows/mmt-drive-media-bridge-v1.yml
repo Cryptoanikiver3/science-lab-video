@@ -1,0 +1,25 @@
+name: MMT private media bridge read-only
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-drive-bridge-probe-approved.json']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-drive-media-bridge-v1
+  cancel-in-progress: false
+jobs:
+  verify:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.ref == 'refs/heads/live-research-v1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify private Drive media without writing or uploading
+        env:
+          SCIENCE_LAB_DRIVE_READ_JSON: ${{ secrets.SCIENCE_LAB_DRIVE_READ_JSON }}
+        run: |
+          set +x
+          python3 live-v2/mmt_drive_media_bridge.py remote
