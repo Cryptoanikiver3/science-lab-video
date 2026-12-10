@@ -328,6 +328,14 @@
       "scope": "GPT strategy/audit; Mochimochi operational measurement. Existing hourly PDCA only; read at first eligible strategic review and weekly thereafter; preserve release priorities, regional pilot and all in-flight work; no duplicate publication or notifications. Private measurement records, no private metrics in public queue. Cost 0; actual adoption and execution proof separate.",
       "next": "Read private strategy; collect authorized per-channel evidence, preserve unknowns, use existing notification lane.",
       "does_not_override": "V3.0, release gates, regional experiment or existing schedule"
+    },
+    "episode_thumbnail_v1": {
+      "effective_from": "MMT-01-EP02",
+      "status": "operational requirement",
+      "scope": "All new episodes. Keep EP01 unchanged.",
+      "rule": "Create a standalone, episode-specific thumbnail asset; do not reuse earlier episode artwork, a channel banner, SNS preannouncement art or unedited video stills as the main cover. Keep the SCIENCE LAB series identity and EP number, but make the focal graphic and headline reflect the actual question of each episode.",
+      "localization": "Produce original 16:9 main covers as four separate Japanese, English, Simplified Chinese, and Spanish files. Shorts use separate vertical artwork when applicable; verify Studio feature access before claiming application.",
+      "gate": "Before release check exact per-language mapping, preview legibility at mobile feed size, avoid scientific overclaim, preserve rights/attribution and hash, and verify the actual uploaded thumbnail on the correct video. This does not change existing reservations, four-language synchronicity, existing release windows or spending cap."
     }
   },
   "items": [
@@ -2676,6 +2684,13 @@
         "guidance": "Immutable existing teaser reservations and 48–72 h after later actual teaser. Immediate release notice and simultaneous 4 languages; after release test only distinct promotion.",
         "policy_commit": "5891b9c89ad55b579c4c3befe2caa9afe889b104",
         "existing_reservations_unchanged": true
+      },
+      "episode_thumbnail_v1": {
+        "status": "in_production",
+        "scope": "MMT-01-EP02 four standalone main thumbnails; existing social teaser not changed.",
+        "owner": "もちもち",
+        "policy": "rules.episode_thumbnail_v1",
+        "studio_applied": false
       }
     },
     {
