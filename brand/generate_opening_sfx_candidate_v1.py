@@ -18,6 +18,7 @@ def env(i,start,attack,hold,release):
     if t<attack:return t*Q//attack
     if t<attack+hold:return Q
     return (attack+hold+release-t)*Q//release
+
 def render(path):
     phases=[0]*6; increments=[step(f) for f in (43,64,98,293,440,587)]
     low=[0]*6; seed=0x519ce321; wind=0; smooth=0; out=bytearray(); peak=0; sq=0
