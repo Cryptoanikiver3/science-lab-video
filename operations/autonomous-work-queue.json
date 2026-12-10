@@ -342,6 +342,19 @@
     },
     {
       "id": "Q05",
+      "studio_synchronized_release_checkpoint_20261211": {
+        "date_jst": "2026-12-11",
+        "source": "first-party Studio",
+        "rights_decision_commit": "1a79b4092d42c75a3500365308a0938f13855328",
+        "all_eight_scheduled_for_jst": "2026-12-11T02:15:00+09:00",
+        "schedule_receipt": "076d2b00663921e61cbc9bf0e32c9cd6bc0ca8e7",
+        "old_eight_deleted_and_reread": 8,
+        "deletion_receipt": "ace58169c4e304502e687e297633918bf993c820",
+        "actual_public": 0,
+        "actual_announcements": 0,
+        "do_not_reupload_or_reschedule": true,
+        "next": "Independently verify all eight public viewer URLs after 02:15; announce via the previously approved platforms/languages only after verification; update exact URL evidence."
+      },
       "studio_processing_eight_receipt_20261211": {
         "verified_private": 8,
         "verified_sd_processed": 8,
