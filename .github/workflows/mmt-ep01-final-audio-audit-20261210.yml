@@ -29,9 +29,7 @@ jobs:
           B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
           R='690c4e5f606eccc12b946b4f30f8892df1a49e3c'
           M='0b400afa99e93e2ab07f53b65a18e95cd39f6332'
-          Y='https://youtube.googleapis.com/youtube/v3/'
           ids={'ja':'UCinr8S7D1m0nYoUAnCxj13A','en':'UCCIFt0I1Qe_IQsYiYEdbq6Q','zh':'UC4l6zxQjxeaKNjY9hc7iQ4w','es':'UCimncleoYLdhHPcEa_OtkrQ'}
-          envs={'ja':'YOUTUBE_OAUTH_JSON','en':'YOUTUBE_OAUTH_EN_JSON','zh':'YOUTUBE_OAUTH_ZH_JSON','es':'YOUTUBE_OAUTH_ES_JSON'}
           exp={
             ('ja','main'):(26606091,'aa0acbfec12029aea98f5fef60cd9cfd1ee25f13ced5ad3b4e80c6d113602659'),
             ('ja','short'):(1223155,'99e20b5f2ddf14423bd988c6dd208f7aef9df726d5152aa3839200a54aba6108'),
