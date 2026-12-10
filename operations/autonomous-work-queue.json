@@ -300,6 +300,14 @@
       "effective_jst": "2026-12-11",
       "policy": "V3.0 remains controlling. Each run read only relevant new receipts, identify one concrete eligible action per lane, execute, verify and save. Do not read entire history unless necessary. No repeated same blocker or routine owner approvals. EP01 release verification and EP02 preproduction in parallel; no retired project restart.",
       "status": "saved in queue; adoption by operator not verified"
+    },
+    "execution_optimization_20261211": {
+      "version": "3.0",
+      "scope": "Operational refinement; does not replace V3.0",
+      "mode": "Read only current Q05/Q08 and changed pointers; coordinate with existing owners; parallelize independent P1 while P0 waits; same-cycle actions and readback",
+      "report": "Verified results, blocker/correction, next real action, owner needs only; no duplicate notices",
+      "additional_cost_jpy": 0,
+      "terminate_retired_projects": true
     }
   },
   "items": [
@@ -358,7 +366,15 @@
         "actual_public": 0,
         "actual_announcements": 0,
         "do_not_reupload_or_reschedule": true,
-        "next": "Independently verify all eight public viewer URLs after 02:15; announce via the previously approved platforms/languages only after verification; update exact URL evidence."
+        "next": "Independently verify all eight public viewer URLs after 02:15; announce via the previously approved platforms/languages only after verification; update exact URL evidence.",
+        "pre_release_notices": {
+          "x_jst": "2026-12-11T01:36:00+09:00",
+          "x_evidence": "Reported by owner as performed by GPT; not independently verified in this turn",
+          "instagram_feed_jst": "2026-12-11T01:42:00+09:00",
+          "instagram_metricool_id": 462694756,
+          "instagram_evidence": "Reservation directly reread; actual delivery not established here",
+          "do_not_duplicate": true
+        }
       },
       "studio_processing_eight_receipt_20261211": {
         "verified_private": 8,
@@ -2495,6 +2511,28 @@
         "rendered_video": false,
         "release_ready": false,
         "next": "Verify primary published values or use clearly distinguished verified working-paper evidence; pin installed font file and license/hash, render actual four language pilot and independent AV checks before full production; prepare original IG teaser media."
+      },
+      "instagram_teaser_20261211": {
+        "status": "scheduled",
+        "scheduled_jst": "2026-12-11T10:05:00+09:00",
+        "metricool_post_id": 462707120,
+        "format": "feed",
+        "languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "first_party_schedule_readback": true,
+        "sent_at": null,
+        "public_url": null,
+        "artwork_commit": "cbf979014c5084faa5160341aab97b1f12bdcc10",
+        "artwork_path": "media/promotion/mmt-ep02-ig-teaser-20261211.png",
+        "private_evidence_commit": "843dc7d4e808ac3890221bd292e849cc1d36e710",
+        "receipt_path": "audit/mmt-ep02-instagram-teaser-20261211.json",
+        "receipt_readback_exact": true,
+        "cost_additional_jpy": 0,
+        "next": "Verify actual X and IG dates, post URLs and caption. Calculate EP02 48–72h from later actual notice, subject to localized QA/rights/all eight readiness. Static teaser has no audio and is not full video clearance."
       }
     }
   ],
