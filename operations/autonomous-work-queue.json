@@ -2698,7 +2698,13 @@
           "zh",
           "es"
         ],
-        "next": "Once correct EP02 private video IDs exist, apply corresponding standalone cover in Studio after final claim/rights check; read back against IDs before release. No EP01 or teaser changes."
+        "next": "Once correct EP02 private video IDs exist, apply corresponding standalone cover in Studio after final claim/rights check; read back against IDs before release. No EP01 or teaser changes.",
+        "current_asset_revision": 2,
+        "japanese_headline": [
+          "同じデータなのに",
+          "なぜ結果が違う？"
+        ],
+        "consumption_note": "Use v2 package for Studio; English, Chinese and Spanish covers unchanged. Use plain headlines identifying the viewer's question; leave statistical jargon to the video."
       }
     },
     {
