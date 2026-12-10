@@ -205,7 +205,7 @@
       "priority": 1,
       "status": "ready",
       "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate.",
-      "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
+      "acceptance": "EP01 release complete only after exact eight approved candidate bytes, rights/attribution, actual playback, verified quota and authorized executor gates pass; eight unique latest private uploads with correct channels, markers and processing independently read back; exactly eight matched obsolete uploads deleted and absence verified, unrelated videos preserved; all eight latest videos public across four channels with verified URLs and synchronized release timestamps; no duplicate, no additional cost. Research calibration evidence is separate and never substitutes for publication.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
         "commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
@@ -1662,6 +1662,25 @@
         "publish": false,
         "next": "Media transfer and remote reconstruction gate passed. Resolve remaining rights, exact playback, attribution, actual API quota and authorized write-executor gates; do not retransmit or repeat unchanged integrity tests. Latest-only private registration and verified processing first, then authorized exact obsolete deletion and synchronized release. Conditional midnight target missed; no false release claim.",
         "midnight_target_missed": true
+      },
+      "release_handoff_20261211": {
+        "trigger": "manual chat continuation",
+        "source_queue_blob": "bbba2c987c01202aef6cb84da3f7ff4b6c430778",
+        "verified_existing_run": 48576272713,
+        "verified_existing_job": 149257517099,
+        "log_readback": {
+          "verified": 8,
+          "bytes": 152820377,
+          "parts": 91,
+          "all_sha256_match": true
+        },
+        "prior_research_acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
+        "publication_gate_status": "not cleared",
+        "next": "No transfer retry. Resolve exact asset rights and attribution, actual latest device playback, actual project quota and authorized write executor. Only then stage latest eight privately; do not delete obsolete until latest verified. Keep Q05 first and independent EP02 work eligible when blocked.",
+        "actual_new_uploads": 0,
+        "actual_new_deletions": 0,
+        "actual_new_publications": 0,
+        "paid_operations": 0
       }
     },
     {
