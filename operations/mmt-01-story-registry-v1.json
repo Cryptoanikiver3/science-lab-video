@@ -19,7 +19,7 @@
     "zh",
     "es"
   ],
-  "publication_policy": "localized edits with shared research evidence, trailer or excerpt driving full episode, synchronized four-channel release only after mandatory gates; real calculation live independently when ready; no coin production, no paid operations",
+  "publication_policy": "localized edits with shared research evidence, trailer or excerpt driving full episode, synchronized four-channel release only after mandatory gates; real calculation live independently when ready; no coin production, no paid operations. EP02 onward: verified X and Instagram teasers first, YouTube 48–72h later; EP01 expedited exception.",
   "stages": [
     {
       "id": "MMT-01-EP01",
@@ -165,7 +165,7 @@
       "label_ja": "先行研究",
       "role": "literature_and_competing_explanations",
       "research_state": "published 2018 article excerpts Table 1 and Figure 4 verified; four HAC vs AR decisions independently checked, not full text or structural calibration",
-      "production_state": "not_started",
+      "production_state": "not_started; authorized and prioritized by latest owner instruction",
       "youtube": {
         "ja": {
           "main": {
@@ -297,11 +297,22 @@
         "ja": null,
         "en": null
       },
-      "next_gate": "Obtain complete article and replication data lawfully; verify sample, uncertainty, fiscal shock definition and applicability; no annual parameter adoption from partial evidence",
+      "next_gate": "Obtain complete article and replication data lawfully; verify sample, uncertainty, fiscal shock definition and applicability; no annual parameter adoption from partial evidence; before synthesis/render actual rights manifest + validator, original approved design, four-language sample listen/caption/device and free runtime/quota, exact hashes and release audit.",
       "literature_evidence": {
         "path": "research/economics/mmt-01/literature-table1-inference-audit-v14.json",
         "commit": "b49327da453af36bed39ab044aab9a918775b400",
         "publish": false
+      },
+      "release_target": {
+        "sns_target_jst": "2026-12-11",
+        "sns_fallback_jst": "2026-12-12",
+        "youtube_target_jst": [
+          "2026-12-13",
+          "2026-12-14"
+        ],
+        "conditional": true,
+        "reservation_confirmed": false,
+        "anchor": "later actual X/Instagram publication; 48–72 hours; fallback December 12 to December 14 at matching or later time"
       }
     },
     {
@@ -1220,21 +1231,38 @@
   "paid_operations": 0,
   "editorial_policy": {
     "date_jst": "2026-12-10",
-    "owner_direction": "The content is the story from a human research idea to a completed paper, not standalone science trivia.",
+    "owner_direction": "The content is the story from a human research idea to a completed paper, not standalone science trivia. Latest owner direction 2026-12-10: continue MMT series, next EP02, supersede one-episode-only restriction; episode count flexible by evidence.",
     "format": "Research documentary. Each episode must have a research ID, stage, prior question, actual evidence or explicit open question, limits, and next episode link when available. Preserve negative results and chronology; no fabricated findings or live playback claims. Eight default stages are flexible according to scientific need.",
     "media": {
       "youtube": "10–20 minute localized main episodes, JA EN ZH ES",
       "shorts": "30–60 seconds, trailer or excerpt leading to same research main",
-      "instagram": "research milestones and same-story teasers",
-      "x": "research progress, findings, questions and verified links in four languages",
+      "instagram": "Evidence-linked teaser 2–3 days before YouTube; after release follow-up with verified link.",
+      "x": "Four-language evidence-linked teaser 2–3 days before YouTube; follow-up with verified link.",
       "live": "actual research computation; replay labeled as replay",
       "paper": "Japanese and English complete manuscript; human author review; distinguish draft/preprint from peer-reviewed publication"
     },
-    "retired": "coin-intuition-01 excluded from all production, promotion and scheduling; exact-match external cleanup only; historical audit evidence retained."
+    "retired": "coin-intuition-01 excluded from all production, promotion and scheduling; exact-match external cleanup only; historical audit evidence retained.",
+    "release_cadence": {
+      "scope": "EP02 onward, all authorized research episodes; EP01 expedited release is exception",
+      "first": "Publish X and Instagram evidence-linked teaser, verify both actual timestamps and links; no false findings or invented video URL",
+      "youtube": "Publish synchronized four-language main and Shorts 48–72 hours after later verified SNS teaser, only after all mandatory gates; if missed, log actual and revise target without duplicate posting or gate waiver",
+      "after": "Add verified YouTube links to follow-up posts and check public playback"
+    }
   },
   "release_target": {
     "jst": "2026-12-11T00:00:00+09:00",
     "conditional": true,
     "reservation_confirmed": false
+  },
+  "release_target_ep02": {
+    "sns_target_jst": "2026-12-11",
+    "sns_fallback_jst": "2026-12-12",
+    "youtube_target_jst": [
+      "2026-12-13",
+      "2026-12-14"
+    ],
+    "conditional": true,
+    "reservation_confirmed": false,
+    "anchor": "later actual X/Instagram publication; 48–72 hours; fallback December 12 to December 14 at matching or later time"
   }
 }
