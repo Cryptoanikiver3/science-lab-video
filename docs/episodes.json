@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "revision": 1,
-  "updatedAt": "2026-12-10T17:03:40Z",
+  "revision": 2,
+  "updatedAt": "2026-12-10T17:18:48.648Z",
   "project": "MMT-01",
   "episodes": [
     {
@@ -19,8 +19,29 @@
         "zh-Hans": "区分政府支出、通胀和供给约束。",
         "es": "Punto de partida: distinguir gasto público, inflación y restricciones de oferta."
       },
-      "state": "scheduled",
-      "target": "2026-12-11 02:15 JST"
+      "state": "published",
+      "publicVerified": true,
+      "playbackVerified": true,
+      "publishedAt": "2026-12-10T17:15:00.000Z",
+      "verifiedAt": "2026-12-10T17:18:23.146Z",
+      "videos": {
+        "ja": {
+          "main": "6dP5fdGm2SE",
+          "short": "nKCm2DcwH6Q"
+        },
+        "en": {
+          "main": "J5TToi3HBOI",
+          "short": "iJEV7H8TKqs"
+        },
+        "zh-Hans": {
+          "main": "yoNvcuEQ2co",
+          "short": "LShzYiEVsVc"
+        },
+        "es": {
+          "main": "4HLWWdtAzhA",
+          "short": "Ax9zB9_KwwA"
+        }
+      }
     },
     {
       "id": "MMT-01-EP02",
