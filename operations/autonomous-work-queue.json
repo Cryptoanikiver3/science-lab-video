@@ -3,6 +3,38 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "operating_directive_v3_0": {
+      "version": "3.0",
+      "effective_jst": "2026-12-11",
+      "status": "active until superseded by explicit owner direction",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-operating-directive-v3.0-20261211.md",
+        "commit": "aa61f5ecc238a2b865c9fffe1cd26108560989fb"
+      },
+      "ownership": {
+        "strategy_research_quality_independent_audit": "GPT",
+        "execution_distribution_operations": "Mochimochi",
+        "owner_device_review": "after publication"
+      },
+      "priority": [
+        "P0: EP01 release",
+        "P1: EP02 preventive preflight and release",
+        "P2: operating reliability",
+        "P3: subsequent research and production",
+        "P4: audience and monetization"
+      ],
+      "retired": [
+        "Numbers 3",
+        "Numbers 4",
+        "Loto 7",
+        "coin pilot"
+      ],
+      "retired_scope": "No run, acquisition, monitoring, notification, publishing, restoration or new backup. Dedicated assets only after dependency check. Preserve every shared or continuing production dependency.",
+      "release": "No duplicate uploads. Proof of public URLs only; source rights and program checks required. Use existing release_cadence, owner_device_review, post_release_notification, preventive_parallel_release_v1 and preproduction_rights_gate.",
+      "reporting": "Only evidence-backed material outcomes, blockers, or owner-only actions; no repeat confirmation.",
+      "cost_additional": 0
+    },
     "schedule": "Existing ChatGPT hourly JST orchestration plus separate bounded repository CI scheduled every 30 minutes (07/37 JST), development/testing only; no production hosting or automated SNS publication by this CI.",
     "user_trigger_required": false,
     "selection": "Each scheduled invocation fetches this queue with GitHub fetch_file before any report. Attempt first eligible actionable item; if blocked, unavailable or no executable handler, record precise reason and continue to next independent eligible item in the SAME invocation. Do not repeatedly choose a known blocker without changed evidence. A scheduled read-only run is not substantive.",
