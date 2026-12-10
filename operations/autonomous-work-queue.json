@@ -26,6 +26,23 @@
       ],
       "historical_snapshot_blob": "3f95df4d830f15bb9eac36c77fdfd0ccec7409c7",
       "policy": "Never restore, select, produce, render, upload, schedule or promote retired episode. Historical evidence stays in git history for accountability only; external cleanup is separate from active research queue. Do not delete unmatched or unrelated assets. All freed production capacity assigned to MMT first."
+    },
+    "editorial_standard": {
+      "date_jst": "2026-12-10",
+      "owner_direction": "Content must follow actual research from human conception to completed paper; no standalone unrelated science trivia.",
+      "registry": "operations/mmt-01-story-registry-v1.json",
+      "commit": "75ab2853540e86d23544d19a7475f349974b91d5",
+      "stages": [
+        "着想",
+        "先行研究",
+        "仮説",
+        "実計算",
+        "途中結果",
+        "再検証",
+        "研究結果",
+        "論文"
+      ],
+      "scope": "All future research and media. Flexible episode count; each media item must link to active research ID and stage, with real evidence or clearly labeled open questions; negative results retained; actual live only; bilingual paper; no claim of peer review without evidence. MMT first, UBI next, no coin production, zero additional cost. Do not delay already prepared EP01 for new editorial rules unless existing release gates require it."
     }
   },
   "items": [
@@ -1235,7 +1252,8 @@
       "conditional": true,
       "reservation_confirmed": false,
       "priority": "All remaining publication gates first; attempt eligible checks early, not wait for scheduled slots; preserve all quality, rights, actual listening/device/quota gates and zero additional cost. If blocked at target, report exact remaining blockers and continue next eligible work."
-    }
+    },
+    "content_mission": "Human idea to AI-assisted research and complete paper; research process is the content; permanently exclude coin project."
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
