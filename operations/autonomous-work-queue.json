@@ -295,6 +295,11 @@
       "cleanup": "Remove dedicated data and jobs only after identity/dependency verification. Protect SCIENCE LAB and unrelated shared assets. Use authorized deletion controls only; do not restore, recreate or back up retired research unless owner expressly changes direction. Report actual deletion and measured storage separately.",
       "owner_approval": "explicit owner direction to discontinue and delete research across apps",
       "cost_additional": 0
+    },
+    "execution_dispatch_v1": {
+      "effective_jst": "2026-12-11",
+      "policy": "V3.0 remains controlling. Each run read only relevant new receipts, identify one concrete eligible action per lane, execute, verify and save. Do not read entire history unless necessary. No repeated same blocker or routine owner approvals. EP01 release verification and EP02 preproduction in parallel; no retired project restart.",
+      "status": "saved in queue; adoption by operator not verified"
     }
   },
   "items": [
@@ -2251,6 +2256,27 @@
         "public_at_receipt": 0,
         "additional_cost_this_review": 0,
         "next": "Studio operator has recorded scoped release decision. Reconcile exact eight current IDs against processing receipt and final release conditions; do not reupload, repeat already settled source checks absent new evidence, or request owner routine approval. Only Studio operator executes approved deletion and synchronized publication, then record actual public URLs. No independent proof of current Studio live session or publication from GPT."
+      },
+      "studio_schedule_receipt_20261211": {
+        "commit": "076d2b00663921e61cbc9bf0e32c9cd6bc0ca8e7",
+        "blob": "629a459e1318e7a2339ce6b76d3bea7931bcfb4b",
+        "scheduled_jst": "2026-12-11T02:15:00+09:00",
+        "matching_slots": 8,
+        "public_at_receipt": 0,
+        "old_deleted_at_receipt": 0,
+        "sns_release_announcements": 0,
+        "x_reservation_notice": {
+          "id": "6b1ad50ab5c6fd31b6741fa7",
+          "status": "sent",
+          "sent_jst": "2026-12-11T01:36:27+09:00"
+        },
+        "instagram_reservation_notice": {
+          "id": 462694756,
+          "status": "pending",
+          "scheduled_jst": "2026-12-11T01:42:00+09:00",
+          "uuid": "-1829394839515083205"
+        },
+        "next": "At or after 02:15 JST verify all eight exact public IDs before announcing release. Deduplicate against actual platform posts, coordinate with Studio operator, confirm old exact IDs and approved deletion separately. No new uploads or schedule edits. Owner iPhone review only postrelease."
       }
     },
     {
@@ -2452,6 +2478,23 @@
         "target": "Dec 11 X/Instagram teaser, Dec 12 fallback; Dec 13–14 YouTube conditional on actual later teaser +48–72h and release gates; no promised date or unverified public status",
         "status": "Policy saved; Mochimochi acceptance, actual runtime enforcement and results unverified",
         "cost_additional": 0
+      },
+      "original_threshold_asset_20261211": {
+        "path": "research/economics/mmt-01/ep02-original-threshold-plot-v1.svg",
+        "commit": "8ba01292f038cda96f91bc2aa4dd1bdeaca37fca",
+        "blob": "89e1292c7645a4eaa784f7079f6ede06fb9cc7aa",
+        "source_blob": "8d03ff2001174d5ff19a5614332fe706ff96f9cc",
+        "recomputed_counts": true,
+        "source_vector_saved_readback": true,
+        "external_graphics": false,
+        "font_family_candidate": "Noto Sans CJK JP",
+        "font_license_url": "https://github.com/notofonts/noto-cjk/blob/main/Sans/LICENSE",
+        "font_license_verified": true,
+        "font_actual_runtime_binary_verified": false,
+        "journal_full_text_verified": false,
+        "rendered_video": false,
+        "release_ready": false,
+        "next": "Verify primary published values or use clearly distinguished verified working-paper evidence; pin installed font file and license/hash, render actual four language pilot and independent AV checks before full production; prepare original IG teaser media."
       }
     }
   ],
