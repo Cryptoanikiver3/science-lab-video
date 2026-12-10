@@ -1,0 +1,17 @@
+name: MMT latest-only guard regression
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-latest-only-guard-regression.yml','operations/mmt-latest-only-migration-guard-v1.mjs','operations/mmt-latest-only-migration-guard-v1.test.mjs']
+permissions:
+  contents: read
+jobs:
+  test:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 2
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - run: node operations/mmt-latest-only-migration-guard-v1.test.mjs
