@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Five pinned research inputs now traced in attribution V2; inspect actual use and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Owner updated target: 12/11 00:00 JST (12/10 24:00), conditional only; supersedes weekly plan's older EP01 target. Advance eligible release checks without waiting for planned hours. No confirmed reservation; no gate waiver.",
+      "action": "Release-first. Owner reports audio good (2026-12-10); record owner feedback, preserve accepted audio, no repeated audio QA or synthesis absent specific defect. Exact per-media listening and device playback not inferred. Rights: trace cinematic.wav, actual fonts/figures, distinguish final video's direct reproduction from independent analysis of five pinned inputs. Add verified source credits to existing private metadata only via authorized route. Confirm actual quota and any remaining media-specific/device evidence. Preserve eight existing private media; publish only after all existing gates pass. Conditional target 2026-12-11 00:00 JST, earlier if all gates pass; no reservation or waiver. MMT one episode, no coin, zero extra cost. If blocked, attempt next independent MMT research/live work in same run; no reports-only success.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Five pinned research inputs now traced in attribution V2; inspect actual use and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Owner updated target: 12/11 00:00 JST (12/10 24:00), conditional only; supersedes weekly plan's older EP01 target. Advance eligible release checks without waiting for planned hours. No confirmed reservation; no gate waiver.",
+        "action": "Release-first. Owner reports audio good (2026-12-10); record owner feedback, preserve accepted audio, no repeated audio QA or synthesis absent specific defect. Exact per-media listening and device playback not inferred. Rights: trace cinematic.wav, actual fonts/figures, distinguish final video's direct reproduction from independent analysis of five pinned inputs. Add verified source credits to existing private metadata only via authorized route. Confirm actual quota and any remaining media-specific/device evidence. Preserve eight existing private media; publish only after all existing gates pass. Conditional target 2026-12-11 00:00 JST, earlier if all gates pass; no reservation or waiver. MMT one episode, no coin, zero extra cost. If blocked, attempt next independent MMT research/live work in same run; no reports-only success.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1086,6 +1086,22 @@
           "source_terms_verified": true,
           "rights_final": false,
           "publish": false
+        },
+        "owner_audio_acceptance_20261210": {
+          "date_jst": "2026-12-10",
+          "source": "direct owner message in continuation chat",
+          "verbatim": "音声の確認は良好",
+          "assessment": "positive owner listening feedback",
+          "episode_context": "MMT-01-EP01",
+          "media_scope": "not specified individually; do not infer all eight or device video playback",
+          "owner_listening_reported": true,
+          "independent_media_bound_listening_verified": false,
+          "all_eight_listening_verified": false,
+          "device_playback_verified": false,
+          "rights_final": false,
+          "quota_verified": false,
+          "publication_allowed": false,
+          "action": "Preserve accepted audio; do not regenerate or repeatedly request the same audio check. Bind this report to exact final media/individual languages if evidence available; only address remaining distinct gates."
         }
       },
       "story_registry": {
