@@ -1,0 +1,195 @@
+{
+  "schema": 2,
+  "episode": "MMT-01-EP02",
+  "stage": "prior literature",
+  "status": "revised preproduction scripts; no rendering or publication",
+  "source": {
+    "path": "research/economics/mmt-01/ep02-inference-threshold-sensitivity-20261210.json",
+    "blob": "8d03ff2001174d5ff19a5614332fe706ff96f9cc",
+    "doi": "10.1257/mac.20170131",
+    "full_text_verified": false
+  },
+  "thresholdCounts": [
+    {
+      "alpha": 0.05,
+      "hac": 4,
+      "ar": 0
+    },
+    {
+      "alpha": 0.1,
+      "hac": 4,
+      "ar": 4
+    }
+  ],
+  "original_chart_data": [
+    {
+      "quarter": 0,
+      "hac_reported": 0.02,
+      "ar_reported": 0.09
+    },
+    {
+      "quarter": 1,
+      "hac_reported": 0.01,
+      "ar_reported": 0.06
+    },
+    {
+      "quarter": 4,
+      "hac_reported": 0,
+      "ar_reported": 0.06
+    },
+    {
+      "quarter": 8,
+      "hac_reported": 0,
+      "ar_reported": 0.08
+    }
+  ],
+  "caveats": [
+    "Reported rounded p-values; 0.00 is not exact zero.",
+    "Exploratory thresholds, not predeclared confirmatory tests.",
+    "No replication, causal proof or structural parameter adoption.",
+    "No reproduction of publisher figures; original visualization only, source credit and use terms must be verified before render.",
+    "Government spending shocks are not tax cuts or transfers; do not pool working-paper and journal results without version verification.",
+    "The p-value results concern the reported tests, not proof of the economic effect or model correctness."
+  ],
+  "pilots": [
+    {
+      "lang": "ja",
+      "title": "財政政策の効果は、なぜ検証方法で変わるのか",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 10,
+          "narration": "政府支出が予想より増えたとき、景気はどれほど動くのか。日本の先行研究を調べます。減税や給付金の効果とは区別します。",
+          "visual": "Original timeline of normal and zero-lower-bound periods; forecast line and spending surprise arrow."
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "narration": "五パーセント基準では、四つの期間のうちHACでは四つ、ARではゼロが有意です。",
+          "visual": "Four horizon columns 0,1,4,8 quarters. Rows HAC and AR; original dot matrix, 4/4 and 0/4 at threshold 5%."
+        },
+        {
+          "start": 23,
+          "end": 37,
+          "narration": "基準を十パーセントに変えると、今度は両方で四つとも基準を満たします。ただし、基準を変えたこと自体は新しい証拠ではありません。",
+          "visual": "Animate the threshold line from .05 to .10 on original p-value dot plot; show all eight dots without claiming exact zero."
+        },
+        {
+          "start": 37,
+          "end": 49,
+          "narration": "この比較は報告された数値の再点検です。財政政策の正しさを証明するものではありません。次は、仮定とデータを検証します。",
+          "visual": "Research pipeline: report → assumptions → replication → model; highlight first stage only."
+        }
+      ]
+    },
+    {
+      "lang": "en",
+      "title": "Fiscal policy: when the statistical test changes the answer",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 10,
+          "narration": "How does output respond to unexpected government spending? A study of Japan offers evidence, but it does not directly estimate the effects of tax cuts or household transfers.",
+          "visual": "Original diagram: forecast spending versus surprise; separate tax and transfer icons marked outside the estimate."
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "narration": "At the five percent threshold, HAC rejects the tested null at four horizons and AR at none.",
+          "visual": "Original paired dots on a common p-value axis, highlight .05 boundary and counts."
+        },
+        {
+          "start": 23,
+          "end": 36,
+          "narration": "At ten percent, both methods pass all four. Moving a threshold does not create stronger evidence. A reported zero is rounded, not necessarily exact.",
+          "visual": "Slide .05 line to .10; label reported 0.00 as rounded."
+        },
+        {
+          "start": 36,
+          "end": 49,
+          "narration": "This is a sensitivity check, not a replication or a universal conclusion about fiscal policy. Next, we investigate the model assumptions and data.",
+          "visual": "Evidence ladder: reported values → replication → validation. Highlight only first rung."
+        }
+      ]
+    },
+    {
+      "lang": "zh",
+      "title": "同一项财政研究，为什么统计检验的结果不同？",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 10,
+          "narration": "政府支出意外增加时，产出如何变化？我们研究日本的先行文献。这不是对减税或家庭补贴效果的直接估计。",
+          "visual": "Original forecast-versus-surprise government purchase arrow toward output; separate tax and transfer icons."
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "narration": "在百分之五的显著性水平下，HAC在四个时期拒绝原假设，AR在四个时期都不拒绝。",
+          "visual": "Original 2x4 matrix at .05, distinct shapes and labels."
+        },
+        {
+          "start": 23,
+          "end": 36,
+          "narration": "把门槛改为百分之十，两种方法都是四项通过。但改变门槛并没有产生新的证据。",
+          "visual": "Original p-value plot threshold moves from .05 to .10, use quarter labels."
+        },
+        {
+          "start": 36,
+          "end": 49,
+          "narration": "这些是对已公布四舍五入数值的敏感性分析，不是重新估计，也不能证明财政政策的普遍因果效应。下一步是检验模型和数据。",
+          "visual": "Research funnel with reported evidence at top, replication and validation still open."
+        }
+      ]
+    },
+    {
+      "lang": "es",
+      "title": "Política fiscal: ¿por qué importa el método estadístico?",
+      "scenes": [
+        {
+          "start": 0,
+          "end": 10,
+          "narration": "¿Cómo responde la producción a un aumento imprevisto del gasto público? Revisamos un estudio de Japón, no una estimación directa de rebajas fiscales o transferencias.",
+          "visual": "Original spending forecast and surprise diagram with output arrow; tax and transfer effects outside the estimate."
+        },
+        {
+          "start": 10,
+          "end": 23,
+          "narration": "Con un umbral del cinco por ciento, HAC rechaza la hipótesis nula en cuatro horizontes y AR en ninguno.",
+          "visual": "Two horizontal rows of four original markers; 4/4 and 0/4, .05 threshold."
+        },
+        {
+          "start": 23,
+          "end": 36,
+          "narration": "Con un umbral del diez por ciento, ambos métodos superan las cuatro. Cambiar el umbral no genera evidencia nueva.",
+          "visual": "Paired p-value dots and moving threshold .05 to .10, original chart."
+        },
+        {
+          "start": 36,
+          "end": 49,
+          "narration": "Es una revisión de sensibilidad, no una nueva estimación ni una prueba causal universal. Ahora toca examinar los supuestos y los datos.",
+          "visual": "Three-step original checklist: published results checked; assumptions and replication open."
+        }
+      ]
+    }
+  ],
+  "qa": {
+    "languages": 4,
+    "scenes": 16,
+    "timing": "editorial targets only; actual TTS timecodes pending",
+    "actual_audio": false,
+    "actual_visual_render": false,
+    "actual_playback": false,
+    "rights_cleared": false,
+    "publications": 0,
+    "paid_operations": 0,
+    "source_scope_checked_languages": 4
+  },
+  "source_method": {
+    "path": "research/economics/mmt-01/ep02-working-paper-method-audit-20261211.json",
+    "blob": "923e5e9b2b9fcb7431a384bfeec43ffe61c4e87a",
+    "working_paper": "10.34989/swp-2017-40",
+    "journal": "10.1257/mac.20170131",
+    "scope": "Unexpected government spending, not an empirical estimate of tax cuts or transfers."
+  }
+}
