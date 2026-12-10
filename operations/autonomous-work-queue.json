@@ -401,8 +401,29 @@
         ],
         "comparison": "Compare equivalent research sessions and time windows; keep platform metric definitions separate, missing data null; no artificial audience growth."
       },
-      "status": "policy registered; Twitch account/authentication/streaming runtime not yet verified; no dedicated Twitch plugin found in discovery",
-      "additional_cost_jpy": 0
+      "status": "KICK disabled for active Dot operations; Twitch official dashboard reached signed out; banners and offline format verified; account, ingest and viewer playback pending",
+      "additional_cost_jpy": 0,
+      "private_preflight": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/twitch-migration-preflight-20261211.json",
+        "commit": "e5c2dc769723815466ea1081040f31209b2dcea8",
+        "blob": "edab7566d81ece2adfd6ca719dab2f8058ec5c64"
+      },
+      "official_sources": [
+        "https://legal.twitch.com/en/legal/terms-of-service/",
+        "https://help.twitch.tv/s/article/simulcasting-guidelines?language=en_US",
+        "https://www.twitch.tv/directory/category/science-and-technology",
+        "https://help.twitch.tv/s/article/channel-analytics"
+      ],
+      "execution": {
+        "kick_active": false,
+        "kick_account_deleted": false,
+        "twitch_signed_in": false,
+        "offline_encoder_verified": true,
+        "additional_cost_jpy": 0,
+        "scheduled_task_changed": true,
+        "new_task": false
+      }
     },
     "china_mainland_v1": {
       "status": "public first-party preflight and local offline design captured; no account or live publishing tested",
@@ -462,7 +483,7 @@
     {
       "id": "Q04",
       "priority": 4,
-      "status": "ready",
+      "status": "blocked",
       "owner": "Mochimochi + GPT",
       "action": "Apply rules.live_platform_migration_20261211. Stop active KICK work; use Twitch official browser/Creator Dashboard, check existing account and authorized access, request only unavoidable owner authentication. Independently validate zero-extra-cost actual research stream and viewer playback; if blocked continue other eligible work. No account deletion, duplicate scheduler, paid relay or unverified live claims.",
       "acceptance": "Verified Twitch account/channel, authorized access, actual real ingest and independent viewer playback, end state, available audience measurement and cost evidence. Compliance with simulcast terms. Historical KICK evidence retained.",
@@ -471,7 +492,12 @@
         "twitch_login_verified": false,
         "actual_transmission": false,
         "external_playback": false,
-        "additional_cost_jpy": 0
+        "additional_cost_jpy": 0,
+        "creator_dashboard_signed_out": true,
+        "brand_banner_assets_ready": true,
+        "offline_encode_readback": true,
+        "site_link_verified": false,
+        "analytics_verified": false
       },
       "historical_kick_task": {
         "id": "Q04",
@@ -480,7 +506,8 @@
         "action": "Verify KICK external playback or archived VOD via official authorized route; no repeat sender trial.",
         "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
         "acceptance": "Independent viewer-side playback evidence."
-      }
+      },
+      "blocked_on": "Verified official Twitch authentication (brand account identity or authorized signup), then zero-extra-cost real transport and external playback. Never repeat KICK or sign-in automatically."
     },
     {
       "id": "Q05",
@@ -2966,6 +2993,11 @@
         },
         "stable_data_source": "GitHub open-research-site-v3/docs/episodes.json",
         "cost_additional_jpy": 0
+      },
+      "live_destination": {
+        "ref": "rules.live_platform_migration_20261211",
+        "exclude_new_kick_links": true,
+        "twitch_link": "Add only when verified official channel is ready. Do not link sign-in page or guessed handle."
       }
     },
     {
@@ -3014,7 +3046,15 @@
       "scheduler": "Use only the existing hourly SCIENCE LAB SNS PDCA",
       "ep02": "Immutable existing teaser reservations and 48–72 h after later actual teaser. Immediate release notice and simultaneous 4 languages; after release test only distinct promotion.",
       "ep03": "Use regional slots with localization, no launch-date promise; retain synchronized four-language main release and compare like with like.",
-      "next": "Read actual pilot send at/after 05:00 JST; use actual time per provider, save first eligible readback measurement with lag and do not repeat an existing key."
+      "next": "Read actual pilot send at/after 05:00 JST; use actual time per provider, save first eligible readback measurement with lag and do not repeat an existing key.",
+      "live_migration": {
+        "ref": "rules.live_platform_migration_20261211",
+        "primary": "YouTube Live",
+        "secondary": "Twitch",
+        "excluded": "KICK",
+        "pilot_start": "first independently verified Twitch public research stream; not yet started",
+        "pilot_days": 28
+      }
     }
   ],
   "last_reconciled": {
