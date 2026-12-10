@@ -112,7 +112,7 @@
       "routine_owner_actions_target": 0,
       "owner_trigger_required": false,
       "delegation": "Use standing authorization for existing approved scope/voices/design, research, scripts, AV QA, publication and corrections. No repeated progress requests or per-video approval. AI handles all available permitted operations; no assumption of tools or authority not present.",
-      "qa": "Actual playback review is a system-side responsibility; use authorized available playback/analysis and independent review paths, record their scope. Machine checks cannot be called human listening or visual review. If required evidence cannot be obtained, mark affected gate blocked and continue independent eligible work; no routine request for owner to listen/view, no waived gate.",
+      "qa": "Independent system-side exact candidate technical AV checks and other existing rights, actual listening, quota, attribution, identity, zero-cost and executor gates remain. Never wait for owner iPhone playback, never request owner playback approval before publication, and never label technical checks as human review. After actual public release and verified URLs, notify owner with direct language links; owner can check iPhone at convenience. Log issues and correct via authorized latest-only process. Do not require owner response to keep PDCA running.",
       "recovery": "Each invocation reconcile durable checkpoint; attempt new concrete action, bounded retry or authorized alternate; if blocked select independent eligible work within same invocation. Deduplicate unchanged blocker notifications. Never wait for a '進めて' instruction. Preserve owner sleep/work: no time-critical routine response requirements.",
       "exceptions": "Escalate only genuinely owner-exclusive authentication/consent, material scope or cost change, or unresolved rights/authority requiring owner decision after bounded alternatives. Never bypass security or rights. Consolidate into one concise actionable message, with exact reason, attempted alternatives, minimal action, and what proceeds independently. No spend without authorization; zero additional cost remains.",
       "metrics": "Daily/weekly record actual scheduled substantive runs, missed slots, new artifacts, stage handoffs, published verified media, owner routine actions, owner-exclusive escalations, unresolved blocked duration and same-blocker repeats. Track 24h, 7d, 30d continuity; no manual work counted as proof. Target zero routine owner actions and no user trigger; not achieved until evidence.",
@@ -161,11 +161,32 @@
       "effective_jst": "2026-12-11",
       "scope": "MMT EP01, EP02 and all future authorized SCIENCE LAB episodes",
       "trigger": "Immediately after independently confirming actual public availability of latest intended four-language YouTube mains; do not trigger from draft, private upload, schedule or intended time. If partial release, record affected languages and do not announce all four as public.",
-      "action": "Within the same eligible execution after verification, publish new release announcement to X and Instagram feed, Reels and Stories using approved or independently rights-cleared media and authorized free paths. Four languages JA EN ZH ES, each with verified direct episode URL; on Instagram use supported clickable profile hub/link sticker, otherwise clearly route to X release link list. State now available only when true; pre-release announcement does not count. Link Shorts to matching mains. If a medium is blocked, complete other eligible media first; log exact blocker and retry only when conditions change, no user trigger.",
+      "action": "Within the same eligible execution after verification, publish new release announcement to X and Instagram feed, Reels and Stories using approved or independently rights-cleared media and authorized free paths. Four languages JA EN ZH ES, each with verified direct episode URL; on Instagram use supported clickable profile hub/link sticker, otherwise clearly route to X release link list. State now available only when true; pre-release announcement does not count. Link Shorts to matching mains. If a medium is blocked, complete other eligible media first; log exact blocker and retry only when conditions change, no user trigger. Include direct public links for owner iPhone review after publication only; no prepublication owner review.",
       "deduplication": "Persist episode+release version+platform+format+language coverage key with provider status/ID/time; reconcile existing sent/scheduled records before any retry; do not duplicate when outcome unknown.",
       "verification": "Read back platform status and public URL when available; distinguish scheduled, sent, public and unconfirmed. Notify owner once with actual YouTube links and per-medium outcome; continue incomplete eligible formats without routine intervention.",
       "cost": "zero additional cost; no paid promotion; no gate waiver",
       "status": "registered; actual trigger, publication and post-release distribution not yet verified"
+    },
+    "owner_device_review": {
+      "version": "1.0",
+      "effective_jst": "2026-12-11",
+      "owner_direction": "公開後にiPhoneで確認する。",
+      "scope": "all authorized SCIENCE LAB episodes; owner iPhone/device review is post-publication and optional for release timing",
+      "prepublication": "Independent system-side exact candidate technical AV checks and other existing rights, actual listening, quota, attribution, identity, zero-cost and executor gates remain. Never wait for owner iPhone playback, never request owner playback approval before publication, and never label technical checks as human review.",
+      "postpublication": "After actual public release and verified URLs, notify owner with direct language links; owner can check iPhone at convenience. Log issues and correct via authorized latest-only process. Do not require owner response to keep PDCA running.",
+      "supersedes": "All older queue/manifest/weekly plan/guard/automation wording requiring owner device review before publication; historical receipts retained as facts. Do not use V1 guards requiring devicePlayback.",
+      "planner": {
+        "path": "release/plan-ep01-compatible-private-stage-v2.mjs",
+        "commit": "7fbc05116b13a1912dc55b595325cc45939fa307",
+        "blob": "15a9fa91e4b113b3ee687a15270e409ddc95e658",
+        "repository": "Cryptoanikiver3/science-lab-production"
+      },
+      "migration_guard": {
+        "path": "operations/mmt-latest-only-migration-guard-v2.mjs",
+        "commit": "a8b56ec7e2e876710841162bcd6a4affa7200db8",
+        "blob": "115b1d19cc006980f86e536973fda4a938a47911"
+      },
+      "production_wiring_verified": false
     }
   },
   "items": [
@@ -215,8 +236,8 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links.",
-      "acceptance": "EP01 release complete only after exact eight approved candidate bytes, rights/attribution, actual playback, verified quota and authorized executor gates pass; eight unique latest private uploads with correct channels, markers and processing independently read back; exactly eight matched obsolete uploads deleted and absence verified, unrelated videos preserved; all eight latest videos public across four channels with verified URLs and synchronized release timestamps; no duplicate, no additional cost. Research calibration evidence is separate and never substitutes for publication.",
+      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve technical playback, quota and attribution; owner iPhone review occurs only after public release; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links.",
+      "acceptance": "EP01 release complete only after exact eight approved candidate bytes, rights/attribution, system technical AV playback and independent actual listening, verified quota and authorized executor gates pass; eight unique latest private uploads with correct channels, markers and processing independently read back; exactly eight matched obsolete uploads deleted and absence verified, unrelated videos preserved; all eight latest videos public across four channels with verified URLs and synchronized release timestamps; no duplicate, no additional cost. Research calibration evidence is separate and never substitutes for publication. Owner iPhone review follows public release and is never a prepublication gate.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
         "commit": "1bc3f46e6bd07fa797972ecda035808a8d5a4571",
@@ -1808,18 +1829,162 @@
             "readback_exact": true,
             "source_structure_checked": true,
             "run_id": 48579376970,
-            "status": "in_progress",
-            "conclusion": null
+            "status": "completed",
+            "conclusion": "success",
+            "job_id": 149268570632
           }
         ],
-        "technical_pass_confirmed": 0,
+        "technical_pass_confirmed": 8,
         "actual_device_playback": false,
         "actual_listening": false,
         "actual_quota_verified": false,
         "rights_final": false,
         "actual_youtube_writes": 0,
         "paid_operations": 0,
-        "next": "Read third attempt actual run and logs before further execution. If failure, no identical rerun; record diagnosed gate and continue other eligible independent work. Do not count requested run as a pass. Quota project mapping/permissions, rights and actual listening/device gates remain. No platform mutation until existing gates clear."
+        "next": "Technical playback complete; no unchanged repeat. Owner iPhone review post-publication. Use new v2 guards, resolve independent listening, exact rights/attribution, quota and authorized executor.",
+        "actual_result": {
+          "verified": 8,
+          "bytes": 152820377,
+          "parts": 91,
+          "rows": [
+            {
+              "language": "en",
+              "kind": "short",
+              "bytes": 922491,
+              "parts": 1,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 35.3,
+              "width": 540,
+              "height": 960,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "ja",
+              "kind": "short",
+              "bytes": 1624443,
+              "parts": 1,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 36.8,
+              "width": 540,
+              "height": 960,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "es",
+              "kind": "short",
+              "bytes": 820791,
+              "parts": 1,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 31.4,
+              "width": 540,
+              "height": 960,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "zh",
+              "kind": "short",
+              "bytes": 807053,
+              "parts": 1,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 36.5,
+              "width": 540,
+              "height": 960,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "zh",
+              "kind": "main",
+              "bytes": 31938733,
+              "parts": 11,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 634.25,
+              "width": 1280,
+              "height": 720,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "ja",
+              "kind": "main",
+              "bytes": 37399641,
+              "parts": 13,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 657.67,
+              "width": 1280,
+              "height": 720,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "en",
+              "kind": "main",
+              "bytes": 40841312,
+              "parts": 14,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 711.25,
+              "width": 1280,
+              "height": 720,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            },
+            {
+              "language": "es",
+              "kind": "main",
+              "bytes": 38465913,
+              "parts": 49,
+              "sha256_match": true,
+              "full_av_decode": true,
+              "seek_frames": 3,
+              "duration_s": 657.3,
+              "width": 1280,
+              "height": 720,
+              "video_codec": "h264",
+              "audio_codec": "aac"
+            }
+          ],
+          "youtube_writes": 0,
+          "publish": false,
+          "paid_operations": 0
+        }
+      },
+      "owner_device_review_override_20261211": {
+        "version": "1.0",
+        "effective_jst": "2026-12-11",
+        "owner_direction": "公開後にiPhoneで確認する。",
+        "scope": "all authorized SCIENCE LAB episodes; owner iPhone/device review is post-publication and optional for release timing",
+        "prepublication": "Independent system-side exact candidate technical AV checks and other existing rights, actual listening, quota, attribution, identity, zero-cost and executor gates remain. Never wait for owner iPhone playback, never request owner playback approval before publication, and never label technical checks as human review.",
+        "postpublication": "After actual public release and verified URLs, notify owner with direct language links; owner can check iPhone at convenience. Log issues and correct via authorized latest-only process. Do not require owner response to keep PDCA running.",
+        "supersedes": "All older queue/manifest/weekly plan/guard/automation wording requiring owner device review before publication; historical receipts retained as facts. Do not use V1 guards requiring devicePlayback.",
+        "planner": {
+          "path": "release/plan-ep01-compatible-private-stage-v2.mjs",
+          "commit": "7fbc05116b13a1912dc55b595325cc45939fa307",
+          "blob": "15a9fa91e4b113b3ee687a15270e409ddc95e658",
+          "repository": "Cryptoanikiver3/science-lab-production"
+        },
+        "migration_guard": {
+          "path": "operations/mmt-latest-only-migration-guard-v2.mjs",
+          "commit": "a8b56ec7e2e876710841162bcd6a4affa7200db8",
+          "blob": "115b1d19cc006980f86e536973fda4a938a47911"
+        },
+        "production_wiring_verified": false
       }
     },
     {
@@ -1857,7 +2022,7 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links.",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Owner iPhone review is post-publication only; any earlier device QA wording means system-side technical checks, not owner review.",
       "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
@@ -2034,7 +2199,7 @@
       "target_jst": "2026-12-11T00:00:00+09:00",
       "conditional": true,
       "reservation_confirmed": false,
-      "priority": "All remaining publication gates first; attempt eligible checks early, not wait for scheduled slots; preserve all quality, rights, actual listening/device/quota gates and zero additional cost. If blocked at target, report exact remaining blockers and continue next eligible work."
+      "priority": "EP01 release first. Owner iPhone review post-publication; retain independent system technical AV, actual listening, rights, attribution, verified quota and authorized executor gates; zero cost."
     },
     "content_mission": "Human idea to AI-assisted research and complete paper; research process is the content; permanently exclude coin project.",
     "mmt_episode_count": {
