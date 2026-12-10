@@ -1985,6 +1985,19 @@
           "blob": "115b1d19cc006980f86e536973fda4a938a47911"
         },
         "production_wiring_verified": false
+      },
+      "v2_integration_attempt_20261211": {
+        "trigger": "manual",
+        "date_jst": "2026-12-11",
+        "status": "blocked by tool safety check",
+        "actual_production_wiring": false,
+        "actual_youtube_writes": 0,
+        "actual_quota_verified": false,
+        "rights_final": false,
+        "technical_playback_verified": 8,
+        "owner_iphone_review": "post_publication",
+        "decision": "Do not retry or circumvent rejected operation. Existing V2 files remain saved but runtime adoption unverified. Use authorized supported route only; continue independent Q08.",
+        "paid_operations": 0
       }
     },
     {
@@ -2065,6 +2078,22 @@
       "av_standard": {
         "registry_commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
         "status": "recorded; sample/render implementation and actual review not verified"
+      },
+      "pilot_storyboard_draft_20261211": {
+        "path": "research/economics/mmt-01/ep02-four-language-pilot-storyboards-v1.json",
+        "commit": "078c86e9aea416b85012efbee3a091aaaf57c198",
+        "blob": "f80ac1c3dc5575d9bf4f275f7c58a8a8f620d42d",
+        "readback_exact": true,
+        "languages": 4,
+        "scenes": 16,
+        "planned_seconds_each": 49,
+        "threshold_counts_recomputed": true,
+        "actual_tts": false,
+        "actual_render": false,
+        "rights_cleared": false,
+        "publish": false,
+        "paid_operations": 0,
+        "next": "Verify actual source use and assets, then independent authorized sample production; no claimed render or release. EP01 release first when eligible."
       }
     }
   ],
