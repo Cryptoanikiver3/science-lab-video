@@ -2926,6 +2926,19 @@
           "platform_writes": 0,
           "reservations_changed": false
         }
+      },
+      "viewer_comprehension_aligned_pilot_v4": {
+        "stage": "Four revised workprints rendered and fully decoded; question-first graphics and checked sentence cue timing; independent listening not cleared.",
+        "cue_counts": {
+          "ja": 13,
+          "en": 10,
+          "zh": 14,
+          "es": 10
+        },
+        "asset_registry": "audit/mmt-ep02-aligned-workprints-v4-20261211.json",
+        "asset_registry_commit": "f962db87d06c9acca1423715b90985c3b4ee7d0e",
+        "next": "Check naturalness and exact Mandarin spoken threshold and Japanese technical terms using independent audio review; finalize rights inventory for approved intro and other final assets, then continue full-length production. Do not restart pilot or duplicate scheduled SNS. Title first uses plain-language questions, not undefined terms.",
+        "public": false
       }
     },
     {
