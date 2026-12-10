@@ -310,6 +310,24 @@
     },
     {
       "id": "Q05",
+      "studio_private_eight_receipt_20261211": {
+        "date_jst": "2026-12-11",
+        "actual_studio_private_verified": 8,
+        "source_repository": "Cryptoanikiver3/science-lab-production",
+        "receipt_commit": "99d79af83d34578ff5296f2f7df7c774cc003429",
+        "receipt_path": "audit/mmt-ep01-studio-private-eight-20261211.json",
+        "actual_deleted": 0,
+        "actual_public": 0,
+        "social_announcements": 0,
+        "additional_cost": 0,
+        "remaining": [
+          "full Studio processing and checks for all eight",
+          "asset rights per original visuals and font",
+          "exact archived marker and ID confirmation before deletion",
+          "single common release timestamp, independently verified public URLs, socials only afterwards"
+        ],
+        "next": "Never reupload these IDs or invoke superseded API upload. Studio remains the only writer. Existing permanent publication checks and owner iPhone post-publication."
+      },
       "studio_exact_candidate_checkpoint_20261211": {
         "date_jst": "2026-12-11",
         "scope": "Manual Studio preparation, not a production or scheduled success",
