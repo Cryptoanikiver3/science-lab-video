@@ -22,7 +22,8 @@
     "safety": "Existing release gates and approved voices preserved; no duplicate posts or uploads, coin stopped, zero additional cost, no new paid operations, no public disclosure of unpublished media or private identifiers, no automated follows. Genuine listening/device playback and quota are not assumed; use authorized evidence only. Respect posting cadence and provider limits; do not publish solely because time slot arrived.",
     "reports": "Hourly concise evidence-based outcome; daily totals at 16:00 JST; weekly audit at 12/17 16:00 with final rollup at period end if available. If no deliverable, explicitly report not achieved and exact next eligible action.",
     "editorial": "MMT multi-episode series authorized; next EP02 literature and competing explanations. Preserve all original approved brand/voice/quality, actual evidence, rights, zero additional cost, and no coin. Future episode count flexible. EP02 onward SNS first, 48–72h later YouTube; actual timestamps and links required; no unverified results or invented URLs. Do not waive gates to meet dates.",
-    "revision": "2026-12-10 latest owner direction supersedes previous single-episode restriction. EP02 target Dec 13–14; X/Instagram first Dec 11 preferred or Dec 12 fallback. Slot timestamps/status preserved. Prior work displaced by EP02 retained in git history; research/live continue as eligible; UBI deferred where conflicting."
+    "revision": "2026-12-10 latest owner direction supersedes previous single-episode restriction. EP02 target Dec 13–14; X/Instagram first Dec 11 preferred or Dec 12 fallback. Slot timestamps/status preserved. Prior work displaced by EP02 retained in git history; research/live continue as eligible; UBI deferred where conflicting.",
+    "av_complementarity": "Use story registry editorial_policy.av_complementarity V1; independent language-specific narration-led visuals, captions separate, no unneeded duplication; sample playback before full render and final actual QA. EP01 unchanged."
   },
   "slots": [
     {
@@ -238,7 +239,7 @@
       "scheduled_jst": "2026-12-11T19:00:00+09:00",
       "theme": "EP02 SNS-first",
       "work": "音声環境",
-      "target_evidence": "4言語短尺実聴・字幕・実機確認、無料ランタイム/API枠の事前証拠",
+      "target_evidence": "4言語30–60秒試作の実聴・実機・字幕・映像補完確認、無料環境/API枠。全編レンダー前に合格必須",
       "status": "planned"
     },
     {
@@ -246,7 +247,7 @@
       "scheduled_jst": "2026-12-11T20:00:00+09:00",
       "theme": "EP02 SNS-first",
       "work": "脚本",
-      "target_evidence": "4言語脚本、科学的限界・数値・引用の監査",
+      "target_evidence": "4言語別のナレーション・図解の役割を明記した絵コンテ、主張・数値・引用監査",
       "status": "planned"
     },
     {
@@ -270,7 +271,7 @@
       "scheduled_jst": "2026-12-11T23:00:00+09:00",
       "theme": "EP02 production",
       "work": "制作入力固定",
-      "target_evidence": "承認済み原版OP/フォント/図表・ナレーションと出典を固定",
+      "target_evidence": "承認済みOP/フォント/音声と実素材権利を固定、言語別絵コンテ・追加説明価値・字幕分離",
       "status": "planned"
     },
     {
@@ -278,7 +279,7 @@
       "scheduled_jst": "2026-12-12T00:00:00+09:00",
       "theme": "EP02 production",
       "work": "音声生成",
-      "target_evidence": "権利事前ゲート合格時だけ4言語音声生成",
+      "target_evidence": "権利ゲート合格後4言語音声生成、実音声の節別タイムスタンプを保存",
       "status": "planned"
     },
     {
@@ -286,7 +287,7 @@
       "scheduled_jst": "2026-12-12T01:00:00+09:00",
       "theme": "EP02 production",
       "work": "字幕",
-      "target_evidence": "音声・字幕同期と数詞・専門語の検証",
+      "target_evidence": "実音声に基づく4言語別カット・図解の同期、字幕と本文の分離、数詞・専門語検証",
       "status": "planned"
     },
     {
@@ -294,7 +295,7 @@
       "scheduled_jst": "2026-12-12T02:00:00+09:00",
       "theme": "EP02 production",
       "work": "本編制作",
-      "target_evidence": "承認済みデザインで4言語本編レンダー、10–20分",
+      "target_evidence": "短尺4言語試作の実再生合格後、承認済みデザインと音声補完絵コンテで本編レンダー",
       "status": "planned"
     },
     {
@@ -302,7 +303,7 @@
       "scheduled_jst": "2026-12-12T03:00:00+09:00",
       "theme": "EP02 production",
       "work": "Shorts制作",
-      "target_evidence": "本編誘導用4言語予告/切り抜き30–60秒",
+      "target_evidence": "本編誘導用4言語Shorts、補完図解と読める字幕を個別設計",
       "status": "planned"
     },
     {
@@ -310,7 +311,7 @@
       "scheduled_jst": "2026-12-12T04:00:00+09:00",
       "theme": "EP02 production",
       "work": "機械QA",
-      "target_evidence": "最新出力8本のハッシュ・音声・解像度・字幕・出典検証",
+      "target_evidence": "8本のハッシュ・音声・字幕・数値・出典・全シーン絵コンテ対応を機械検証",
       "status": "planned"
     },
     {
@@ -318,7 +319,7 @@
       "scheduled_jst": "2026-12-12T05:00:00+09:00",
       "theme": "EP02 production",
       "work": "実聴・実機",
-      "target_evidence": "全言語の実聴・再生、証拠保存、未確認を合格扱いしない",
+      "target_evidence": "全言語を個別実再生し、映像の説明価値・冗長性・字幕・同期・スマホ可読性を検証",
       "status": "planned"
     },
     {
@@ -326,7 +327,7 @@
       "scheduled_jst": "2026-12-12T06:00:00+09:00",
       "theme": "EP02 production",
       "work": "是正",
-      "target_evidence": "発音・表示・音量等の具体不良のみ修正、再検証",
+      "target_evidence": "発音・音量・図解の重複/同期/可読性の具体不良を修正し再検証",
       "status": "planned"
     },
     {
@@ -350,7 +351,7 @@
       "scheduled_jst": "2026-12-12T09:00:00+09:00",
       "theme": "EP02 production",
       "work": "公開前確認",
-      "target_evidence": "実機・権利・枠・両SNSから48–72hの条件確認",
+      "target_evidence": "権利・枠・実機・音声映像補完QA・両SNS後48–72hを確認",
       "status": "planned"
     },
     {
