@@ -56,6 +56,25 @@
         "論文"
       ],
       "scope": "All future research and media. Flexible episode count; each media item must link to active research ID and stage, with real evidence or clearly labeled open questions; negative results retained; actual live only; bilingual paper; no claim of peer review without evidence. MMT first, UBI next, no coin production, zero additional cost. Do not delay already prepared EP01 for new editorial rules unless existing release gates require it. Current owner instruction: MMT has one content episode; later research stages are not separate MMT videos. Next authorized content uses advance preproduction gate."
+    },
+    "weekly_plan_revision": {
+      "date_jst": "2026-12-10",
+      "path": "operations/weekly-execution-plan-20261210.json",
+      "commit": "caff13feeb1a41bb9eeb30ebc643064b8ec4783c",
+      "blob": "1b3edd0767e2942a2ec3773d408bafe107492a16",
+      "supersedes": "fd914319c0406ebed (old automation-pinned plan prefix; full SHA not established in this invocation)",
+      "priority": "When any earlier pinned plan conflicts, use this verified revision for task selection. MMT EP01 only; no second episode or regeneration. Target 2026-12-11T00:00:00+09:00 conditional; immediate release after all existing gates pass; no reservation or waiver. Remaining MMT work research, live, manuscript and existing episode SNS. UBI next subject to readiness and preproduction gate.",
+      "verification": {
+        "slots": 168,
+        "slot_timestamps_and_status_preserved": true,
+        "changed_slots": 98,
+        "plan_readback_exact": true,
+        "trigger": "manual continuation",
+        "scheduled_execution_verified": false,
+        "publication_writes": 0,
+        "paid_operations": 0
+      },
+      "automation_pin": "Saved automation get returned 404; no automation setting changed. Latest queue is the authoritative override, but scheduled adoption not yet verified."
     }
   },
   "items": [
@@ -164,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Obtain missing BOJ input provenance and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Target 12/11 10:00 JST is not a confirmed reservation.",
+        "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Five pinned research inputs now traced in attribution V2; inspect actual use and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Owner updated target: 12/11 00:00 JST (12/10 24:00), conditional only; supersedes weekly plan's older EP01 target. Advance eligible release checks without waiting for planned hours. No confirmed reservation; no gate waiver.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
