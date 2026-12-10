@@ -1418,6 +1418,23 @@
         "production_wiring": false,
         "paid_operations": 0,
         "next": "Use draft validator as pre-upload check only; resolve exact remaining rights/device/quota, establish safe latest-media transfer and authorized latest-only migration. No repeated draft check unchanged."
+      },
+      "owner_device_review_handoff_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "private_evidence_commit": "c4b4d4bd81608c366ec59fb2a73dffa7f585ec2d",
+        "blob": "d423b31be8a422b8d8afb9bd5c2ea69398d53d1c",
+        "readback_exact": true,
+        "latest_candidate_links_delivered": 8,
+        "drive_sha_size_private_checks": 24,
+        "owner_only": 8,
+        "sharing_changes": 0,
+        "actual_device_playback_verified": false,
+        "actual_listening_verified_all": false,
+        "owner_prior_audio_positive": true,
+        "publication_writes": 0,
+        "paid_operations": 0,
+        "next": "Await actual owner device observations only for human playback gate; do not request repeated generic audio approval. Continue concrete remaining rights/quota and safe latest-media execution integration independently. No reupload or deletion until gates pass."
       }
     },
     {
