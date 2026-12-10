@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-10T17:03:40Z",
+  "project": "MMT-01",
+  "episodes": [
+    {
+      "id": "MMT-01-EP01",
+      "number": 1,
+      "title": {
+        "ja": "着想：政府はお金をどこまで使えるか？",
+        "en": "The question: how much can a government spend?",
+        "zh-Hans": "研究起点：政府究竟能花多少钱？",
+        "es": "La pregunta: ¿cuánto puede gastar un gobierno?"
+      },
+      "summary": {
+        "ja": "政府支出・インフレ・供給制約を区別する研究の出発点。",
+        "en": "Starting point: distinguish public spending, inflation and supply constraints.",
+        "zh-Hans": "区分政府支出、通胀和供给约束。",
+        "es": "Punto de partida: distinguir gasto público, inflación y restricciones de oferta."
+      },
+      "state": "scheduled",
+      "target": "2026-12-11 02:15 JST"
+    },
+    {
+      "id": "MMT-01-EP02",
+      "number": 2,
+      "title": {
+        "ja": "先行研究：財政政策の効果をどう測るか",
+        "en": "Prior research: measuring fiscal policy effects",
+        "zh-Hans": "先行研究：如何衡量财政政策的效果？",
+        "es": "Estudios previos: medir los efectos de la política fiscal"
+      },
+      "summary": {
+        "ja": "既存の研究方法と不確実性を比較する。",
+        "en": "Compare existing research methods and uncertainty.",
+        "zh-Hans": "比较现有研究方法和不确定性。",
+        "es": "Comparar métodos de investigación e incertidumbre."
+      },
+      "state": "in_progress",
+      "target": "2026-12-13–14 JST (conditional)"
+    },
+    {
+      "id": "MMT-01-EP03",
+      "number": 3,
+      "title": {
+        "ja": "仮説構築",
+        "en": "Hypotheses",
+        "zh-Hans": "构建假设",
+        "es": "Hipótesis"
+      },
+      "summary": {
+        "ja": "検証可能な仮説と分析計画。",
+        "en": "Testable hypotheses and analysis plan.",
+        "zh-Hans": "可检验的假设与分析计划。",
+        "es": "Hipótesis comprobables y plan de análisis."
+      },
+      "state": "planned"
+    },
+    {
+      "id": "MMT-01-EP04",
+      "number": 4,
+      "title": {
+        "ja": "実計算",
+        "en": "Computation",
+        "zh-Hans": "实际计算",
+        "es": "Cálculos"
+      },
+      "summary": {
+        "ja": "実データによる分析工程。",
+        "en": "Analysis using actual data.",
+        "zh-Hans": "基于真实数据的分析过程。",
+        "es": "Análisis con datos reales."
+      },
+      "state": "planned"
+    },
+    {
+      "id": "MMT-01-EP05",
+      "number": 5,
+      "title": {
+        "ja": "途中結果",
+        "en": "Interim findings",
+        "zh-Hans": "阶段性结果",
+        "es": "Resultados preliminares"
+      },
+      "summary": {
+        "ja": "途中結果とモデルの限界。",
+        "en": "Interim findings and model limitations.",
+        "zh-Hans": "阶段性结果与模型局限。",
+        "es": "Resultados preliminares y límites del modelo."
+      },
+      "state": "planned"
+    },
+    {
+      "id": "MMT-01-EP06",
+      "number": 6,
+      "title": {
+        "ja": "再検証",
+        "en": "Validation",
+        "zh-Hans": "重新验证",
+        "es": "Validación"
+      },
+      "summary": {
+        "ja": "再現性・感度分析。",
+        "en": "Reproducibility and sensitivity analysis.",
+        "zh-Hans": "可复现性与敏感性分析。",
+        "es": "Reproducibilidad y análisis de sensibilidad."
+      },
+      "state": "planned"
+    },
+    {
+      "id": "MMT-01-EP07",
+      "number": 7,
+      "title": {
+        "ja": "研究結果",
+        "en": "Findings",
+        "zh-Hans": "研究结果",
+        "es": "Resultados"
+      },
+      "summary": {
+        "ja": "結果と未解決の問い。",
+        "en": "Findings and unresolved questions.",
+        "zh-Hans": "研究结果与未解决的问题。",
+        "es": "Resultados y preguntas pendientes."
+      },
+      "state": "planned"
+    },
+    {
+      "id": "MMT-01-EP08",
+      "number": 8,
+      "title": {
+        "ja": "論文完成",
+        "en": "Manuscript",
+        "zh-Hans": "完成论文",
+        "es": "Manuscrito"
+      },
+      "summary": {
+        "ja": "日本語・英語の研究原稿。",
+        "en": "Japanese and English research manuscripts.",
+        "zh-Hans": "日语和英语研究稿件。",
+        "es": "Manuscritos en japonés e inglés."
+      },
+      "state": "planned"
+    }
+  ],
+  "papers": []
+}
