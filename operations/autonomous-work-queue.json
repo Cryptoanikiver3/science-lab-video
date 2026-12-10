@@ -2533,6 +2533,24 @@
         "receipt_readback_exact": true,
         "cost_additional_jpy": 0,
         "next": "Verify actual X and IG dates, post URLs and caption. Calculate EP02 48–72h from later actual notice, subject to localized QA/rights/all eight readiness. Static teaser has no audio and is not full video clearance."
+      },
+      "replication_feasibility_and_competing_evidence_20261211": {
+        "path": "research/economics/mmt-01/ep02-replication-feasibility-and-competing-evidence-20261211.json",
+        "commit": "80ac635b3624e34fb7c56ae8f8d059a99382cbd5",
+        "blob": "c71e240ae5aab48623899d58f6d0b1149fc7c59e",
+        "readback_exact": true,
+        "replication_doi": "10.3886/E114155V1",
+        "data_catalogue_count": 7,
+        "code_examples_count": 5,
+        "publisher_abstracts_verified": 2,
+        "working_paper_indexed_abstracts": 2,
+        "license_bytes_retrieved": false,
+        "raw_data_retrieved": false,
+        "empirical_fit": false,
+        "localized_insert_languages": 4,
+        "trigger": "manual",
+        "next": "Obtain license/readme and exact data/code via lawful no-cost download; check source-specific redistribution rights, hash actual bytes, translate Stata steps to free runtime with independent checks only after inspecting original code. No reuse or production rendering before actual asset rights gate.",
+        "paid_operations": 0
       }
     }
   ],
