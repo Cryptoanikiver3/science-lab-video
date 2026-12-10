@@ -352,6 +352,57 @@
       "validation": "Read private baseline and current weeks' receipts. Keep measured relative search indices, search volumes and platform audience metrics separate, unmeasured null. Scientific gate before formal selection. Preserve existing UBI experiment, avoid reruns, no retired projects or added spend.",
       "review": "GPT: review score structure, source normalization and relevance, unknown values, gate status and recommendation independently using the pinned private receipt. Publication rights and scheduling unchanged.",
       "next": "Complete unmatched search windows/markets and comparable candidate queries, check official channel/site analytics where accessible, and record independent audit and actual scheduled first run separately."
+    },
+    "live_platform_migration_20261211": {
+      "version": "1.0",
+      "effective_jst": "2026-12-11",
+      "owner_direction": "KICK以外の配信サイトで一目に触れやすいのに乗り換えよう。",
+      "decision": "Replace KICK as active secondary live destination with Twitch; YouTube Live remains primary. Twitch chosen as initial discoverability experiment, not proof of better SCIENCE LAB reach.",
+      "supersedes": "All active KICK login, recovery, onboarding, branding, profile-link and broadcast tasks in this queue and legacy operating documents; retain historical evidence, existing account and assets; no account deletion or secret transfer.",
+      "sources": [
+        "https://streamscharts.com/news/q3-2026-global-livestreaming-landscape",
+        "https://blog.twitch.tv/en/2018/09/26/introducing-tags-and-new-categories-new-ways-to-discover-streamers-on-twitch-33744ef7b04f/",
+        "https://help.twitch.tv/s/article/discovery?language=en_US",
+        "https://help.twitch.tv/s/article/stream-from-browser?language=en_US",
+        "https://www.twitch.tv/p/en/terms-of-service/"
+      ],
+      "baseline": {
+        "period": "2026 Q3",
+        "tracked_watch_time_share_pct": {
+          "youtube": 43,
+          "tiktok_live": 33.5,
+          "twitch": 14.2,
+          "kick": 6.4
+        },
+        "twitch_to_kick_watch_time_ratio": 2.2,
+        "not_channel_growth_prediction": true
+      },
+      "owners": {
+        "Mochimochi": "Check existing authorized Twitch account in own cloud browser first; if none use official signup with SCIENCE LAB account and owner-only consent/verification. Confirm login, category availability, channel identity, creator dashboard, permissions, and profile link. Never share password, cookies, stream key or access tokens in chat or repository.",
+        "GPT": "Design and test actual research-output-only live display, free compute/encoder feasibility and independent viewer playback; keep unpublished or private materials and secrets out of stream."
+      },
+      "gates": [
+        "Verify actual zero incremental cost and free runtime capacity before transmission; no duplicate scheduled task, no paid relay.",
+        "Use Science & Technology category if available and accurate, localized titles/tags; real calculations only, clearly label recorded material.",
+        "For simultaneous Twitch and YouTube streams maintain Twitch experience quality, no cross-platform merged chat on Twitch, no directing Twitch viewers to concurrent other-platform livestream; comply with current official terms.",
+        "Prove real ingest, external viewer playback, stream end and available analytics; no claim of public broadcast without evidence."
+      ],
+      "pilot": {
+        "duration_days": 28,
+        "start": "first verified Twitch broadcast",
+        "metrics": [
+          "unique viewers where available",
+          "average and peak concurrent viewers",
+          "watch time",
+          "follows",
+          "discovery source",
+          "cost",
+          "owner interventions"
+        ],
+        "comparison": "Compare equivalent research sessions and time windows; keep platform metric definitions separate, missing data null; no artificial audience growth."
+      },
+      "status": "policy registered; Twitch account/authentication/streaming runtime not yet verified; no dedicated Twitch plugin found in discovery",
+      "additional_cost_jpy": 0
     }
   },
   "items": [
@@ -360,7 +411,7 @@
       "priority": 2,
       "status": "blocked",
       "not_before_jst": "2026-12-09T11:18:00+09:00",
-      "action": "Fresh JA live API read succeeded 2026-12-10 run48433010856 (both endpoints, zero items). Activation read blocker cleared; verify eligible no-extra-cost actual computation runtime, create/verify fixed authorized broadcast and stream only when safe, prove real ingest and external viewer playback. No replay labeled live, no paid work, no repeated permission-only tests. KICK independently requires external playback proof.",
+      "action": "Fresh JA live API read succeeded 2026-12-10 run48433010856 (both endpoints, zero items). Activation read blocker cleared; verify eligible no-extra-cost actual computation runtime, create/verify fixed authorized broadcast and stream only when safe, prove real ingest and external viewer playback. No replay labeled live, no paid work, no repeated permission-only tests. Twitch is the secondary destination under live_platform_migration_20261211 and independently requires external playback proof.",
       "acceptance": "Separate owner report, channel identity and endpoint, actual ingest, external viewer AV playback, ended status and no additional cost; no inferred public broadcast.",
       "owner_report": {
         "date_jst": "2026-12-09",
@@ -392,10 +443,25 @@
     {
       "id": "Q04",
       "priority": 4,
-      "status": "blocked",
-      "action": "Verify KICK external playback or archived VOD via official authorized route; no repeat sender trial.",
-      "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
-      "acceptance": "Independent viewer-side playback evidence."
+      "status": "ready",
+      "owner": "Mochimochi + GPT",
+      "action": "Apply rules.live_platform_migration_20261211. Stop active KICK work; use Twitch official browser/Creator Dashboard, check existing account and authorized access, request only unavoidable owner authentication. Independently validate zero-extra-cost actual research stream and viewer playback; if blocked continue other eligible work. No account deletion, duplicate scheduler, paid relay or unverified live claims.",
+      "acceptance": "Verified Twitch account/channel, authorized access, actual real ingest and independent viewer playback, end state, available audience measurement and cost evidence. Compliance with simulcast terms. Historical KICK evidence retained.",
+      "observed": {
+        "twitch_account_verified": false,
+        "twitch_login_verified": false,
+        "actual_transmission": false,
+        "external_playback": false,
+        "additional_cost_jpy": 0
+      },
+      "historical_kick_task": {
+        "id": "Q04",
+        "priority": 4,
+        "status": "blocked",
+        "action": "Verify KICK external playback or archived VOD via official authorized route; no repeat sender trial.",
+        "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
+        "acceptance": "Independent viewer-side playback evidence."
+      }
     },
     {
       "id": "Q05",
@@ -2728,7 +2794,7 @@
       "priority": 1.7,
       "status": "in_progress",
       "owner": "Mochimochi",
-      "action": "Keep existing open-research-site-v3 docs. Prefer no-cost repository-specific hosting without changing other projects. After all eight exact videos per episode are independently public and playable, update only docs/episodes.json by current blob SHA, increment revision and verify against docs/validate.js; reject reservations, private links and partial groups. Read back GitHub and verify the public page in four locales, direct links and embeds. Reuse the established hourly operation and EP01 release check, no duplicate scheduled task. Add only the verified public site URL to authorized YouTube (all four channels), X, Instagram and KICK destinations after inspecting current profile links, with no removals/duplicates; verify each surface after write.",
+      "action": "Keep existing open-research-site-v3 docs. Prefer no-cost repository-specific hosting without changing other projects. After all eight exact videos per episode are independently public and playable, update only docs/episodes.json by current blob SHA, increment revision and verify against docs/validate.js; reject reservations, private links and partial groups. Read back GitHub and verify the public page in four locales, direct links and embeds. Reuse the established hourly operation and EP01 release check, no duplicate scheduled task. Add only the verified public site URL to authorized YouTube (all four channels), X, Instagram and Twitch destinations after inspecting current profile links, with no removals/duplicates; verify each surface after write.",
       "source": {
         "branch": "open-research-site-v3",
         "root": "docs"
@@ -2782,7 +2848,7 @@
           "youtube": "4 channel profile links + future video descriptions; no duplicate",
           "x": "next publication post or add profile website without replacing existing links",
           "instagram": "profile multi-link or clickable story link where authorized; bare feed URLs do not count as clickable",
-          "kick": "profile social/about where exact channel and edit authority verified"
+          "twitch": "profile social/about only after exact channel and edit authority verified; obey simulcast terms"
         },
         "cost_additional_jpy": 0,
         "x_ep02_teaser": {
@@ -2854,6 +2920,10 @@
         "kick_banner": {
           "status": "prepared, not changed",
           "blocker": "KICK signed out; exact managed account must be authenticated before editing"
+        },
+        "twitch_migration": {
+          "status": "pending authentication",
+          "historical_kick_banner_preserved": true
         }
       },
       "search_discovery": {
