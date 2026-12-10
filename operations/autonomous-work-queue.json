@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Eight existing private MMT videos processed, no duplicate uploads or synthesis. Actual synthesis provenance recovered: 5 ZIPs, 9 real receipts, 18 WAV/SRT SHA matches, consistent Kokoro revision and official base model hash, approved Japanese VOICEVOX voice and credit. Do not repeat archive recovery; use verified private audit. Next: compare existing final MP4 audio with verified source receipts and pinned opening, identify exact OP/SFX/figure/font sources and licenses, check actual metadata credits and current quota; independent listening, pronunciation/caption alignment and device playback mandatory. If source provenance is unresolvable, design targeted replacement only for affected assets, not broad regeneration, with existing owner-approved OP protected. Preserve all gates, zero extra cost and coin termination. Advance independent eligible research/live work if blocked.",
+      "action": "Eight existing MMT private videos processed, no duplicate uploads or synthesis. Source WAV QC complete: 9 actual WAVs, 421 cues, 0 PCM clip samples, max cue receipt offset 0.667 ms; ZH additional seven utterances true peak +0.1 dBTP on original, final V6 was level-adjusted but needs actual final MP4 peak verification. Do not regenerate or rerun source QC. Restore exact private final V5/V6 bytes via authorized bridge or existing final artifacts, verify SHA, then inspect final peak/audio lineage against pinned originals, final captions/credit metadata and OP/SFX/figures/fonts provenance. Actual listening, pronunciation, playback, quota and rights remain mandatory. If authorized restore blocked, advance independent eligible MMT research/live work in same invocation. Preserve coin termination, zero extra cost and no duplicate uploads.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_verified_release_gates_pending",
-        "action": "Eight existing private MMT videos processed, no duplicate uploads or synthesis. Actual synthesis provenance recovered: 5 ZIPs, 9 real receipts, 18 WAV/SRT SHA matches, consistent Kokoro revision and official base model hash, approved Japanese VOICEVOX voice and credit. Do not repeat archive recovery; use verified private audit. Next: compare existing final MP4 audio with verified source receipts and pinned opening, identify exact OP/SFX/figure/font sources and licenses, check actual metadata credits and current quota; independent listening, pronunciation/caption alignment and device playback mandatory. If source provenance is unresolvable, design targeted replacement only for affected assets, not broad regeneration, with existing owner-approved OP protected. Preserve all gates, zero extra cost and coin termination. Advance independent eligible research/live work if blocked.",
+        "action": "Eight existing MMT private videos processed, no duplicate uploads or synthesis. Source WAV QC complete: 9 actual WAVs, 421 cues, 0 PCM clip samples, max cue receipt offset 0.667 ms; ZH additional seven utterances true peak +0.1 dBTP on original, final V6 was level-adjusted but needs actual final MP4 peak verification. Do not regenerate or rerun source QC. Restore exact private final V5/V6 bytes via authorized bridge or existing final artifacts, verify SHA, then inspect final peak/audio lineage against pinned originals, final captions/credit metadata and OP/SFX/figures/fonts provenance. Actual listening, pronunciation, playback, quota and rights remain mandatory. If authorized restore blocked, advance independent eligible MMT research/live work in same invocation. Preserve coin termination, zero extra cost and no duplicate uploads.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1420,6 +1420,23 @@
           "rights_final": false,
           "publish": false,
           "paid_operations": 0
+        },
+        "source_signal_qc_20261210": {
+          "trigger": "manual_actual_local_computation",
+          "private_evidence_commit": "72b85f232d45494668d97dc47594b79c38c5bbb2",
+          "source_wavs": 9,
+          "cues": 421,
+          "pcm_clip_samples": 0,
+          "cue_nonoverlap_files": 9,
+          "max_cue_timeline_delta_ms": 0.667,
+          "source_zh_extension_true_peak_dbtp": 0.1,
+          "final_zh_v6_peak_verified": false,
+          "final_mp4_local_restore": false,
+          "actual_listening": false,
+          "lexical_alignment": false,
+          "rights_final": false,
+          "publish": false,
+          "paid_operations": 0
         }
       },
       "story_registry": {
@@ -1645,11 +1662,11 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "actual audio-source provenance recovered and saved; final rights and release not established",
+    "scope": "actual source waveform and subtitle receipt QC, no final MP4 or rights approval",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
     "scheduled_production_proof": false,
-    "prior_queue_blob": "293f487e9a595c0510b0653d569d20ed74ccccf2"
+    "prior_queue_blob": "498da2a9d80235552e437aba1fde00e3e97e2781"
   }
 }
