@@ -403,6 +403,25 @@
       },
       "status": "policy registered; Twitch account/authentication/streaming runtime not yet verified; no dedicated Twitch plugin found in discovery",
       "additional_cost_jpy": 0
+    },
+    "china_mainland_v1": {
+      "status": "public first-party preflight and local offline design captured; no account or live publishing tested",
+      "market": "CN mainland separated from overseas Chinese; preserve four languages and current Chinese YouTube",
+      "priority": [
+        "bilibili",
+        "Xiaohongshu",
+        "Douyin",
+        "WeChat Channels"
+      ],
+      "dispatch": "Existing hourly SCIENCE LAB PDCA; bounded check in existing weekly research_selector_v2, no task creation. Never delay MMT or alter current release schedule.",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/china-mainland-preflight-v1-20261211.json",
+        "commit": "d839300d98d17292655e158e2e6639f84a5dc037",
+        "blob": "6a38959f61f105e905f908b6039689041b3787ba"
+      },
+      "hold": "No MMT mainland distribution. Post-MMT launch only with validated account/content/AI-label/rights/zero-fee eligibility, no unsupported or paid work. Formal publication and monetization separately gated.",
+      "next": "Close credential-free eligibility and demand gaps using official sources; verified data only, store geography/metrics separately. Prepare one summarized owner-only handoff only when policy and release gate justify it. No registration during preflight."
     }
   },
   "items": [
