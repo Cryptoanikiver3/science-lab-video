@@ -14,7 +14,7 @@ export function planLatestOnlyMigration(manifest, inventory, gates) {
   if(!unique(manifest.flatMap(x=>[x.oldHash,x.candidateHash]))||manifest.some(x=>!validHash(x.oldHash)||!validHash(x.candidateHash)))return fail("bad_hash_identity");
   const matches=(v,m)=>typeof v.description==="string"&&v.description.split(/\r?\n/).some(line=>line.trim()===m);
   const ready=v=>v.privacy==="private"&&v.upload==="processed"&&v.processing==="succeeded"&&v.scheduled===false&&v.durationPresent===true;
-  const oldIds=[],newIds=[],channels=[];
+  const oldIds=[],newIds=[],channels=[],targets=[];
   for(const l of languages){
     const channelRows=manifest.filter(x=>x.language===l);
     if(channelRows.length!==2||!validChannel(channelRows[0].channelId)||channelRows.some(x=>x.channelId!==channelRows[0].channelId))return fail("channel_mapping");
@@ -22,21 +22,27 @@ export function planLatestOnlyMigration(manifest, inventory, gates) {
     for(const k of kinds){
       const rows=channelRows.filter(x=>x.kind===k);if(rows.length!==1)return fail("slot_mapping");
       const r=rows[0],prefix=`SCIENCE-LAB-MMT-EP01-${l}-${k}-`;
-      if(r.oldMarker!==prefix+r.oldHash||r.candidateMarker!==prefix+r.candidateHash)return fail("marker_hash_mismatch");
+      if(r.oldMarker!==prefix+r.oldHash.slice(0,16)||r.candidateMarker!==prefix+r.candidateHash.slice(0,16))return fail("marker_hash_mismatch");
       const old=inventory.videos.filter(v=>matches(v,r.oldMarker)),latest=inventory.videos.filter(v=>matches(v,r.candidateMarker));
       if(old.length!==1||latest.length!==1)return fail("not_exactly_one_of_each");
       if(old[0].channelId!==r.channelId||latest[0].channelId!==r.channelId||old[0].id===latest[0].id)return fail("wrong_channel_or_same_id");
       if(!ready(old[0])||!ready(latest[0])||latest[0].attributionVerified!==true)return fail("not_private_processed_or_credit_missing");
-      oldIds.push(old[0].id);newIds.push(latest[0].id);
+      oldIds.push(old[0].id);newIds.push(latest[0].id);targets.push({oldId:old[0].id,candidateId:latest[0].id,channelId:r.channelId,oldMarker:r.oldMarker,candidateMarker:r.candidateMarker});
     }
   }
   if(!unique(channels)||!unique([...oldIds,...newIds]))return fail("nonunique_targets");
-  return {eligible:true,reason:"predelete_checks_passed",deleteIds:oldIds,publishIds:[],candidateIds:newIds,requiresFreshPostDeleteInventory:true};
+  return {eligible:true,reason:"predelete_checks_passed",deleteIds:oldIds,publishIds:[],candidateIds:newIds,targets,requiresFreshPostDeleteInventory:true};
 }
 export function verifyLatestOnlyAfterDeletion(plan, inventory){
-  if(!plan?.eligible||!Array.isArray(plan.deleteIds)||!Array.isArray(plan.candidateIds)||plan.deleteIds.length!==8||plan.candidateIds.length!==8||new Set([...plan.deleteIds,...plan.candidateIds]).size!==16||inventory?.complete!==true||!Array.isArray(inventory.videos))return {eligible:false,publishIds:[]};
-  if(plan.deleteIds.some(id=>inventory.videos.some(v=>v.id===id)))return {eligible:false,publishIds:[]};
-  const rows=plan.candidateIds.map(id=>inventory.videos.filter(v=>v.id===id));
-  if(rows.some(a=>a.length!==1||a[0].privacy!=="private"||a[0].processing!=="succeeded"||a[0].upload!=="processed"||a[0].scheduled!==false||a[0].durationPresent!==true||a[0].attributionVerified!==true))return {eligible:false,publishIds:[]};
-  return {eligible:true,publishIds:[...plan.candidateIds]};
+ const fail=()=>({eligible:false,publishIds:[]});
+ if(!plan?.eligible||!Array.isArray(plan.deleteIds)||!Array.isArray(plan.candidateIds)||!Array.isArray(plan.targets)||plan.targets.length!==8||plan.deleteIds.length!==8||plan.candidateIds.length!==8||new Set([...plan.deleteIds,...plan.candidateIds]).size!==16||inventory?.complete!==true||!Array.isArray(inventory.videos)||new Set(inventory.videos.map(v=>v.id)).size!==inventory.videos.length)return fail();
+ const matches=(v,m)=>typeof v.description==="string"&&v.description.split(/\r?\n/).some(line=>line.trim()===m);
+ for(let i=0;i<8;i++){
+ const t=plan.targets[i];if(t.oldId!==plan.deleteIds[i]||t.candidateId!==plan.candidateIds[i])return fail();
+ if(inventory.videos.some(v=>v.id===t.oldId||matches(v,t.oldMarker)))return fail();
+ const rows=inventory.videos.filter(v=>v.id===t.candidateId||matches(v,t.candidateMarker));
+ if(rows.length!==1)return fail();
+ const v=rows[0];if(v.id!==t.candidateId||v.channelId!==t.channelId||!matches(v,t.candidateMarker)||v.privacy!=="private"||v.processing!=="succeeded"||v.upload!=="processed"||v.scheduled!==false||v.durationPresent!==true||v.attributionVerified!==true)return fail();
+ }
+ return {eligible:true,publishIds:[...plan.candidateIds]};
 }
