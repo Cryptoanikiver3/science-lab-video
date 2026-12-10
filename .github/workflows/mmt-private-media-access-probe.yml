@@ -1,0 +1,47 @@
+name: MMT private media permission capability probe
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-private-media-access-probe.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-private-media-access-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Check granted read capability only
+        env:
+          EXISTING_OWNER_OAUTH: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+        run: |
+          python3 - <<'PY'
+          import json,os
+          from urllib.request import Request,urlopen
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          out={'refresh_ok':False,'drive_full_read_scope':False,'drive_file_scope':False,'drive_metadata_only_scope':False,'drive_api_read_ok':False,'media_read':0,'writes':0,'publish':False}
+          try:
+              d=json.loads(os.environ['EXISTING_OWNER_OAUTH'])
+              payload={k:d[k] for k in ('client_id','client_secret','refresh_token')}
+              payload['grant_type']='refresh_token'
+              with urlopen(Request('https://oauth2.googleapis.com/token',data=urlencode(payload).encode()),timeout=15) as response:
+                  token=json.load(response)
+              out['refresh_ok']=True
+              scopes=set(token.get('scope','').split())
+              out['drive_full_read_scope']=bool(scopes & {'https://www.googleapis.com/auth/drive','https://www.googleapis.com/auth/drive.readonly'})
+              out['drive_file_scope']='https://www.googleapis.com/auth/drive.file' in scopes
+              out['drive_metadata_only_scope']=bool(scopes & {'https://www.googleapis.com/auth/drive.metadata','https://www.googleapis.com/auth/drive.metadata.readonly'})
+              if any(out[k] for k in ('drive_full_read_scope','drive_file_scope','drive_metadata_only_scope')):
+                  url='https://www.googleapis.com/drive/v3/files?'+urlencode({'pageSize':1,'fields':'nextPageToken','q':'trashed = false'})
+                  with urlopen(Request(url,headers={'Authorization':'Bearer '+token['access_token']}),timeout=15) as response:
+                      out['drive_api_read_ok']=response.status==200
+          except HTTPError as e:
+              out['http_status']=e.code
+          except Exception:
+              out['error']='capability_unverified'
+          print('MEDIA_CAPABILITY '+json.dumps(out),flush=True)
+          PY
