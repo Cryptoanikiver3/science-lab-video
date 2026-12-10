@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Final encoded MP4 hashes and audio metrics verified 8/8 via run48456983171/job148847455320; no repeat. Quiet integrated audio -25.2 to -26.5 LUFS, no saturation; not perceptual approval. Next obtain actual OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback; verify quota before release. If blocked advance independent eligible MMT research/live in same invocation. No duplicate uploads or synthesis, no paid operations, no publication before all existing gates pass.",
+      "action": "Final encoded MP4 audio audit complete; OP A is the 9-second Dec 9 blue/white 3-image design, not Dec 6 brush opening. Approved ZIP hash verified; 864 frames compared, Japanese 3 matches strongly, foreign variants not pixel-identical. Source generation records located. Next verify approved OP against actual final MP4 openings, foreign localization source and original cinematic.wav synthesis provenance; prior assistant describes original sound but generation code/source not evidenced. Do not repeat same search or completed audio tests. Verify episode figures/fonts/data rights and genuine listening/device playback; if blocked advance independent research/live. No new upload, synthesis, paid operations or publication before all existing gates pass.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Final encoded MP4 hashes and audio metrics verified 8/8 via run48456983171/job148847455320; no repeat. Quiet integrated audio -25.2 to -26.5 LUFS, no saturation; not perceptual approval. Next obtain actual OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback; verify quota before release. If blocked advance independent eligible MMT research/live in same invocation. No duplicate uploads or synthesis, no paid operations, no publication before all existing gates pass.",
+        "action": "Final encoded MP4 audio audit complete; OP A is the 9-second Dec 9 blue/white 3-image design, not Dec 6 brush opening. Approved ZIP hash verified; 864 frames compared, Japanese 3 matches strongly, foreign variants not pixel-identical. Source generation records located. Next verify approved OP against actual final MP4 openings, foreign localization source and original cinematic.wav synthesis provenance; prior assistant describes original sound but generation code/source not evidenced. Do not repeat same search or completed audio tests. Verify episode figures/fonts/data rights and genuine listening/device playback; if blocked advance independent research/live. No new upload, synthesis, paid operations or publication before all existing gates pass.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1553,6 +1553,53 @@
           "rights_final": false,
           "publication_writes": 0,
           "publish": false
+        },
+        "opening_provenance_audit": {
+          "date_jst": "2026-12-10",
+          "trigger": "manual",
+          "approved_opening_zip_sha256": "afc60b920ed8baf6bd240d21d5a16b7ab48a4fd5359273a3d06b1a631de7545e",
+          "approved_opening_seconds": 9,
+          "frame_count": 864,
+          "source_generated_images": 3,
+          "prior_brush_images_excluded": 2,
+          "source_match_metric": "min across frames, 320x180 resized BGR mean absolute difference, 0-255",
+          "ja": [
+            1.016,
+            1.113,
+            1.412
+          ],
+          "en": [
+            5.058,
+            12.181,
+            2.537
+          ],
+          "zh": [
+            4.801,
+            11.507,
+            2.535
+          ],
+          "es": [
+            4.89,
+            11.762,
+            2.676
+          ],
+          "source_images_sha256": [
+            "77b724dbe2f19c7aca46771a2db1e8e2f5c7916020771e6e388ea6bfa594078c",
+            "8e8b3c0c696e02ccd13682c1c4db3c8ee8112590ac5c7af9267d45740088d7fd",
+            "54e58b31c8df34942abaf71d878af0b029edd3513bab3e7d7111396e6d3a75ab"
+          ],
+          "source_generation_record": true,
+          "ja_strong_visual_match": true,
+          "foreign_exact_match": false,
+          "final_mp4_opening_match_not_yet_verified": true,
+          "source_audio_original_claim_only": true,
+          "source_audio_code_verified": false,
+          "terms": "https://openai.com/ja-JP/policies/terms-of-use/",
+          "third_party_rights_not_guaranteed": true,
+          "rights_final": false,
+          "actual_listening": false,
+          "publish": false,
+          "publication_writes": 0
         }
       },
       "story_registry": {
@@ -1778,7 +1825,7 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "Final encoded audio verification complete; no listening, rights or publication approval.",
+    "scope": "Corrected OP source identification and verified source-to-approved Japanese opening visual correspondence; rights gate remains incomplete.",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
@@ -1876,6 +1923,53 @@
       "rights_final": false,
       "publication_writes": 0,
       "publish": false
+    },
+    "opening_provenance_audit": {
+      "date_jst": "2026-12-10",
+      "trigger": "manual",
+      "approved_opening_zip_sha256": "afc60b920ed8baf6bd240d21d5a16b7ab48a4fd5359273a3d06b1a631de7545e",
+      "approved_opening_seconds": 9,
+      "frame_count": 864,
+      "source_generated_images": 3,
+      "prior_brush_images_excluded": 2,
+      "source_match_metric": "min across frames, 320x180 resized BGR mean absolute difference, 0-255",
+      "ja": [
+        1.016,
+        1.113,
+        1.412
+      ],
+      "en": [
+        5.058,
+        12.181,
+        2.537
+      ],
+      "zh": [
+        4.801,
+        11.507,
+        2.535
+      ],
+      "es": [
+        4.89,
+        11.762,
+        2.676
+      ],
+      "source_images_sha256": [
+        "77b724dbe2f19c7aca46771a2db1e8e2f5c7916020771e6e388ea6bfa594078c",
+        "8e8b3c0c696e02ccd13682c1c4db3c8ee8112590ac5c7af9267d45740088d7fd",
+        "54e58b31c8df34942abaf71d878af0b029edd3513bab3e7d7111396e6d3a75ab"
+      ],
+      "source_generation_record": true,
+      "ja_strong_visual_match": true,
+      "foreign_exact_match": false,
+      "final_mp4_opening_match_not_yet_verified": true,
+      "source_audio_original_claim_only": true,
+      "source_audio_code_verified": false,
+      "terms": "https://openai.com/ja-JP/policies/terms-of-use/",
+      "third_party_rights_not_guaranteed": true,
+      "rights_final": false,
+      "actual_listening": false,
+      "publish": false,
+      "publication_writes": 0
     }
   }
 }
