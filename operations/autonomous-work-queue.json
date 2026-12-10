@@ -2665,7 +2665,15 @@
           "instagram": "profile multi-link or clickable story link where authorized; bare feed URLs do not count as clickable",
           "kick": "profile social/about where exact channel and edit authority verified"
         },
-        "cost_additional_jpy": 0
+        "cost_additional_jpy": 0,
+        "x_ep02_teaser": {
+          "post_id": "6b1ac5cce968c730bc5ddd42",
+          "status": "scheduled",
+          "time_jst": "2026-12-11T10:00:00+09:00",
+          "readback_verified": true,
+          "previous_links_preserved": 5,
+          "published": false
+        }
       }
     }
   ],
