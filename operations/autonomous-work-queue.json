@@ -1431,6 +1431,22 @@
         "versioning": "Freeze source/output hashes, fixed channel IDs, latest-only private upload; no duplicates",
         "research": "Freeze primary evidence and limits before script; partial literature not full or causal proof",
         "automation": "Keep prompt concise and fetch current queue/plan; distinguish scheduled execution from manual"
+      },
+      "continuation_inference_sensitivity_20261210": {
+        "trigger": "manual",
+        "path": "research/economics/mmt-01/ep02-inference-threshold-sensitivity-20261210.json",
+        "commit": "d065cd45ac178d7e71e166ceae5bdae9835ad2bc",
+        "blob": "8d03ff2001174d5ff19a5614332fe706ff96f9cc",
+        "readback_exact": true,
+        "threshold_decision_checks": 24,
+        "scope": "exploratory reported-p-value sensitivity, not new empirical fit or full-text verification",
+        "hac_5pct": 4,
+        "ar_5pct": 0,
+        "ar_10pct": 4,
+        "next": "Use evidence with caveats in EP02; obtain lawful full text/replication materials and verify actual preproduction assets before render; continue EP01 release first when eligible.",
+        "publication_writes": 0,
+        "paid_operations": 0,
+        "scheduled_execution_verified": false
       }
     }
   ],
