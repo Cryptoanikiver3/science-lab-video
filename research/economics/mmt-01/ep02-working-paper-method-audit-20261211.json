@@ -1,0 +1,61 @@
+{
+  "schema": 1,
+  "episode": "MMT-01-EP02",
+  "date_jst": "2026-12-11",
+  "source": {
+    "authors": [
+      "Wataru Miyamoto",
+      "Thuy Lan Nguyen",
+      "Dmitriy Sergeyev"
+    ],
+    "title": "Government Spending Multipliers Under the Zero Lower Bound: Evidence from Japan",
+    "version": "Bank of Canada Staff Working Paper 2017-40, September 2017",
+    "doi": "10.34989/swp-2017-40",
+    "url": "https://www.bankofcanada.ca/wp-content/uploads/2017/09/swp2017-40.pdf",
+    "pdf_pages_visual_reviewed": [
+      5,
+      7
+    ],
+    "journal_version": "10.1257/mac.20170131",
+    "journal_full_text_verified": false
+  },
+  "observations": {
+    "sample": "1980Q1–2014Q1",
+    "normal": "1980Q1–1995Q3",
+    "zlb": "1995Q4–2014Q1",
+    "normal_impact": 0.6,
+    "zlb_impact": 1.5,
+    "estimator": "Jordà local projections",
+    "identification": [
+      "Assumes government spending does not respond within the same quarter to output changes.",
+      "Controls anticipated spending using JCER quarterly forecasts and predictions from lagged macro variables."
+    ],
+    "scope": "Unexpected government spending, not an empirical estimate of tax cuts or transfers.",
+    "limitations": [
+      "The 2017 working paper is not the final journal version; do not equate its detailed test statistics to the 2018 article without verification.",
+      "Identification assumptions must be evaluated; point estimates do not establish a universal causal effect or a permanent annual coefficient.",
+      "No raw forecast data or replication package retrieved; no new empirical fit."
+    ]
+  },
+  "derived": {
+    "impact_difference": 0.9,
+    "impact_ratio": 2.5,
+    "normal_quarters": 63,
+    "zlb_quarters": 74,
+    "interpretation": "Arithmetic comparison of reported point estimates, not a new effect estimate or significance test."
+  },
+  "production_corrections": {
+    "all_languages": "Clearly distinguish motivating examples of tax/transfer policy from the actual government spending shock under study; do not use these multipliers as transfer effects.",
+    "visual": "Original timeline of periods and forecast-vs-surprise explanatory diagram. No publisher figure reproduction.",
+    "source_credit": "Miyamoto, Nguyen and Sergeyev (2017), Bank of Canada Staff Working Paper 2017-40; final article 2018 DOI 10.1257/mac.20170131, with version distinction."
+  },
+  "rights_ep01": {
+    "source": "https://www.boj.or.jp/research/research_data/gap/index.htm",
+    "commercial_reproduction": "Prior consultation requested for commercial reproduction, except quotation.",
+    "actual_ep01_visual_use_verified": false,
+    "rights_final": false
+  },
+  "actual_render": false,
+  "actual_publication": false,
+  "paid_operations": 0
+}
