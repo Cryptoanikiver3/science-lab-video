@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed. Latest-only guard and eight exact candidate description markers are saved/read back; full current-revision predelete retest and authorized executor wiring pending. Do not repeat unchanged quota probe; resolve project ID/usage using authorized evidence. New evidence: existing OAuth refresh/granted YouTube operation scopes verified in four languages; Cloud quota/monitoring scopes and explicit project identifier absent. Do not conflate scopes with completed writes; no quota waiver. Original procedural fallback SFX has been generated twice identically and source readback matched; not integrated or adopted. Address remaining distinct gates.",
+      "action": "Release first; owner authorizes replacement of any rights-uncertain production assets with original or demonstrably licensed materials. A complete JA main rebuilt REVIEW candidate has been rendered and decoded; do not treat as adopted or fully rights-cleared. Preserve narration and scientific content, verify quality including 24fps target, recreate remaining languages/shorts using verified inputs, persist actual files, then provide finished candidates for review. Avoid optional audio optimization. Existing uploads must never publish. Owner authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads, after safe latest-set registration/processing and exact marker/ID readback; verify deletion before synchronized release. Actual quota and device playback remain unresolved; no waiver or duplicate uploads. All work zero additional cost, one MMT episode, no coin; continue eligible research when release blocked. 28 synthetic regression checks passed; integrate guard into authorized executor before destructive actions.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed. Latest-only guard and eight exact candidate description markers are saved/read back; full current-revision predelete retest and authorized executor wiring pending. Do not repeat unchanged quota probe; resolve project ID/usage using authorized evidence. New evidence: existing OAuth refresh/granted YouTube operation scopes verified in four languages; Cloud quota/monitoring scopes and explicit project identifier absent. Do not conflate scopes with completed writes; no quota waiver. Original procedural fallback SFX has been generated twice identically and source readback matched; not integrated or adopted. Address remaining distinct gates.",
+        "action": "Release first; owner authorizes replacement of any rights-uncertain production assets with original or demonstrably licensed materials. A complete JA main rebuilt REVIEW candidate has been rendered and decoded; do not treat as adopted or fully rights-cleared. Preserve narration and scientific content, verify quality including 24fps target, recreate remaining languages/shorts using verified inputs, persist actual files, then provide finished candidates for review. Avoid optional audio optimization. Existing uploads must never publish. Owner authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads, after safe latest-set registration/processing and exact marker/ID readback; verify deletion before synchronized release. Actual quota and device playback remain unresolved; no waiver or duplicate uploads. All work zero additional cost, one MMT episode, no coin; continue eligible research when release blocked. 28 synthetic regression checks passed; integrate guard into authorized executor before destructive actions.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1305,6 +1305,50 @@
         "actual_publications": 0,
         "paid_operations": 0,
         "remaining": "Actual project quota must be independently verified through an authorized existing Cloud Console/Monitoring route. Existing YouTube credentials do not grant that access; do not repeat unchanged probe, infer balance from default limit, request new scopes or bypass gate. Original SFX provenance and font/visual/data rights remain pending; fallback generation evidence ready if targeted substitution required. Exact latest candidate playback, adoption, and executor integration/retest still pending."
+      },
+      "rights_rebuild_owner_direction": {
+        "date_jst": "2026-12-10",
+        "instruction": "素材の権利確定 未完了については権利が不明瞭なら、権利のあるものから再構築して",
+        "show_finished": "完成品を出来たら見せて",
+        "policy": "Replace untraceable assets with original or demonstrably licensed sources; preserve narration and scientific content; no repeated provenance search without new evidence. Keep all release gates, no paid operations, no coin, one MMT episode.",
+        "ja_review": {
+          "actual_full_video_generated": true,
+          "duration_seconds": 657.624,
+          "width": 1280,
+          "height": 720,
+          "fps": 12,
+          "scenes": 33,
+          "cues": 105,
+          "sha256": "ce85daef1d45fc683ad710f6ef247de01ffeb6f3a35b38e1ac9288041cb0a5b9",
+          "bytes": 20748473,
+          "source_script_sha256": "75c50b0c60c75623bf355c7b7943b047b3a58061600a7d3239db437dc1948223",
+          "font": "Noto Sans CJK JP Regular/Bold, installed package SIL-1.1",
+          "font_license_record_sha256": "849f4ea9c214fa4ac3593b770c699f387534b11ce671264c1b10d85bdcb5997b",
+          "original_sfx_sha256": "fdccb2de5e66357d139129c0fdb13e12a28d72b7a500635b0274121af609b2b1",
+          "external_image_or_sfx_inputs": 0,
+          "decode_pass": true,
+          "old_narration_sample_comparisons": 8,
+          "min_pearson_corr": 0.9997996539560371,
+          "visual_sample_inspection": true,
+          "actual_human_listening": false,
+          "device_playback": false,
+          "source_code_persisted_in_current_container_only": true,
+          "media_persisted_in_current_container_only": true,
+          "adopted": false,
+          "publish": false,
+          "limitation": "Review candidate, simplified static visual design, 12fps. First combined ffmpeg attempt killed; discarded and separated video/audio render; no final rights clearance inferred from rebuilt assets. Prior approval applies to old narration, not the newly encoded full file."
+        },
+        "regression": {
+          "workflow_commit": "2aa25a9fb5d27dc73d2ed60c6a92b0ba39067ee3",
+          "run": 48546701521,
+          "job": 149152644335,
+          "passed": 28,
+          "total": 28,
+          "synthetic_only": true,
+          "production_wiring": false
+        },
+        "actual_youtube_writes": 0,
+        "paid_operations": 0
       }
     },
     {
