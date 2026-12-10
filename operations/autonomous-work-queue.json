@@ -2627,13 +2627,45 @@
       "observed": {
         "repo_visibility": "public",
         "github_pages_enabled": false,
-        "public_site_verified": false,
-        "media_integration_verified": false
+        "public_site_verified": true,
+        "media_integration_verified": false,
+        "public_url": "https://science-lab-open-research.smoothgear1.chatgpt.site/",
+        "hosting": "ChatGPT Sites, public static, included in existing Plus plan; GitHub Pages and existing deployment settings not changed",
+        "published_jst": "2026-12-11T02:12:17+09:00",
+        "source_code_commit": "66ad059be6f574bcfeed7c02c484627c8d5f5c50",
+        "source_branch": "open-research-site-v3",
+        "public_episode_registry_path": "docs/episodes.json",
+        "public_data_refresh_seconds": 60,
+        "prod_readback": {
+          "anonymous_http": 200,
+          "typescript": false,
+          "site_languages": [
+            "ja",
+            "en",
+            "zh-Hans",
+            "es"
+          ],
+          "eight_episode_cards": true,
+          "unpublished_links": 0,
+          "phone_viewport_px": "390×844 local Chromium on the retained source, no horizontal overflow",
+          "live_youtube_playback": "pending EP01 release proof"
+        }
       },
       "policy": {
         "published_only": true,
         "zero_additional_cost": true,
         "no_va_or_private_payload": true
+      },
+      "media_linking": {
+        "status": "pending platform writes",
+        "verified_link": "https://science-lab-open-research.smoothgear1.chatgpt.site/",
+        "preferred_surfaces": {
+          "youtube": "4 channel profile links + future video descriptions; no duplicate",
+          "x": "next publication post or add profile website without replacing existing links",
+          "instagram": "profile multi-link or clickable story link where authorized; bare feed URLs do not count as clickable",
+          "kick": "profile social/about where exact channel and edit authority verified"
+        },
+        "cost_additional_jpy": 0
       }
     }
   ],
