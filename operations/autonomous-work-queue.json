@@ -16,7 +16,20 @@
       "validator_blob": "e940efbd77ddeb2d9b171095e78b53d39582b03b",
       "requirements": "Before rendering or synthesis for new content, identify all intended script, data, voice/model, font, visual, thumbnail, opening, music and SFX assets as applicable. Obtain actual source/version, SHA256 of exact asset and evidence, commercial and intended use permission, conditions and credit, third-party review and zero additional cost. Independently derive inventory from actual inputs and evidence bytes. Run validator with manifest and inventory, reject missing, changed, unverified or unlisted assets. Do not fabricate a clearance; retain private evidence securely. If missing, use a verified substitute or omit optional asset; revalidate. Verify actual render inputs/output attribution against approved inventory and existing release gates. No mandatory recreation of existing private EP01 uploads, no waiver of existing rights or quality gates.",
       "status": "validator saved/read back; 22 synthetic tests passed in manual JS execution; renderer wiring and actual asset manifest/inventory not yet verified; not production enforcement",
-      "priority": "Q05 existing EP01 rights and release remain first; apply gate to new episode assets before production; no paid operations"
+      "priority": "Q05 existing EP01 rights and release remain first; apply gate to new episode assets before production; no paid operations",
+      "execution_order": {
+        "scope": "All next authorized productions, not a new MMT episode; MMT remains one content episode. Research stages may continue independently.",
+        "before_synthesis_or_render": [
+          "freeze research claim and actual asset inventory; distinguish independent computations from third-party reproductions",
+          "verify exact version, source, license evidence and required credits for scripts, data, visuals, fonts, voice/model, opening and SFX",
+          "resolve blocked assets with a verified zero-cost substitute or omit optional material; no unauthorized or paid workaround",
+          "derive hashes from actual bytes separately and run the existing validator; do not render if missing, unknown or mismatch",
+          "preflight authorized execution environment, actual free allowance and API quota, channel identity, planned playback and release method; unresolved publication-only gate may allow independent research but cannot authorize publication",
+          "run short language-specific audio/caption and device/playback check before full production; reserve no paid capacity",
+          "check exact output against approved inputs and actual description credits; preserve independent evidence and readback"
+        ],
+        "failure_handling": "If blocked, record precise missing evidence, owner action only when genuinely necessary, and continue an independent eligible item in the same run; do not report this policy as renderer wiring or production completion."
+      }
     },
     "retired_episode_exclusion": {
       "episode": "coin-intuition-01",
@@ -42,7 +55,7 @@
         "研究結果",
         "論文"
       ],
-      "scope": "All future research and media. Flexible episode count; each media item must link to active research ID and stage, with real evidence or clearly labeled open questions; negative results retained; actual live only; bilingual paper; no claim of peer review without evidence. MMT first, UBI next, no coin production, zero additional cost. Do not delay already prepared EP01 for new editorial rules unless existing release gates require it."
+      "scope": "All future research and media. Flexible episode count; each media item must link to active research ID and stage, with real evidence or clearly labeled open questions; negative results retained; actual live only; bilingual paper; no claim of peer review without evidence. MMT first, UBI next, no coin production, zero additional cost. Do not delay already prepared EP01 for new editorial rules unless existing release gates require it. Current owner instruction: MMT has one content episode; later research stages are not separate MMT videos. Next authorized content uses advance preproduction gate."
     }
   },
   "items": [
@@ -1087,6 +1100,19 @@
         "rights_final": false,
         "publish": false,
         "next": "Inspect actual approved final video visuals and narration against source attribution candidate; verify no commercial BOJ reproduction or seek consultation if applicable. Prioritize cinematic.wav creation evidence and exact fonts/figures provenance. Do not repeat five-source lineage audit absent changed evidence. Existing private uploads unchanged; no gate waiver."
+      },
+      "rights_blocker_triage_20261210": {
+        "source": "Private production audit records reviewed; historical evidence, not final clearance",
+        "priority": [
+          "Trace exact cinematic.wav creation or license evidence; if unavailable, seek a verified replacement or omit optional SFX only via authorized change, not automatic regeneration of existing media.",
+          "Recover exact fonts and final figure generation inputs; verify version and terms; do not treat unrelated legacy renderer font as actual MMT proof.",
+          "Compare actual final content against five pinned data sources; identify any BOJ direct reproduction and permission need; only use verified full credits.",
+          "Verify actual final audio identity, voice conditions and attribution, actual listening/device playback and API quota before release."
+        ],
+        "private_production_audit_reviewed": true,
+        "rights_final": false,
+        "publication_writes": 0,
+        "paid_operations": 0
       }
     },
     {
@@ -1253,7 +1279,12 @@
       "reservation_confirmed": false,
       "priority": "All remaining publication gates first; attempt eligible checks early, not wait for scheduled slots; preserve all quality, rights, actual listening/device/quota gates and zero additional cost. If blocked at target, report exact remaining blockers and continue next eligible work."
     },
-    "content_mission": "Human idea to AI-assisted research and complete paper; research process is the content; permanently exclude coin project."
+    "content_mission": "Human idea to AI-assisted research and complete paper; research process is the content; permanently exclude coin project.",
+    "mmt_episode_count": {
+      "date_jst": "2026-12-10",
+      "count": 1,
+      "scope": "MMT-01-EP01 only for current content; EP02 onward means next authorized content, not additional MMT episodes. Continue MMT research, paper and actual live separately. Existing EP01 eight private videos unchanged. Supersedes MMT EP02–EP08 production slots in legacy story registry and weekly plan; do not schedule or render those as distinct MMT episodes. Preserve historical research-stage records."
+    }
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
