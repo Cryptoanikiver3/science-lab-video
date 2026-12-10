@@ -1389,6 +1389,28 @@
         "do_not_repeat_without_new_evidence": true,
         "actual_platform_writes": 0,
         "paid_operations": 0
+      },
+      "draft_metadata_preflight_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "private_audit_commit": "cbcf3811cd42225f2c7c5346f86f6b260225cbaf",
+        "private_validator_commit": "d8795655b40072738eb7ada563c508004a86e22f",
+        "readback_exact": true,
+        "actual_drafts_passed": 8,
+        "negative_tests_rejected": 9,
+        "source_links_per_draft": 5,
+        "description_bytes_range": [
+          1279,
+          1771
+        ],
+        "actual_platform_writes": 0,
+        "final_attribution": false,
+        "rights_final": false,
+        "actual_quota_verified": false,
+        "device_playback": false,
+        "production_wiring": false,
+        "paid_operations": 0,
+        "next": "Use draft validator as pre-upload check only; resolve exact remaining rights/device/quota, establish safe latest-media transfer and authorized latest-only migration. No repeated draft check unchanged."
       }
     },
     {
