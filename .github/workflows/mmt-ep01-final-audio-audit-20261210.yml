@@ -2,7 +2,7 @@ name: MMT EP01 final encoded audio audit
 on:
   push:
     branches: [live-research-v1]
-    paths: ['operations/mmt-ep01-final-audio-audit-20261210.request']
+    paths: ['operations/mmt-ep01-final-audio-audit-v2-20261210.request']
 permissions:
   contents: read
 concurrency:
@@ -12,8 +12,10 @@ jobs:
   stage:
     if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
     runs-on: ubuntu-24.04
-    timeout-minutes: 6
+    timeout-minutes: 8
     steps:
+      - name: Install pinned FFmpeg binary package
+        run: python3 -m pip install --disable-pip-version-check --no-deps imageio-ffmpeg==0.6.0
       - name: Verify final media hashes and encoded audio metrics without publication
         env:
           MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
@@ -77,12 +79,14 @@ jobs:
                       x=files[p];b=gitbytes(gh('/git/blobs/'+x['sha']))
                       need(len(b)==(min(3000000,size-i*3000000) if kind=='main' else size),'part_size_gate');parts.append(b)
                   b=b''.join(parts);need(len(b)==size and hashlib.sha256(b).hexdigest()==digest,'media_hash_gate');media[k]=b;out['verified_media']+=1
-              need(shutil.which('ffmpeg') is not None,'ffmpeg_missing')
+              import imageio_ffmpeg
+              ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
+              need(os.path.isfile(ffmpeg),'ffmpeg_missing')
               for k,b in media.items():
                   with tempfile.TemporaryDirectory() as d:
                       p=d+'/video.mp4'
                       with open(p,'wb') as f:f.write(b)
-                      cmd=['ffmpeg','-nostdin','-hide_banner','-v','info','-i',p,'-map','0:a:0','-af','ebur128=peak=true','-f','null','-']
+                      cmd=[ffmpeg,'-nostdin','-hide_banner','-v','info','-i',p,'-map','0:a:0','-af','ebur128=peak=true','-f','null','-']
                       a=subprocess.run(cmd,capture_output=True,text=True,timeout=90)
                       need(a.returncode==0,'decode')
                       summary=a.stderr.rsplit('Summary:',1)[-1]
@@ -91,7 +95,7 @@ jobs:
                       need(len(tp)==1 and len(lu)==1,'metrics')
                       peak=float(tp[0]);loud=float(lu[0]);need(math.isfinite(peak) and math.isfinite(loud),'finite')
                       # Exact decoded signed 16-bit samples: saturation counts, not a perceptual clipping proof.
-                      a=subprocess.run(['ffmpeg','-nostdin','-v','error','-i',p,'-map','0:a:0','-f','s16le','-acodec','pcm_s16le','-'],capture_output=True,timeout=90)
+                      a=subprocess.run([ffmpeg,'-nostdin','-v','error','-i',p,'-map','0:a:0','-f','s16le','-acodec','pcm_s16le','-'],capture_output=True,timeout=90)
                       need(a.returncode==0 and len(a.stdout)>0 and len(a.stdout)%2==0,'pcm')
                       import array,sys
                       pcm=array.array('h');pcm.frombytes(a.stdout)
