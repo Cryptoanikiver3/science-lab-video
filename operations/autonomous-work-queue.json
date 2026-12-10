@@ -1491,6 +1491,23 @@
         "actual_platform_writes": 0,
         "paid_operations": 0,
         "next": "Use separate private compatibility manifest for review, not upload permission. Complete remaining release gates and safe runner integration. Preserve original media. No duplicate generation."
+      },
+      "compatible_private_stage_planner_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "private_code_commit": "a75459409a245ca2086b980efb51bc476a266b4a",
+        "private_audit_commit": "ffb8785e2b61e66ebee1db1f2d7dd403f7ef687d",
+        "audit_blob": "83c970569e2a8b3e1f04f225b5e85baae1888d21",
+        "readback_exact": true,
+        "actual_manifest_rows_validated": 8,
+        "synthetic_positive_tests": 2,
+        "synthetic_rejections": 16,
+        "actual_inventory_refreshed": false,
+        "production_wiring": false,
+        "actual_platform_writes": 0,
+        "paid_operations": 0,
+        "obsolete_runner_incompatible": true,
+        "next": "Do not rerun old stage workflow. Integrate new planner with pinned private compatibility manifest, exact media byte transport, complete authorized inventory, verified gate evidence and zero-cost executor; preserve separate deletion and publication guards. Avoid repeating unchanged synthetic checks."
       }
     },
     {
