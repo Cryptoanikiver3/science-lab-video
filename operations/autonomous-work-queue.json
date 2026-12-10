@@ -118,6 +118,27 @@
       "metrics": "Daily/weekly record actual scheduled substantive runs, missed slots, new artifacts, stage handoffs, published verified media, owner routine actions, owner-exclusive escalations, unresolved blocked duration and same-blocker repeats. Track 24h, 7d, 30d continuity; no manual work counted as proof. Target zero routine owner actions and no user trigger; not achieved until evidence.",
       "notification": "Keep existing hourly execution and evidence log. Provide brief meaningful results; consolidate unchanged issues, daily 16 JST summary, immediate only actionable owner-exclusive blocker or verified release; do not claim ability to suppress host-generated messages.",
       "status": "policy recorded; production runtime, actual autonomous QA and end-to-end unattended publication still require verification"
+    },
+    "global_channel_navigation": {
+      "date_jst": "2026-12-10",
+      "scope": "All episode promotions; include four language channel links where clickable, substitute verified episode-specific URLs after actual release. Instagram captions do not provide clickable links; use authorized profile link hub or Story link sticker if supported, otherwise explicitly direct to X global links. No paid tools or false direct-link claims.",
+      "links": {
+        "ja": "https://www.youtube.com/channel/UCinr8S7D1m0nYoUAnCxj13A",
+        "en": "https://www.youtube.com/channel/UCCIFt0I1Qe_IQsYiYEdbq6Q",
+        "zh": "https://www.youtube.com/channel/UC4l6zxQjxeaKNjY9hc7iQ4w",
+        "es": "https://www.youtube.com/channel/UCimncleoYLdhHPcEa_OtkrQ"
+      },
+      "ep01": {
+        "x_global_status": "sent_and_readback",
+        "x_sent_jst": "2026-12-10T23:07:34+09:00",
+        "x_url": "https://x.com/2129961511108112385/status/2131028050129064140",
+        "instagram_feed": "auto scheduled 23:10 JST; PENDING on readback, not verified public",
+        "instagram_story": "auto scheduled 23:11 JST; PENDING on readback, not verified public",
+        "instagram_reel": "not published; verified independent promotional video needed, do not use unverified full episode assets",
+        "art_commit": "9488366ddb0cacea4ffbe6d60ffe6e8df038bbc3",
+        "next": "Read actual Instagram feed/story publication status before any retry; no duplicates. Establish clickable profile or story links only via supported authorized route; independently produce rights-cleared Reel if feasible."
+      },
+      "paid_operations": 0
     }
   },
   "items": [
