@@ -1612,6 +1612,26 @@
         "paid_operations": 0,
         "owner_release_now_authorization": true,
         "next": "Continue remaining compatible mains with bounded checkpoint per language or per small batch; do not repeat full uncheckpointed JA attempt. Verify private repository and exact SHA256 of all eight actual reconstructed files. Rights, actual playback, actual project quota, attribution and authorized executor gates remain mandatory. Record owner publication authorization, not an assertion of all gates. Only matched old eight may be deleted after latest private processing. No fee, no old versions, no duplicate upload."
+      },
+      "latest_owner_release_execution_20261210": {
+        "date_jst": "2026-12-10",
+        "owner_instruction": "進めて。今夜公開して",
+        "authorization": "Existing approved latest-only EP01 four-language main and Shorts release reaffirmed; no additional routine owner approval requested; no waiver of rights, quality, verified quota, zero cost or identity gates.",
+        "target_jst": "2026-12-11T00:00:00+09:00",
+        "target_conditional": true,
+        "local_actual_main_downloads": 2,
+        "local_actual_sha256_matches": 2,
+        "local_full_decode_pass": 2,
+        "remote_index_readback": true,
+        "remote_index_rows": 7,
+        "remote_main_count": 3,
+        "remote_short_count": 4,
+        "remote_reconstructed_hash_verified": false,
+        "spanish_transfer_attempt": "first 1 MiB base64 chunk accepted; multi-MiB batch failed with h2 connection error; no indexed Spanish main confirmed; do not count unreferenced blob as transfer",
+        "next": "Reconcile branch first; complete missing Spanish main with bounded smaller chunks or a verified existing authorized route. Independently reconstruct and check all eight exact media hashes. Establish remaining rights/playback/quota/attribution gates and authorized executor before any platform mutation; use explicit existing owner release permission, no old-version publish or duplicate.",
+        "actual_youtube_writes": 0,
+        "paid_operations": 0,
+        "public_verified": false
       }
     },
     {
