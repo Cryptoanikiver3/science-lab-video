@@ -18,7 +18,7 @@
       "status": "validator saved/read back; 22 synthetic tests passed in manual JS execution; renderer wiring and actual asset manifest/inventory not yet verified; not production enforcement",
       "priority": "Q05 existing EP01 rights and release remain first; apply gate to new episode assets before production; no paid operations",
       "execution_order": {
-        "scope": "All next authorized productions, not a new MMT episode; MMT remains one content episode. Research stages may continue independently.",
+        "scope": "All next authorized productions including MMT-01-EP02 and subsequent episodes. Research stages may continue independently.",
         "before_synthesis_or_render": [
           "freeze research claim and actual asset inventory; distinguish independent computations from third-party reproductions",
           "verify exact version, source, license evidence and required credits for scripts, data, visuals, fonts, voice/model, opening and SFX",
@@ -44,7 +44,7 @@
       "date_jst": "2026-12-10",
       "owner_direction": "Content must follow actual research from human conception to completed paper; no standalone unrelated science trivia.",
       "registry": "operations/mmt-01-story-registry-v1.json",
-      "commit": "75ab2853540e86d23544d19a7475f349974b91d5",
+      "commit": "cef166d99872e90696e6b34d12942deeb34e2f0a",
       "stages": [
         "着想",
         "先行研究",
@@ -55,26 +55,31 @@
         "研究結果",
         "論文"
       ],
-      "scope": "All future research and media. Flexible episode count; each media item must link to active research ID and stage, with real evidence or clearly labeled open questions; negative results retained; actual live only; bilingual paper; no claim of peer review without evidence. MMT first, UBI next, no coin production, zero additional cost. Do not delay already prepared EP01 for new editorial rules unless existing release gates require it. Current owner instruction: MMT has one content episode; later research stages are not separate MMT videos. Next authorized content uses advance preproduction gate."
+      "scope": "All future research and media. Flexible MMT multi-episode series, next EP02; each item links to research ID and stage with actual evidence or explicit open question; preserve negative results, actual live, bilingual paper, no unsupported peer review. MMT first, UBI next, coin prohibited, zero additional cost. EP01 expedite unchanged; EP02 onward SNS first."
     },
     "weekly_plan_revision": {
       "date_jst": "2026-12-10",
       "path": "operations/weekly-execution-plan-20261210.json",
-      "commit": "caff13feeb1a41bb9eeb30ebc643064b8ec4783c",
-      "blob": "1b3edd0767e2942a2ec3773d408bafe107492a16",
-      "supersedes": "fd914319c0406ebed (old automation-pinned plan prefix; full SHA not established in this invocation)",
-      "priority": "When any earlier pinned plan conflicts, use this verified revision for task selection. MMT EP01 only; no second episode or regeneration. Target 2026-12-11T00:00:00+09:00 conditional; immediate release after all existing gates pass; no reservation or waiver. Remaining MMT work research, live, manuscript and existing episode SNS. UBI next subject to readiness and preproduction gate.",
+      "commit": "22f21921e5422db6dd6eae0736a78d1653e34e64",
+      "blob": "bfbb1739b475aff536709fd08e9c3b59ecd107a2",
+      "supersedes": "caff13feeb1a41bb9eeb30ebc643064b8ec4783c and older pinned plans",
+      "priority": "Use this verified revision for selection; EP01 release first, then EP02 critical path. SNS 12/11–12; YouTube 12/13–14 after verified 48–72h; all gates mandatory.",
       "verification": {
         "slots": 168,
-        "slot_timestamps_and_status_preserved": true,
-        "changed_slots": 98,
+        "changed_slots": 41,
         "plan_readback_exact": true,
-        "trigger": "manual continuation",
+        "trigger": "manual",
         "scheduled_execution_verified": false,
         "publication_writes": 0,
         "paid_operations": 0
-      },
-      "automation_pin": "Saved automation get returned 404; no automation setting changed. Latest queue is the authoritative override, but scheduled adoption not yet verified."
+      }
+    },
+    "release_cadence": {
+      "scope": "EP02 onward; EP01 expedited exception",
+      "sns": "X and Instagram evidence-linked teaser first; verify both actual published timestamps/IDs; no invented results or URLs",
+      "youtube": "48–72 hours after later actual X/Instagram teaser, synchronized JA EN ZH ES main+Shorts; all mandatory gates first",
+      "miss": "If missed, record reason and revised achievable date; no duplicate posts or gate waiver",
+      "after": "Verified YouTube links in SNS follow-up"
     }
   },
   "items": [
@@ -124,7 +129,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, MMT one episode. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified.",
+      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -1106,7 +1111,7 @@
       },
       "story_registry": {
         "path": "operations/mmt-01-story-registry-v1.json",
-        "commit": "b66bcb01f298ac3467828f4d7af7ea421e356296",
+        "commit": "cef166d99872e90696e6b34d12942deeb34e2f0a",
         "readback": true,
         "stages": 8,
         "youtube_slots": 64,
@@ -1398,12 +1403,41 @@
         "verifier": "research/engine/independent-check-v1.mjs",
         "verifier_commit": "7d0b78c1c0d33266b7bdc4a04af85b99b5597cc7"
       }
+    },
+    {
+      "id": "Q08",
+      "priority": 1.5,
+      "status": "ready",
+      "episode": "MMT-01-EP02",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation.",
+      "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public.",
+      "target": {
+        "episode": "MMT-01-EP02",
+        "date_jst": "2026-12-10",
+        "sns_preferred": "2026-12-11",
+        "sns_fallback": "2026-12-12",
+        "youtube_target": [
+          "2026-12-13",
+          "2026-12-14"
+        ],
+        "conditional": true,
+        "reservation_confirmed": false,
+        "production": "not started"
+      },
+      "retrospective": {
+        "rights": "Preflight actual exact assets and verified rights before render; reuse approved originals, omit unverified optional material",
+        "audio": "Short sample 4-language real listening before full synthesis; verify ffmpeg and dependencies plus loudness/caption and device",
+        "runtime": "Verify authorized zero-cost runtime and actual quota before production/upload; no unbounded retries",
+        "versioning": "Freeze source/output hashes, fixed channel IDs, latest-only private upload; no duplicates",
+        "research": "Freeze primary evidence and limits before script; partial literature not full or causal proof",
+        "automation": "Keep prompt concise and fetch current queue/plan; distinguish scheduled execution from manual"
+      }
     }
   ],
   "last_reconciled": {
-    "run_id": 48038814404,
-    "result_commit": "de0831551fe5746cfcbc165510e8e0f2e94b2ac8",
-    "result": "all 4 jobs success; 59 boundaries screened; 23 within, 27 outside, 9 unresolved; not publication approval"
+    "date_jst": "2026-12-10",
+    "trigger": "manual",
+    "scope": "EP02 owner authorization, SNS-first cadence, retrospective and weekly plan update; no production, reservation, or publication claimed"
   },
   "proof_of_autonomy": {
     "status": "scheduled_staging_executed_receipt_verified_pending_continuity",
@@ -1536,8 +1570,28 @@
     "content_mission": "Human idea to AI-assisted research and complete paper; research process is the content; permanently exclude coin project.",
     "mmt_episode_count": {
       "date_jst": "2026-12-10",
-      "count": 1,
-      "scope": "MMT-01-EP01 only for current content; EP02 onward means next authorized content, not additional MMT episodes. Continue MMT research, paper and actual live separately. Existing EP01 eight private videos unchanged. Supersedes MMT EP02–EP08 production slots in legacy story registry and weekly plan; do not schedule or render those as distinct MMT episodes. Preserve historical research-stage records."
+      "count": "flexible multi-episode series",
+      "scope": "Latest owner approval supersedes single-episode restriction; EP02 next, EP03+ by research readiness; preserve EP01 original design and existing release gates"
+    },
+    "ep02_release_target": {
+      "episode": "MMT-01-EP02",
+      "date_jst": "2026-12-10",
+      "sns_preferred": "2026-12-11",
+      "sns_fallback": "2026-12-12",
+      "youtube_target": [
+        "2026-12-13",
+        "2026-12-14"
+      ],
+      "conditional": true,
+      "reservation_confirmed": false,
+      "production": "not started"
+    },
+    "release_cadence": {
+      "scope": "EP02 onward; EP01 expedited exception",
+      "sns": "X and Instagram evidence-linked teaser first; verify both actual published timestamps/IDs; no invented results or URLs",
+      "youtube": "48–72 hours after later actual X/Instagram teaser, synchronized JA EN ZH ES main+Shorts; all mandatory gates first",
+      "miss": "If missed, record reason and revised achievable date; no duplicate posts or gate waiver",
+      "after": "Verified YouTube links in SNS follow-up"
     }
   },
   "coin_cleanup": {
