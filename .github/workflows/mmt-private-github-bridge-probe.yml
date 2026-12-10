@@ -1,0 +1,62 @@
+name: MMT private GitHub media handoff probe
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-media-bridge-probe.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-private-github-media-probe
+  cancel-in-progress: false
+jobs:
+  probe:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Verify one private test object without publication
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,base64
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.error import HTTPError
+          from urllib.parse import quote
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kwargs): return None
+          out={'secret_present':False,'private_repo_verified':False,'manifest_verified':False,'blob_verified':False,'sha256_verified':False,'media_read':0,'youtube_writes':0,'publish':False}
+          def req(path):
+              r=Request('https://api.github.com'+path,headers={'Authorization':'Bearer '+os.environ['MEDIA_READER_TOKEN'],'Accept':'application/vnd.github+json','User-Agent':'science-lab-media-probe'})
+              with build_opener(NoRedirect()).open(r,timeout=20) as s:
+                  return json.load(s)
+          try:
+              if not os.environ.get('MEDIA_READER_TOKEN'): raise RuntimeError('missing_read_secret')
+              out['secret_present']=True
+              base='/repos/'+quote(os.environ['OWNER'],safe='')+'/science-lab-production'
+              meta=req(base)
+              if meta.get('private') is not True or meta.get('full_name','').lower()!=(os.environ['OWNER']+'/science-lab-production').lower(): raise RuntimeError('wrong_repo')
+              out['private_repo_verified']=True
+              rows=req(base+'/contents?ref=mmt-media-bridge-20261210')
+              if not isinstance(rows,list) or len(rows)!=1: raise RuntimeError('unexpected_tree')
+              x=rows[0]
+              if x.get('type')!='file' or x.get('size')!=1223155 or x.get('sha')!='3bb914b1a639615cf534710a6497aead4b4fa31a': raise RuntimeError('unexpected_object')
+              out['manifest_verified']=True
+              v=req(base+'/git/blobs/'+x['sha'])
+              if v.get('encoding')!='base64' or v.get('size')!=1223155: raise RuntimeError('unexpected_blob')
+              b=base64.b64decode(''.join(v['content'].split()),validate=True)
+              if len(b)!=1223155 or hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()!=x['sha']: raise RuntimeError('git_hash_mismatch')
+              out['blob_verified']=True
+              if hashlib.sha256(b).hexdigest()!='99e20b5f2ddf14423bd988c6dd208f7aef9df726d5152aa3839200a54aba6108': raise RuntimeError('sha256_mismatch')
+              out['sha256_verified']=True
+              out['media_read']=1
+          except HTTPError as e:
+              out['http_status']=e.code
+          except RuntimeError as e:
+              out['reason']=str(e)
+          except Exception:
+              out['reason']='unverified'
+          print('MMT_PRIVATE_BRIDGE '+json.dumps(out),flush=True)
+          if not out['sha256_verified']: raise SystemExit(1)
+          PY
