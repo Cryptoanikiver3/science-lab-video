@@ -44,7 +44,7 @@
       "date_jst": "2026-12-10",
       "owner_direction": "Content must follow actual research from human conception to completed paper; no standalone unrelated science trivia.",
       "registry": "operations/mmt-01-story-registry-v1.json",
-      "commit": "cef166d99872e90696e6b34d12942deeb34e2f0a",
+      "commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
       "stages": [
         "着想",
         "先行研究",
@@ -55,18 +55,25 @@
         "研究結果",
         "論文"
       ],
-      "scope": "All future research and media. Flexible MMT multi-episode series, next EP02; each item links to research ID and stage with actual evidence or explicit open question; preserve negative results, actual live, bilingual paper, no unsupported peer review. MMT first, UBI next, coin prohibited, zero additional cost. EP01 expedite unchanged; EP02 onward SNS first."
+      "scope": "All future research and media. Flexible MMT multi-episode series, next EP02; each item links to research ID and stage with actual evidence or explicit open question; preserve negative results, actual live, bilingual paper, no unsupported peer review. MMT first, UBI next, coin prohibited, zero additional cost. EP01 expedite unchanged; EP02 onward SNS first.",
+      "av_complementarity": {
+        "version": "1.0",
+        "registry_path": "operations/mmt-01-story-registry-v1.json",
+        "registry_commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
+        "scope": "EP02 onward all four languages; preserve approved Japanese strengths, original branding/opening/fonts and approved voices. Do not alter EP01 or delay its release for this new rule.",
+        "mandatory": "Before full EP02 render, create separate per-language timestamped storyboards and actually reviewed 30–60s pilots; after render per-language scene mapping, duplication, actual playback, mobile caption and chart QA. Preserve subtitles, no fake pass. See registry for detail."
+      }
     },
     "weekly_plan_revision": {
       "date_jst": "2026-12-10",
       "path": "operations/weekly-execution-plan-20261210.json",
-      "commit": "22f21921e5422db6dd6eae0736a78d1653e34e64",
-      "blob": "bfbb1739b475aff536709fd08e9c3b59ecd107a2",
-      "supersedes": "caff13feeb1a41bb9eeb30ebc643064b8ec4783c and older pinned plans",
+      "commit": "ced6e9d8e3f7a6101e9114933275e60cdeff2f38",
+      "blob": "ada3c6056da87d8473d8a512e618999d93a75f99",
+      "supersedes": "22f21921e5422db6dd6eae0736a78d1653e34e64",
       "priority": "Use this verified revision for selection; EP01 release first, then EP02 critical path. SNS 12/11–12; YouTube 12/13–14 after verified 48–72h; all gates mandatory.",
       "verification": {
         "slots": 168,
-        "changed_slots": 41,
+        "changed_slots": 11,
         "plan_readback_exact": true,
         "trigger": "manual",
         "scheduled_execution_verified": false,
@@ -1128,7 +1135,7 @@
       },
       "story_registry": {
         "path": "operations/mmt-01-story-registry-v1.json",
-        "commit": "cef166d99872e90696e6b34d12942deeb34e2f0a",
+        "commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
         "readback": true,
         "stages": 8,
         "youtube_slots": 64,
@@ -1448,8 +1455,8 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation.",
-      "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public.",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification.",
+      "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
         "date_jst": "2026-12-10",
@@ -1469,7 +1476,8 @@
         "runtime": "Verify authorized zero-cost runtime and actual quota before production/upload; no unbounded retries",
         "versioning": "Freeze source/output hashes, fixed channel IDs, latest-only private upload; no duplicates",
         "research": "Freeze primary evidence and limits before script; partial literature not full or causal proof",
-        "automation": "Keep prompt concise and fetch current queue/plan; distinguish scheduled execution from manual"
+        "automation": "Keep prompt concise and fetch current queue/plan; distinguish scheduled execution from manual",
+        "av_complementarity": "EP01 Japanese version good; global versions audio and screen feel same. Images should complement narration. Refine EP02. Apply V1."
       },
       "continuation_inference_sensitivity_20261210": {
         "trigger": "manual",
@@ -1486,6 +1494,10 @@
         "publication_writes": 0,
         "paid_operations": 0,
         "scheduled_execution_verified": false
+      },
+      "av_standard": {
+        "registry_commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
+        "status": "recorded; sample/render implementation and actual review not verified"
       }
     }
   ],
@@ -1647,7 +1659,8 @@
       "youtube": "48–72 hours after later actual X/Instagram teaser, synchronized JA EN ZH ES main+Shorts; all mandatory gates first",
       "miss": "If missed, record reason and revised achievable date; no duplicate posts or gate waiver",
       "after": "Verified YouTube links in SNS follow-up"
-    }
+    },
+    "av_feedback_20261210": "EP01 Japanese version good; global versions audio and screen feel same. Images should complement narration. Refine EP02."
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
