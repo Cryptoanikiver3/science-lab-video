@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Eight existing MMT private videos processed, no duplicate uploads or synthesis. Source WAV QC complete: 9 actual WAVs, 421 cues, 0 PCM clip samples, max cue receipt offset 0.667 ms; ZH additional seven utterances true peak +0.1 dBTP on original, final V6 was level-adjusted but needs actual final MP4 peak verification. Do not regenerate or rerun source QC. Restore exact private final V5/V6 bytes via authorized bridge or existing final artifacts, verify SHA, then inspect final peak/audio lineage against pinned originals, final captions/credit metadata and OP/SFX/figures/fonts provenance. Actual listening, pronunciation, playback, quota and rights remain mandatory. If authorized restore blocked, advance independent eligible MMT research/live work in same invocation. Preserve coin termination, zero extra cost and no duplicate uploads.",
+      "action": "Chinese final V6 main and short exact bytes restored in connector runtime, 2/2 SHA verified, 4/4 track timing sample counts and 2/2 faststart pass. Read private evidence c905ba7eb45f9f17cc74756a2aa188d886d7999f. Read-only FFmpeg peak checker qa/check_final_zh_v6.py saved at 73ce7f29fcb74e020e404f0114c31a6a35a9e1f9, local synthetic AAC and wrong-hash guard passed. Next actual work: authorized transfer exact final V6 files to local FFmpeg or bounded eligible QA environment after free resource check, execute checker on real input, then remaining six MP4s, audio lineage and rights. Do not repeat source QC or already passed Chinese container QC. If actual decode unavailable, advance independent eligible work. No duplicate media generation/upload, no paid work, no public exposure, no release without all gates; preserve coin termination.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_verified_release_gates_pending",
-        "action": "Eight existing MMT private videos processed, no duplicate uploads or synthesis. Source WAV QC complete: 9 actual WAVs, 421 cues, 0 PCM clip samples, max cue receipt offset 0.667 ms; ZH additional seven utterances true peak +0.1 dBTP on original, final V6 was level-adjusted but needs actual final MP4 peak verification. Do not regenerate or rerun source QC. Restore exact private final V5/V6 bytes via authorized bridge or existing final artifacts, verify SHA, then inspect final peak/audio lineage against pinned originals, final captions/credit metadata and OP/SFX/figures/fonts provenance. Actual listening, pronunciation, playback, quota and rights remain mandatory. If authorized restore blocked, advance independent eligible MMT research/live work in same invocation. Preserve coin termination, zero extra cost and no duplicate uploads.",
+        "action": "Chinese final V6 main and short exact bytes restored in connector runtime, 2/2 SHA verified, 4/4 track timing sample counts and 2/2 faststart pass. Read private evidence c905ba7eb45f9f17cc74756a2aa188d886d7999f. Read-only FFmpeg peak checker qa/check_final_zh_v6.py saved at 73ce7f29fcb74e020e404f0114c31a6a35a9e1f9, local synthetic AAC and wrong-hash guard passed. Next actual work: authorized transfer exact final V6 files to local FFmpeg or bounded eligible QA environment after free resource check, execute checker on real input, then remaining six MP4s, audio lineage and rights. Do not repeat source QC or already passed Chinese container QC. If actual decode unavailable, advance independent eligible work. No duplicate media generation/upload, no paid work, no public exposure, no release without all gates; preserve coin termination.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1437,6 +1437,29 @@
           "rights_final": false,
           "publish": false,
           "paid_operations": 0
+        },
+        "final_zh_container_qc_20261210": {
+          "trigger": "manual_actual_connector_computation",
+          "private_evidence_commit": "c905ba7eb45f9f17cc74756a2aa188d886d7999f",
+          "exact_final_mp4s_restored": 2,
+          "sha256_matches": 2,
+          "bytes": 21528962,
+          "track_sample_count_matches": 4,
+          "faststart": 2,
+          "local_ffmpeg_transfer_verified": false,
+          "worker_commit": "73ce7f29fcb74e020e404f0114c31a6a35a9e1f9",
+          "worker_path": "qa/check_final_zh_v6.py",
+          "local_synthetic_fixture": {
+            "aac_decode_pass": true,
+            "true_peak_dbtp": -16.1,
+            "integrated_lufs": -21.8,
+            "wrong_sha_rejected": true
+          },
+          "actual_final_peak_verified": false,
+          "actual_listening": false,
+          "rights_final": false,
+          "publish": false,
+          "paid_operations": 0
         }
       },
       "story_registry": {
@@ -1662,11 +1685,11 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "actual source waveform and subtitle receipt QC, no final MP4 or rights approval",
+    "scope": "exact final ZH MP4 binary restoration and structural QC plus synthetic-tested read-only waveform checker; real decode pending",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
     "scheduled_production_proof": false,
-    "prior_queue_blob": "498da2a9d80235552e437aba1fde00e3e97e2781"
+    "prior_queue_blob": "f2738b4ad67d81f5aec7ee7af94b89d5285f9dca"
   }
 }
