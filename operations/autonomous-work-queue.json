@@ -1681,6 +1681,60 @@
         "actual_new_deletions": 0,
         "actual_new_publications": 0,
         "paid_operations": 0
+      },
+      "release_executor_progress_20261211": {
+        "trigger": "manual",
+        "date_jst": "2026-12-11",
+        "quota_spec": {
+          "source": "https://developers.google.com/youtube/data/determine_quota_cost",
+          "last_updated": "2026-12-03",
+          "upload_bucket_per_call": 1,
+          "default_upload_daily": 100,
+          "default_upload_minute": 100,
+          "other_daily": 10000,
+          "video_update": 50,
+          "video_delete": 50,
+          "video_list": 1,
+          "reset": "midnight Pacific Time",
+          "minimum_uploads": 8,
+          "minimum_other_mutations": 800,
+          "example_read_reserve": 80,
+          "example_other_total": 880,
+          "actual_quota_verified": false,
+          "project_mapping_verified": false,
+          "unverified_api_private_restriction_removed_source": "https://developers.google.com/youtube/data/revision_history",
+          "no_gate_waiver": true
+        },
+        "quota_and_request": {
+          "private_commit": "b92f0f40156e187c2722bde10f023dcfc703d705",
+          "blob": "3509a53bf10c07892a53963386ea991229b02cd0",
+          "readback_exact": true,
+          "synthetic_quota_tests": 10,
+          "synthetic_request_rejections": 5,
+          "actual_manifest_request_shape_checks": 8,
+          "category_and_audience_fixture_only": true,
+          "actual_metadata_final": false
+        },
+        "private_slot_coordinator": {
+          "private_commit": "a7c85ce818f608776f5bc576910369ff967bd15b",
+          "blob": "af40aa110f40987c6f8ffd0ca67d46eac4763d52",
+          "readback_exact": true,
+          "synthetic_tests": 14,
+          "production_adapter_wiring": false,
+          "actual_durable_journal_verified": false,
+          "actual_writes": 0
+        },
+        "remaining": [
+          "Authorized actual project mapping and Cloud quota counters, minute/daily, no default inference",
+          "Exact SFX/font/visual/data rights, final attribution",
+          "Actual latest listening and device playback",
+          "Implement authorized adapters for exact media, fresh inventory and quota, atomic durable journal, one-shot resumable private upload and readback; verify actual category/audience; recheck all existing gates before write"
+        ],
+        "next": "No transfer/rebuild or unchanged metadata audits. Prioritize actual evidence and adapter integration; do not execute private writes using fixtures. If owner-exclusive Cloud access is the only path, consolidate exact minimal request after bounded alternatives; otherwise advance independent EP02 work. Preserve public CI development-only and zero additional cost.",
+        "actual_uploads": 0,
+        "actual_deletions": 0,
+        "actual_publications": 0,
+        "paid_operations": 0
       }
     },
     {
