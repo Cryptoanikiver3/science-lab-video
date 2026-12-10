@@ -1998,6 +1998,21 @@
         "owner_iphone_review": "post_publication",
         "decision": "Do not retry or circumvent rejected operation. Existing V2 files remain saved but runtime adoption unverified. Use authorized supported route only; continue independent Q08.",
         "paid_operations": 0
+      },
+      "authorized_alternative_and_rights_20261211": {
+        "trigger": "manual",
+        "date_jst": "2026-12-11",
+        "vidiq_connected_channels": 0,
+        "vidiq_credits_used": 0,
+        "metricool_connected_youtube_channels": 1,
+        "all_four_alternative_route_verified": false,
+        "previous_blocked_operation_retried": false,
+        "boj_commercial_reproduction_terms_confirmed": "Consultation requested for commercial reproduction except quotation; actual use in exact videos still unverified.",
+        "actual_quota_verified": false,
+        "actual_rights_final": false,
+        "actual_youtube_writes": 0,
+        "paid_operations": 0,
+        "next": "No repeated unchanged alternative connection checks; pursue only new authorized evidence or access. Owner iPhone post-publication."
       }
     },
     {
@@ -2094,6 +2109,24 @@
         "publish": false,
         "paid_operations": 0,
         "next": "Verify actual source use and assets, then independent authorized sample production; no claimed render or release. EP01 release first when eligible."
+      },
+      "working_paper_method_audit_20261211": {
+        "path": "research/economics/mmt-01/ep02-working-paper-method-audit-20261211.json",
+        "commit": "7f0d28e8abdf4717ac546623ac28dce4ad4f8c62",
+        "blob": "923e5e9b2b9fcb7431a384bfeec43ffe61c4e87a",
+        "readback_exact": true,
+        "source_version": "2017 working paper, not final 2018 article",
+        "visual_pages_checked": [
+          5,
+          7
+        ],
+        "sample_quarters": 137,
+        "actual_new_fit": false,
+        "required_script_correction": "Distinguish government spending shock from tax/transfer effects in all four languages.",
+        "actual_render": false,
+        "publish": false,
+        "paid_operations": 0,
+        "next": "Apply method audit to four localized pilot scripts and verify actual assets before production."
       }
     }
   ],
