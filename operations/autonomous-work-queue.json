@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first; owner authorizes replacement of any rights-uncertain production assets with original or demonstrably licensed materials. A complete JA main rebuilt REVIEW candidate has been rendered and decoded; do not treat as adopted or fully rights-cleared. Preserve narration and scientific content, verify quality including 24fps target, recreate remaining languages/shorts using verified inputs, persist actual files, then provide finished candidates for review. Avoid optional audio optimization. Existing uploads must never publish. Owner authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads, after safe latest-set registration/processing and exact marker/ID readback; verify deletion before synchronized release. Actual quota and device playback remain unresolved; no waiver or duplicate uploads. All work zero additional cost, one MMT episode, no coin; continue eligible research when release blocked. 28 synthetic regression checks passed; integrate guard into authorized executor before destructive actions.",
+      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, MMT one episode. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release first; owner authorizes replacement of any rights-uncertain production assets with original or demonstrably licensed materials. A complete JA main rebuilt REVIEW candidate has been rendered and decoded; do not treat as adopted or fully rights-cleared. Preserve narration and scientific content, verify quality including 24fps target, recreate remaining languages/shorts using verified inputs, persist actual files, then provide finished candidates for review. Avoid optional audio optimization. Existing uploads must never publish. Owner authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads, after safe latest-set registration/processing and exact marker/ID readback; verify deletion before synchronized release. Actual quota and device playback remain unresolved; no waiver or duplicate uploads. All work zero additional cost, one MMT episode, no coin; continue eligible research when release blocked. 28 synthetic regression checks passed; integrate guard into authorized executor before destructive actions.",
+        "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve actual device playback, quota and attribution; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, MMT one episode. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1336,7 +1336,8 @@
           "media_persisted_in_current_container_only": true,
           "adopted": false,
           "publish": false,
-          "limitation": "Review candidate, simplified static visual design, 12fps. First combined ffmpeg attempt killed; discarded and separated video/audio render; no final rights clearance inferred from rebuilt assets. Prior approval applies to old narration, not the newly encoded full file."
+          "limitation": "Review candidate, simplified static visual design, 12fps. First combined ffmpeg attempt killed; discarded and separated video/audio render; no final rights clearance inferred from rebuilt assets. Prior approval applies to old narration, not the newly encoded full file.",
+          "rejected_by_owner": true
         },
         "regression": {
           "workflow_commit": "2aa25a9fb5d27dc73d2ed60c6a92b0ba39067ee3",
@@ -1348,6 +1349,23 @@
           "production_wiring": false
         },
         "actual_youtube_writes": 0,
+        "paid_operations": 0,
+        "status": "superseded_by_owner_original_design_restore"
+      },
+      "original_design_restore_20261210": {
+        "date_jst": "2026-12-10",
+        "owner_instruction": "コレじゃ分からない。前のに戻して。オープニングも、フォントも、図も全てオリジナルだから問題はない。",
+        "simplified_ja_candidate_rejected": true,
+        "rebuild_rollout_cancelled": true,
+        "original_design_corrected_candidates_restored": 8,
+        "drive_sha_size_private_checks_passed": 24,
+        "private_manifest_updated_and_readback": true,
+        "original_opening_fonts_figures_retained": true,
+        "approved_narration_retained": true,
+        "owner_originality_statement_recorded": true,
+        "independent_third_party_rights_verification": false,
+        "do_not_repeat_without_new_evidence": true,
+        "actual_platform_writes": 0,
         "paid_operations": 0
       }
     },
