@@ -310,6 +310,22 @@
     },
     {
       "id": "Q05",
+      "studio_processing_eight_receipt_20261211": {
+        "verified_private": 8,
+        "verified_sd_processed": 8,
+        "studio_notifications_no_flag": 8,
+        "obsolete_exact_markers_readback": 8,
+        "studio_evidence_commit": "56592a3a12e3f7f380196dbe4f468c0e51932bf9",
+        "studio_evidence_path": "audit/mmt-ep01-studio-processing-eight-20261211.json",
+        "studio_evidence_repo": "Cryptoanikiver3/science-lab-production",
+        "independent_commercial_rights_not_closed": true,
+        "deleted": 0,
+        "reserved": 0,
+        "public": 0,
+        "announced": 0,
+        "paid_operations": 0,
+        "next": "Hold old and new privately until source rights are resolved; do not reupload; use exact protected ID pair evidence and existing channel/rights gates."
+      },
       "studio_private_eight_receipt_20261211": {
         "date_jst": "2026-12-11",
         "actual_studio_private_verified": 8,
