@@ -2987,6 +2987,18 @@
         "owner_correction": "Reuse the approved GPT-created opening; its mere reuse is not a blocker. This supersedes earlier open-items language about the opening itself. Separate new third-party additions still use the existing source check.",
         "next": "Existing hourly task: render the next unfinished chapter, verify actual audio/video and subtitles, and save/re-read execution evidence. Do not recreate verified chapter 01. Do not count this dialogue run as scheduled.",
         "additional_cost_jpy": 0
+      },
+      "chapter01_opening_title_20261211": {
+        "stage": "4 localized chapter one workprints only",
+        "title_ja": "同じデータなのに、なぜ結果が違う？",
+        "layout": "First original question; existing 9-second approved brand opening; 3.5-second localized EP02 title; chapter narration continues. Use this version in full assembly; do not add opening twice.",
+        "private_evidence": {
+          "path": "audit/mmt-ep02-chapter01-opening-title-20261211.json",
+          "commit": "6d081b9da46b3ac875536281d374a2a6c57bb912",
+          "readback_exact": true
+        },
+        "verified_jst": "2026-12-11T08:44:41+09:00",
+        "additional_jpy": 0
       }
     },
     {
