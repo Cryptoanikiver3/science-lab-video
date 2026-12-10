@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Approved nine-second OP A is verified in all four frozen final main videos (864/864 downscaled frames MAE<=6; minimum audio corr .9999427; lag 0 at 16kHz; ZH gain -6.018dB). No repeated integration/audio/processing audits. Remaining: cinematic.wav creation provenance, foreign localized graphics, figures/font/data provenance, genuine listening/device playback and actual quota. If blocked advance independently actionable research/live. Keep existing eight private videos, no repeat upload/synthesis, no paid operations, all release gates unchanged.",
+      "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Obtain missing BOJ input provenance and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Target 12/11 10:00 JST is not a confirmed reservation.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Approved nine-second OP A is verified in all four frozen final main videos (864/864 downscaled frames MAE<=6; minimum audio corr .9999427; lag 0 at 16kHz; ZH gain -6.018dB). No repeated integration/audio/processing audits. Remaining: cinematic.wav creation provenance, foreign localized graphics, figures/font/data provenance, genuine listening/device playback and actual quota. If blocked advance independently actionable research/live. Keep existing eight private videos, no repeat upload/synthesis, no paid operations, all release gates unchanged.",
+        "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Obtain missing BOJ input provenance and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Target 12/11 10:00 JST is not a confirmed reservation.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1649,6 +1649,24 @@
           "actual_listening": false,
           "publish": false,
           "publication_writes": 0
+        },
+        "data_attribution": {
+          "date_jst": "2026-12-10",
+          "trigger": "manual",
+          "record_path": "research/economics/mmt-01/ep01-data-attribution-20261210.json",
+          "commit": "1740fc8fbc8360fac4e1999296bdc28743ae5d1e",
+          "readback": true,
+          "rmse_verified": [
+            1.8323736355655011,
+            1.8481481237502813
+          ],
+          "n": 5,
+          "attribution_languages": 4,
+          "attribution_is_partial": true,
+          "actual_youtube_updates": 0,
+          "source_terms_verified": true,
+          "rights_final": false,
+          "publish": false
         }
       },
       "story_registry": {
@@ -1874,7 +1892,7 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "Verified approved OP in 4 final main videos; not source rights or listening approval.",
+    "scope": "Validated research output and attribution candidate; no final asset rights or YouTube update.",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
@@ -2068,6 +2086,24 @@
       "actual_listening": false,
       "publish": false,
       "publication_writes": 0
+    },
+    "data_attribution": {
+      "date_jst": "2026-12-10",
+      "trigger": "manual",
+      "record_path": "research/economics/mmt-01/ep01-data-attribution-20261210.json",
+      "commit": "1740fc8fbc8360fac4e1999296bdc28743ae5d1e",
+      "readback": true,
+      "rmse_verified": [
+        1.8323736355655011,
+        1.8481481237502813
+      ],
+      "n": 5,
+      "attribution_languages": 4,
+      "attribution_is_partial": true,
+      "actual_youtube_updates": 0,
+      "source_terms_verified": true,
+      "rights_final": false,
+      "publish": false
     }
   }
 }
