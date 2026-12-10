@@ -1,0 +1,141 @@
+{
+  "version": "regional-distribution-v1.0",
+  "owner": "SCIENCE LAB",
+  "enrolment_jst": {
+    "from": "2026-12-11T00:00:00+09:00",
+    "until_exclusive": "2027-01-08T00:00:00+09:00"
+  },
+  "windows": {
+    "local": "19:00–21:00",
+    "proof_status": "unproven hypothesis",
+    "winter_reference_jst": [
+      [
+        "04:00",
+        "Europe/London",
+        "Europe/Madrid"
+      ],
+      [
+        "10:00",
+        "America/New_York",
+        "America/Toronto",
+        "America/Mexico_City"
+      ],
+      [
+        "13:00",
+        "America/Los_Angeles",
+        "America/Vancouver"
+      ],
+      [
+        "20:00",
+        "Asia/Tokyo"
+      ],
+      [
+        "21:00",
+        "Asia/Taipei",
+        "Asia/Hong_Kong",
+        "Asia/Singapore"
+      ]
+    ],
+    "additional_market_anchors": [
+      "Australia/Sydney",
+      "Asia/Kolkata",
+      "America/Bogota",
+      "America/Lima",
+      "America/Santiago",
+      "America/Argentina/Buenos_Aires"
+    ],
+    "zone_engine": "IANA zoneinfo or Intl.DateTimeFormat timeZone; compute actual target local date/weekday/time from UTC. Do not hardcode JST table when DST differs. Check current official local/subnational public holiday calendar for target and date; store source + date + holiday boolean/null; do not treat missing as false. Preserve scheduled slots; use separately labelled candidate if holiday data unavailable.",
+    "iana": "https://www.iana.org/time-zones"
+  },
+  "markets": {
+    "ja": [
+      "JP"
+    ],
+    "en": [
+      "US",
+      "GB",
+      "CA",
+      "AU",
+      "IN"
+    ],
+    "zh": [
+      "TW",
+      "HK",
+      "SG",
+      "diaspora"
+    ],
+    "es": [
+      "ES",
+      "MX",
+      "LATAM",
+      "US Spanish-speaking"
+    ]
+  },
+  "measurement": {
+    "post_age_hours": [
+      1,
+      6,
+      24,
+      72,
+      168,
+      672
+    ],
+    "trigger": "Reuse existing top-of-hour workflow; on or after each deadline, fetch first available exact post evidence, with actual published timestamp in UTC rather than planned dueAt",
+    "key": "platform|exact provider post ID|checkpoint hour",
+    "fields": [
+      "actual_publish_utc",
+      "scheduled_jst",
+      "market_time_zone",
+      "market_local_time",
+      "weekday",
+      "holiday_and_source",
+      "language",
+      "format",
+      "topic",
+      "duration",
+      "thumbnail_version",
+      "collection_utc",
+      "provider_report_as_of",
+      "lag_minutes",
+      "source",
+      "metrics_and_units",
+      "status"
+    ],
+    "states": [
+      "observed",
+      "pending_source",
+      "unavailable_auth",
+      "not_applicable",
+      "suppressed",
+      "missing"
+    ],
+    "no_backfill_fabrication": true,
+    "principle": "Never sum ratios, use missing as 0, call plays unique viewers or compare raw geography with language. 1h checkpoint may be sampled by first hourly run after target; record lag and retain older evidence. Keep tracking enrolled posts through final +28d. Do not add duplicate tasks."
+  },
+  "design": {
+    "current_baseline": "EP01 public counts only; owner geographic and unique data unavailable as of initial receipt",
+    "compare": "Same platform, format, language and publication age. Alternate matched time slots across comparable original posts; stratify weekday/holiday and record theme, version/duration/thumbnail. One treatment now does not establish optimal time; report coverage, sample sizes and uncertainty. Out-of-window comparison and timing are not causal unless design supports it.",
+    "metrics": "Full YouTube impressions/thumbnail CTR/retention/subscribers; Shorts held-to-watch and real transitions to main; X clicks/impressions; IG reach/views/saves/shares; live concurrency only for verified live sessions; site source attribution only when actual authorized aggregate telemetry collected; restrict viewer-level data.",
+    "data_safety": "Public queue contains operational summary/pointers only; any new account-level analytics stored privately. No cookies/pixels installed without approval. Link tags are not evidence of a click.",
+    "limits": "No spend, paid ads, duplicates, automated follows, inflated metrics. Check provider free capacity and reconciled existing schedule before any legitimate optional post."
+  },
+  "release": {
+    "ep02": "Do not alter current X 10:00 and IG 10:05 JST bookings. Retain 48–72h after the later independently verified actual notice, four-language synchronized main release and preregistered Shorts schedule; immediate genuine post-release notice remains unchanged. Test only distinct subsequent promotion.",
+    "ep03": "Apply regional testing to unique follow-up creative/Shorts and eligible live streams; 4-language main remains synchronized until an evidence-backed owner-approved change. No release date or reservation shown until approved materials and actual readiness."
+  },
+  "first_pilot": {
+    "episode": "MMT-01-EP01",
+    "key": "x|ep01|en_GB|method-comparison|01",
+    "status": "scheduled",
+    "buffer_post_id": "6b1ae80bd837fce5e690d333",
+    "planned_jst": "2026-12-11T05:00:00+09:00",
+    "planned_local": "2026-12-10T20:00:00+00:00",
+    "market_zone": "Europe/London",
+    "weekday": "Thursday",
+    "bank_holiday": false,
+    "holiday_source": "https://www.gov.uk/bank-holidays",
+    "promotion_language_only": "Timed for UK, not geofenced; audience location unproven",
+    "sent_at": null,
+    "additional_cost_jpy": 0
+  }
+}
