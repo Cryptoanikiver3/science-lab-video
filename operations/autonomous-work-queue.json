@@ -401,7 +401,7 @@
         ],
         "comparison": "Compare equivalent research sessions and time windows; keep platform metric definitions separate, missing data null; no artificial audience growth."
       },
-      "status": "KICK disabled for active Dot operations; Twitch official dashboard reached signed out; banners and offline format verified; account, ingest and viewer playback pending",
+      "status": "KICK inactive; SCIENCE LAB Twitch login and public channel verified; primary profile banner uploaded and custom selected; offline-player banner and actual live test pending",
       "additional_cost_jpy": 0,
       "private_preflight": {
         "repo": "Cryptoanikiver3/science-lab-production",
@@ -418,11 +418,17 @@
       "execution": {
         "kick_active": false,
         "kick_account_deleted": false,
-        "twitch_signed_in": false,
+        "twitch_signed_in": true,
         "offline_encoder_verified": true,
         "additional_cost_jpy": 0,
         "scheduled_task_changed": true,
-        "new_task": false
+        "new_task": false,
+        "twitch_channel_url": "https://www.twitch.tv/sciencelab_hai/about",
+        "twitch_site_link_public_verified": true,
+        "profile_banner_uploaded": true,
+        "profile_banner_custom_saved": true,
+        "offline_player_banner_applied": false,
+        "twitch_live_verified": false
       }
     },
     "china_mainland_v1": {
@@ -483,21 +489,23 @@
     {
       "id": "Q04",
       "priority": 4,
-      "status": "blocked",
+      "status": "ready",
       "owner": "Mochimochi + GPT",
       "action": "Apply rules.live_platform_migration_20261211. Stop active KICK work; use Twitch official browser/Creator Dashboard, check existing account and authorized access, request only unavoidable owner authentication. Independently validate zero-extra-cost actual research stream and viewer playback; if blocked continue other eligible work. No account deletion, duplicate scheduler, paid relay or unverified live claims.",
       "acceptance": "Verified Twitch account/channel, authorized access, actual real ingest and independent viewer playback, end state, available audience measurement and cost evidence. Compliance with simulcast terms. Historical KICK evidence retained.",
       "observed": {
-        "twitch_account_verified": false,
-        "twitch_login_verified": false,
+        "twitch_account_verified": true,
+        "twitch_login_verified": true,
         "actual_transmission": false,
         "external_playback": false,
         "additional_cost_jpy": 0,
-        "creator_dashboard_signed_out": true,
+        "creator_dashboard_signed_out": false,
         "brand_banner_assets_ready": true,
         "offline_encode_readback": true,
-        "site_link_verified": false,
-        "analytics_verified": false
+        "site_link_verified": true,
+        "analytics_verified": false,
+        "display_name": "ScienceLab_HAI",
+        "public_profile_banner_reread": false
       },
       "historical_kick_task": {
         "id": "Q04",
@@ -507,7 +515,7 @@
         "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
         "acceptance": "Independent viewer-side playback evidence."
       },
-      "blocked_on": "Verified official Twitch authentication (brand account identity or authorized signup), then zero-extra-cost real transport and external playback. Never repeat KICK or sign-in automatically."
+      "blocked_on": "Actual free transport and external playback are not verified; next check streaming eligibility and account category, separate from branding. No authentication blocker for the dashboard."
     },
     {
       "id": "Q05",
