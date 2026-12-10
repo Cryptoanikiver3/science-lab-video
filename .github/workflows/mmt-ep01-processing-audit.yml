@@ -1,0 +1,87 @@
+name: MMT EP01 private processing readback
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['.github/workflows/mmt-ep01-processing-audit.yml']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-ep01-processing-audit
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Read existing eight videos only
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          python3 - <<'PY'
+          import os,json,re
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*a,**kw):return None
+          opener=build_opener(NoRedirect())
+          ids={'ja':'UCinr8S7D1m0nYoUAnCxj13A','en':'UCCIFt0I1Qe_IQsYiYEdbq6Q','zh':'UC4l6zxQjxeaKNjY9hc7iQ4w','es':'UCimncleoYLdhHPcEa_OtkrQ'}
+          hashes={'ja':{'main':'aa0acbfec12029ae','short':'99e20b5f2ddf1442'},'en':{'main':'f275e1c8403b2866','short':'9514bce2191b73ab'},'zh':{'main':'3176d69b17e646f3','short':'687bfda41ecd5354'},'es':{'main':'fcfb8c990154a4e7','short':'da6c2639088f76ff'}}
+          envs={'ja':'YOUTUBE_OAUTH_JSON','en':'YOUTUBE_OAUTH_EN_JSON','zh':'YOUTUBE_OAUTH_ZH_JSON','es':'YOUTUBE_OAUTH_ES_JSON'}
+          def req(url,token=None,data=None):
+              h={'Accept':'application/json','User-Agent':'science-lab-processing-audit'}
+              if token:h['Authorization']='Bearer '+token
+              if data is not None:h['Content-Type']='application/x-www-form-urlencoded'
+              with opener.open(Request(url,headers=h,data=data),timeout=20) as r:return json.load(r)
+          def yt(t,p,**q):return req('https://youtube.googleapis.com/youtube/v3/'+p+'?'+urlencode(q),t)
+          def need(ok):
+              if not ok:raise ValueError('gate_failed')
+          def seconds(s):
+              m=re.fullmatch(r'PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+(?:\.\d+)?)S)?',s)
+              return sum(float(x or 0)*v for x,v in zip(m.groups(),(3600,60,1))) if m else None
+          out={'channels_verified':0,'private_verified':0,'processed':0,'duration_verified':0,'rows':[],'writes':0,'public':0}
+          for l,c in ids.items():
+              try:
+                  a=json.loads(os.environ[envs[l]])
+                  need(l=='ja' or a.get('channel_id')==c)
+                  payload={k:a[k] for k in ('client_id','client_secret','refresh_token')};payload['grant_type']='refresh_token'
+                  t=req('https://oauth2.googleapis.com/token',data=urlencode(payload).encode())['access_token']
+                  a=yt(t,'channels',part='id,contentDetails',mine='true',maxResults=50)
+                  need(not a.get('nextPageToken') and [x['id'] for x in a['items']]==[c])
+                  out['channels_verified']+=1
+                  p=a['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+                  rows=[];seen=set();q={'part':'snippet,contentDetails','playlistId':p,'maxResults':50}
+                  for _ in range(100):
+                      a=yt(t,'playlistItems',**q);rows+=a['items'];n=a.get('nextPageToken')
+                      if not n:break
+                      need(n not in seen);seen.add(n);q['pageToken']=n
+                  else:raise ValueError('gate_failed')
+                  for k,h in hashes[l].items():
+                      mark='SCIENCE-LAB-MMT-EP01-'+l+'-'+k+'-'+h
+                      matches=[x['contentDetails']['videoId'] for x in rows if mark in x['snippet'].get('description','')]
+                      r={'language':l,'kind':k,'matches':len(matches)}
+                      out['rows'].append(r)
+                      if len(matches)!=1:continue
+                      v=matches[0];a=yt(t,'videos',part='snippet,status,processingDetails,contentDetails',id=v)['items']
+                      need(len(a)==1)
+                      x=a[0];s=x['status'];z=x['snippet']
+                      need(x['id']==v and z['channelId']==c and mark in z['description'])
+                      r['private']=s['privacyStatus']=='private' and not s.get('publishAt')
+                      r['public']=s['privacyStatus']=='public'
+                      r['upload_status']=s.get('uploadStatus','unknown')
+                      r['processing']=x.get('processingDetails',{}).get('processingStatus','unknown')
+                      r['duration_seconds']=seconds(x['contentDetails']['duration'])
+                      d=r['duration_seconds']
+                      r['duration_ok']=d is not None and (600<=d<=1200 if k=='main' else 30<=d<=60)
+                      out['private_verified']+=int(r['private']);out['public']+=int(r['public'])
+                      out['processed']+=int(r['processing']=='succeeded' and r['upload_status']=='processed')
+                      out['duration_verified']+=int(r['duration_ok'])
+              except HTTPError as e:out['rows'].append({'language':l,'http_status':e.code})
+              except Exception:out['rows'].append({'language':l,'error':'readback_unverified'})
+          print('MMT_PROCESSING_AUDIT '+json.dumps(out),flush=True)
+          if not (out['channels_verified']==4 and out['private_verified']==8 and out['processed']==8 and out['duration_verified']==8):raise SystemExit(1)
+          PY
