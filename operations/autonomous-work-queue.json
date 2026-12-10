@@ -94,7 +94,8 @@
         "registry_commit": "1f2a109caedddbb47a39fe1ef2ceda5c2984b46c",
         "scope": "EP02 onward all four languages; preserve approved Japanese strengths, original branding/opening/fonts and approved voices. Do not alter EP01 or delay its release for this new rule.",
         "mandatory": "Before full EP02 render, create separate per-language timestamped storyboards and actually reviewed 30–60s pilots; after render per-language scene mapping, duplication, actual playback, mobile caption and chart QA. Preserve subtitles, no fake pass. See registry for detail."
-      }
+      },
+      "research_order_override": "Complete MMT first; no successor fixed. Apply rules.research_selection_v2."
     },
     "weekly_plan_revision": {
       "date_jst": "2026-12-10",
@@ -327,7 +328,8 @@
       },
       "scope": "GPT strategy/audit; Mochimochi operational measurement. Existing hourly PDCA only; read at first eligible strategic review and weekly thereafter; preserve release priorities, regional pilot and all in-flight work; no duplicate publication or notifications. Private measurement records, no private metrics in public queue. Cost 0; actual adoption and execution proof separate.",
       "next": "Read private strategy; collect authorized per-channel evidence, preserve unknowns, use existing notification lane.",
-      "does_not_override": "V3.0, release gates, regional experiment or existing schedule"
+      "does_not_override": "V3.0, release gates, regional experiment or existing schedule",
+      "research_order_override": "rules.research_selection_v2 replaces prior fixed UBI order and theme scoring only; MMT remains current."
     },
     "episode_thumbnail_v1": {
       "effective_from": "MMT-01-EP02",
@@ -336,6 +338,20 @@
       "rule": "Create a standalone, episode-specific thumbnail asset; do not reuse earlier episode artwork, a channel banner, SNS preannouncement art or unedited video stills as the main cover. Keep the SCIENCE LAB series identity and EP number, but make the focal graphic and headline reflect the actual question of each episode.",
       "localization": "Produce original 16:9 main covers as four separate Japanese, English, Simplified Chinese, and Spanish files. Shorts use separate vertical artwork when applicable; verify Studio feature access before claiming application.",
       "gate": "Before release check exact per-language mapping, preview legibility at mobile feed size, avoid scientific overclaim, preserve rights/attribution and hash, and verify the actual uploaded thumbnail on the correct video. This does not change existing reservations, four-language synchronicity, existing release windows or spending cap."
+    },
+    "research_selection_v2": {
+      "status": "first_manual_baseline_verified; weekly dispatch configured; scheduled execution and mutual audit not yet verified",
+      "precedence": "Supersedes any fixed post-MMT order or previous research-theme weights in editorial_standard, Q07, and management_strategy_v1 only. MMT continues through the final manuscript. No committed successor.",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/research-selection-v2-baseline-20261211.json",
+        "commit": "f1dd7aed3b2ba06bb26b46255bc00d432e223726",
+        "blob": "225e8f977c48e859d174d4aac69eb5029fd4ed90"
+      },
+      "cadence": "Existing hourly SCIENCE LAB run, first eligible Monday at/after 20:00 Asia/Tokyo; one receipt per ISO week; no new task. Do not pause releases or current research.",
+      "validation": "Read private baseline and current weeks' receipts. Keep measured relative search indices, search volumes and platform audience metrics separate, unmeasured null. Scientific gate before formal selection. Preserve existing UBI experiment, avoid reruns, no retired projects or added spend.",
+      "review": "GPT: review score structure, source normalization and relevance, unknown values, gate status and recommendation independently using the pinned private receipt. Publication rights and scheduling unchanged.",
+      "next": "Complete unmatched search windows/markets and comparable candidate queries, check official channel/site analytics where accessible, and record independent audit and actual scheduled first run separately."
     }
   },
   "items": [
@@ -2406,7 +2422,7 @@
       "id": "Q07",
       "priority": 7,
       "status": "ready",
-      "action": "Bounded experiment development fallback only after higher-priority eligible work has been attempted. UBI-01-PILOT-01 already executed; do not rerun unchanged. Next: retrieve authorized public aggregate income/tax/benefit sources for UBI, document units and comparability, freeze a new testable specification, implement a reviewed handler, run actual computation and independent check, then save/readback. If empirical inputs unavailable, record blocker and select a separate approved safe synthetic method test; never label it empirical. Maintain MMT then UBI paper order and first-video/live priorities.",
+      "action": "Bounded experiment development fallback only after higher-priority eligible work has been attempted. UBI-01-PILOT-01 already executed; do not rerun unchanged. Next: retrieve authorized public aggregate income/tax/benefit sources for UBI, document units and comparability, freeze a new testable specification, implement a reviewed handler, run actual computation and independent check, then save/readback. If empirical inputs unavailable, record blocker and select a separate approved safe synthetic method test; never label it empirical. Preserve MMT final-paper and video/live priorities. Do not treat UBI preparation or the existing synthetic pilot as selection or approval to start a new series; apply rules.research_selection_v2.",
       "acceptance": "New executable result with frozen protocol, input provenance/hash, code version, baseline/alternative, bounded execution, independent check, limitations, durable readback. No manual result counts as scheduled; no publishing, private data, payment or hosting changes.",
       "observed": {
         "pilot": "research/economics/ubi-01/pilot-01-result.json",
