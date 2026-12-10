@@ -2293,6 +2293,37 @@
           "uuid": "-1829394839515083205"
         },
         "next": "At or after 02:15 JST verify all eight exact public IDs before announcing release. Deduplicate against actual platform posts, coordinate with Studio operator, confirm old exact IDs and approved deletion separately. No new uploads or schedule edits. Owner iPhone review only postrelease."
+      },
+      "ep02_handoff_ep01_closeout_check_20261211": {
+        "trigger": "manual",
+        "date_jst": "2026-12-11",
+        "before_scheduled_release": true,
+        "studio_deletion_receipt": {
+          "commit": "ace58169c4e304502e687e297633918bf993c820",
+          "blob": "f4989949838cac3ff7cde900ac1055757558a579",
+          "deleted_legacy_ids_absent": 8,
+          "newly_scheduled_retained": 8,
+          "scope": "readback of operator receipt; not direct Studio observation"
+        },
+        "reservation_notice": {
+          "x": {
+            "id": "6b1ad50ab5c6fd31b6741fa7",
+            "status": "sent",
+            "sent_jst": "2026-12-11T01:36:27+09:00",
+            "source": "Buffer live read"
+          },
+          "instagram": {
+            "id": 462694756,
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/p/Dgxm797EZoe/",
+            "source": "Metricool live provider status",
+            "scheduled_jst": "2026-12-11T01:42:00+09:00",
+            "actual_sent_timestamp": null
+          }
+        },
+        "public_playback_verified": 0,
+        "post_release_announcement": false,
+        "next": "Q05 verify eight actual public and playable at/after 02:15 JST then deduplicated postrelease notices; do not repeat old deletion or upload."
       }
     },
     {
@@ -2550,6 +2581,36 @@
         "localized_insert_languages": 4,
         "trigger": "manual",
         "next": "Obtain license/readme and exact data/code via lawful no-cost download; check source-specific redistribution rights, hash actual bytes, translate Stata steps to free runtime with independent checks only after inspecting original code. No reuse or production rendering before actual asset rights gate.",
+        "paid_operations": 0
+      },
+      "teaser_platform_recheck_20261211": {
+        "trigger": "manual",
+        "x": {
+          "id": "6b1ac5cce968c730bc5ddd42",
+          "status": "scheduled",
+          "scheduled_jst": "2026-12-11T10:00:00+09:00",
+          "source": "Buffer live read"
+        },
+        "instagram": {
+          "id": 462707120,
+          "status": "PENDING",
+          "draft": false,
+          "autoPublish": true,
+          "scheduled_jst": "2026-12-11T10:05:00+09:00",
+          "source": "Metricool live read"
+        },
+        "actual_both_sent": false,
+        "conditional_window_if_on_time": [
+          "2026-12-13T10:05:00+09:00",
+          "2026-12-14T10:05:00+09:00"
+        ],
+        "retired_draft_observed": {
+          "id": 460624542,
+          "platform": "Metricool Instagram",
+          "draft": true,
+          "autoPublish": false,
+          "next": "COO cleanup only, do not publish or restore; no delete action available in connected Metricool tools"
+        },
         "paid_operations": 0
       }
     }
