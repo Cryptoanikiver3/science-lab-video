@@ -198,7 +198,8 @@
       "deduplication": "Persist episode+release version+platform+format+language coverage key with provider status/ID/time; reconcile existing sent/scheduled records before any retry; do not duplicate when outcome unknown.",
       "verification": "Read back platform status and public URL when available; distinguish scheduled, sent, public and unconfirmed. Notify owner once with actual YouTube links and per-medium outcome; continue incomplete eligible formats without routine intervention.",
       "cost": "zero additional cost; no paid promotion; no gate waiver",
-      "status": "registered; actual trigger, publication and post-release distribution not yet verified"
+      "status": "registered; actual trigger, publication and post-release distribution not yet verified",
+      "localized_release_override": "Use rules.regional_release_slots_owner_20261211.post_release_social_by_market for EP02 onward; retain existing EP01 evidence and policy."
     },
     "owner_device_review": {
       "version": "1.0",
@@ -549,7 +550,21 @@
         }
       },
       "additional_cost_jpy": 0,
-      "existing_hourly_only": true
+      "existing_hourly_only": true,
+      "post_release_social_by_market": {
+        "scope": "EP02 onward delegated phased release announcements; EP01 historical rule intact.",
+        "supersedes": "For EP02 and future localized releases only, do not wait for all four official videos before promoting the one now public; the previous deduplication, evidence, authorized media, free-only and owner notification rules remain.",
+        "unchanged": "X and Instagram primary teaser reservations; later actual teaser +48–72h applies to YouTube slots; site episode publication still requires all eight.",
+        "trigger": "For each language, independently verify both intended YouTube main and Short present/public/playable. Announce only then, in that language, and link only to its verified main. Scheduled statuses are not eligible. Never imply all four are already available.",
+        "default_formats": {
+          "X": "One localized post per verified language launch, link directly to that language's main.",
+          "Instagram Stories": "One localized story for the verified language when the authorized free route and quota permit. Use a working link sticker if available; otherwise use verified profile path that already includes the exact live destination. Do not post with a dead link.",
+          "Instagram feed and Reels": "Do not publish four near-identical variants to the shared account in quick succession. Use a multilingual roundup after all links work, and distinct localized reel/stories at the target market time where coverage, quality and free quota justify. No paid boosts, no duplicate posts."
+        },
+        "timing": "First post in next eligible execution after verified release. If late enough that a localized follow-up is more useful, use its primary or secondary market local evening and record actual age, rather than pretending exact delivery. Hold any skipped platform; progress remaining free authorized formats.",
+        "dedup": "Episode, version, platform, format, language and release phase, with actual post ID/time and public URL when available.",
+        "planned_not_posted": true
+      }
     }
   },
   "items": [
