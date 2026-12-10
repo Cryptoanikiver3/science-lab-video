@@ -1648,13 +1648,20 @@
           "workflow_commit": "83a3d39007c7133a012c6faeb492b642c991887c",
           "request_commit": "1fc06c33726930ec88d2ab314e4571851735bd97",
           "run_id": 48576272713,
-          "status": "in_progress_at_read",
-          "verified_count": null
+          "status": "completed_success",
+          "verified_count": 8,
+          "verified_bytes": 152820377,
+          "verified_parts": 91,
+          "completed_jst": "2026-12-11T00:07:51+09:00",
+          "all_sha256_match": true,
+          "actual_youtube_writes": 0,
+          "paid_operations": 0
         },
         "youtube_writes": 0,
         "paid_operations": 0,
         "publish": false,
-        "next": "Read run result; only count actual remote reconstruction checks after log evidence. If exact all eight pass, use pinned bytes for approved private staging only once actual rights, exact playback, quota, metadata and authorized executor gates established. Preserve four unrelated uploads; no old-version publication."
+        "next": "Media transfer and remote reconstruction gate passed. Resolve remaining rights, exact playback, attribution, actual API quota and authorized write-executor gates; do not retransmit or repeat unchanged integrity tests. Latest-only private registration and verified processing first, then authorized exact obsolete deletion and synchronized release. Conditional midnight target missed; no false release claim.",
+        "midnight_target_missed": true
       }
     },
     {
