@@ -2948,6 +2948,16 @@
           "path": "audit/mmt-ep02-ja-gdp-pronunciation-v5-20261211.json",
           "commit": "a1e72f8a24821f5058350e04f0ba60be11951888"
         }
+      },
+      "ja_percent_pronunciation_v6": {
+        "word": "百分の五",
+        "reading": "ひゃくぶんのご",
+        "scope": "Japanese pilot V6 supersedes V5 and retains GDP correction; apply voiced ブ in the main.",
+        "private_receipt": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-ja-percent-pronunciation-v6-20261211.json",
+          "commit": "e4d5694cba5840e876f40dd1d89911456270f7fd"
+        }
       }
     },
     {
