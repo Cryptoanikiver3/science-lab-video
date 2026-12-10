@@ -1148,6 +1148,32 @@
         "rights_final": false,
         "publication_writes": 0,
         "paid_operations": 0
+      },
+      "manual_continuation_20261210": {
+        "trigger": "manual",
+        "owner_audio_record_commit": "7e8b93b1ea207d73b3bab2e65c2cb90c3310be4e",
+        "release_blocker_check": {
+          "cinematic_exact_origin": "not found in accessible prior chat/file search, Drive title search or commit search; old 4.8s OP evidence does not establish current 9s asset",
+          "fonts_figures": "exact lineage still not established",
+          "actual_platform_quota": "not verified; no direct authorized YouTube publishing action available in this turn",
+          "device_playback": "not independently verified",
+          "publish": false
+        },
+        "fallback_research": {
+          "path": "research/economics/mmt-01/diagnostic-v13a-loss-sensitivity-20261210.json",
+          "commit": "7771985ac13c8228d968af35d7e9bba73d8221a2",
+          "blob": "9b229a85ec0be46211991df506a1b072acef7470",
+          "readback": true,
+          "algebraic_comparisons": 9,
+          "max_diff": 1.3433698597964394e-14,
+          "deflator_mae_reduction_pct": 19.222443471669877,
+          "deflator_rmse_reduction_pct": -0.860877272986513,
+          "scope": "post-hoc aggregate metric comparison; no new raw data, no causal claim, no primary metric switching"
+        },
+        "next": "Locate exact production input receipts for 9s OP SFX and actual fonts/figures; if absent design a narrowly scoped rights-verified correction preserving approved narration, only with authorization and repeat required final gate. Continue distinct eligible research when blocked.",
+        "paid_operations": 0,
+        "publication_writes": 0,
+        "scheduled_execution_verified": false
       }
     },
     {
