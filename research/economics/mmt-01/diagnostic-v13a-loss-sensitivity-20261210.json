@@ -1,0 +1,95 @@
+{
+  "schema": 1,
+  "date_jst": "2026-12-10",
+  "episode": "MMT-01-EP01",
+  "trigger": "manual continuation; independent fallback after rights evidence unavailable",
+  "scope": "post-hoc loss-function sensitivity on frozen validation-selected models, derived only from published aggregate V13a scores; no new fitting or raw-data execution",
+  "source": {
+    "path": "research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+    "blob": "fd7928aec13a3799463701153e5e3bd76773fc99"
+  },
+  "rows": [
+    {
+      "target": "gap",
+      "selected": "persistence",
+      "n": 5,
+      "metrics": {
+        "mae": {
+          "baseline": 0.9656163104952501,
+          "selected": 0.9656163104952501,
+          "relative_reduction_pct": 0
+        },
+        "rmse": {
+          "baseline": 1.2043825438581781,
+          "selected": 1.2043825438581781,
+          "relative_reduction_pct": 0
+        },
+        "mse": {
+          "baseline": 1.4505373119502962,
+          "selected": 1.4505373119502962,
+          "relative_reduction_pct": 0
+        }
+      },
+      "mean_absolute_error_improves": false,
+      "root_mean_square_error_improves": false
+    },
+    {
+      "target": "deflator",
+      "selected": "ridge_10",
+      "n": 5,
+      "metrics": {
+        "mae": {
+          "baseline": 1.4389453050257073,
+          "selected": 1.162344857178893,
+          "relative_reduction_pct": 19.222443471669877
+        },
+        "rmse": {
+          "baseline": 1.8323736355655011,
+          "selected": 1.8481481237502813,
+          "relative_reduction_pct": -0.860877272986513
+        },
+        "mse": {
+          "baseline": 3.357593140315532,
+          "selected": 3.4156514873216848,
+          "relative_reduction_pct": -1.7291656427644646
+        }
+      },
+      "mean_absolute_error_improves": true,
+      "root_mean_square_error_improves": false
+    },
+    {
+      "target": "primary",
+      "selected": "persistence",
+      "n": 5,
+      "metrics": {
+        "mae": {
+          "baseline": 3.028143065065442,
+          "selected": 3.028143065065442,
+          "relative_reduction_pct": 0
+        },
+        "rmse": {
+          "baseline": 3.793372209218264,
+          "selected": 3.793372209218264,
+          "relative_reduction_pct": 0
+        },
+        "mse": {
+          "baseline": 14.389672717669452,
+          "selected": 14.389672717669452,
+          "relative_reduction_pct": 0
+        }
+      },
+      "mean_absolute_error_improves": false,
+      "root_mean_square_error_improves": false
+    }
+  ],
+  "verification": {
+    "algebraically_equivalent_comparisons": 9,
+    "max_abs_difference_percentage_points": 1.3433698597964394e-14,
+    "source_blob_verified": true,
+    "independent_raw_data_verification": false
+  },
+  "conclusion": "Deflator ridge_10 reduces MAE but increases RMSE/MSE on the same five retrospective years. A metric-dependent ranking, not evidence of causal or general predictive superiority. Preserve primary preselected RMSE finding; do not switch selection metric retrospectively. Individual error sequences unavailable, so no claim about specific outlier years or statistical significance.",
+  "publish": false,
+  "paid_operations": 0
+}
