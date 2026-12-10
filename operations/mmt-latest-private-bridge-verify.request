@@ -1,1 +1,1 @@
-Verify exact latest five private media from pinned commit; no platform writes or publication.
+Verify all eight compatible private media against pinned manifest and delivery tree; read only; no publication or platform mutation.
