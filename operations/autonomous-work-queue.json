@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Obtain missing BOJ input provenance and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Target 12/11 10:00 JST is not a confirmed reservation.",
+      "action": "Release-first. Data provenance/attribution candidate verified (commit1740fc8fbc8360fac4e1999296bdc28743ae5d1e; 4-language partial credit). Do not repeat numerical, audio, OP integration, processing or upload audits. Obtain missing BOJ input provenance and distinguish raw reproduction from independent statistics, check visual/font/SFX source code or licenses. Add full accurate source credits to existing private video metadata after verification, not new inserts. Genuine listening/device playback and actual quota still pending. If a required gate cannot be resolved with changed evidence, record reason and advance independent eligible MMT research/live work in same run; do not count reading/reports as completed. Preserve approved 8 private media and only publish after existing gates pass, zero additional cost, no coin work. Owner updated target: 12/11 00:00 JST (12/10 24:00), conditional only; supersedes weekly plan's older EP01 target. Advance eligible release checks without waiting for planned hours. No confirmed reservation; no gate waiver.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -1822,7 +1822,7 @@
     "coin_intuition_01": "terminated_no_new_production_or_publication",
     "mmT": "highest priority",
     "old_coin_slot": "withdrawn",
-    "mmt_slot": "2026-12-10T09:00:00+09:00 conditional target only; supersedes 2026-12-11",
+    "mmt_slot": "2026-12-11T00:00:00+09:00 conditional target only; supersedes all earlier EP01 release targets; release earlier if all gates pass",
     "latest_video_format": {
       "main_minutes": [
         10,
@@ -1844,7 +1844,15 @@
     },
     "ja_narration": "A / Kurono Takehiro officially approved by owner, 2026-12-10 JST; no recurring voice approval for same speaker; preserve editorial corrections; female draft private only",
     "overseas_voice": "unchanged",
-    "opening": "approved A"
+    "opening": "approved A",
+    "release_target_update": {
+      "date_jst": "2026-12-10",
+      "episode": "MMT-01-EP01",
+      "target_jst": "2026-12-11T00:00:00+09:00",
+      "conditional": true,
+      "reservation_confirmed": false,
+      "priority": "All remaining publication gates first; attempt eligible checks early, not wait for scheduled slots; preserve all quality, rights, actual listening/device/quota gates and zero additional cost. If blocked at target, report exact remaining blockers and continue next eligible work."
+    }
   },
   "coin_cleanup": {
     "instagram_draft_id": 460624542,
