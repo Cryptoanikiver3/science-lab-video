@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "All eight exact final review media remotely retrieved from pinned private branch and independently SHA256 verified in run48449332169/job148821161905, 40 blobs, 108219032 bytes, private repo verified, zero YouTube writes. Transfer blocker resolved. Existing GitHub token only, no new Drive authorization. Next actual listening/lexical QA, nonvoice asset rights and actual API quota; then implement/verify private-only idempotent staging and fixed channels, read back processing, publish four languages simultaneously only after all required gates. No duplicate media transfer or synthesis; no public repository media, credentials or private ledger; no paid work, no coin; preserve existing two Metricool drafts.",
+      "action": "Eight existing private MMT videos verified processed and duration compliant (run48451102334/job148827219241, 10:46 JST). Do not repeat transfer, synthesis or upload. Next: inspect exact final asset manifests and original nonvoice asset/voice license provenance (opening, SFX, figures, fonts), reconcile against approved final media; actual listening, pronunciation, caption alignment, device playback and quota evidence remain mandatory. Only after all gates pass, synchronize existing eight videos, verify public status. Preserve coin termination, no additional cost, no secret or private media exposure. If blocked, advance independent live/research eligible work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "All eight exact final review media remotely retrieved from pinned private branch and independently SHA256 verified in run48449332169/job148821161905, 40 blobs, 108219032 bytes, private repo verified, zero YouTube writes. Transfer blocker resolved. Existing GitHub token only, no new Drive authorization. Next actual listening/lexical QA, nonvoice asset rights and actual API quota; then implement/verify private-only idempotent staging and fixed channels, read back processing, publish four languages simultaneously only after all required gates. No duplicate media transfer or synthesis; no public repository media, credentials or private ledger; no paid work, no coin; preserve existing two Metricool drafts.",
+        "status": "eight_private_processed_verified_release_gates_pending",
+        "action": "Eight existing private MMT videos verified processed and duration compliant (run48451102334/job148827219241, 10:46 JST). Do not repeat transfer, synthesis or upload. Next: inspect exact final asset manifests and original nonvoice asset/voice license provenance (opening, SFX, figures, fonts), reconcile against approved final media; actual listening, pronunciation, caption alignment, device playback and quota evidence remain mandatory. Only after all gates pass, synchronize existing eight videos, verify public status. Preserve coin termination, no additional cost, no secret or private media exposure. If blocked, advance independent live/research eligible work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1360,6 +1360,44 @@
           "bytes_verified": 108219032,
           "verified_jst": "2026-12-10T10:33:32+09:00",
           "youtube_writes": 0
+        },
+        "youtube_processing_audit_20261210": {
+          "trigger": "manual_reconciliation",
+          "observed_jst": "2026-12-10T10:46:18+09:00",
+          "run_id": 48451102334,
+          "job_id": 148827219241,
+          "source_log_marker": "MMT_PROCESSING_AUDIT",
+          "channels_verified": 4,
+          "private_verified": 8,
+          "processed": 8,
+          "duration_verified": 8,
+          "unique_match_each": 1,
+          "duration_seconds": {
+            "ja": {
+              "main": 658,
+              "short": 37
+            },
+            "en": {
+              "main": 712,
+              "short": 36
+            },
+            "zh": {
+              "main": 635,
+              "short": 37
+            },
+            "es": {
+              "main": 658,
+              "short": 32
+            }
+          },
+          "public": 0,
+          "writes_in_audit": 0,
+          "actual_listening": false,
+          "rights_final": false,
+          "actual_device_playback": false,
+          "actual_quota_remaining": null,
+          "publish": false,
+          "scope": "historical verified API read; not a new upload or current public status query"
         }
       },
       "story_registry": {
@@ -1585,10 +1623,11 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "queue and latest task reconciliation; no new rendering, publication or paid jobs",
+    "scope": "reconcile independently verified eight private processed videos into authoritative Q05; preserve existing history and gates",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
-    "scheduled_production_proof": false
+    "scheduled_production_proof": false,
+    "prior_queue_blob": "dda78197fcad9934b336aaf8159ea089791604f2"
   }
 }
