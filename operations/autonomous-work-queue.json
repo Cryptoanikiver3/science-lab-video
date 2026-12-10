@@ -1449,6 +1449,28 @@
         "publication_writes": 0,
         "paid_operations": 0,
         "next": "Await actual owner device observations only for human playback gate; do not request repeated generic audio approval. Continue concrete remaining rights/quota and safe latest-media execution integration independently. No reupload or deletion until gates pass."
+      },
+      "iphone_compatibility_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual owner feedback",
+        "owner_report": "画像を確認した。良好である。",
+        "owner_confirmation_scope": "Japanese compatibility preview or full version not individually identified; positive visual observation only, not proof of complete device playback across all files.",
+        "standard_candidate": "H.264 avc1, constrained baseline level 3.1, yuv420p, 1280x720, 24fps, faststart, AAC original bitstream preserved",
+        "actual_main_candidates": 4,
+        "full_video_decode_pass": 4,
+        "audio_bitstream_sha256_match": 4,
+        "frame_count_match": 4,
+        "dimensions_match": 4,
+        "actual_remaining_languages_device_verified": false,
+        "originals_preserved": true,
+        "zh_first_attempt_pixel_format_mismatch_corrected": true,
+        "production_candidate_adopted": false,
+        "remote_media_persisted": false,
+        "rights_final": false,
+        "actual_quota_verified": false,
+        "publication_writes": 0,
+        "paid_operations": 0,
+        "next": "Preserve exact validated compatibility candidates and their source hashes in authorized private storage, review remaining language playback, update latest-only manifest and upload executor only after acceptance and remaining release gates. Use compatibility standard for EP02 and later; do not repeat old visual or audio generation."
       }
     },
     {
