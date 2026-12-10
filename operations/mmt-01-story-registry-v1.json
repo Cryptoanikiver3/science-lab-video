@@ -297,7 +297,7 @@
         "ja": null,
         "en": null
       },
-      "next_gate": "Obtain complete article and replication data lawfully; verify sample, uncertainty, fiscal shock definition and applicability; no annual parameter adoption from partial evidence; before synthesis/render actual rights manifest + validator, original approved design, four-language sample listen/caption/device and free runtime/quota, exact hashes and release audit.",
+      "next_gate": "Obtain complete article and replication data lawfully; verify sample, uncertainty, fiscal shock definition and applicability; no annual parameter adoption from partial evidence; before synthesis/render actual rights manifest + validator, original approved design, four-language sample listen/caption/device and free runtime/quota, exact hashes and release audit.; apply AV complementarity V1: four separate timestamped storyboards and actual short pilot reviews before full render, final per-language playback QA.",
       "literature_evidence": {
         "path": "research/economics/mmt-01/literature-table1-inference-audit-v14.json",
         "commit": "b49327da453af36bed39ab044aab9a918775b400",
@@ -313,7 +313,8 @@
         "conditional": true,
         "reservation_confirmed": false,
         "anchor": "later actual X/Instagram publication; 48–72 hours; fallback December 12 to December 14 at matching or later time"
-      }
+      },
+      "av_quality_status": "new standard recorded; pilots and render not verified"
     },
     {
       "id": "MMT-01-EP03",
@@ -1247,6 +1248,77 @@
       "first": "Publish X and Instagram evidence-linked teaser, verify both actual timestamps and links; no false findings or invented video URL",
       "youtube": "Publish synchronized four-language main and Shorts 48–72 hours after later verified SNS teaser, only after all mandatory gates; if missed, log actual and revise target without duplicate posting or gate waiver",
       "after": "Add verified YouTube links to follow-up posts and check public playback"
+    },
+    "av_complementarity": {
+      "version": "1.0",
+      "date_jst": "2026-12-10",
+      "owner_feedback": "EP01 Japanese version good; global versions audio and screen feel same. Images should complement narration. Refine EP02.",
+      "scope": "EP02 onward all four languages; preserve approved Japanese strengths, original branding/opening/fonts and approved voices. Do not alter EP01 or delay its release for this new rule.",
+      "principles": [
+        "Narration carries story, causal reasoning and uncertainty; visuals add explanatory relationships, real data, examples or spatial/temporal context; captions are separate accessibility layer.",
+        "Avoid full narration sentences as primary slide text; concise localized headings, labels, units, sources and key figures allowed. Retain accurate selectable captions; Shorts may use readable accessibility captions without obscuring visuals.",
+        "Each language has its own narration timing and storyboard, with actual audio timestamps after synthesis. Share verified scientific diagrams when useful, not a forced common slideshow or identical timestamps; localize labels/examples only with evidence.",
+        "Show diagrams progressively at the relevant spoken clause; hold complex charts long enough to read; no arbitrary cut frequency or distracting stock visuals. Use pauses for comprehension.",
+        "For each substantive scene record narration segment, start/end, visual asset, explanatory purpose, added information, source/rights, uncertainty, text overlay, caption bounds and visual cue; if no added value redesign or explicitly justify deliberate hold."
+      ],
+      "research_refs": [
+        "https://www.sciencedirect.com/science/article/pii/S2211368121000231",
+        "https://doi.org/10.1111/JCAL.12197",
+        "https://www.cambridge.org/core/books/abs/cambridge-handbook-of-multimedia-learning/principles-for-reducing-extraneous-processing-in-multimedia-learning/F29A19FCD34C542806F736E0661C05F5"
+      ],
+      "pilot": {
+        "duration_seconds": [
+          30,
+          60
+        ],
+        "languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "requirement": "Before full render, create and actually review per-language sample with distinct narration-aligned storyboard, caption separation, mobile readability, natural audio and actual source/rights. Compare to EP01 JA reference if authorized and available; user feedback only otherwise. No claim of viewing or listening without evidence."
+      },
+      "qa": {
+        "required": [
+          "100% substantive scene rows mapped to actual audio timestamps and added explanatory purpose or documented intentional hold",
+          "No unjustified verbatim narration body-text duplication (accessibility captions, short key terms, quotations and scientific labels exempt)",
+          "Every numerical chart source, units, uncertainty and claim verified; illustrative visual labeled",
+          "Review every language independently in actual playback: cue sync, mobile readability, subtitles, natural pacing, no clipped text/obscured chart; no unverified pass",
+          "Record actual review evidence, defects, repairs, output hashes and final approval; machine checks do not substitute actual viewing/listening"
+        ],
+        "status": "specification only; actual renderer integration, sample and review not yet verified"
+      },
+      "ep02_storyboard_example": [
+        {
+          "beat": "Question",
+          "narration": "Why can analyses of the same fiscal policy lead to different conclusions?",
+          "visual": "Split view of two analytical paths from one question, not sentence on screen",
+          "overlay": "Same question / Different methods",
+          "kind": "conceptual illustration"
+        },
+        {
+          "beat": "Method",
+          "narration": "Statistical decisions can depend on how uncertainty and serial correlation are treated.",
+          "visual": "Conceptual time series with correlated residuals; two method branches; highlight each when named",
+          "overlay": "HAC / AR",
+          "kind": "illustrative, not empirical time series"
+        },
+        {
+          "beat": "Evidence",
+          "narration": "The inspected excerpt yields different threshold decisions depending on method and significance threshold; this is not a new model fit.",
+          "visual": "Progressive decision matrix from verified reported p-value audit; highlight 5% then 10% only when narrated",
+          "overlay": "Reported p-values / 5% / 10%",
+          "kind": "use exact verified evidence and cite original; no fabricated p-values"
+        },
+        {
+          "beat": "Limitation",
+          "narration": "This alone does not establish a fiscal causal effect.",
+          "visual": "Evidence boundary: excerpt checked, complete article/replication and causal identification not established",
+          "overlay": "Verified / Not yet verified",
+          "kind": "research status"
+        }
+      ]
     }
   },
   "release_target": {
