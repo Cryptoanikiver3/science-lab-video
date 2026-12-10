@@ -2958,6 +2958,35 @@
           "path": "audit/mmt-ep02-ja-percent-pronunciation-v6-20261211.json",
           "commit": "e4d5694cba5840e876f40dd1d89911456270f7fd"
         }
+      },
+      "chapter01_workprints_20261211": {
+        "verified_at_jst": "2026-12-11T08:35:38+09:00",
+        "trigger": "conversation_requested",
+        "scheduled_new_video_proven": false,
+        "chapter": "01",
+        "technical_verified_languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "durations_seconds": [
+          69,
+          66,
+          67,
+          70
+        ],
+        "completed_mains": 0,
+        "completed_shorts": 0,
+        "private_evidence": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-chapter01-workprints-20261211.json",
+          "commit": "c810e1714160330e309aad51a2b4d5a33cf85fae",
+          "readback_exact": true
+        },
+        "owner_correction": "Reuse the approved GPT-created opening; its mere reuse is not a blocker. This supersedes earlier open-items language about the opening itself. Separate new third-party additions still use the existing source check.",
+        "next": "Existing hourly task: render the next unfinished chapter, verify actual audio/video and subtitles, and save/re-read execution evidence. Do not recreate verified chapter 01. Do not count this dialogue run as scheduled.",
+        "additional_cost_jpy": 0
       }
     },
     {
