@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "date_jst": "2026-12-10",
+  "trigger": "manual",
+  "episode": "MMT-01-EP01",
+  "source": {
+    "path": "research/economics/mmt-01/diagnostic-calibration-v13a-result.json",
+    "commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
+    "blob": "fd7928aec13a3799463701153e5e3bd76773fc99"
+  },
+  "method": "Descriptive absolute error dispersion from already published aggregate MAE and RMSE: SD=sqrt(RMSE^2-MAE^2); effective count=(sum abs error)^2/sum squared error=n*MAE^2/RMSE^2. Cross-check with n/(1+SD^2/MAE^2), bounds 1..n.",
+  "test_years": [
+    2020,
+    2024
+  ],
+  "rows": [
+    {
+      "model": "persistence",
+      "n": 5,
+      "mae": 1.4389453050257073,
+      "rmse": 1.8323736355655011,
+      "absolute_error_population_sd": 1.1344732475735186,
+      "effective_error_count": 3.083404546539166,
+      "normalized_effective_error_count": 0.6166809093078333,
+      "squared_error_sum": 16.78796570157766
+    },
+    {
+      "model": "mean",
+      "n": 5,
+      "mae": 2.798594942847175,
+      "rmse": 3.2726104509006184,
+      "absolute_error_population_sd": 1.6964213831516526,
+      "effective_error_count": 3.6564654023492866,
+      "normalized_effective_error_count": 0.7312930804698573,
+      "squared_error_sum": 53.54989581671975
+    },
+    {
+      "model": "OLS",
+      "n": 5,
+      "mae": 1.2031479791651003,
+      "rmse": 1.609832659901855,
+      "absolute_error_population_sd": 1.0695775489031254,
+      "effective_error_count": 2.7928436799839838,
+      "normalized_effective_error_count": 0.5585687359967968,
+      "squared_error_sum": 12.95780596443341
+    },
+    {
+      "model": "ridge_1",
+      "n": 5,
+      "mae": 1.163398779821076,
+      "rmse": 1.6236871085870863,
+      "absolute_error_population_sd": 1.13263546902908,
+      "effective_error_count": 2.566980249124182,
+      "normalized_effective_error_count": 0.5133960498248364,
+      "squared_error_sum": 13.181799132959464
+    },
+    {
+      "model": "ridge_10",
+      "n": 5,
+      "mae": 1.162344857178893,
+      "rmse": 1.8481481237502813,
+      "absolute_error_population_sd": 1.4368736619172418,
+      "effective_error_count": 1.9777274877502455,
+      "normalized_effective_error_count": 0.3955454975500491,
+      "squared_error_sum": 17.078257436608425
+    }
+  ],
+  "comparison": {
+    "validation_selected_model": "ridge_10",
+    "mae_change_pct": -19.22244347166988,
+    "rmse_change_pct": 0.8608772729865155,
+    "abs_error_sd_change_pct": 26.655579141290087,
+    "interpretation": "Selected model has lower mean absolute error but higher RMSE and more concentrated absolute errors. Do not infer which years or a causal mechanism from aggregates. No new independent sample or model selection."
+  },
+  "checks": {
+    "formula_agreement": true,
+    "bounds": true,
+    "all_models": 5
+  },
+  "limitations": "Only 5 retrospective observations. This is an additional aggregate diagnostic, not independent raw-data validation or significance testing. Preserve prior negative RMSE conclusion.",
+  "rights_final": false,
+  "publish": false,
+  "youtube_writes": 0,
+  "paid_operations": 0
+}
