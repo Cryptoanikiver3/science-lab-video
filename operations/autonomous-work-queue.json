@@ -449,6 +449,55 @@
       },
       "hold": "No MMT mainland distribution. Post-MMT launch only with validated account/content/AI-label/rights/zero-fee eligibility, no unsupported or paid work. Formal publication and monetization separately gated.",
       "next": "Close credential-free eligibility and demand gaps using official sources; verified data only, store geography/metrics separately. Prepare one summarized owner-only handoff only when policy and release gate justify it. No registration during preflight."
+    },
+    "video_viewer_comprehension_v1_1": {
+      "version": "1.1",
+      "effective_from": "MMT-01-EP02",
+      "languages": [
+        "ja",
+        "en",
+        "zh",
+        "es"
+      ],
+      "main_minutes": {
+        "default_range": [
+          20,
+          25
+        ],
+        "allowed_range": [
+          15,
+          30
+        ],
+        "episode_02_target": [
+          20,
+          25
+        ],
+        "per_language_variance_allowed": true
+      },
+      "quality": "Choose by complexity; do not pad or cut essential explanations. Mobile-first, chapter markers and spoken/visual chapter transitions. First-use plain-language glossary and original localized diagrams. Preserve the approved intro and narration, captions, source distinctions and strict QA. EP02 is comparison of prior literature, not a new empirical refit.",
+      "post_release_metrics": [
+        "average_view_duration",
+        "average_percentage_viewed",
+        "total_watch_time",
+        "retention_dropoff_timestamp_and_chapter",
+        "subscribers_gained",
+        "production_elapsed_time",
+        "production_effort"
+      ],
+      "comparison": "Group by episode theme and language; match post-publication age and format; do not infer a causal effect from observational duration comparisons. Unavailable stays null.",
+      "constraints": "Keep teaser reservations, 48–72 hours from later actual X/IG teaser, release gates, no owner routine review, and 0 JPY.",
+      "manager_deadlines_jst": {
+        "rights": "2026-12-11 12:00",
+        "scripts": "2026-12-11 16:00",
+        "pilots_and_qa": "2026-12-11 20:00",
+        "mains": "2026-12-12 08:00",
+        "shorts": "2026-12-12 12:00",
+        "eight_qa": "2026-12-12 18:00",
+        "private_upload": "2026-12-12 22:00",
+        "final_qa": "2026-12-13 10:00",
+        "sync_release_target": "2026-12-13 20:00"
+      },
+      "deadline_policy": "Management targets, not confirmed booking; if infeasible record cause, remedy, revised date; never skip quality, rights, or 48–72h gates."
     }
   },
   "items": [
@@ -2564,7 +2613,7 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Owner iPhone review is post-publication only; any earlier device QA wording means system-side technical checks, not owner review. Apply preventive_parallel_release_v1 before full production; start authorized distribution preflight and teaser preparation in parallel with research and rights/asset checks; record first detection and resolution evidence. Do not repeat EP01 post-render blocker pattern.",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 20–25min target mains (15–30min allowed, per-language variance allowed; rules.video_viewer_comprehension_v1_1) and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Owner iPhone review is post-publication only; any earlier device QA wording means system-side technical checks, not owner review. Apply preventive_parallel_release_v1 before full production; start authorized distribution preflight and teaser preparation in parallel with research and rights/asset checks; record first detection and resolution evidence. Do not repeat EP01 post-render blocker pattern.",
       "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
@@ -2577,7 +2626,18 @@
         ],
         "conditional": true,
         "reservation_confirmed": false,
-        "production": "not started"
+        "production": "not started",
+        "main_runtime_minutes": {
+          "target": [
+            20,
+            25
+          ],
+          "allowed": [
+            15,
+            30
+          ]
+        },
+        "conditional_sync_target_jst": "2026-12-13T20:00:00+09:00"
       },
       "retrospective": {
         "rights": "Preflight actual exact assets and verified rights before render; reuse approved originals, omit unverified optional material",
@@ -2841,7 +2901,8 @@
           "なぜ結果が違う？"
         ],
         "consumption_note": "Use v2 package for Studio; English, Chinese and Spanish covers unchanged. Use plain headlines identifying the viewer's question; leave statistical jargon to the video."
-      }
+      },
+      "viewer_comprehension_rule": "rules.video_viewer_comprehension_v1_1"
     },
     {
       "id": "OPEN-RESEARCH-SITE",
