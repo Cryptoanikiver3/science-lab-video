@@ -1632,6 +1632,29 @@
         "actual_youtube_writes": 0,
         "paid_operations": 0,
         "public_verified": false
+      },
+      "compatible_full_media_delivery": {
+        "trigger": "manual continuation",
+        "delivery_commit": "dacbffb9c1c55d6d38aff89fdb7bceda74649a49",
+        "delivery_index_blob": "9b52facfc6e6b48d6ebdc42286fda0bffbec6709",
+        "private_index_readback": true,
+        "media_rows": 8,
+        "main_rows": 4,
+        "short_rows": 4,
+        "es_main_parts": 49,
+        "es_resume_from": 8,
+        "es_transfer_complete": true,
+        "remote_hash_audit": {
+          "workflow_commit": "83a3d39007c7133a012c6faeb492b642c991887c",
+          "request_commit": "1fc06c33726930ec88d2ab314e4571851735bd97",
+          "run_id": 48576272713,
+          "status": "in_progress_at_read",
+          "verified_count": null
+        },
+        "youtube_writes": 0,
+        "paid_operations": 0,
+        "publish": false,
+        "next": "Read run result; only count actual remote reconstruction checks after log evidence. If exact all eight pass, use pinned bytes for approved private staging only once actual rights, exact playback, quota, metadata and authorized executor gates established. Preserve four unrelated uploads; no old-version publication."
       }
     },
     {
