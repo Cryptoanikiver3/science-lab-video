@@ -2342,22 +2342,25 @@
         },
         "instagram": [
           {
-            "format": "POST",
             "id": 462759349,
-            "state": "PENDING",
-            "autoPublish": true
+            "format": "POST",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/p/Dgxrg-aDS7F/",
+            "site_cta": "QR code"
           },
           {
-            "format": "REEL",
             "id": 462759532,
-            "state": "PENDING",
-            "autoPublish": true
+            "format": "REEL",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgxrvvDR-6k/",
+            "site_cta": "caption and X link instructions"
           },
           {
-            "format": "STORY",
             "id": 462759651,
-            "state": "PENDING",
-            "autoPublish": true
+            "format": "STORY",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/stories/autonomous_science_lab/4049210934778362783",
+            "site_cta": "QR code"
           }
         ]
       }
@@ -2690,7 +2693,12 @@
         "ep01_registry_commit": "ee95813e40b349ee7a3ca7373275181d95e7f24b",
         "ep01_registry_readback": true,
         "ep01_player_embed_permission": 8,
-        "ep01_actual_site_embed_playback": "pending separate browser test"
+        "ep01_actual_site_embed_playback": "Japanese iframe loaded both official players; elapsed playback not confirmed; all official public watch pages independently offer streams",
+        "ep01_public_site_data_seen": true,
+        "ep01_japanese_site_click_to_load_verified": [
+          "main",
+          "short"
+        ]
       },
       "policy": {
         "published_only": true,
@@ -2722,24 +2730,83 @@
         },
         "instagram_release_formats": [
           {
-            "format": "POST",
             "id": 462759349,
-            "state": "PENDING",
-            "site_cta": "QR code to site"
+            "format": "POST",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/p/Dgxrg-aDS7F/",
+            "site_cta": "QR code"
           },
           {
-            "format": "REEL",
             "id": 462759532,
-            "state": "PENDING",
-            "site_cta": "caption URL; not confirmed clickable"
+            "format": "REEL",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/reel/DgxrvvDR-6k/",
+            "site_cta": "caption and X link instructions"
           },
           {
-            "format": "STORY",
             "id": 462759651,
-            "state": "PENDING",
-            "site_cta": "QR code to site"
+            "format": "STORY",
+            "status": "PUBLISHED",
+            "url": "https://www.instagram.com/stories/autonomous_science_lab/4049210934778362783",
+            "site_cta": "QR code"
           }
-        ]
+        ],
+        "youtube_banner_public": [
+          {
+            "profile": "https://www.youtube.com/@autonomous_science_lab",
+            "mae": 0.694,
+            "banner_match": true,
+            "public_link_in_page": true
+          },
+          {
+            "profile": "https://www.youtube.com/@ScienceLab_EN",
+            "mae": 0.694,
+            "banner_match": true,
+            "public_link_in_page": false
+          },
+          {
+            "profile": "https://www.youtube.com/@ScienceLab_ZH",
+            "mae": 0.694,
+            "banner_match": true,
+            "public_link_in_page": false
+          },
+          {
+            "profile": "https://www.youtube.com/@ScienceLab_ES",
+            "mae": 0.694,
+            "banner_match": true,
+            "public_link_in_page": false
+          }
+        ],
+        "x_header": {
+          "status": "prepared, not changed",
+          "blocker": "X profile unavailable from cloud browser; connected Buffer can post but cannot edit header"
+        },
+        "kick_banner": {
+          "status": "prepared, not changed",
+          "blocker": "KICK signed out; exact managed account must be authenticated before editing"
+        }
+      },
+      "search_discovery": {
+        "status": "ownership verified; sitemap accepted; no Google index result yet",
+        "first_party_verified": true,
+        "sitemap_url": "https://science-lab-open-research.smoothgear1.chatgpt.site/sitemap.xml",
+        "four_locale_routes": [
+          "/",
+          "/ja/",
+          "/zh/",
+          "/es/"
+        ],
+        "sitemap_success_ui": true,
+        "detected_page_count": 4,
+        "robots_and_sitemap_external_probe": "es/: 200 text/html\nrobots.txt: 200 text/plain\n: 200 text/html\nsitemap.xml: 200 text/xml\nzh/: 200 text/html\nja/: 200 text/html\nPassed: robots, XML + 4 locale routes and Google tag in public HTML\n",
+        "index_request": {
+          "status": "not accepted",
+          "reason": "Google Search Console daily quota",
+          "next_attempt_not_before_jst": "2026-12-12T09:00:00+09:00",
+          "check_existing_hourly_only": true
+        },
+        "stable_data_source": "GitHub open-research-site-v3/docs/episodes.json",
+        "cost_additional_jpy": 0
       }
     }
   ],
