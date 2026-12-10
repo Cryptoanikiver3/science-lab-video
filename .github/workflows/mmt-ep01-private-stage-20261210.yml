@@ -1,0 +1,150 @@
+name: MMT EP01 bounded private-only staging
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-ep01-private-stage.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-ep01-private-stage
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - name: Verify exact media then stage privately, never publish
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,base64,re,secrets
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kw):return None
+          opener=build_opener(NoRedirect())
+          B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
+          R='690c4e5f606eccc12b946b4f30f8892df1a49e3c'
+          M='0b400afa99e93e2ab07f53b65a18e95cd39f6332'
+          Y='https://youtube.googleapis.com/youtube/v3/'
+          ids={'ja':'UCinr8S7D1m0nYoUAnCxj13A','en':'UCCIFt0I1Qe_IQsYiYEdbq6Q','zh':'UC4l6zxQjxeaKNjY9hc7iQ4w','es':'UCimncleoYLdhHPcEa_OtkrQ'}
+          envs={'ja':'YOUTUBE_OAUTH_JSON','en':'YOUTUBE_OAUTH_EN_JSON','zh':'YOUTUBE_OAUTH_ZH_JSON','es':'YOUTUBE_OAUTH_ES_JSON'}
+          exp={
+            ('ja','main'):(26606091,'aa0acbfec12029aea98f5fef60cd9cfd1ee25f13ced5ad3b4e80c6d113602659'),
+            ('ja','short'):(1223155,'99e20b5f2ddf14423bd988c6dd208f7aef9df726d5152aa3839200a54aba6108'),
+            ('en','main'):(29486548,'f275e1c8403b2866fa4b0de6deb21406f949a21830c347980cad25bb74673fc7'),
+            ('en','short'):(668852,'9514bce2191b73ab67a947b8daedb1b6b84a235eb04c044e071e86282cdbbfb6'),
+            ('zh','main'):(20802087,'3176d69b17e646f3a4c362a8677773aea18f3d418a49f6fcd79aaad97cc681df'),
+            ('zh','short'):(726875,'687bfda41ecd5354077390c4dcab650a9f2f86d85f2f3b7e9691625167bd27f8'),
+            ('es','main'):(28093012,'fcfb8c990154a4e798a64e968b6aafeb6fca47fb18daffcfc66a097c3bdab521'),
+            ('es','short'):(612412,'da6c2639088f76ffa539e3dab70c998a5d545f5ee8162faba2cda21de5f48b90')}
+          out={'verified_media':0,'verified_channels':0,'attempted_inserts':0,'private_verified':0,'public':False,'rows':[],'quota_remaining':None}
+          def need(v,s):
+              if not v:raise ValueError(s)
+          def req(url,token=None,data=None,ctype=None,timeout=30):
+              h={'User-Agent':'SCIENCE-LAB-private-stage','Accept':'application/json'}
+              if token:h['Authorization']='Bearer '+token
+              if ctype:h['Content-Type']=ctype
+              with opener.open(Request(url,headers=h,data=data),timeout=timeout) as res:return json.load(res)
+          def gh(p):return req(B+p,os.environ['MEDIA_READER_TOKEN'])
+          def gitbytes(x):
+              b=base64.b64decode(''.join(x['content'].split()),validate=True)
+              need(x['encoding']=='base64' and len(b)==x['size'],'blob_metadata')
+              need(hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()==x['sha'],'blob_hash')
+              return b
+          def yt(token,p,**q):return req(Y+p+'?'+urlencode(q),token)
+          def marker(k):return 'SCIENCE-LAB-MMT-EP01-'+k[0]+'-'+k[1]+'-'+exp[k][1][:16]
+          def inventory(t,c):
+              a=yt(t,'channels',part='id,contentDetails',mine='true',maxResults=50)
+              need(not a.get('nextPageToken') and [x['id'] for x in a['items']]==[c],'channel_gate')
+              p=a['items'][0]['contentDetails']['relatedPlaylists']['uploads']
+              rows=[];seen=set();q={'part':'snippet,contentDetails','playlistId':p,'maxResults':50}
+              for _ in range(100):
+                  a=yt(t,'playlistItems',**q);rows+=a['items'];n=a.get('nextPageToken')
+                  if not n:return rows
+                  need(n not in seen,'pagination_gate');seen.add(n);q['pageToken']=n
+              raise ValueError('pagination_gate')
+          def metadata(k,row):
+              return {'snippet':{'title':row['title'],'description':row['description_draft']+'\n\n'+marker(k),'tags':row['tags'],'categoryId':'27','defaultLanguage':k[0],'defaultAudioLanguage':k[0]},'status':{'privacyStatus':'private','selfDeclaredMadeForKids':False}}
+          def insert(t,k,row,b):
+              meta=metadata(k,row)
+              need(meta['status']['privacyStatus']=='private' and 'publishAt' not in meta['status'],'privacy_gate')
+              boundary='sl'+secrets.token_hex(20)
+              body=(f'--{boundary}\r\nContent-Type: application/json; charset=UTF-8\r\n\r\n'.encode()+json.dumps(meta,ensure_ascii=False).encode()+f'\r\n--{boundary}\r\nContent-Type: video/mp4\r\n\r\n'.encode()+b+f'\r\n--{boundary}--\r\n'.encode())
+              out['attempted_inserts']+=1
+              return req('https://youtube.googleapis.com/upload/youtube/v3/videos?'+urlencode({'part':'snippet,status','uploadType':'multipart','notifySubscribers':'false'}),t,body,'multipart/related; boundary='+boundary,120)['id']
+          def verify(t,k,row,v):
+              need(re.fullmatch('[A-Za-z0-9_-]{11}',v) is not None,'id_gate')
+              a=yt(t,'videos',part='snippet,status,processingDetails',id=v)['items'];need(len(a)==1,'readback_gate')
+              x=a[0];s=x['status'];z=x['snippet']
+              need(x['id']==v and z['channelId']==ids[k[0]] and z['title']==row['title'] and marker(k) in z['description'],'readback_gate')
+              need(s['privacyStatus']=='private' and not s.get('publishAt'),'privacy_gate')
+              need(s.get('uploadStatus') not in ('failed','rejected','deleted'),'upload_failed')
+              return x.get('processingDetails',{}).get('processingStatus','unknown')
+          try:
+              repo=gh('');need(repo['private'] is True and repo['full_name'].lower()=='cryptoanikiver3/science-lab-production','repo_gate')
+              mf=gh('/contents/manifest.json?ref='+M);need(mf['sha']=='da62908a446a4bb3e692a26578bf930afe6209ae','manifest_gate')
+              # Fetch as a Git blob to guarantee exact bytes.
+              raw=gitbytes(gh('/git/blobs/'+mf['sha']));m=json.loads(raw)
+              need(m['episode']=='MMT_EP01' and m['publish'] is False and len(m['files'])==8,'manifest_gate')
+              rows={(r['language'],r['kind']):r for r in m['files']}
+              need(set(rows)==set(exp),'manifest_gate')
+              for k,r in rows.items():
+                  need(r['publish'] is False and r['privacy_initial']=='private' and r['expected_channel_id']==ids[k[0]] and (r['size_bytes'],r['media_sha256'])==exp[k] and r['public_main_url'] is None,'manifest_gate')
+                  need(isinstance(r['title'],str) and 0<len(r['title'])<=100 and r['credit'] in r['description_draft'] and isinstance(r['tags'],list),'manifest_gate')
+              c=gh('/git/commits/'+R);need(c['sha']==R,'commit_gate')
+              tree=gh('/git/trees/'+c['tree']['sha']+'?recursive=1');need(tree['truncated'] is False,'tree_gate')
+              files={x['path']:x for x in tree['tree'] if x['type']=='blob'}
+              need(len(files)==40,'tree_gate')
+              media={}
+              for k,(size,digest) in exp.items():
+                  l,kind=k;count=(size+2999999)//3000000 if kind=='main' else 1
+                  pp=['parts/'+l+'-main/'+str(i).zfill(2)+'.bin' for i in range(count)] if kind=='main' else [rows[k]['media_file']]
+                  parts=[]
+                  for i,p in enumerate(pp):
+                      x=files[p];b=gitbytes(gh('/git/blobs/'+x['sha']))
+                      need(len(b)==(min(3000000,size-i*3000000) if kind=='main' else size),'part_size_gate');parts.append(b)
+                  b=b''.join(parts);need(len(b)==size and hashlib.sha256(b).hexdigest()==digest,'media_hash_gate');media[k]=b;out['verified_media']+=1
+              tokens={};inventories={}
+              for l,c in ids.items():
+                  a=json.loads(os.environ[envs[l]])
+                  need(l=='ja' or a.get('channel_id')==c,'channel_gate')
+                  payload={k:a[k] for k in ('client_id','client_secret','refresh_token')};payload['grant_type']='refresh_token'
+                  t=req('https://oauth2.googleapis.com/token',data=urlencode(payload).encode(),ctype='application/x-www-form-urlencoded')['access_token']
+                  inventories[l]=inventory(t,c);tokens[l]=t;out['verified_channels']+=1
+              existing={}
+              for k,r in rows.items():
+                  found=[];ambiguous=[]
+                  for x in inventories[k[0]]:
+                      z=x['snippet'];d=z.get('description','')
+                      if marker(k) in d:found.append(x['contentDetails']['videoId'])
+                      elif z.get('title')==r['title']:ambiguous.append(x)
+                  need(len(found)<=1 and not ambiguous,'duplicate_or_ambiguous')
+                  existing[k]=found[0] if found else None
+                  if found:verify(tokens[k[0]],k,r,found[0])
+              # Start with one real short, stop on first error. No retries, no public writes.
+              for k in [('ja','short'),('en','short'),('zh','short'),('es','short'),('ja','main'),('en','main'),('zh','main'),('es','main')]:
+                  r=rows[k];t=tokens[k[0]];v=existing[k] or insert(t,k,r,media[k])
+                  state=verify(t,k,r,v)
+                  out['private_verified']+=1
+                  out['rows'].append({'language':k[0],'kind':k[1],'private':True,'reused':bool(existing[k]),'processing':state if state in ('processing','succeeded','failed','terminated') else 'unknown'})
+                  print('MMT_STAGE_PROGRESS '+json.dumps(out),flush=True)
+          except HTTPError as e:
+              out['http_status']=e.code
+              try:
+                  reason=json.loads(e.read(16384)).get('error',{}).get('errors',[{}])[0].get('reason')
+                  if reason in ('quotaExceeded','dailyLimitExceeded','uploadLimitExceeded','forbidden','insufficientPermissions','rateLimitExceeded','userRateLimitExceeded'):out['api_reason']=reason
+              except Exception:pass
+          except ValueError as e:
+              out['reason']=str(e) if str(e) in ('repo_gate','manifest_gate','blob_metadata','blob_hash','commit_gate','tree_gate','part_size_gate','media_hash_gate','channel_gate','pagination_gate','duplicate_or_ambiguous','privacy_gate','id_gate','readback_gate','upload_failed') else 'invalid_data'
+          except Exception:out['reason']='unverified_stop_no_retry'
+          print('MMT_PRIVATE_STAGE_RESULT '+json.dumps(out),flush=True)
+          if out['private_verified']!=8:raise SystemExit(1)
+          PY
