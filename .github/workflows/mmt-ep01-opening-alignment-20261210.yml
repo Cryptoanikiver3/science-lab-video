@@ -1,0 +1,127 @@
+name: MMT EP01 opening alignment diagnostic
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-ep01-opening-alignment-20261210.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-ep01-opening-alignment
+  cancel-in-progress: false
+jobs:
+  stage:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - name: Install pinned FFmpeg binary package
+        run: python3 -m pip install --disable-pip-version-check --no-deps imageio-ffmpeg==0.6.0
+      - name: Search first 15 seconds for approved visual opening, with positive control
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,base64,re,tempfile,subprocess,math,shutil
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*args,**kw):return None
+          opener=build_opener(NoRedirect())
+          B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
+          R='690c4e5f606eccc12b946b4f30f8892df1a49e3c'
+          M='0b400afa99e93e2ab07f53b65a18e95cd39f6332'
+          ids={'ja':'UCinr8S7D1m0nYoUAnCxj13A','en':'UCCIFt0I1Qe_IQsYiYEdbq6Q','zh':'UC4l6zxQjxeaKNjY9hc7iQ4w','es':'UCimncleoYLdhHPcEa_OtkrQ'}
+          exp={
+            ('ja','main'):(26606091,'aa0acbfec12029aea98f5fef60cd9cfd1ee25f13ced5ad3b4e80c6d113602659'),
+            ('ja','short'):(1223155,'99e20b5f2ddf14423bd988c6dd208f7aef9df726d5152aa3839200a54aba6108'),
+            ('en','main'):(29486548,'f275e1c8403b2866fa4b0de6deb21406f949a21830c347980cad25bb74673fc7'),
+            ('en','short'):(668852,'9514bce2191b73ab67a947b8daedb1b6b84a235eb04c044e071e86282cdbbfb6'),
+            ('zh','main'):(20802087,'3176d69b17e646f3a4c362a8677773aea18f3d418a49f6fcd79aaad97cc681df'),
+            ('zh','short'):(726875,'687bfda41ecd5354077390c4dcab650a9f2f86d85f2f3b7e9691625167bd27f8'),
+            ('es','main'):(28093012,'fcfb8c990154a4e798a64e968b6aafeb6fca47fb18daffcfc66a097c3bdab521'),
+            ('es','short'):(612412,'da6c2639088f76ffa539e3dab70c998a5d545f5ee8162faba2cda21de5f48b90')}
+          out={'verified_media':0,'rows':[],'youtube_writes':0,'publish':False,'opening_sha_verified':False,'rights_final':False,'actual_listening':False}
+          def need(v,s):
+              if not v:raise ValueError(s)
+          def req(url,token=None,data=None,ctype=None,timeout=30):
+              h={'User-Agent':'SCIENCE-LAB-private-stage','Accept':'application/json'}
+              if token:h['Authorization']='Bearer '+token
+              if ctype:h['Content-Type']=ctype
+              with opener.open(Request(url,headers=h,data=data),timeout=timeout) as res:return json.load(res)
+          def gh(p):return req(B+p,os.environ['MEDIA_READER_TOKEN'])
+          def gitbytes(x):
+              b=base64.b64decode(''.join(x['content'].split()),validate=True)
+              need(x['encoding']=='base64' and len(b)==x['size'],'blob_metadata')
+              need(hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()==x['sha'],'blob_hash')
+              return b
+          try:
+              repo=gh('');need(repo['private'] is True and repo['full_name'].lower()=='cryptoanikiver3/science-lab-production','repo_gate')
+              mf=gh('/contents/manifest.json?ref='+M);need(mf['sha']=='da62908a446a4bb3e692a26578bf930afe6209ae','manifest_gate')
+              # Fetch as a Git blob to guarantee exact bytes.
+              raw=gitbytes(gh('/git/blobs/'+mf['sha']));m=json.loads(raw)
+              need(m['episode']=='MMT_EP01' and m['publish'] is False and len(m['files'])==8,'manifest_gate')
+              rows={(r['language'],r['kind']):r for r in m['files']}
+              need(set(rows)==set(exp),'manifest_gate')
+              for k,r in rows.items():
+                  need(r['publish'] is False and r['privacy_initial']=='private' and r['expected_channel_id']==ids[k[0]] and (r['size_bytes'],r['media_sha256'])==exp[k] and r['public_main_url'] is None,'manifest_gate')
+                  need(isinstance(r['title'],str) and 0<len(r['title'])<=100 and r['credit'] in r['description_draft'] and isinstance(r['tags'],list),'manifest_gate')
+              c=gh('/git/commits/'+R);need(c['sha']==R,'commit_gate')
+              tree=gh('/git/trees/'+c['tree']['sha']+'?recursive=1');need(tree['truncated'] is False,'tree_gate')
+              files={x['path']:x for x in tree['tree'] if x['type']=='blob'}
+              need(len(files)==40,'tree_gate')
+              media={}
+              for k,(size,digest) in exp.items():
+                  l,kind=k;count=(size+2999999)//3000000 if kind=='main' else 1
+                  pp=['parts/'+l+'-main/'+str(i).zfill(2)+'.bin' for i in range(count)] if kind=='main' else [rows[k]['media_file']]
+                  parts=[]
+                  for i,p in enumerate(pp):
+                      x=files[p];b=gitbytes(gh('/git/blobs/'+x['sha']))
+                      need(len(b)==(min(3000000,size-i*3000000) if kind=='main' else size),'part_size_gate');parts.append(b)
+                  b=b''.join(parts);need(len(b)==size and hashlib.sha256(b).hexdigest()==digest,'media_hash_gate');media[k]=b;out['verified_media']+=1
+              import imageio_ffmpeg
+              ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
+              need(os.path.isfile(ffmpeg),'ffmpeg_missing')
+              # Approved opening bytes are pinned independently from the final media.
+              opmeta=req('https://api.github.com/repos/Cryptoanikiver3/science-lab-video/contents/brand/SCIENCE_LAB_Opening_4p8s.mp4?ref=f72128346312a999f84c47ac8e09a4f246c303d7')
+              op=gitbytes(req('https://api.github.com/repos/Cryptoanikiver3/science-lab-video/git/blobs/'+opmeta['sha']))
+              need(len(op)==1551431 and hashlib.sha256(op).hexdigest()=='f6e7d516d79ced7d930550c064b76fd19567529740d922cced032b25fa888cdb','opening_sha')
+              out['opening_sha_verified']=True
+              def frames(path,seconds):
+                  p=subprocess.run([ffmpeg,'-nostdin','-hide_banner','-v','error','-xerror','-i',path,'-t',str(seconds),'-map','0:v:0','-vf','fps=5,scale=96:54:flags=area,format=gray','-an','-f','rawvideo','-pix_fmt','gray','-'],capture_output=True,timeout=90)
+                  need(p.returncode==0 and len(p.stdout)%5184==0,'decode')
+                  return [p.stdout[i:i+5184] for i in range(0,len(p.stdout),5184)]
+              import statistics
+              def compare(x,y):
+                  return statistics.mean(sum(abs(a-b) for a,b in zip(u,v))/5184 for u,v in zip(x,y))
+              def best_shift(ref,v):
+                  need(len(ref)==24 and len(v)>=24,'frame_count')
+                  scores=[(compare(ref,v[i:i+24]),i/5) for i in range(len(v)-23)]
+                  val,shift=min(scores)
+                  return {'best_mae':round(val,4),'offset_s':shift,'screen_match':val<=5}
+              with tempfile.TemporaryDirectory() as d:
+                  p=d+'/opening.mp4'
+                  with open(p,'wb') as f:f.write(op)
+                  ref=frames(p,4.8)
+                  need(len(ref)==24,'frame_count')
+                  positive=best_shift(ref,ref)
+                  need(positive['best_mae']==0 and positive['screen_match'],'positive_control')
+                  out['positive_control']=positive
+                  intro={}
+                  for k,b in media.items():
+                      q=d+'/candidate.mp4'
+                      with open(q,'wb') as f:f.write(b)
+                      v=frames(q,15)
+                      row={'language':k[0],'kind':k[1],'expected_opening':k[1]=='main','frames_compared':len(v),**best_shift(ref,v)}
+                      if k[1]=='main':intro[k[0]]=v[:24]
+                      out['rows'].append(row)
+                  out['cross_language_main_first_4p8s']=[{'a':a,'b':b,'mae':round(compare(intro[a],intro[b]),4)} for i,a in enumerate(sorted(intro)) for b in sorted(intro)[i+1:]]
+          except Exception as e:
+                          row['error_type']=type(e).__name__
+                      out['rows'].append(row)
+          except Exception as e:
+              out['error_type']=type(e).__name__
+              if isinstance(e,ValueError):out['gate']=str(e) if str(e) in ('ffmpeg_missing','decode','metrics','finite','pcm','repo_gate','manifest_gate','blob_metadata','blob_hash','commit_gate','tree_gate','part_size_gate','media_hash_gate') else 'other'
+          print('MMT_OPENING_ALIGNMENT '+json.dumps(out),flush=True)
+          if len(out['rows'])!=8 or not out['opening_sha_verified'] or any('error_type' in r for r in out['rows']):raise SystemExit(1)
+          PY
