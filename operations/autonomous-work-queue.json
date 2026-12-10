@@ -2686,11 +2686,19 @@
         "existing_reservations_unchanged": true
       },
       "episode_thumbnail_v1": {
-        "status": "in_production",
+        "status": "four_localized_main_covers_rendered_and_mobile_reviewed",
         "scope": "MMT-01-EP02 four standalone main thumbnails; existing social teaser not changed.",
         "owner": "もちもち",
         "policy": "rules.episode_thumbnail_v1",
-        "studio_applied": false
+        "studio_applied": false,
+        "reservations_changed": false,
+        "languages": [
+          "ja",
+          "en",
+          "zh",
+          "es"
+        ],
+        "next": "Once correct EP02 private video IDs exist, apply corresponding standalone cover in Studio after final claim/rights check; read back against IDs before release. No EP01 or teaser changes."
       }
     },
     {
