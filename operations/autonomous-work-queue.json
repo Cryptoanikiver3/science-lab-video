@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release-first. Owner reports audio good (2026-12-10); record owner feedback, preserve accepted audio, no repeated audio QA or synthesis absent specific defect. Exact per-media listening and device playback not inferred. Rights: trace cinematic.wav, actual fonts/figures, distinguish final video's direct reproduction from independent analysis of five pinned inputs. Add verified source credits to existing private metadata only via authorized route. Confirm actual quota and any remaining media-specific/device evidence. Preserve eight existing private media; publish only after all existing gates pass. Conditional target 2026-12-11 00:00 JST, earlier if all gates pass; no reservation or waiver. MMT one episode, no coin, zero extra cost. If blocked, attempt next independent MMT research/live work in same run; no reports-only success.",
+      "action": "Release first: latest private production audit supersedes old eight-upload checkpoint. Eight corrected/normalized technical candidates are persisted, but current YouTube inventory contains eight OLD private processed uploads (17:35 JST), zero candidate markers, zero scheduled/public. Original JA/ZH main exponent glyph defect; do not publish old set. Keep accepted narration and originals; no repeat optimization, duplicate upload or deletion. Verify corrected release set adoption, rights (SFX/font/data and credit), actual device/codec playback and actual project quota before controlled private migration; verify all eight candidate IDs, processing and metadata then publish in sync only if all gates pass. Current 00:00 JST is conditional, no reservation. If blocked, move to independent eligible research/live work. No coin, no second MMT episode, zero extra cost.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release-first. Owner reports audio good (2026-12-10); record owner feedback, preserve accepted audio, no repeated audio QA or synthesis absent specific defect. Exact per-media listening and device playback not inferred. Rights: trace cinematic.wav, actual fonts/figures, distinguish final video's direct reproduction from independent analysis of five pinned inputs. Add verified source credits to existing private metadata only via authorized route. Confirm actual quota and any remaining media-specific/device evidence. Preserve eight existing private media; publish only after all existing gates pass. Conditional target 2026-12-11 00:00 JST, earlier if all gates pass; no reservation or waiver. MMT one episode, no coin, zero extra cost. If blocked, attempt next independent MMT research/live work in same run; no reports-only success.",
+        "action": "Release first: latest private production audit supersedes old eight-upload checkpoint. Eight corrected/normalized technical candidates are persisted, but current YouTube inventory contains eight OLD private processed uploads (17:35 JST), zero candidate markers, zero scheduled/public. Original JA/ZH main exponent glyph defect; do not publish old set. Keep accepted narration and originals; no repeat optimization, duplicate upload or deletion. Verify corrected release set adoption, rights (SFX/font/data and credit), actual device/codec playback and actual project quota before controlled private migration; verify all eight candidate IDs, processing and metadata then publish in sync only if all gates pass. Current 00:00 JST is conditional, no reservation. If blocked, move to independent eligible research/live work. No coin, no second MMT episode, zero extra cost.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1171,6 +1171,49 @@
           "scope": "post-hoc aggregate metric comparison; no new raw data, no causal claim, no primary metric switching"
         },
         "next": "Locate exact production input receipts for 9s OP SFX and actual fonts/figures; if absent design a narrowly scoped rights-verified correction preserving approved narration, only with authorization and repeat required final gate. Continue distinct eligible research when blocked.",
+        "paid_operations": 0,
+        "publication_writes": 0,
+        "scheduled_execution_verified": false
+      },
+      "release_reconciliation_20261210_latest": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "source": "authorized read of private production audit and both pinned manifests; no private IDs copied into this public queue",
+        "observed_platform_jst": "2026-12-10T17:35:57+09:00",
+        "old_private_processed": 8,
+        "old_scheduled": 0,
+        "public_count": 0,
+        "candidate_youtube_matches": 0,
+        "candidate_technical_persisted": 8,
+        "manifest_comparison": {
+          "rows": 8,
+          "checks_per_row": 9,
+          "passed": 72,
+          "unique_candidate_hashes": 8,
+          "old_source_matches": 8,
+          "channel_matches": 8,
+          "new_hash_differs": 8,
+          "source_credit_drafts": 8,
+          "actual_metadata_write": false
+        },
+        "main_visual_asset_lineage_screened": 132,
+        "ja_zh_exponent_glyph_defect_original": true,
+        "ja_zh_repaired_candidates_saved": true,
+        "opening_9s_identity_verified": true,
+        "actual_sfx_font_rights_final": false,
+        "owner_audio_positive": true,
+        "latest_candidates_individual_listening": false,
+        "actual_device_playback": false,
+        "quota_project_identifier_unavailable": true,
+        "actual_quota_verified": false,
+        "alternative_vidiq": {
+          "authenticated": true,
+          "connected_channels": 0,
+          "credits_used": 0,
+          "existing_video_update_not_established": true
+        },
+        "decision": "Do not publish older uploaded versions with known JA/ZH glyph issue. Preserve originals and accepted narration; no duplicate or replacement upload while gates or version adoption unresolved. Determine exact corrected release set, verify rights, actual device playback and project quota before controlled private migration, reconcile eight new IDs/processing/credits before synchronized release. No additional audio optimization unless specific defect. No gate waiver; zero cost.",
+        "public_verified_now": false,
         "paid_operations": 0,
         "publication_writes": 0,
         "scheduled_execution_verified": false
