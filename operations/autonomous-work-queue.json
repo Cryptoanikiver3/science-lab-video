@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Existing limited GitHub media-reader authorization succeeded; no new Drive OAuth required. All 4 Shorts and 36 main-video parts stored in isolated private media branch, pinned commit verified by tree and byte counts. Read-only remote full SHA256 verification run 48449332169 already in progress; inspect its actual outcome, do not duplicate. No media or credentials exposed publicly. If 8/8 pass, proceed to remaining actual listening/asset rights/quota and safe private staging; do not publish until gates pass. Keep existing Metricool drafts, no duplicate uploads, no budget change or coin work.",
+      "action": "All eight exact final review media remotely retrieved from pinned private branch and independently SHA256 verified in run48449332169/job148821161905, 40 blobs, 108219032 bytes, private repo verified, zero YouTube writes. Transfer blocker resolved. Existing GitHub token only, no new Drive authorization. Next actual listening/lexical QA, nonvoice asset rights and actual API quota; then implement/verify private-only idempotent staging and fixed channels, read back processing, publish four languages simultaneously only after all required gates. No duplicate media transfer or synthesis; no public repository media, credentials or private ledger; no paid work, no coin; preserve existing two Metricool drafts.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Existing limited GitHub media-reader authorization succeeded; no new Drive OAuth required. All 4 Shorts and 36 main-video parts stored in isolated private media branch, pinned commit verified by tree and byte counts. Read-only remote full SHA256 verification run 48449332169 already in progress; inspect its actual outcome, do not duplicate. No media or credentials exposed publicly. If 8/8 pass, proceed to remaining actual listening/asset rights/quota and safe private staging; do not publish until gates pass. Keep existing Metricool drafts, no duplicate uploads, no budget change or coin work.",
+        "action": "All eight exact final review media remotely retrieved from pinned private branch and independently SHA256 verified in run48449332169/job148821161905, 40 blobs, 108219032 bytes, private repo verified, zero YouTube writes. Transfer blocker resolved. Existing GitHub token only, no new Drive authorization. Next actual listening/lexical QA, nonvoice asset rights and actual API quota; then implement/verify private-only idempotent staging and fixed channels, read back processing, publish four languages simultaneously only after all required gates. No duplicate media transfer or synthesis; no public repository media, credentials or private ledger; no paid work, no coin; preserve existing two Metricool drafts.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1306,7 +1306,7 @@
           "rights_final": false,
           "actual_listening": false,
           "quota_remaining": null,
-          "private_media_handoff_verified": false,
+          "private_media_handoff_verified": true,
           "private_upload_verified": false,
           "public_release_verified": false
         },
@@ -1319,7 +1319,7 @@
           "language_packages_verified": 4,
           "private_owner_only": true,
           "combined_zip_upload_failed_size": true,
-          "auth_uploader_handoff_verified": false,
+          "auth_uploader_handoff_verified": true,
           "actual_listening": false,
           "rights_final": false,
           "actual_api_quota_remaining": null,
@@ -1353,8 +1353,13 @@
           "main_bytes_match_metadata": 4,
           "remote_verify_run": 48449332169,
           "remote_verify_job": 148821161905,
-          "remote_verify_status": "in_progress",
-          "publish": false
+          "remote_verify_status": "success",
+          "publish": false,
+          "remote_verified_count": 8,
+          "blobs_verified": 40,
+          "bytes_verified": 108219032,
+          "verified_jst": "2026-12-10T10:33:32+09:00",
+          "youtube_writes": 0
         }
       },
       "story_registry": {
