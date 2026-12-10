@@ -565,6 +565,147 @@
         "dedup": "Episode, version, platform, format, language and release phase, with actual post ID/time and public URL when available.",
         "planned_not_posted": true
       }
+    },
+    "ontime_release_v1": {
+      "version": "1.0",
+      "owner_status": "owner instructed and recorded; production deadlines conditional on proposed release slots, not reservations",
+      "scope": "EP02 onward, prioritize market local 19:00–21:00 as a hypothesis, evaluate same-age analytics, preserve earliest shared readiness before first launch",
+      "lead_times_hours": {
+        "production_complete": 48,
+        "quality_rights_audio": 24,
+        "studio_upload_process_schedule_readback": 12,
+        "final_check": 1
+      },
+      "permissions": "YouTube Studio native scheduling takes precedence; identify language channel and actual video IDs; upload private, process, set future times and re-open exact rows; verify actual public and playable outside signed-in Studio. No publication from a draft or planned time; no advance SNS activation.",
+      "target": {
+        "absolute_release_error_minutes": 5,
+        "verified_public_to_sns_minutes": 5,
+        "also_measure": "scheduled-to-first-observation, provider request-to-actual-send, main/Short actual times individually, and unknowns as null"
+      },
+      "social": "X plus eligible Instagram Stories in each language after access and playback of both; Instagram feed combined after all four, reels distinct by region; first eligible invocation, dedup; no new charges.",
+      "current_limits": {
+        "hourly_task": "Reuse current flexible task; no new/duplicated scheduled task; next eligible run can be late, so five minutes is an objective and not an SLA.",
+        "free_preflight": "Confirmed previous EP01 actual Buffer X send and actual Metricool Story. Prepare cleared assets and copy before release, then trigger X shareNow and a permissible free Story publishing route immediately in the same execution after public/playback confirmation; measure actual provider receipt, not acceptance alone. Use authorized always-working profile link when available (Metricool docs indicate interactive link stickers are manual). No fake or test public post.",
+        "event_candidate": "Official YouTube WebSub exists for feed update events; it requires a subscriber endpoint, a live test of scheduled private-to-public delivery and independent verification; not connected or validated for this setup. No paid server or separate task. Continue reviewed free alternatives only.",
+        "verify_docs": [
+          "https://support.google.com/youtube/answer/1270709?hl=ja",
+          "https://developers.google.com/youtube/data/guides/push_notifications",
+          "https://help.metricool.com/schedule-and-post-on-instagram-6b6q5"
+        ]
+      },
+      "no_resume_before_gate": "Preserve actual X/IG primary teaser schedules; each slot remains within 48–72h from later verified actual teaser post. If critical milestone at risk, calculate achievable dates before reservation, log cause/remedy and alert only material changes. Hold affected unverified steps and continue independent eligible ones. Never set prior times. Existing 0-cost limit, no routine owner actions. Save and read back evidence for mutual audit.",
+      "ep02": {
+        "status": "conditional; teaser schedules read back, actual send unverified; YouTube unscheduled; final masters not verified",
+        "earliest_shared_milestones_jst": {
+          "production_complete": "2026-12-11 20:00",
+          "quality_rights_audio_pass": "2026-12-12 20:00",
+          "studio_upload_processing_and_schedule_verified": "2026-12-13 08:00",
+          "final_review": "2026-12-13 19:00"
+        },
+        "rows": [
+          {
+            "language": "ja",
+            "iana_market": "Asia/Tokyo",
+            "planned_local": "2026-12-13 20:00",
+            "planned_jst": "2026-12-13 20:00",
+            "planned_utc": "2026-12-13T11:00:00Z",
+            "milestones_jst": {
+              "production_complete": "2026-12-11 20:00",
+              "quality_rights_audio_pass": "2026-12-12 20:00",
+              "studio_upload_processing_and_schedule_verified": "2026-12-13 08:00",
+              "final_review": "2026-12-13 19:00"
+            },
+            "studio": {
+              "scheduled_main": null,
+              "scheduled_short": null,
+              "processed_main": null,
+              "processed_short": null
+            },
+            "actual_public_at": null,
+            "first_verified_playable_at": null,
+            "actual_x_post_at": null,
+            "actual_story_post_at": null,
+            "delay_cause": null,
+            "corrective_action": null
+          },
+          {
+            "language": "zh",
+            "iana_market": "Asia/Taipei",
+            "planned_local": "2026-12-13 20:00",
+            "planned_jst": "2026-12-13 21:00",
+            "planned_utc": "2026-12-13T12:00:00Z",
+            "milestones_jst": {
+              "production_complete": "2026-12-11 21:00",
+              "quality_rights_audio_pass": "2026-12-12 21:00",
+              "studio_upload_processing_and_schedule_verified": "2026-12-13 09:00",
+              "final_review": "2026-12-13 20:00"
+            },
+            "studio": {
+              "scheduled_main": null,
+              "scheduled_short": null,
+              "processed_main": null,
+              "processed_short": null
+            },
+            "actual_public_at": null,
+            "first_verified_playable_at": null,
+            "actual_x_post_at": null,
+            "actual_story_post_at": null,
+            "delay_cause": null,
+            "corrective_action": null
+          },
+          {
+            "language": "es",
+            "iana_market": "Europe/Madrid",
+            "planned_local": "2026-12-13 20:00",
+            "planned_jst": "2026-12-14 04:00",
+            "planned_utc": "2026-12-13T19:00:00Z",
+            "milestones_jst": {
+              "production_complete": "2026-12-12 04:00",
+              "quality_rights_audio_pass": "2026-12-13 04:00",
+              "studio_upload_processing_and_schedule_verified": "2026-12-13 16:00",
+              "final_review": "2026-12-14 03:00"
+            },
+            "studio": {
+              "scheduled_main": null,
+              "scheduled_short": null,
+              "processed_main": null,
+              "processed_short": null
+            },
+            "actual_public_at": null,
+            "first_verified_playable_at": null,
+            "actual_x_post_at": null,
+            "actual_story_post_at": null,
+            "delay_cause": null,
+            "corrective_action": null
+          },
+          {
+            "language": "en",
+            "iana_market": "America/New_York",
+            "planned_local": "2026-12-13 19:00",
+            "planned_jst": "2026-12-14 09:00",
+            "planned_utc": "2026-12-14T00:00:00Z",
+            "milestones_jst": {
+              "production_complete": "2026-12-12 09:00",
+              "quality_rights_audio_pass": "2026-12-13 09:00",
+              "studio_upload_processing_and_schedule_verified": "2026-12-13 21:00",
+              "final_review": "2026-12-14 08:00"
+            },
+            "studio": {
+              "scheduled_main": null,
+              "scheduled_short": null,
+              "processed_main": null,
+              "processed_short": null
+            },
+            "actual_public_at": null,
+            "first_verified_playable_at": null,
+            "actual_x_post_at": null,
+            "actual_story_post_at": null,
+            "delay_cause": null,
+            "corrective_action": null
+          }
+        ]
+      },
+      "additional_jpy": 0
     }
   },
   "items": [
@@ -3080,7 +3221,8 @@
         },
         "published": false,
         "extra_jpy": 0
-      }
+      },
+      "ontime_release_ref": "rules.ontime_release_v1.ep02"
     },
     {
       "id": "OPEN-RESEARCH-SITE",
