@@ -241,6 +241,28 @@
       "target": "Dec 11 X/Instagram teaser, Dec 12 fallback; Dec 13–14 YouTube conditional on actual later teaser +48–72h and release gates; no promised date or unverified public status",
       "status": "Policy saved; Mochimochi acceptance, actual runtime enforcement and results unverified",
       "cost_additional": 0
+    },
+    "retired_projects": {
+      "effective_jst": "2026-12-11",
+      "projects": [
+        "Numbers 3",
+        "Numbers 4",
+        "Loto 7"
+      ],
+      "status": "permanently discontinued by owner direction",
+      "prohibited": [
+        "research",
+        "prediction",
+        "collection",
+        "monitoring",
+        "model training",
+        "scheduled runs",
+        "recreation",
+        "publishing"
+      ],
+      "cleanup": "Remove dedicated data and jobs only after identity/dependency verification. Protect SCIENCE LAB and unrelated shared assets. Use authorized deletion controls only; do not restore, recreate or back up retired research unless owner expressly changes direction. Report actual deletion and measured storage separately.",
+      "owner_approval": "explicit owner direction to discontinue and delete research across apps",
+      "cost_additional": 0
     }
   },
   "items": [
