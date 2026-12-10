@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed.",
+      "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed. Latest-only guard and eight exact candidate description markers are saved/read back; full current-revision predelete retest and authorized executor wiring pending. Do not repeat unchanged quota probe; resolve project ID/usage using authorized evidence.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed.",
+        "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed. Latest-only guard and eight exact candidate description markers are saved/read back; full current-revision predelete retest and authorized executor wiring pending. Do not repeat unchanged quota probe; resolve project ID/usage using authorized evidence.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1233,6 +1233,28 @@
         "actual_uploads": 0,
         "actual_publications": 0,
         "paid_operations": 0
+      },
+      "latest_only_guard": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "guard_path": "operations/mmt-latest-only-migration-guard-v1.mjs",
+        "initial_commit": "9f935a1337d0464a388978b87a2e78ae13bd676d",
+        "current_commit": "aa6dd47e116cb01ae9bcc46bbe1c6a659d454306",
+        "blob": "10c158c778f82fa8d2a9950f0924cb4ea5f3d02f",
+        "readback_exact": true,
+        "initial_synthetic_tests": 21,
+        "revision_postdelete_fixture_tests": 4,
+        "revision_first_stage_full_retest_pending": true,
+        "actual_manifest_marker_compatibility_rows": 8,
+        "private_candidate_description_marker_drafts": 8,
+        "private_manifest_readback": true,
+        "actual_youtube_metadata_writes": 0,
+        "actual_uploads": 0,
+        "actual_deletes": 0,
+        "actual_publications": 0,
+        "paid_operations": 0,
+        "production_wiring_verified": false,
+        "remaining": "Integrate pure verifier in authorized executor and test latest revision end-to-end with complete read-only inventory. Check actual candidate markers and channel/ID/processing/attribution, rights, playback and actual quota; never infer gate status. Do not execute deletes from synthetic fixture or on incomplete inventory. Candidate description exact markers are draft only. Existing workflow's project ID unavailable; no repeated unchanged probe. Production provenance search recovered prior approval/asset hash but not exact SFX generator."
       }
     },
     {
