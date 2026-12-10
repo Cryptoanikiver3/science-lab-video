@@ -1,0 +1,102 @@
+{
+  "schema": 1,
+  "episode": "MMT-01-EP02",
+  "date_jst": "2026-12-11",
+  "trigger": "manual_new_chat_handoff",
+  "scope": "New primary-source catalogue and comparative evidence audit; no new empirical fit or asset clearance",
+  "sources": [
+    {
+      "doi": "10.1257/mac.20170131",
+      "version": "2018 final journal article",
+      "url": "https://www.aeaweb.org/articles?id=10.1257/mac.20170131",
+      "checked": "publisher abstract and replication link",
+      "result": {
+        "impact_multiplier_ZLB": 1.5,
+        "impact_multiplier_other": 0.6
+      },
+      "estimand": "on-impact output response per government spending shock; Japan; not taxes or transfers",
+      "full_text_access": "publisher requires membership/institution/purchase; no purchase"
+    },
+    {
+      "doi": "10.1086/696277",
+      "version": "2018 final journal article",
+      "url": "https://www.journals.uchicago.edu/doi/abs/10.1086/696277",
+      "checked": "publisher abstract",
+      "result": "US historical quarterly data; multipliers below one irrespective of slack in reported estimates; ZLB results mixed with some specifications up to 1.5",
+      "estimand": "US historical state-dependent spending multipliers; do not equate horizons or definitions with Japanese impact estimates",
+      "full_text_verified": false
+    },
+    {
+      "doi": "10.3386/w19911",
+      "version": "2014 working paper",
+      "url": "https://www.nber.org/papers/w19911",
+      "checked": "NBER indexed abstract only; direct page unavailable in this invocation",
+      "result": "More recent Japanese observations give less stable estimates and weaker support for recession effectiveness; dating recessions is difficult",
+      "estimand": "government purchases, business-cycle dependence; distinct from interest-rate regime",
+      "full_text_verified": false
+    },
+    {
+      "doi": "10.3386/w29531",
+      "version": "2021 working paper",
+      "url": "https://www.nber.org/papers/w29531",
+      "checked": "NBER indexed abstract only",
+      "result": "US regional spending response stronger during peak pandemic recession only in cities without strong stay-at-home orders",
+      "estimand": "regional response in a specific pandemic setting; not national fiscal multiplier or general supply elasticity",
+      "full_text_verified": false
+    }
+  ],
+  "replication": {
+    "doi": "10.3886/E114155V1",
+    "version": "V1, 2019-10-12",
+    "url": "https://www.openicpsr.org/openicpsr/project/114155/version/V1/view",
+    "publisher_link_verified": true,
+    "data_folder_url": "https://www.openicpsr.org/openicpsr/project/114155/version/V1/view?path=/openicpsr/114155/fcr:versions/V1/data/Data&type=folder",
+    "data_files_observed": [
+      "Interest_rate_all.xlsx",
+      "JCER_short_term_forecast_ver2-newCPI.xlsx",
+      "Japan_data.xlsx",
+      "Japan_recession_oecd_fred.xlsx",
+      "haver.xlsx",
+      "japan_correctCPI.csv",
+      "jorda.dta"
+    ],
+    "code_folder_url": "https://www.openicpsr.org/openicpsr/project/114155/version/V1/view?path=/openicpsr/114155/fcr:versions/V1/data/Do_files&type=folder",
+    "code_files_observed": [
+      "Extracted_shocks.do",
+      "Output_Multipliers.do",
+      "Output_Multipliers_AR.do",
+      "Output_Multipliers_NoForecast.do",
+      "Output_Multipliers_Appendix.do"
+    ],
+    "readme_observed": "Read_me.pdf",
+    "license_observed": "LICENSE.txt",
+    "license_bytes_retrieved": false,
+    "license_download_result": "terms/download page inaccessible through web retrieval",
+    "raw_data_retrieved": false,
+    "code_executed": false,
+    "redistribution_authorized": false,
+    "third_party_review": "ICPSR distributes depositor materials without checking or processing them; catalogue presence is not reproduction proof"
+  },
+  "research_decision": {
+    "new_hypotheses_candidates": [
+      "interest-rate regime modifies spending response",
+      "slack modifies spending response independently of rate regime",
+      "supply constraints attenuate output response and may alter price response",
+      "different shock construction, horizons and inference can explain apparent differences"
+    ],
+    "null": "No state interaction under a specified common estimand; define in EP03 before analysis",
+    "no_pooled_estimates": true,
+    "no_structural_parameter_adopted": true,
+    "production_insert": {
+      "ja": "日本の研究では低金利期に大きな効果が報告されています。一方、米国の歴史データでは景気の余力によらず乗数が1未満で、ゼロ金利期の結果は一様ではありません。国や推定方法が違うため、単純な優劣比較はできません。",
+      "en": "Japanese evidence reports a larger impact response near zero rates. US historical evidence finds multipliers below one across slack states, with mixed results near zero rates. Different countries and estimands prevent a direct ranking.",
+      "zh": "日本研究报告接近零利率时的即时反应较大。美国历史数据研究在不同经济闲置程度下估计的乘数均低于一，而零利率时期的结果并不一致。国家与估计对象不同，不能直接排名。",
+      "es": "Un estudio de Japón estima una respuesta inicial mayor cerca de tipos cero. La evidencia histórica de Estados Unidos encuentra multiplicadores inferiores a uno en distintos estados de holgura y resultados mixtos cerca de tipos cero. No son estimaciones directamente comparables."
+    },
+    "visual": "Original comparison cards for country, regime, estimand and uncertainty; no shared numerical axis or publisher graphics. Cite each DOI."
+  },
+  "next": "Obtain license/readme and exact data/code via lawful no-cost download; check source-specific redistribution rights, hash actual bytes, translate Stata steps to free runtime with independent checks only after inspecting original code. No reuse or production rendering before actual asset rights gate.",
+  "actual_render": false,
+  "actual_publication": false,
+  "paid_operations": 0
+}
