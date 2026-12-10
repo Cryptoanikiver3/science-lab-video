@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "All eight final MMT EP01 videos already generated, uploaded privately and processed; verify existing final encoded-audio audit run 48456815208/job 148846885893 first, capture actual per-file true peak/LUFS/PCM saturation/hash results. No duplicate uploads, synthesis, transfer or repeated completed processing checks. Next resolve OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback and quota gates; if blocked, advance independent eligible MMT research/live in same invocation. Do not publish before all existing gates pass. Zero extra cost, coin termination and 4-language coordinated release remain.",
+      "action": "Final encoded MP4 hashes and audio metrics verified 8/8 via run48456983171/job148847455320; no repeat. Quiet integrated audio -25.2 to -26.5 LUFS, no saturation; not perceptual approval. Next obtain actual OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback; verify quota before release. If blocked advance independent eligible MMT research/live in same invocation. No duplicate uploads or synthesis, no paid operations, no publication before all existing gates pass.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -763,8 +763,8 @@
         "paid_operations": 0
       },
       "publication_acceleration": {
-        "status": "eight_final_videos_private_processed_verified",
-        "action": "All eight final MMT EP01 videos already generated, uploaded privately and processed; verify existing final encoded-audio audit run 48456815208/job 148846885893 first, capture actual per-file true peak/LUFS/PCM saturation/hash results. No duplicate uploads, synthesis, transfer or repeated completed processing checks. Next resolve OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback and quota gates; if blocked, advance independent eligible MMT research/live in same invocation. Do not publish before all existing gates pass. Zero extra cost, coin termination and 4-language coordinated release remain.",
+        "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
+        "action": "Final encoded MP4 hashes and audio metrics verified 8/8 via run48456983171/job148847455320; no repeat. Quiet integrated audio -25.2 to -26.5 LUFS, no saturation; not perceptual approval. Next obtain actual OP/SFX/figure/font/data provenance and genuine listening/pronunciation/device playback; verify quota before release. If blocked advance independent eligible MMT research/live in same invocation. No duplicate uploads or synthesis, no paid operations, no publication before all existing gates pass.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1481,6 +1481,78 @@
           "actual_device_playback": false,
           "actual_quota_verified": false,
           "publish": false
+        },
+        "final_encoded_audio_audit": {
+          "run": 48456983171,
+          "job": 148847455320,
+          "completed_jst": "2026-12-10T11:31:23+09:00",
+          "conclusion": "success",
+          "verified_media": 8,
+          "decoded": 8,
+          "pcm_saturation_samples": 0,
+          "true_peak_range_dbtp": [
+            -6.6,
+            -1.6
+          ],
+          "integrated_lufs_range": [
+            -26.5,
+            -25.2
+          ],
+          "rows": [
+            [
+              "ja",
+              "main",
+              -2.1,
+              -25.2
+            ],
+            [
+              "ja",
+              "short",
+              -3.8,
+              -25.3
+            ],
+            [
+              "en",
+              "main",
+              -1.6,
+              -25.7
+            ],
+            [
+              "en",
+              "short",
+              -4.2,
+              -25.8
+            ],
+            [
+              "zh",
+              "main",
+              -6,
+              -25.8
+            ],
+            [
+              "zh",
+              "short",
+              -6.6,
+              -25.7
+            ],
+            [
+              "es",
+              "main",
+              -3.1,
+              -26.5
+            ],
+            [
+              "es",
+              "short",
+              -3.9,
+              -26.5
+            ]
+          ],
+          "previous_failure": "ffmpeg_missing",
+          "actual_listening": false,
+          "rights_final": false,
+          "publication_writes": 0,
+          "publish": false
         }
       },
       "story_registry": {
@@ -1706,7 +1778,7 @@
   "current_reconciliation": {
     "date_jst": "2026-12-10",
     "trigger": "manual",
-    "scope": "Current MMT video production and private processing reconciled; old checkpoints retained as history, latest_verified_checkpoint controls operational decisions. Final encoded audio audit started; no listening, rights or publication approval.",
+    "scope": "Final encoded audio verification complete; no listening, rights or publication approval.",
     "old_queue_blob": "e2a2cea6001a74c10a8521668785bb8fcac19abb",
     "old_deadline_superseded": true,
     "old_female_repair_retired": true,
@@ -1731,6 +1803,78 @@
       "rights_final": false,
       "actual_device_playback": false,
       "actual_quota_verified": false,
+      "publish": false
+    },
+    "final_encoded_audio_audit": {
+      "run": 48456983171,
+      "job": 148847455320,
+      "completed_jst": "2026-12-10T11:31:23+09:00",
+      "conclusion": "success",
+      "verified_media": 8,
+      "decoded": 8,
+      "pcm_saturation_samples": 0,
+      "true_peak_range_dbtp": [
+        -6.6,
+        -1.6
+      ],
+      "integrated_lufs_range": [
+        -26.5,
+        -25.2
+      ],
+      "rows": [
+        [
+          "ja",
+          "main",
+          -2.1,
+          -25.2
+        ],
+        [
+          "ja",
+          "short",
+          -3.8,
+          -25.3
+        ],
+        [
+          "en",
+          "main",
+          -1.6,
+          -25.7
+        ],
+        [
+          "en",
+          "short",
+          -4.2,
+          -25.8
+        ],
+        [
+          "zh",
+          "main",
+          -6,
+          -25.8
+        ],
+        [
+          "zh",
+          "short",
+          -6.6,
+          -25.7
+        ],
+        [
+          "es",
+          "main",
+          -3.1,
+          -26.5
+        ],
+        [
+          "es",
+          "short",
+          -3.9,
+          -26.5
+        ]
+      ],
+      "previous_failure": "ffmpeg_missing",
+      "actual_listening": false,
+      "rights_final": false,
+      "publication_writes": 0,
       "publish": false
     }
   }
