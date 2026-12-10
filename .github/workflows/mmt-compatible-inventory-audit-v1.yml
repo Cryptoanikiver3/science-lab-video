@@ -1,0 +1,99 @@
+name: MMT compatible candidate inventory integration (read only)
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-compatible-inventory-audit-v1.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-compatible-inventory-audit-v1
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video' && github.event.repository.private == false
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    steps:
+      - name: Fetch pinned private manifest and planner; classify complete authorized inventory
+        env:
+          MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          python3 - <<'PY'
+          import os,json,hashlib,base64,re,tempfile,subprocess
+          from pathlib import Path
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*a,**k):return None
+          op=build_opener(NoRedirect())
+          B='https://api.github.com/repos/Cryptoanikiver3/science-lab-production'
+          Y='https://youtube.googleapis.com/youtube/v3/'
+          result={'channels':0,'inventory_complete':False,'old_matches':0,'latest_matches':0,'other_count':0,'planner_executed':False,'eligible':False,'youtube_writes':0,'publish':False,'paid_operations':0}
+          def need(x): 
+              if not x:raise ValueError('validation_failed')
+          def get(url,token=None,form=None):
+              h={'Accept':'application/json','User-Agent':'SCIENCE-LAB-read-only-inventory'}
+              if token:h['Authorization']='Bearer '+token
+              if form is not None:h['Content-Type']='application/x-www-form-urlencoded'
+              with op.open(Request(url,headers=h,data=urlencode(form).encode() if form is not None else None),timeout=25) as r:return json.load(r)
+          def gh(p):return get(B+p,os.environ['MEDIA_READER_TOKEN'])
+          def blob(path,commit,expected):
+              x=gh('/contents/'+path+'?ref='+commit)
+              need(x['sha']==expected)
+              a=gh('/git/blobs/'+expected)
+              b=base64.b64decode(''.join(a['content'].split()),validate=True)
+              need(a['encoding']=='base64' and len(b)==a['size'] and hashlib.sha1(('blob '+str(len(b))+'\0').encode()+b).hexdigest()==expected)
+              return b
+          def yt(t,p,**q):return get(Y+p+'?'+urlencode(q),t)
+          def pages(t,p,**q):
+              seen=set();out=[]
+              for _ in range(100):
+                  a=yt(t,p,**q);out.extend(a['items']);n=a.get('nextPageToken')
+                  if not n:return out
+                  need(n not in seen);seen.add(n);q['pageToken']=n
+              raise ValueError('pagination_limit')
+          def exact(v,m):return v['description'].splitlines().count(m)==1
+          try:
+              repo=gh('');need(repo['private'] is True and repo['full_name'].lower()=='cryptoanikiver3/science-lab-production')
+              manifest=blob('release/mmt-ep01-iphone-compatible-candidates-20261210.json','225e352606a12c84b8793989ec3b6e3b4c91fb49','a58761fa7dceab630e12261c77a61f11dc62bfb1')
+              planner=blob('release/plan-ep01-compatible-private-stage-v1.mjs','a75459409a245ca2086b980efb51bc476a266b4a','ecc96cb419022fc7074199c128853659d6ffd1bb')
+              m=json.loads(manifest);need(len(m['files'])==8 and m['publish'] is False and m['new_upload_allowed'] is False)
+              envs={'ja':'YOUTUBE_OAUTH_JSON','en':'YOUTUBE_OAUTH_EN_JSON','zh':'YOUTUBE_OAUTH_ZH_JSON','es':'YOUTUBE_OAUTH_ES_JSON'}
+              inv={'complete':False,'verifiedChannels':[],'videos':[]}
+              for lang,env in envs.items():
+                  cs={r['expected_channel_id'] for r in m['files'] if r['language']==lang};need(len(cs)==1);c=cs.pop()
+                  a=json.loads(os.environ[env])
+                  t=get('https://oauth2.googleapis.com/token',form={k:a[k] for k in ('client_id','client_secret','refresh_token')}|{'grant_type':'refresh_token'})['access_token']
+                  ch=pages(t,'channels',part='id,contentDetails',mine='true',maxResults=50);need([x['id'] for x in ch]==[c])
+                  items=pages(t,'playlistItems',part='contentDetails',playlistId=ch[0]['contentDetails']['relatedPlaylists']['uploads'],maxResults=50)
+                  ids=[x['contentDetails']['videoId'] for x in items];need(len(set(ids))==len(ids))
+                  for start in range(0,len(ids),50):
+                      batch=ids[start:start+50]
+                      vs=yt(t,'videos',part='snippet,status,processingDetails',id=','.join(batch))['items']
+                      need(set(x['id'] for x in vs)==set(batch) and len(vs)==len(batch))
+                      for x in vs:
+                          z=x['snippet'];s=x['status'];need(z['channelId']==c)
+                          inv['videos'].append({'id':x['id'],'channelId':c,'title':z['title'],'description':z.get('description',''),'privacy':s['privacyStatus'],'scheduled':bool(s.get('publishAt')),'upload':s.get('uploadStatus'),'processing':x.get('processingDetails',{}).get('processingStatus')})
+                  inv['verifiedChannels'].append(c);result['channels']+=1
+              need(len(set(v['id'] for v in inv['videos']))==len(inv['videos']))
+              inv['complete']=True;result['inventory_complete']=True
+              result['old_matches']=sum(exact(v,r['old_marker']) for v in inv['videos'] for r in m['files'])
+              result['latest_matches']=sum(exact(v,r['candidate_marker']) for v in inv['videos'] for r in m['files'])
+              result['other_count']=sum(not any(exact(v,r['old_marker']) or exact(v,r['candidate_marker']) for r in m['files']) for v in inv['videos'])
+              with tempfile.TemporaryDirectory() as d:
+                  p=Path(d);(p/'planner.mjs').write_bytes(planner)
+                  (p/'input.json').write_text(json.dumps({'m':m,'inventory':inv}),encoding='utf-8')
+                  (p/'run.mjs').write_text("import {readFileSync} from 'node:fs';import {planPrivateStage} from './planner.mjs';const x=JSON.parse(readFileSync(new URL('./input.json',import.meta.url),'utf8'));const p=planPrivateStage(x.m,x.inventory,{});console.log(JSON.stringify({eligible:p.eligible,reason:p.reason,inventoryClassified:p.inventoryClassified===true,blocked:p.blocked??[],writes:p.writes}));",encoding='utf-8')
+                  r=subprocess.run(['node',str(p/'run.mjs')],capture_output=True,check=True,timeout=20)
+                  p=json.loads(r.stdout);need(p['eligible'] is False and p['writes']==0)
+                  result.update(planner_executed=True,eligible=p['eligible'],reason=p['reason'],inventory_classified=p['inventoryClassified'],blocked=p['blocked'])
+          except HTTPError as e:result.update(http_status=e.code,reason='http_error')
+          except Exception:result.update(reason='bounded_audit_failed')
+          print('MMT_COMPATIBLE_INVENTORY '+json.dumps(result),flush=True)
+          if not result['inventory_complete'] or not result['planner_executed']:raise SystemExit(1)
+          PY
