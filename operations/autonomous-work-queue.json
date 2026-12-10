@@ -2999,6 +2999,19 @@
         },
         "verified_jst": "2026-12-11T08:44:41+09:00",
         "additional_jpy": 0
+      },
+      "chapter01_recap_20261211": {
+        "stage": "4 technical-QA chapter workprints, not whole episode",
+        "supersedes_for_final_assembly": "chapter01_opening_title_20261211; do not duplicate the opener, title or recap",
+        "layout": "Question, approved opening, title, EP01 recap (46–50 seconds), then Chapter 01 continuation",
+        "recorded_at_jst": "2026-12-11T08:48:21+09:00",
+        "evidence": {
+          "path": "audit/mmt-ep02-chapter01-recap-20261211.json",
+          "commit": "f65c31f1f19478f2125932f18c8036da93d74f68",
+          "readback_exact": true
+        },
+        "published": false,
+        "extra_jpy": 0
       }
     },
     {
