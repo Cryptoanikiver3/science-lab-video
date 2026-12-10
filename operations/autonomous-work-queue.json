@@ -187,6 +187,60 @@
         "blob": "115b1d19cc006980f86e536973fda4a938a47911"
       },
       "production_wiring_verified": false
+    },
+    "preventive_parallel_release_v1": {
+      "version": "1.0",
+      "effective_jst": "2026-12-11",
+      "scope": "EP02 and subsequent authorized SCIENCE LAB episodes; EP01 remains highest publication priority",
+      "mode": "Parallel preventive preflight; no relaxation of rights, security, quality or zero additional cost",
+      "owners": {
+        "GPT": [
+          "Freeze actual research claims and source credits, exact asset and license inventory, validated script and localized storyboard before rendering",
+          "Resolve concrete rights issues before synthesis and rendering; use only verified permitted assets",
+          "Produce short localized pilots, evaluate actual audio and visuals, then final eight files; hash and deliver exact private media and metadata",
+          "Independently verify final publication URLs and evidence"
+        ],
+        "Mochimochi": [
+          "At episode start verify authorized Studio access and channel identities, free capacity and transfer path; avoid duplicate changes with shared queue",
+          "Prepare X and Instagram teaser assets and schedules independently of final video rendering when rights and evidence permit",
+          "Verify actual teaser delivery times, reserve intended synchronized release window conditionally, prepare private upload and platform checks",
+          "Register exact approved media, verify processing, synchronize and verify public release, then issue SNS follow-up"
+        ]
+      },
+      "checkpoints": [
+        {
+          "stage": "start",
+          "require": "Rights inventory, research sources, channel access, permitted transfer, capacity and distribution route checked in parallel; record unresolved evidence before committing full production."
+        },
+        {
+          "stage": "pilot",
+          "require": "Four localized pilots, actual timing and technical review, independent listening and visual review; owner iPhone not required."
+        },
+        {
+          "stage": "teaser",
+          "require": "Evidence-linked approved text/media; actual X and Instagram publication timestamps; channel links, no fake episode URL."
+        },
+        {
+          "stage": "final",
+          "require": "Exact eight files and credits, independent QA and authorized private registration; platform processing checked."
+        },
+        {
+          "stage": "release",
+          "require": "48–72h from later actual X/Instagram teaser; all applicable gates verified; synchronized release; actual URLs; SNS follow-up."
+        }
+      ],
+      "escalation": "At first detection log owner, cause, evidence, affected stage and next concrete action. Target same invocation for diagnosis and an eligible correction; no guarantee of resolution time. On an unchanged blocker, do not rerun the same operation; continue eligible independent work. Ask owner only for unavoidable authentication or decision, not routine approvals. Do not duplicate Mochimochi in-flight work.",
+      "metrics": [
+        "time from blocker detection to diagnosis and to verified resolution",
+        "first-pass preflight success",
+        "actual teaser-to-publication interval",
+        "rework count",
+        "owner routine interventions",
+        "actual scheduled substantive execution evidence"
+      ],
+      "target": "Dec 11 X/Instagram teaser, Dec 12 fallback; Dec 13–14 YouTube conditional on actual later teaser +48–72h and release gates; no promised date or unverified public status",
+      "status": "Policy saved; Mochimochi acceptance, actual runtime enforcement and results unverified",
+      "cost_additional": 0
     }
   },
   "items": [
@@ -2109,7 +2163,7 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Owner iPhone review is post-publication only; any earlier device QA wording means system-side technical checks, not owner review.",
+      "action": "After attempting any eligible concrete EP01 release task, advance EP02 critical path immediately; if a step blocked continue independent next eligible step. Freeze lawful evidence on literature and competing explanations, verify claims and caveats, actual asset manifest and independent inventory/validator before synthesis/render, approved original design and voices, short four-language actual listen/device/captions, authorized free production runtime and actual allowance/API quota. Prepare and publish evidence-linked X and Instagram teaser Dec 11 preferred or Dec 12 fallback with real IDs/timestamps; no unverified claims or links. Render 4 localized 10–20min mains and 4 30–60sec Shorts only after preproduction gates, verify final files, private upload and exact IDs, real listen/device/rights/quota, then synchronize YouTube Dec 13–14 only 48–72h after later verified SNS publication and all gates passed. Verify public playback and links and follow-up SNS. If missed log precise blocker and revise date, no duplicate posts, no paid work, no coin. Do not count plan as implementation. Mandatory AV complementarity V1 from updated registry: independently authored per-language storyboard, actual audio timecodes, explanatory visuals not duplicated prose, accurate accessibility captions, 30–60s pilot per language with actual playback review before full render; final independent playback per language. Keep original Japanese strengths, no EP01 modification. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. Apply global_promotion_standard V2 to all EP02 teaser and follow-up assets, copy and links; verify actual delivery and language coverage. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Owner iPhone review is post-publication only; any earlier device QA wording means system-side technical checks, not owner review. Apply preventive_parallel_release_v1 before full production; start authorized distribution preflight and teaser preparation in parallel with research and rights/asset checks; record first detection and resolution evidence. Do not repeat EP01 post-render blocker pattern.",
       "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
@@ -2219,6 +2273,60 @@
         "media": "original text only",
         "cost_additional": 0,
         "decision": "Choose 10:00 JST within authorized Dec 11 target; not audience-optimized or verified sent. Instagram still pending eligible rights-cleared media; calculate 48–72h from later actual sent timestamp, not reservation."
+      },
+      "preventive_parallel_release_20261211": {
+        "version": "1.0",
+        "effective_jst": "2026-12-11",
+        "scope": "EP02 and subsequent authorized SCIENCE LAB episodes; EP01 remains highest publication priority",
+        "mode": "Parallel preventive preflight; no relaxation of rights, security, quality or zero additional cost",
+        "owners": {
+          "GPT": [
+            "Freeze actual research claims and source credits, exact asset and license inventory, validated script and localized storyboard before rendering",
+            "Resolve concrete rights issues before synthesis and rendering; use only verified permitted assets",
+            "Produce short localized pilots, evaluate actual audio and visuals, then final eight files; hash and deliver exact private media and metadata",
+            "Independently verify final publication URLs and evidence"
+          ],
+          "Mochimochi": [
+            "At episode start verify authorized Studio access and channel identities, free capacity and transfer path; avoid duplicate changes with shared queue",
+            "Prepare X and Instagram teaser assets and schedules independently of final video rendering when rights and evidence permit",
+            "Verify actual teaser delivery times, reserve intended synchronized release window conditionally, prepare private upload and platform checks",
+            "Register exact approved media, verify processing, synchronize and verify public release, then issue SNS follow-up"
+          ]
+        },
+        "checkpoints": [
+          {
+            "stage": "start",
+            "require": "Rights inventory, research sources, channel access, permitted transfer, capacity and distribution route checked in parallel; record unresolved evidence before committing full production."
+          },
+          {
+            "stage": "pilot",
+            "require": "Four localized pilots, actual timing and technical review, independent listening and visual review; owner iPhone not required."
+          },
+          {
+            "stage": "teaser",
+            "require": "Evidence-linked approved text/media; actual X and Instagram publication timestamps; channel links, no fake episode URL."
+          },
+          {
+            "stage": "final",
+            "require": "Exact eight files and credits, independent QA and authorized private registration; platform processing checked."
+          },
+          {
+            "stage": "release",
+            "require": "48–72h from later actual X/Instagram teaser; all applicable gates verified; synchronized release; actual URLs; SNS follow-up."
+          }
+        ],
+        "escalation": "At first detection log owner, cause, evidence, affected stage and next concrete action. Target same invocation for diagnosis and an eligible correction; no guarantee of resolution time. On an unchanged blocker, do not rerun the same operation; continue eligible independent work. Ask owner only for unavoidable authentication or decision, not routine approvals. Do not duplicate Mochimochi in-flight work.",
+        "metrics": [
+          "time from blocker detection to diagnosis and to verified resolution",
+          "first-pass preflight success",
+          "actual teaser-to-publication interval",
+          "rework count",
+          "owner routine interventions",
+          "actual scheduled substantive execution evidence"
+        ],
+        "target": "Dec 11 X/Instagram teaser, Dec 12 fallback; Dec 13–14 YouTube conditional on actual later teaser +48–72h and release gates; no promised date or unverified public status",
+        "status": "Policy saved; Mochimochi acceptance, actual runtime enforcement and results unverified",
+        "cost_additional": 0
       }
     }
   ],
