@@ -74,7 +74,13 @@ jobs:
                           need(p.returncode==0,'decode_or_seek')
                           return p.stdout
                       probe=subprocess.run([ffmpeg,'-nostdin','-hide_banner','-i',path],capture_output=True,text=True,timeout=20).stderr
-                      vv=re.findall(r'^\s*Stream #.*Video:.*
+                      vv=[x for x in probe.splitlines() if 'Stream #' in x and 'Video:' in x];aa=[x for x in probe.splitlines() if 'Stream #' in x and 'Audio:' in x]
+                      need(len(vv)==len(aa)==1,'stream_count')
+                      d=re.search(r'Duration: (\d+):(\d+):(\d+(?:\.\d+)?)',probe)
+                      wh=re.search(r'\b(\d{2,5})x(\d{2,5})\b',vv[0])
+                      need(d is not None and wh is not None,'probe_shape')
+                      duration=int(d[1])*3600+int(d[2])*60+float(d[3]);v={'width':int(wh[1]),'height':int(wh[2]),'codec_name':'h264'};a={'codec_name':'aac'}
+                      need(math.isfinite(duration) and duration>5 and 'Video: h264' in vv[0] and 'Audio: aac' in aa[0] and 'yuv420p' in vv[0],'codec_gate')
                       run([ffmpeg,'-nostdin','-v','error','-xerror','-threads','2','-i',path,'-map','0:v:0','-map','0:a:0','-f','null','-'],180)
                       for t in (0,duration/2,max(0,duration-3)):
                           frame=run([ffmpeg,'-nostdin','-v','error','-xerror','-ss',str(t),'-i',path,'-map','0:v:0','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],20)
@@ -88,41 +94,5 @@ jobs:
               print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True)
           except Exception as e:
               out['failure_gate']=str(e) if isinstance(e,ValueError) and str(e) in ('integrity_gate','decoder_missing','repo_gate','decode_or_seek','stream_count','probe_shape','codec_gate','seek_frame_size') else type(e).__name__
-              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True);raise SystemExit(1)
-          PY
-,probe,re.M);aa=re.findall(r'^\s*Stream #.*Audio:.*
-                      run([ffmpeg,'-nostdin','-v','error','-xerror','-threads','2','-i',path,'-map','0:v:0','-map','0:a:0','-f','null','-'],180)
-                      for t in (0,duration/2,max(0,duration-3)):
-                          frame=run([ffmpeg,'-nostdin','-v','error','-xerror','-ss',str(t),'-i',path,'-map','0:v:0','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],20)
-                          need(len(frame)==int(v['width'])*int(v['height'])*3)
-                      return {'language':r['language'],'kind':r['kind'],'bytes':n,'parts':len(parts),'sha256_match':True,'full_av_decode':True,'seek_frames':3,'duration_s':round(duration,3),'width':v['width'],'height':v['height'],'video_codec':v['codec_name'],'audio_codec':a['codec_name']}
-              with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-                  futures=[pool.submit(verify,r) for r in idx['rows']]
-                  for f in concurrent.futures.as_completed(futures):
-                      row=f.result();out['rows'].append(row);out['verified']+=1;out['bytes']+=row['bytes'];out['parts']+=row['parts']
-              need(out['verified']==8)
-              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True)
-          except Exception:
-              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True);raise SystemExit(1)
-          PY
-,probe,re.M)
-                      need(len(vv)==len(aa)==1,'stream_count')
-                      d=re.search(r'Duration: (\d+):(\d+):(\d+(?:\.\d+)?)',probe)
-                      wh=re.search(r'\b(\d{2,5})x(\d{2,5})\b',vv[0])
-                      need(d is not None and wh is not None,'probe_shape')
-                      duration=int(d[1])*3600+int(d[2])*60+float(d[3]);v={'width':int(wh[1]),'height':int(wh[2]),'codec_name':'h264'};a={'codec_name':'aac'}
-                      need(math.isfinite(duration) and duration>5 and 'Video: h264' in vv[0] and 'Audio: aac' in aa[0] and 'yuv420p' in vv[0],'codec_gate')
-                      run([ffmpeg,'-nostdin','-v','error','-xerror','-threads','2','-i',path,'-map','0:v:0','-map','0:a:0','-f','null','-'],180)
-                      for t in (0,duration/2,max(0,duration-3)):
-                          frame=run([ffmpeg,'-nostdin','-v','error','-xerror','-ss',str(t),'-i',path,'-map','0:v:0','-frames:v','1','-f','rawvideo','-pix_fmt','rgb24','-'],20)
-                          need(len(frame)==int(v['width'])*int(v['height'])*3)
-                      return {'language':r['language'],'kind':r['kind'],'bytes':n,'parts':len(parts),'sha256_match':True,'full_av_decode':True,'seek_frames':3,'duration_s':round(duration,3),'width':v['width'],'height':v['height'],'video_codec':v['codec_name'],'audio_codec':a['codec_name']}
-              with concurrent.futures.ThreadPoolExecutor(max_workers=2) as pool:
-                  futures=[pool.submit(verify,r) for r in idx['rows']]
-                  for f in concurrent.futures.as_completed(futures):
-                      row=f.result();out['rows'].append(row);out['verified']+=1;out['bytes']+=row['bytes'];out['parts']+=row['parts']
-              need(out['verified']==8)
-              print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True)
-          except Exception:
               print('MMT_EXACT_PLAYBACK_PREFLIGHT '+json.dumps(out),flush=True);raise SystemExit(1)
           PY
