@@ -2,7 +2,7 @@ name: MMT EP01 opening alignment diagnostic
 on:
   push:
     branches: [live-research-v1]
-    paths: ['operations/mmt-ep01-opening-alignment-20261210.request']
+    paths: ['operations/mmt-ep01-opening-alignment-v2-20261210.request']
 permissions:
   contents: read
 concurrency:
@@ -20,7 +20,10 @@ jobs:
         env:
           MEDIA_READER_TOKEN: ${{ secrets.SCIENCE_LAB_MEDIA_READER_TOKEN }}
         run: |
-          python3 - <<'PY'
+          set -euo pipefail
+          script=$(mktemp /tmp/mmt-opening-XXXXXX.py)
+          trap 'rm -f "$script"' EXIT
+          cat > "$script" <<'PY'
           import os,json,hashlib,base64,re,tempfile,subprocess,math,shutil
           from urllib.request import Request,build_opener,HTTPRedirectHandler
           from urllib.parse import urlencode
@@ -117,11 +120,10 @@ jobs:
                       out['rows'].append(row)
                   out['cross_language_main_first_4p8s']=[{'a':a,'b':b,'mae':round(compare(intro[a],intro[b]),4)} for i,a in enumerate(sorted(intro)) for b in sorted(intro)[i+1:]]
           except Exception as e:
-                          row['error_type']=type(e).__name__
-                      out['rows'].append(row)
-          except Exception as e:
               out['error_type']=type(e).__name__
-              if isinstance(e,ValueError):out['gate']=str(e) if str(e) in ('ffmpeg_missing','decode','metrics','finite','pcm','repo_gate','manifest_gate','blob_metadata','blob_hash','commit_gate','tree_gate','part_size_gate','media_hash_gate') else 'other'
+              if isinstance(e,ValueError):out['gate']=str(e) if str(e) in ('ffmpeg_missing','decode','metrics','finite','pcm','repo_gate','manifest_gate','blob_metadata','blob_hash','commit_gate','tree_gate','part_size_gate','media_hash_gate','opening_sha','frame_count','positive_control') else 'other'
           print('MMT_OPENING_ALIGNMENT '+json.dumps(out),flush=True)
           if len(out['rows'])!=8 or not out['opening_sha_verified'] or any('error_type' in r for r in out['rows']):raise SystemExit(1)
           PY
+          python3 -m py_compile "$script"
+          python3 "$script"
