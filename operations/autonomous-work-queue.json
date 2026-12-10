@@ -80,6 +80,23 @@
       "youtube": "48–72 hours after later actual X/Instagram teaser, synchronized JA EN ZH ES main+Shorts; all mandatory gates first",
       "miss": "If missed, record reason and revised achievable date; no duplicate posts or gate waiver",
       "after": "Verified YouTube links in SNS follow-up"
+    },
+    "release_first_owner_direction_20261210": {
+      "source": "owner: 公開を最優先で進めて",
+      "priority": "Q05 first; execute concrete release remediation before all research/live tasks, Q08 publication preparation second only if Q05 blocked; no repeated no-change audits",
+      "target_jst": "2026-12-11T00:00:00+09:00",
+      "target_conditional": true,
+      "latest_only": true,
+      "manual_route_check": {
+        "metricool_youtube_channels": 1,
+        "buffer_youtube_channels": 0,
+        "buffer_x_channels": 1,
+        "existing_four_channel_api_scope_compatible_historical": 4,
+        "actual_quota_verified": false
+      },
+      "automation_updated": true,
+      "platform_writes": 0,
+      "paid_operations": 0
     }
   },
   "items": [
