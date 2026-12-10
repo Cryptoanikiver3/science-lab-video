@@ -705,7 +705,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Dedicated read-only private-media bridge code and gated workflow deployed and exact readback verified. Existing YouTube OAuth has no Drive media-read scope (run48436351236); owner must separately authorize only dedicated SCIENCE LAB Drive (file-scoped authorized assets preferred) and configure SCIENCE_LAB_DRIVE_READ_JSON in GitHub Secrets directly, never in chat or repository. No repeated auth probe, no trigger until owner confirms setup; then bounded read-only transfer verification of exact eight files and fixed channel IDs. No media or tokens in public repo, no public sharing. Existing JA Metricool drafts remain; no duplicates. Actual listening/rights/quota/staging/synchronized release gates remain; independent eligible research/live tasks may progress. 09:00 release target missed, published 0/8. No paid work.",
+      "action": "Existing limited GitHub media-reader authorization succeeded; no new Drive OAuth required. All 4 Shorts and 36 main-video parts stored in isolated private media branch, pinned commit verified by tree and byte counts. Read-only remote full SHA256 verification run 48449332169 already in progress; inspect its actual outcome, do not duplicate. No media or credentials exposed publicly. If 8/8 pass, proceed to remaining actual listening/asset rights/quota and safe private staging; do not publish until gates pass. Keep existing Metricool drafts, no duplicate uploads, no budget change or coin work.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -764,7 +764,7 @@
       },
       "publication_acceleration": {
         "status": "ja_kurono_owner_approved_real_synthesis_pending",
-        "action": "Dedicated read-only private-media bridge code and gated workflow deployed and exact readback verified. Existing YouTube OAuth has no Drive media-read scope (run48436351236); owner must separately authorize only dedicated SCIENCE LAB Drive (file-scoped authorized assets preferred) and configure SCIENCE_LAB_DRIVE_READ_JSON in GitHub Secrets directly, never in chat or repository. No repeated auth probe, no trigger until owner confirms setup; then bounded read-only transfer verification of exact eight files and fixed channel IDs. No media or tokens in public repo, no public sharing. Existing JA Metricool drafts remain; no duplicates. Actual listening/rights/quota/staging/synchronized release gates remain; independent eligible research/live tasks may progress. 09:00 release target missed, published 0/8. No paid work.",
+        "action": "Existing limited GitHub media-reader authorization succeeded; no new Drive OAuth required. All 4 Shorts and 36 main-video parts stored in isolated private media branch, pinned commit verified by tree and byte counts. Read-only remote full SHA256 verification run 48449332169 already in progress; inspect its actual outcome, do not duplicate. No media or credentials exposed publicly. If 8/8 pass, proceed to remaining actual listening/asset rights/quota and safe private staging; do not publish until gates pass. Keep existing Metricool drafts, no duplicate uploads, no budget change or coin work.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": false,
@@ -1339,6 +1339,21 @@
           "trigger": "operations/mmt-drive-bridge-probe-approved.json",
           "youtube_writes": 0,
           "public_media_exposure": false,
+          "publish": false
+        },
+        "github_private_media_bridge": {
+          "date_jst": "2026-12-10",
+          "private_repo_verified": true,
+          "initial_probe_run": 48446273096,
+          "initial_remote_verified_count": 1,
+          "private_branch": "mmt-media-bridge-20261210",
+          "pinned_commit": "690c4e5f606eccc12b946b4f30f8892df1a49e3c",
+          "shorts_stored": 4,
+          "main_parts_stored": 36,
+          "main_bytes_match_metadata": 4,
+          "remote_verify_run": 48449332169,
+          "remote_verify_job": 148821161905,
+          "remote_verify_status": "in_progress",
           "publish": false
         }
       },
