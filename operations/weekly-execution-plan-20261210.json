@@ -1,0 +1,1367 @@
+{
+  "schema": 1,
+  "scope": "SCIENCE LAB only",
+  "timezone": "Asia/Tokyo",
+  "start": "2026-12-10T17:00:00+09:00",
+  "end_exclusive": "2026-12-17T17:00:00+09:00",
+  "cadence": "hourly",
+  "slots_count": 168,
+  "release_targets": {
+    "ep01": "2026-12-11T10:00:00+09:00",
+    "ep02": "2026-12-15",
+    "status": "conditional goals, not reservations or promises; release immediately when all gates pass"
+  },
+  "policy": {
+    "priority": "Unresolved EP01 publication blockers override later work; only after attempting concrete eligible release work, advance independent live, MMT, UBI or SNS work. Do not hold a passed release until target date.",
+    "execution": "Read current queue and plan each run; select JST slot, consult latest verified checkpoint, execute the eligible action and save/read back evidence. If already completed, advance to next eligible action, not rerun. If blocked, record precise blocker and select independent eligible action in same invocation. Missed slots recorded as missed, never fabricated or counted as completed; carry remaining tasks by priority, no simultaneous catch-up runs.",
+    "success": "New actual artifact, calculation, verified platform change, or novel evidence with before/after, run/commit or durable reference and readback. Record planned vs actual outcome and next step; retrieval/report alone is not completion. Separate manual and scheduled work.",
+    "safety": "Existing release gates and approved voices preserved; no duplicate posts or uploads, coin stopped, zero additional cost, no new paid operations, no public disclosure of unpublished media or private identifiers, no automated follows. Genuine listening/device playback and quota are not assumed; use authorized evidence only. Respect posting cadence and provider limits; do not publish solely because time slot arrived.",
+    "reports": "Hourly concise evidence-based outcome; daily totals at 16:00 JST; weekly audit at 12/17 16:00 with final rollup at period end if available. If no deliverable, explicitly report not achieved and exact next eligible action."
+  },
+  "slots": [
+    {
+      "slot": 1,
+      "scheduled_jst": "2026-12-10T17:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "権利・統計出典",
+      "target_evidence": "未確定の入力と利用条件を照合し、4言語出典を確定できる範囲で既存非公開概要欄へ追記・読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 2,
+      "scheduled_jst": "2026-12-10T18:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "効果音",
+      "target_evidence": "cinematic.wavの制作証跡・生成コード・利用条件を探索し、根拠付き判定を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 3,
+      "scheduled_jst": "2026-12-10T19:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "フォント",
+      "target_evidence": "実使用フォントの名称・版・ライセンス・使用条件の対応表を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 4,
+      "scheduled_jst": "2026-12-10T20:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "図版",
+      "target_evidence": "海外4言語の図版・翻訳素材を元データまたは制作記録へ紐付け、未確認を分離",
+      "status": "planned"
+    },
+    {
+      "slot": 5,
+      "scheduled_jst": "2026-12-10T21:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "出典更新",
+      "target_evidence": "確認済み出典を既存8動画の概要欄へ重複なしで更新できる場合のみ実施し読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 6,
+      "scheduled_jst": "2026-12-10T22:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "実聴・実機",
+      "target_evidence": "最新8本に紐づく実聴・実機証拠の取得経路を検証し、機械検査と区別して記録",
+      "status": "planned"
+    },
+    {
+      "slot": 7,
+      "scheduled_jst": "2026-12-10T23:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "API枠",
+      "target_evidence": "正規の許可済み手段で実残枠を確認し、必要更新数・失敗時の安全停止条件を確定",
+      "status": "planned"
+    },
+    {
+      "slot": 8,
+      "scheduled_jst": "2026-12-11T00:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "権利是正",
+      "target_evidence": "未解決素材の権利記録を補完、代替が必要なら承認条件を守った限定修正案を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 9,
+      "scheduled_jst": "2026-12-11T01:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "発音QA",
+      "target_evidence": "未確認発音・数詞の具体箇所を特定して既存記録または新しい独立検証で評価",
+      "status": "planned"
+    },
+    {
+      "slot": 10,
+      "scheduled_jst": "2026-12-11T02:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "実機再生",
+      "target_evidence": "許可済み実再生経路が存在する場合のみ実行し、再生証拠を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 11,
+      "scheduled_jst": "2026-12-11T03:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "公開ゲート",
+      "target_evidence": "権利・実聴・実機・枠を最新ハッシュ単位で評価し、合格時のみ公開操作に進む",
+      "status": "planned"
+    },
+    {
+      "slot": 12,
+      "scheduled_jst": "2026-12-11T04:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "公開経路",
+      "target_evidence": "既存IDの固定チャンネル・重複防止・共通公開手順の準備、未達条件があれば是正",
+      "status": "planned"
+    },
+    {
+      "slot": 13,
+      "scheduled_jst": "2026-12-11T05:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "ライブ準備",
+      "target_evidence": "独立作業として無料実計算ランタイムと正規配信経路を実証",
+      "status": "planned"
+    },
+    {
+      "slot": 14,
+      "scheduled_jst": "2026-12-11T06:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "研究",
+      "target_evidence": "V13aから次のMMT検証仮説を固定し、独立計算またはテストを実行・保存",
+      "status": "planned"
+    },
+    {
+      "slot": 15,
+      "scheduled_jst": "2026-12-11T07:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "公開前最終確認",
+      "target_evidence": "新たに解消された条件のみ再評価し、実証付き公開判定を更新",
+      "status": "planned"
+    },
+    {
+      "slot": 16,
+      "scheduled_jst": "2026-12-11T08:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "公開・通知",
+      "target_evidence": "条件合格時は既存8本の同期公開を実施、公開URLと状態を取得",
+      "status": "planned"
+    },
+    {
+      "slot": 17,
+      "scheduled_jst": "2026-12-11T09:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "公開監査",
+      "target_evidence": "公開済みの場合はURL・4ch・8本状態、未公開の場合は実際の障害と是正結果を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 18,
+      "scheduled_jst": "2026-12-11T10:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "10時公開目標",
+      "target_evidence": "条件全合格なら4言語8本を公開済みまたは同期公開、未達なら正確な未達報告と具体是正",
+      "status": "planned"
+    },
+    {
+      "slot": 19,
+      "scheduled_jst": "2026-12-11T11:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "Shorts導線",
+      "target_evidence": "公開後に本編リンク・関連動画設定の可否を検証し更新、公開未達なら準備のみ",
+      "status": "planned"
+    },
+    {
+      "slot": 20,
+      "scheduled_jst": "2026-12-11T12:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "Instagram",
+      "target_evidence": "既存ブランドに沿う告知素材・投稿文、承認済み公開リンク付き実投稿または予約読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 21,
+      "scheduled_jst": "2026-12-11T13:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "X",
+      "target_evidence": "4言語の告知・公開リンクを規約と無料枠内で予約または投稿、IDを記録",
+      "status": "planned"
+    },
+    {
+      "slot": 22,
+      "scheduled_jst": "2026-12-11T14:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "ライブ接続",
+      "target_evidence": "無料の適格ランタイムからYouTubeの実計算配信を試験、外部視聴証拠を取得",
+      "status": "planned"
+    },
+    {
+      "slot": 23,
+      "scheduled_jst": "2026-12-11T15:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "研究結果整理",
+      "target_evidence": "MMTの新規計算結果、限界、再現コードを保存",
+      "status": "planned"
+    },
+    {
+      "slot": 24,
+      "scheduled_jst": "2026-12-11T16:00:00+09:00",
+      "theme": "MMT EP01 release readiness and release",
+      "work": "日次締め",
+      "target_evidence": "公開数、配信結果、SNS実績、研究成果を証拠付き集計し、未達を翌日優先へ繰越",
+      "status": "planned"
+    },
+    {
+      "slot": 25,
+      "scheduled_jst": "2026-12-11T17:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "公開残課題",
+      "target_evidence": "未公開なら新たな証拠に基づき具体是正、公開済みなら導線確認",
+      "status": "planned"
+    },
+    {
+      "slot": 26,
+      "scheduled_jst": "2026-12-11T18:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "ライブ実計算",
+      "target_evidence": "固定入力で再現可能な研究計算を開始・実ログ保存",
+      "status": "planned"
+    },
+    {
+      "slot": 27,
+      "scheduled_jst": "2026-12-11T19:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "YouTube LIVE",
+      "target_evidence": "認証済み無料経路で実計算送出と受信を検証",
+      "status": "planned"
+    },
+    {
+      "slot": 28,
+      "scheduled_jst": "2026-12-11T20:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "KICK",
+      "target_evidence": "許可済み無料経路で実配信または外部視聴を検証",
+      "status": "planned"
+    },
+    {
+      "slot": 29,
+      "scheduled_jst": "2026-12-11T21:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "ライブ監査",
+      "target_evidence": "実計算時刻と配信時刻を照合、外部再生を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 30,
+      "scheduled_jst": "2026-12-11T22:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "分析",
+      "target_evidence": "初期視聴データ取得、取得不可時は計測可能時点・理由を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 31,
+      "scheduled_jst": "2026-12-11T23:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "MMT文献",
+      "target_evidence": "因果識別と推計対象が一致する一次論文を精査",
+      "status": "planned"
+    },
+    {
+      "slot": 32,
+      "scheduled_jst": "2026-12-12T00:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "研究仕様",
+      "target_evidence": "追加の検証仮説・採否基準・データ範囲を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 33,
+      "scheduled_jst": "2026-12-12T01:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "研究実装",
+      "target_evidence": "固定仕様の計算コードと入力検証を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 34,
+      "scheduled_jst": "2026-12-12T02:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "独立検証",
+      "target_evidence": "別実装または数値比較で結果検証",
+      "status": "planned"
+    },
+    {
+      "slot": 35,
+      "scheduled_jst": "2026-12-12T03:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "研究計算",
+      "target_evidence": "実データで検証を実行、失敗は原因と是正結果保存",
+      "status": "planned"
+    },
+    {
+      "slot": 36,
+      "scheduled_jst": "2026-12-12T04:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "結果解釈",
+      "target_evidence": "推定と因果主張を区別した表・限界を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 37,
+      "scheduled_jst": "2026-12-12T05:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "第2話構成",
+      "target_evidence": "実証済み結果に基づく本編4言語構成",
+      "status": "planned"
+    },
+    {
+      "slot": 38,
+      "scheduled_jst": "2026-12-12T06:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "JA原稿",
+      "target_evidence": "日本語本編の視聴者向け原稿",
+      "status": "planned"
+    },
+    {
+      "slot": 39,
+      "scheduled_jst": "2026-12-12T07:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "EN原稿",
+      "target_evidence": "英語版の現地向け原稿",
+      "status": "planned"
+    },
+    {
+      "slot": 40,
+      "scheduled_jst": "2026-12-12T08:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "ZH原稿",
+      "target_evidence": "中国語版の現地向け原稿",
+      "status": "planned"
+    },
+    {
+      "slot": 41,
+      "scheduled_jst": "2026-12-12T09:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "ES原稿",
+      "target_evidence": "スペイン語版の現地向け原稿",
+      "status": "planned"
+    },
+    {
+      "slot": 42,
+      "scheduled_jst": "2026-12-12T10:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "Shorts原稿",
+      "target_evidence": "各本編につながる4言語の短尺原稿",
+      "status": "planned"
+    },
+    {
+      "slot": 43,
+      "scheduled_jst": "2026-12-12T11:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "制作仕様",
+      "target_evidence": "音声・字幕・図版の権利台帳を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 44,
+      "scheduled_jst": "2026-12-12T12:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "視聴分析",
+      "target_evidence": "公開済み動画の利用可能な24h指標を取得",
+      "status": "planned"
+    },
+    {
+      "slot": 45,
+      "scheduled_jst": "2026-12-12T13:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "SNS改善",
+      "target_evidence": "Instagramの告知改善候補を実データに紐付け",
+      "status": "planned"
+    },
+    {
+      "slot": 46,
+      "scheduled_jst": "2026-12-12T14:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "X改善",
+      "target_evidence": "科学関連の有益な引用・投稿候補を規約内で準備",
+      "status": "planned"
+    },
+    {
+      "slot": 47,
+      "scheduled_jst": "2026-12-12T15:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "次回制作準備",
+      "target_evidence": "権利確認済み素材・台本・検証コードの固定",
+      "status": "planned"
+    },
+    {
+      "slot": 48,
+      "scheduled_jst": "2026-12-12T16:00:00+09:00",
+      "theme": "実計算ライブ・MMT第2話設計",
+      "work": "日次締め",
+      "target_evidence": "成果物・実行ログ・未達を保存し翌日へ",
+      "status": "planned"
+    },
+    {
+      "slot": 49,
+      "scheduled_jst": "2026-12-12T17:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "公開優先",
+      "target_evidence": "第1話未達ゲートがあれば新証拠で是正",
+      "status": "planned"
+    },
+    {
+      "slot": 50,
+      "scheduled_jst": "2026-12-12T18:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "研究入力",
+      "target_evidence": "一次資料の版・単位・欠測を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 51,
+      "scheduled_jst": "2026-12-12T19:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "計算",
+      "target_evidence": "新規仕様の実計算を実行",
+      "status": "planned"
+    },
+    {
+      "slot": 52,
+      "scheduled_jst": "2026-12-12T20:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "独立監査",
+      "target_evidence": "別計算による数値検証",
+      "status": "planned"
+    },
+    {
+      "slot": 53,
+      "scheduled_jst": "2026-12-12T21:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "感度分析",
+      "target_evidence": "固定仮説に対する感度計算を実行",
+      "status": "planned"
+    },
+    {
+      "slot": 54,
+      "scheduled_jst": "2026-12-12T22:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "ライブ",
+      "target_evidence": "実計算を許可済み環境で配信できる場合に実施",
+      "status": "planned"
+    },
+    {
+      "slot": 55,
+      "scheduled_jst": "2026-12-12T23:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "論文執筆",
+      "target_evidence": "方法・データ節を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 56,
+      "scheduled_jst": "2026-12-13T00:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "論文結果",
+      "target_evidence": "実測結果表と不確実性を記載",
+      "status": "planned"
+    },
+    {
+      "slot": 57,
+      "scheduled_jst": "2026-12-13T01:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "論文限界",
+      "target_evidence": "非因果・サンプル・外的妥当性を明記",
+      "status": "planned"
+    },
+    {
+      "slot": 58,
+      "scheduled_jst": "2026-12-13T02:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "第2話脚本",
+      "target_evidence": "4言語原稿を計算結果に照合",
+      "status": "planned"
+    },
+    {
+      "slot": 59,
+      "scheduled_jst": "2026-12-13T03:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "図解設計",
+      "target_evidence": "出典付き図表・図解を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 60,
+      "scheduled_jst": "2026-12-13T04:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "図版制作",
+      "target_evidence": "自作図版と使用フォントの証拠保存",
+      "status": "planned"
+    },
+    {
+      "slot": 61,
+      "scheduled_jst": "2026-12-13T05:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "音声準備",
+      "target_evidence": "既存許諾TTSと承認済み話者を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 62,
+      "scheduled_jst": "2026-12-13T06:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "JA音声",
+      "target_evidence": "無料枠と既存条件を満たす場合に生成・検証",
+      "status": "planned"
+    },
+    {
+      "slot": 63,
+      "scheduled_jst": "2026-12-13T07:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "EN音声",
+      "target_evidence": "無料枠と既存条件を満たす場合に生成・検証",
+      "status": "planned"
+    },
+    {
+      "slot": 64,
+      "scheduled_jst": "2026-12-13T08:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "ZH音声",
+      "target_evidence": "無料枠と既存条件を満たす場合に生成・検証",
+      "status": "planned"
+    },
+    {
+      "slot": 65,
+      "scheduled_jst": "2026-12-13T09:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "ES音声",
+      "target_evidence": "無料枠と既存条件を満たす場合に生成・検証",
+      "status": "planned"
+    },
+    {
+      "slot": 66,
+      "scheduled_jst": "2026-12-13T10:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "字幕",
+      "target_evidence": "実音声に対応する4言語字幕を作成",
+      "status": "planned"
+    },
+    {
+      "slot": 67,
+      "scheduled_jst": "2026-12-13T11:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "動画",
+      "target_evidence": "検証済み素材から本編制作を進める",
+      "status": "planned"
+    },
+    {
+      "slot": 68,
+      "scheduled_jst": "2026-12-13T12:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "Shorts",
+      "target_evidence": "本編抜粋に基づく短尺制作",
+      "status": "planned"
+    },
+    {
+      "slot": 69,
+      "scheduled_jst": "2026-12-13T13:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "視聴分析",
+      "target_evidence": "第1話の公開実績・視聴データの評価",
+      "status": "planned"
+    },
+    {
+      "slot": 70,
+      "scheduled_jst": "2026-12-13T14:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "SNS",
+      "target_evidence": "既存公開内容の告知または予約更新",
+      "status": "planned"
+    },
+    {
+      "slot": 71,
+      "scheduled_jst": "2026-12-13T15:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "制作監査",
+      "target_evidence": "制作途中成果とハッシュを保存",
+      "status": "planned"
+    },
+    {
+      "slot": 72,
+      "scheduled_jst": "2026-12-13T16:00:00+09:00",
+      "theme": "MMT追加検証と第2話制作",
+      "work": "日次締め",
+      "target_evidence": "達成件数と未完理由を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 73,
+      "scheduled_jst": "2026-12-13T17:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "公開優先",
+      "target_evidence": "既存未公開動画の新たな具体障害を解消",
+      "status": "planned"
+    },
+    {
+      "slot": 74,
+      "scheduled_jst": "2026-12-13T18:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "JA本編",
+      "target_evidence": "日本語版の動画・音声・字幕を組み立て",
+      "status": "planned"
+    },
+    {
+      "slot": 75,
+      "scheduled_jst": "2026-12-13T19:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "EN本編",
+      "target_evidence": "英語版の動画・音声・字幕を組み立て",
+      "status": "planned"
+    },
+    {
+      "slot": 76,
+      "scheduled_jst": "2026-12-13T20:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "ZH本編",
+      "target_evidence": "中国語版の動画・音声・字幕を組み立て",
+      "status": "planned"
+    },
+    {
+      "slot": 77,
+      "scheduled_jst": "2026-12-13T21:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "ES本編",
+      "target_evidence": "スペイン語版の動画・音声・字幕を組み立て",
+      "status": "planned"
+    },
+    {
+      "slot": 78,
+      "scheduled_jst": "2026-12-13T22:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "Shorts",
+      "target_evidence": "4言語本編の予告・切り抜き作成",
+      "status": "planned"
+    },
+    {
+      "slot": 79,
+      "scheduled_jst": "2026-12-13T23:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "尺・形式",
+      "target_evidence": "本編10〜20分、短尺・解像度・同期確認",
+      "status": "planned"
+    },
+    {
+      "slot": 80,
+      "scheduled_jst": "2026-12-14T00:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "音声検査",
+      "target_evidence": "実ファイルのデコード・ピーク・音量測定",
+      "status": "planned"
+    },
+    {
+      "slot": 81,
+      "scheduled_jst": "2026-12-14T01:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "字幕検査",
+      "target_evidence": "字幕タイミング・読みやすさを実測",
+      "status": "planned"
+    },
+    {
+      "slot": 82,
+      "scheduled_jst": "2026-12-14T02:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "映像検査",
+      "target_evidence": "画面・OP・図表の実ファイル確認",
+      "status": "planned"
+    },
+    {
+      "slot": 83,
+      "scheduled_jst": "2026-12-14T03:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "権利検査",
+      "target_evidence": "素材ごとの出典と利用条件照合",
+      "status": "planned"
+    },
+    {
+      "slot": 84,
+      "scheduled_jst": "2026-12-14T04:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "発音検査",
+      "target_evidence": "語彙・数詞・自然さの新規検証",
+      "status": "planned"
+    },
+    {
+      "slot": 85,
+      "scheduled_jst": "2026-12-14T05:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "実聴・実機",
+      "target_evidence": "実際の証拠を取得できる場合に確認",
+      "status": "planned"
+    },
+    {
+      "slot": 86,
+      "scheduled_jst": "2026-12-14T06:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "修正",
+      "target_evidence": "検出した不具合のみ限定修正",
+      "status": "planned"
+    },
+    {
+      "slot": 87,
+      "scheduled_jst": "2026-12-14T07:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "再検査",
+      "target_evidence": "修正対象の独立確認、既済項目反復なし",
+      "status": "planned"
+    },
+    {
+      "slot": 88,
+      "scheduled_jst": "2026-12-14T08:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "概要欄",
+      "target_evidence": "4言語のタイトル・出典・クレジット整備",
+      "status": "planned"
+    },
+    {
+      "slot": 89,
+      "scheduled_jst": "2026-12-14T09:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "投稿前QA",
+      "target_evidence": "最終ハッシュと固定チャンネル対応確定",
+      "status": "planned"
+    },
+    {
+      "slot": 90,
+      "scheduled_jst": "2026-12-14T10:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "配信",
+      "target_evidence": "無料枠・既存承認条件内で非公開登録が適格なら実施",
+      "status": "planned"
+    },
+    {
+      "slot": 91,
+      "scheduled_jst": "2026-12-14T11:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "公開判定",
+      "target_evidence": "全公開条件を満たした場合のみ公開へ進む",
+      "status": "planned"
+    },
+    {
+      "slot": 92,
+      "scheduled_jst": "2026-12-14T12:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "ライブ",
+      "target_evidence": "実計算セッションまたは独立配信検証",
+      "status": "planned"
+    },
+    {
+      "slot": 93,
+      "scheduled_jst": "2026-12-14T13:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "論文",
+      "target_evidence": "MMT原稿の日本語・英語更新",
+      "status": "planned"
+    },
+    {
+      "slot": 94,
+      "scheduled_jst": "2026-12-14T14:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "SNS",
+      "target_evidence": "公開済み研究内容の導線改善",
+      "status": "planned"
+    },
+    {
+      "slot": 95,
+      "scheduled_jst": "2026-12-14T15:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "分析",
+      "target_evidence": "第1話視聴指標と次話改善点を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 96,
+      "scheduled_jst": "2026-12-14T16:00:00+09:00",
+      "theme": "第2話制作・権利と品質保証",
+      "work": "日次締め",
+      "target_evidence": "制作・研究・投稿の実績を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 97,
+      "scheduled_jst": "2026-12-14T17:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "第1話優先",
+      "target_evidence": "未公開なら新証拠で公開障害是正",
+      "status": "planned"
+    },
+    {
+      "slot": 98,
+      "scheduled_jst": "2026-12-14T18:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "第2話QA",
+      "target_evidence": "未解決の具体品質・権利ゲートを是正",
+      "status": "planned"
+    },
+    {
+      "slot": 99,
+      "scheduled_jst": "2026-12-14T19:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "公開準備",
+      "target_evidence": "適格な4言語8本の状態と投稿枠確認",
+      "status": "planned"
+    },
+    {
+      "slot": 100,
+      "scheduled_jst": "2026-12-14T20:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "公開操作",
+      "target_evidence": "条件全合格時のみ公開しURL取得",
+      "status": "planned"
+    },
+    {
+      "slot": 101,
+      "scheduled_jst": "2026-12-14T21:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "公開確認",
+      "target_evidence": "公開状態・リンク・チャンネル一致を保存",
+      "status": "planned"
+    },
+    {
+      "slot": 102,
+      "scheduled_jst": "2026-12-14T22:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "Shorts導線",
+      "target_evidence": "本編導線の設定と読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 103,
+      "scheduled_jst": "2026-12-14T23:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "Instagram",
+      "target_evidence": "公開後告知または既存承認枠内予約",
+      "status": "planned"
+    },
+    {
+      "slot": 104,
+      "scheduled_jst": "2026-12-15T00:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "X",
+      "target_evidence": "4言語告知を無料枠内で投稿・検証",
+      "status": "planned"
+    },
+    {
+      "slot": 105,
+      "scheduled_jst": "2026-12-15T01:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "研究計算",
+      "target_evidence": "MMT新規仮説または感度分析を実行",
+      "status": "planned"
+    },
+    {
+      "slot": 106,
+      "scheduled_jst": "2026-12-15T02:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "ライブ",
+      "target_evidence": "実計算を正規配信環境で実施",
+      "status": "planned"
+    },
+    {
+      "slot": 107,
+      "scheduled_jst": "2026-12-15T03:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "独立監査",
+      "target_evidence": "実計算と配信証拠・再現性を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 108,
+      "scheduled_jst": "2026-12-15T04:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "論文JA",
+      "target_evidence": "研究背景・方法・結果の統合",
+      "status": "planned"
+    },
+    {
+      "slot": 109,
+      "scheduled_jst": "2026-12-15T05:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "論文EN",
+      "target_evidence": "英語版の内容一致と用語確認",
+      "status": "planned"
+    },
+    {
+      "slot": 110,
+      "scheduled_jst": "2026-12-15T06:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "引用",
+      "target_evidence": "一次論文・公式統計の引用精査",
+      "status": "planned"
+    },
+    {
+      "slot": 111,
+      "scheduled_jst": "2026-12-15T07:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "図表",
+      "target_evidence": "論文図表と出典・単位の最終確認",
+      "status": "planned"
+    },
+    {
+      "slot": 112,
+      "scheduled_jst": "2026-12-15T08:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "論文限界",
+      "target_evidence": "因果識別と不確実性を明示",
+      "status": "planned"
+    },
+    {
+      "slot": 113,
+      "scheduled_jst": "2026-12-15T09:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "査読相当",
+      "target_evidence": "内部批判レビュー・反証可能性検査",
+      "status": "planned"
+    },
+    {
+      "slot": 114,
+      "scheduled_jst": "2026-12-15T10:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "修正",
+      "target_evidence": "根拠ある指摘だけ修正・差分保存",
+      "status": "planned"
+    },
+    {
+      "slot": 115,
+      "scheduled_jst": "2026-12-15T11:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "UBI準備",
+      "target_evidence": "次テーマの公的入力候補を整理",
+      "status": "planned"
+    },
+    {
+      "slot": 116,
+      "scheduled_jst": "2026-12-15T12:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "視聴分析",
+      "target_evidence": "初期視聴・維持率等の取得可能指標",
+      "status": "planned"
+    },
+    {
+      "slot": 117,
+      "scheduled_jst": "2026-12-15T13:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "SNS改善",
+      "target_evidence": "反応データに基づく改善候補作成",
+      "status": "planned"
+    },
+    {
+      "slot": 118,
+      "scheduled_jst": "2026-12-15T14:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "ブランド",
+      "target_evidence": "統一トーンと既存リンクを確認",
+      "status": "planned"
+    },
+    {
+      "slot": 119,
+      "scheduled_jst": "2026-12-15T15:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "翌日準備",
+      "target_evidence": "次の具体実行項目を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 120,
+      "scheduled_jst": "2026-12-15T16:00:00+09:00",
+      "theme": "第2話公開目標とMMT論文",
+      "work": "日次締め",
+      "target_evidence": "公開・論文・ライブの証拠集計",
+      "status": "planned"
+    },
+    {
+      "slot": 121,
+      "scheduled_jst": "2026-12-15T17:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "公開優先",
+      "target_evidence": "公開未達の動画があれば新たな具体是正",
+      "status": "planned"
+    },
+    {
+      "slot": 122,
+      "scheduled_jst": "2026-12-15T18:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "論文JA",
+      "target_evidence": "MMT日本語論文を統合・保存",
+      "status": "planned"
+    },
+    {
+      "slot": 123,
+      "scheduled_jst": "2026-12-15T19:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "論文EN",
+      "target_evidence": "英語論文を統合・保存",
+      "status": "planned"
+    },
+    {
+      "slot": 124,
+      "scheduled_jst": "2026-12-15T20:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "数値監査",
+      "target_evidence": "本文・図表の数値と固定計算結果を照合",
+      "status": "planned"
+    },
+    {
+      "slot": 125,
+      "scheduled_jst": "2026-12-15T21:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "引用監査",
+      "target_evidence": "出典・引用範囲・ライセンスを照合",
+      "status": "planned"
+    },
+    {
+      "slot": 126,
+      "scheduled_jst": "2026-12-15T22:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "限界監査",
+      "target_evidence": "政策因果・予測・一般化の限界を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 127,
+      "scheduled_jst": "2026-12-15T23:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "再現資料",
+      "target_evidence": "実行手順・環境・入力ハッシュを整理",
+      "status": "planned"
+    },
+    {
+      "slot": 128,
+      "scheduled_jst": "2026-12-16T00:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "論文修正",
+      "target_evidence": "独立レビューに基づく修正",
+      "status": "planned"
+    },
+    {
+      "slot": 129,
+      "scheduled_jst": "2026-12-16T01:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "研究公開",
+      "target_evidence": "科学・権利条件が整った範囲のみ公開",
+      "status": "planned"
+    },
+    {
+      "slot": 130,
+      "scheduled_jst": "2026-12-16T02:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "論文広報",
+      "target_evidence": "公開済み論文・動画への誘導文作成",
+      "status": "planned"
+    },
+    {
+      "slot": 131,
+      "scheduled_jst": "2026-12-16T03:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI資料",
+      "target_evidence": "公的所得分布・税制・給付資料を特定",
+      "status": "planned"
+    },
+    {
+      "slot": 132,
+      "scheduled_jst": "2026-12-16T04:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI入力",
+      "target_evidence": "版・定義・利用条件・集計単位を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 133,
+      "scheduled_jst": "2026-12-16T05:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI仕様",
+      "target_evidence": "検証仮説、目的関数、制約条件を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 134,
+      "scheduled_jst": "2026-12-16T06:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI実装",
+      "target_evidence": "再現可能な計算コードを作成",
+      "status": "planned"
+    },
+    {
+      "slot": 135,
+      "scheduled_jst": "2026-12-16T07:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBIテスト",
+      "target_evidence": "合成テストと異常入力拒否を検証",
+      "status": "planned"
+    },
+    {
+      "slot": 136,
+      "scheduled_jst": "2026-12-16T08:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI実計算",
+      "target_evidence": "適格な実データで計算、不可時は合成と明示",
+      "status": "planned"
+    },
+    {
+      "slot": 137,
+      "scheduled_jst": "2026-12-16T09:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "独立検証",
+      "target_evidence": "結果の別実装・会計整合を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 138,
+      "scheduled_jst": "2026-12-16T10:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "ライブ",
+      "target_evidence": "適格な研究計算を配信し外部視聴検証",
+      "status": "planned"
+    },
+    {
+      "slot": 139,
+      "scheduled_jst": "2026-12-16T11:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "UBI構成",
+      "target_evidence": "研究結果に基づく次動画の構成候補",
+      "status": "planned"
+    },
+    {
+      "slot": 140,
+      "scheduled_jst": "2026-12-16T12:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "視聴分析",
+      "target_evidence": "各公開動画とSNSの取得可能指標比較",
+      "status": "planned"
+    },
+    {
+      "slot": 141,
+      "scheduled_jst": "2026-12-16T13:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "改善実装",
+      "target_evidence": "実績に基づくタイトル・告知等の適格変更",
+      "status": "planned"
+    },
+    {
+      "slot": 142,
+      "scheduled_jst": "2026-12-16T14:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "SNS",
+      "target_evidence": "4言語投稿と予約状態の読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 143,
+      "scheduled_jst": "2026-12-16T15:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "研究台帳",
+      "target_evidence": "次テーマの成果と未解決項目保存",
+      "status": "planned"
+    },
+    {
+      "slot": 144,
+      "scheduled_jst": "2026-12-16T16:00:00+09:00",
+      "theme": "MMT論文統合・UBI次テーマ準備",
+      "work": "日次締め",
+      "target_evidence": "論文・研究・SNSの実績を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 145,
+      "scheduled_jst": "2026-12-16T17:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "公開優先",
+      "target_evidence": "未公開の適格作品の障害を是正",
+      "status": "planned"
+    },
+    {
+      "slot": 146,
+      "scheduled_jst": "2026-12-16T18:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "公開棚卸",
+      "target_evidence": "実公開URL・状態・重複の確認",
+      "status": "planned"
+    },
+    {
+      "slot": 147,
+      "scheduled_jst": "2026-12-16T19:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "視聴分析",
+      "target_evidence": "取得可能な週間視聴数・維持率・流入源の集計",
+      "status": "planned"
+    },
+    {
+      "slot": 148,
+      "scheduled_jst": "2026-12-16T20:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "Shorts分析",
+      "target_evidence": "Shortsから本編への導線効果を評価",
+      "status": "planned"
+    },
+    {
+      "slot": 149,
+      "scheduled_jst": "2026-12-16T21:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "Instagram分析",
+      "target_evidence": "実投稿と反応指標を集計",
+      "status": "planned"
+    },
+    {
+      "slot": 150,
+      "scheduled_jst": "2026-12-16T22:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "X分析",
+      "target_evidence": "実投稿・反応指標を集計",
+      "status": "planned"
+    },
+    {
+      "slot": 151,
+      "scheduled_jst": "2026-12-16T23:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "改善仮説",
+      "target_evidence": "実績から次週の検証仮説を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 152,
+      "scheduled_jst": "2026-12-17T00:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "改善実装",
+      "target_evidence": "優先する1件の適格変更と読戻し",
+      "status": "planned"
+    },
+    {
+      "slot": 153,
+      "scheduled_jst": "2026-12-17T01:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "ライブ監査",
+      "target_evidence": "実配信回数と外部視聴証拠を集計",
+      "status": "planned"
+    },
+    {
+      "slot": 154,
+      "scheduled_jst": "2026-12-17T02:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "研究監査",
+      "target_evidence": "MMTの計算・論文成果の再現性監査",
+      "status": "planned"
+    },
+    {
+      "slot": 155,
+      "scheduled_jst": "2026-12-17T03:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "UBI監査",
+      "target_evidence": "新規計算と出典・制約の検証",
+      "status": "planned"
+    },
+    {
+      "slot": 156,
+      "scheduled_jst": "2026-12-17T04:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "技術監査",
+      "target_evidence": "定時起動と実作業完了を別々に集計",
+      "status": "planned"
+    },
+    {
+      "slot": 157,
+      "scheduled_jst": "2026-12-17T05:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "障害分析",
+      "target_evidence": "失敗・未達の根本原因を分類",
+      "status": "planned"
+    },
+    {
+      "slot": 158,
+      "scheduled_jst": "2026-12-17T06:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "是正実装",
+      "target_evidence": "最重要の自律実行障害をコードまたは設定で修正",
+      "status": "planned"
+    },
+    {
+      "slot": 159,
+      "scheduled_jst": "2026-12-17T07:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "独立検証",
+      "target_evidence": "是正の実動作・保存・再読込を確認",
+      "status": "planned"
+    },
+    {
+      "slot": 160,
+      "scheduled_jst": "2026-12-17T08:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "費用監査",
+      "target_evidence": "追加費用0円条件の確認可能な証拠を記録",
+      "status": "planned"
+    },
+    {
+      "slot": 161,
+      "scheduled_jst": "2026-12-17T09:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "著作権監査",
+      "target_evidence": "公開済み作品の権利・出典・クレジット確認",
+      "status": "planned"
+    },
+    {
+      "slot": 162,
+      "scheduled_jst": "2026-12-17T10:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "研究計画",
+      "target_evidence": "次週のMMT残課題・UBI目標を固定",
+      "status": "planned"
+    },
+    {
+      "slot": 163,
+      "scheduled_jst": "2026-12-17T11:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "制作計画",
+      "target_evidence": "次週の4言語動画とShorts制作順を確定",
+      "status": "planned"
+    },
+    {
+      "slot": 164,
+      "scheduled_jst": "2026-12-17T12:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "投稿計画",
+      "target_evidence": "次週のSNS・YouTube公開候補日と無料枠を整理",
+      "status": "planned"
+    },
+    {
+      "slot": 165,
+      "scheduled_jst": "2026-12-17T13:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "成果集計",
+      "target_evidence": "168枠の予定・実行・成果・失敗を区別",
+      "status": "planned"
+    },
+    {
+      "slot": 166,
+      "scheduled_jst": "2026-12-17T14:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "週間報告",
+      "target_evidence": "証拠リンク付き週間レポートを保存",
+      "status": "planned"
+    },
+    {
+      "slot": 167,
+      "scheduled_jst": "2026-12-17T15:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "次週引継ぎ",
+      "target_evidence": "実績を基に次週優先順位と課題を更新",
+      "status": "planned"
+    },
+    {
+      "slot": 168,
+      "scheduled_jst": "2026-12-17T16:00:00+09:00",
+      "theme": "運用定着・週間監査・次週計画",
+      "work": "最終確認",
+      "target_evidence": "週間報告と台帳を読戻し、次週運営を継続",
+      "status": "planned"
+    }
+  ]
+}
