@@ -1,0 +1,105 @@
+name: MMT EP01 replacement and quota preflight
+on:
+  push:
+    branches: [live-research-v1]
+    paths: ['operations/mmt-ep01-replacement-quota-20261210.request']
+permissions:
+  contents: read
+concurrency:
+  group: mmt-ep01-replacement-quota
+  cancel-in-progress: false
+jobs:
+  audit:
+    if: github.repository == 'Cryptoanikiver3/science-lab-video'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 3
+    steps:
+      - name: Check old and new markers plus quota read access without writes
+        env:
+          YOUTUBE_OAUTH_JSON: ${{ secrets.YOUTUBE_OAUTH_JSON }}
+          YOUTUBE_OAUTH_EN_JSON: ${{ secrets.YOUTUBE_OAUTH_EN_JSON }}
+          YOUTUBE_OAUTH_ZH_JSON: ${{ secrets.YOUTUBE_OAUTH_ZH_JSON }}
+          YOUTUBE_OAUTH_ES_JSON: ${{ secrets.YOUTUBE_OAUTH_ES_JSON }}
+        run: |
+          set -euo pipefail
+          script=$(mktemp /tmp/mmt-credit-XXXXXX.py)
+          trap 'rm -f "$script"' EXIT
+          cat > "$script" <<'PY'
+          import os,json,re
+          from urllib.request import Request,build_opener,HTTPRedirectHandler
+          from urllib.parse import urlencode
+          from urllib.error import HTTPError
+          class NoRedirect(HTTPRedirectHandler):
+              def redirect_request(self,*a,**k): return None
+          op=build_opener(NoRedirect())
+          Y='https://youtube.googleapis.com/youtube/v3/'
+          channels={'ja':('UCinr8S7D1m0nYoUAnCxj13A','YOUTUBE_OAUTH_JSON'),'en':('UCCIFt0I1Qe_IQsYiYEdbq6Q','YOUTUBE_OAUTH_EN_JSON'),'zh':('UC4l6zxQjxeaKNjY9hc7iQ4w','YOUTUBE_OAUTH_ZH_JSON'),'es':('UCimncleoYLdhHPcEa_OtkrQ','YOUTUBE_OAUTH_ES_JSON')}
+          hashes={'ja':('aa0acbfec12029ae','99e20b5f2ddf1442'),'en':('f275e1c8403b2866','9514bce2191b73ab'),'zh':('3176d69b17e646f3','687bfda41ecd5354'),'es':('fcfb8c990154a4e7','da6c2639088f76ff')}
+          candidate_hashes={'ja':('859fb6ba14f72a74','6d9f26b926b195e0'),'en':('b6f0b1ffacd15c5b','be1d22188f25de18'),'zh':('b545c0019cb12135','d6a4ac5154e56a0a'),'es':('7052ef65aee24a46','1ff793ce50ca5840')}
+          def candidate_marker(l,k):return 'SCIENCE-LAB-MMT-EP01-'+l+'-'+k+'-'+candidate_hashes[l][0 if k=='main' else 1]
+          def marker(l,k):return 'SCIENCE-LAB-MMT-EP01-'+l+'-'+k+'-'+hashes[l][0 if k=='main' else 1]
+          def req(url,t=None,data=None):
+              h={'Accept':'application/json','User-Agent':'SCIENCE-LAB-readonly-audit'}
+              if t:h['Authorization']='Bearer '+t
+              if data is not None:h['Content-Type']='application/x-www-form-urlencoded'
+              with op.open(Request(url,headers=h,data=data),timeout=15) as r:return json.load(r)
+          def yt(t,p,**q):return req(Y+p+'?'+urlencode(q),t)
+          def need(v): 
+              if not v: raise ValueError()
+          def enum(v,allowed):return v if v in allowed else 'unknown'
+          def quota_access(t,project):
+              # Read only with the existing credential. No new scope, grant, billing, or quota mutation.
+              if not isinstance(project,str) or not re.fullmatch(r'[a-z][a-z0-9-]{4,62}|[0-9]{6,20}',project):
+                  return {'status':'project_identifier_unavailable','remaining_verified':False}
+              try:
+                  u='https://serviceusage.googleapis.com/v1beta1/projects/'+project+'/services/youtube.googleapis.com/consumerQuotaMetrics?view=FULL&pageSize=100'
+                  q=req(u,t)
+                  return {'status':'quota_limits_readable','metric_count':len(q.get('metrics',[])),'remaining_verified':False,'note':'limit metadata is not actual usage'}
+              except HTTPError as e:return {'status':'quota_read_denied_or_unavailable','http_status':e.code,'remaining_verified':False}
+              except Exception:return {'status':'quota_read_error','remaining_verified':False}
+          out={'quota_access':{},'candidate_matches':{},'channels_verified':0,'rows':[],'youtube_writes':0,'succeeded':0,'private_verified':0,'public_verified':0,'publish':False,'quota_remaining_verified':False}
+          for l,(cid,env) in channels.items():
+              try:
+                  a=json.loads(os.environ[env]);need(l=='ja' or a.get('channel_id')==cid)
+                  payload={k:a[k] for k in ('client_id','client_secret','refresh_token')};payload['grant_type']='refresh_token'
+                  t=req('https://oauth2.googleapis.com/token',data=urlencode(payload).encode())['access_token']
+                  out['quota_access'][l]=quota_access(t,a.get('project_id') or a.get('quota_project_id'))
+                  c=yt(t,'channels',part='id,contentDetails',mine='true',maxResults=50)
+                  need(not c.get('nextPageToken') and [x['id'] for x in c['items']]==[cid])
+                  out['channels_verified']+=1
+                  q={'part':'snippet,contentDetails','playlistId':c['items'][0]['contentDetails']['relatedPlaylists']['uploads'],'maxResults':50}
+                  found={'main':[],'short':[]};candidate={'main':[],'short':[]};seen=set()
+                  for _ in range(100):
+                      a=yt(t,'playlistItems',**q)
+                      for x in a['items']:
+                          for k in found:
+                              if marker(l,k) in x['snippet'].get('description',''):found[k].append(x['contentDetails']['videoId'])
+                              if candidate_marker(l,k) in x['snippet'].get('description',''):candidate[k].append(x['contentDetails']['videoId'])
+                      n=a.get('nextPageToken')
+                      if not n:break
+                      need(n not in seen);seen.add(n);q['pageToken']=n
+                  else:raise ValueError()
+                  out['candidate_matches'][l]={k:len(v) for k,v in candidate.items()}
+                  for k,vs in found.items():
+                      row={'language':l,'kind':k,'matches':len(vs)}
+                      if len(vs)==1 and re.fullmatch('[A-Za-z0-9_-]{11}',vs[0]):
+                          a=yt(t,'videos',part='snippet,status,processingDetails,contentDetails',id=vs[0])['items']
+                          need(len(a)==1 and a[0]['id']==vs[0])
+                          x=a[0];s=x['status'];p=x.get('processingDetails',{});z=x['snippet']
+                          need(z['channelId']==cid and marker(l,k) in z.get('description',''))
+                          row.update(privacy=enum(s.get('privacyStatus'),('private','unlisted','public')),upload=enum(s.get('uploadStatus'),('uploaded','processed','failed','rejected','deleted')),processing=enum(p.get('processingStatus'),('processing','succeeded','failed','terminated')),scheduled=bool(s.get('publishAt')),duration_present=bool(x.get('contentDetails',{}).get('duration')))
+                          desc=z.get('description',''); low=desc.casefold()
+                          credits={'ja':'VOICEVOX:玄野武宏','en':'af_heart','zh':'zf_xiaoxiao','es':'ef_dora'}
+                          voice_ok=credits[l].casefold() in low and ('voicevox' in low if l=='ja' else 'kokoro' in low and 'apache' in low)
+                          row.update(voice_credit_present=voice_ok,cabinet_attribution_present=any(v in low for v in ('内閣府','内阁府','cabinet office','oficina del gabinete','esri.cao.go.jp')),boj_attribution_present=any(v in low for v in ('日本銀行','日本银行','bank of japan','banco de japón','boj.or.jp')),imf_attribution_present=any(v in low for v in ('imf','国際通貨基金','国际货币基金','fondo monetario internacional','imf.org')),synthetic_media_flag=s.get('containsSyntheticMedia') if isinstance(s.get('containsSyntheticMedia'),bool) else None)
+                          out['succeeded']+=int(row['processing']=='succeeded' and row['upload']=='processed' and row['duration_present'])
+                          out['private_verified']+=int(row['privacy']=='private' and not row['scheduled'])
+                          out['public_verified']+=int(row['privacy']=='public')
+                      out['rows'].append(row)
+              except HTTPError as e:out['rows'].append({'language':l,'http_status':e.code})
+              except Exception:out['rows'].append({'language':l,'audit_error':True})
+          print('MMT_REPLACEMENT_QUOTA '+json.dumps(out),flush=True)
+          if out['channels_verified']!=4 or len(out['rows'])!=8 or any(r.get('matches')!=1 or 'processing' not in r for r in out['rows']):raise SystemExit(1)
+          PY
+          python3 -m py_compile "$script"
+          python3 "$script"
