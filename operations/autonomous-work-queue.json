@@ -1537,6 +1537,23 @@
         "eligible": false,
         "reason": "required_gate",
         "evidence_argument": "empty object by design for read-only integration; reported blocked list is not independent proof that every listed condition is absent"
+      },
+      "compatible_short_media_bridge_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "private_delivery_commit": "fd7793bc7632c8430806f3f7fb89b591c7e544ef",
+        "private_index_blob": "4bc190ac6f78da0f9476ec18b8fc6a4cc46e980f",
+        "private_branch": "mmt-compatible-shorts-bridge-20261210",
+        "actual_drive_raw_files_fetched": 4,
+        "actual_git_blobs_created": 4,
+        "byte_counts_match": 4,
+        "bytes": 4174778,
+        "index_readback_exact": true,
+        "remote_reconstructed_sha256_verified": false,
+        "main_files_transferred": 0,
+        "actual_platform_writes": 0,
+        "paid_operations": 0,
+        "next": "Transfer four compatible mains in bounded chunks to separate private delivery tree. Read-only runner verifies exact SHA256 for all eight against pinned private manifest, and only then consume verified bytes. Do not infer remote SHA256 from metadata or count. No publication/deletion until all applicable gates established."
       }
     },
     {
