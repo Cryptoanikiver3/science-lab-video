@@ -117,7 +117,7 @@
     "release_cadence": {
       "scope": "EP02 onward; EP01 expedited exception",
       "sns": "X and Instagram evidence-linked teaser first; verify both actual published timestamps/IDs; no invented results or URLs",
-      "youtube": "48–72 hours after later actual X/Instagram teaser, synchronized JA EN ZH ES main+Shorts; all mandatory gates first",
+      "youtube": "48–72 hours after later actual X/Instagram teaser, split by lead market local time per regional_release_slots_owner_20261211; main and Short synchronized only within each language; mandatory quality/processing gates first",
       "miss": "If missed, record reason and revised achievable date; no duplicate posts or gate waiver",
       "after": "Apply post_release_notification V1 immediately upon verified actual release, including EP01 exception; all eligible SNS formats, 4 language direct episode URLs, readback, one owner report."
     },
@@ -498,6 +498,58 @@
         "sync_release_target": "2026-12-13 20:00"
       },
       "deadline_policy": "Management targets, not confirmed booking; if infeasible record cause, remedy, revised date; never skip quality, rights, or 48–72h gates."
+    },
+    "regional_release_slots_owner_20261211": {
+      "owner_instruction": "EP02 onward, schedule releases separately by primary market's local time.",
+      "supersedes": "Only the simultaneity requirement in earlier V3.0, preventive release, viewer comprehension and regional plans; keep all other requirements.",
+      "mechanics": "Use local 19:00–21:00 as a first test, with IANA zone and seasonal offset. Select one market per language release; main and Short release together on its channel. A single upload is public worldwide from its slot; do not create duplicate country uploads. Reach other markets by distinct localized SNS posts as appropriate.",
+      "gate": "Before first launch confirm all eight final media and quality gates are ready, privately uploaded, processed, and correct channel/video IDs verified. Each slot independently must be 48–72 hours after the later actual and verified X/Instagram teaser. No reservation before applicable readiness. If actual times or quality slips, recalculate; if none fit, record cause and don't bypass window. Verify videos publicly before notices; only link publicly verified languages; no duplicate notifications; registry rule stays eight verified public videos.",
+      "ep02": {
+        "basis": "Conditional on X Dec 11 10:00 JST and Instagram Dec 11 10:05 JST publishing as planned; actual send times not verified.",
+        "status": "planning_only_not_youtube_booked",
+        "slots": [
+          {
+            "l": "ja",
+            "t": "Asia/Tokyo",
+            "z": "2026-12-13T11:00:00Z",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-13 20:00",
+            "hours": 57.916666666666664
+          },
+          {
+            "l": "zh",
+            "t": "Asia/Taipei",
+            "z": "2026-12-13T12:00:00Z",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-13 21:00",
+            "hours": 58.916666666666664
+          },
+          {
+            "l": "es",
+            "t": "Europe/Madrid",
+            "z": "2026-12-13T19:00:00Z",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-14 04:00",
+            "hours": 65.91666666666667
+          },
+          {
+            "l": "en",
+            "t": "America/New_York",
+            "z": "2026-12-14T00:00:00Z",
+            "local": "2026-12-13 19:00",
+            "jst": "2026-12-14 09:00",
+            "hours": 70.91666666666667
+          }
+        ],
+        "preferred_markets": {
+          "ja": "Japan",
+          "zh": "Taiwan; same clock time for Hong Kong and Singapore",
+          "es": "Spain",
+          "en": "US East Coast"
+        }
+      },
+      "additional_cost_jpy": 0,
+      "existing_hourly_only": true
     }
   },
   "items": [
@@ -2637,7 +2689,8 @@
             30
           ]
         },
-        "conditional_sync_target_jst": "2026-12-13T20:00:00+09:00"
+        "conditional_sync_target_jst": null,
+        "regional_slots_reference": "rules.regional_release_slots_owner_20261211.ep02"
       },
       "retrospective": {
         "rights": "Preflight actual exact assets and verified rights before render; reuse approved originals, omit unverified optional material",
@@ -2877,7 +2930,7 @@
         "paid_operations": 0
       },
       "regional_v1": {
-        "guidance": "Immutable existing teaser reservations and 48–72 h after later actual teaser. Immediate release notice and simultaneous 4 languages; after release test only distinct promotion.",
+        "guidance": "Existing SNS teaser reservations unchanged. Later actual teaser plus 48–72h remains. Four lead-market YouTube slots as per current owner rule, superseding historical simultaneous release.",
         "policy_commit": "5891b9c89ad55b579c4c3befe2caa9afe889b104",
         "existing_reservations_unchanged": true
       },
