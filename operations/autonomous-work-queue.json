@@ -1782,6 +1782,44 @@
         "actual_publications": 0,
         "paid_operations": 0,
         "production_wiring_verified": false
+      },
+      "exact_candidate_playback_preflight_20261211": {
+        "trigger": "manual",
+        "date_jst": "2026-12-11",
+        "scope": "actual exact eight delivered candidates: reconstruct in ephemeral CI, full AV decode, three seek frames each, technical only; no human listening/device playback proof, no publication or production hosting",
+        "attempts": [
+          {
+            "run_id": 48578967032,
+            "job_id": 149267102362,
+            "conclusion": "failure",
+            "verified": 0,
+            "reason": "early precondition failed; decoder availability suspected, exact cause not logged"
+          },
+          {
+            "run_id": 48579211959,
+            "conclusion": "failure",
+            "jobs": 0,
+            "reason": "generated YAML corrupt due JS replacement expansion; confirmed from saved source"
+          },
+          {
+            "workflow_commit": "a8189076247710e39dbaff2847e7243b8822f93a",
+            "workflow_blob": "882e1bbf7c01a39a445e19080335b52b517678e5",
+            "request_commit": "ce9f1cdc0b94ff636c7af29528a7d73b62310dd1",
+            "readback_exact": true,
+            "source_structure_checked": true,
+            "run_id": 48579376970,
+            "status": "in_progress",
+            "conclusion": null
+          }
+        ],
+        "technical_pass_confirmed": 0,
+        "actual_device_playback": false,
+        "actual_listening": false,
+        "actual_quota_verified": false,
+        "rights_final": false,
+        "actual_youtube_writes": 0,
+        "paid_operations": 0,
+        "next": "Read third attempt actual run and logs before further execution. If failure, no identical rerun; record diagnosed gate and continue other eligible independent work. Do not count requested run as a pass. Quota project mapping/permissions, rights and actual listening/device gates remain. No platform mutation until existing gates clear."
       }
     },
     {
