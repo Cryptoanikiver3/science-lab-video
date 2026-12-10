@@ -1508,6 +1508,24 @@
         "paid_operations": 0,
         "obsolete_runner_incompatible": true,
         "next": "Do not rerun old stage workflow. Integrate new planner with pinned private compatibility manifest, exact media byte transport, complete authorized inventory, verified gate evidence and zero-cost executor; preserve separate deletion and publication guards. Avoid repeating unchanged synthetic checks."
+      },
+      "compatible_inventory_integration_20261210": {
+        "date_jst": "2026-12-10",
+        "trigger": "manual",
+        "workflow_commit": "d15ca312a989e7a5548a3339155ac4faa27b0519",
+        "workflow_blob": "c8f987b71b18f1257d0ed03ca6d5495a71df0b02",
+        "request_commit": "958b8231d2f3a95d2379f0608366f91fb8429727",
+        "workflow_readback_exact": true,
+        "request_readback_exact": true,
+        "run_id": null,
+        "run_status": "not yet visible in push workflow run lookup (two checks)",
+        "actual_inventory_verified": false,
+        "production_readonly_integration_deployed": true,
+        "production_readonly_integration_executed": false,
+        "write_runner_integrated": false,
+        "actual_platform_writes": 0,
+        "paid_operations": 0,
+        "next": "Look up the exact request commit's push run and bounded result log before any new trigger. Verify complete four-channel inventory and planner result; no secrets, private IDs or media in public logs. Do not retrigger on unknown result. No publication/deletion until independently verified gates."
       }
     },
     {
