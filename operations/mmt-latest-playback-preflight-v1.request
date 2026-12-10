@@ -1,2 +1,3 @@
 2026-12-11 exact latest candidate AV technical decode and seek preflight; no platform mutations; no artifact retention; not human or device playback.
 Bounded repair: pinned decoder and diagnostic gates, attempt 2.
+Correct generated YAML source; attempt 3, final bounded preflight retry.
