@@ -236,7 +236,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve technical playback, quota and attribution; owner iPhone review occurs only after public release; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links.",
+      "action": "Release first; owner rejects simplified rebuilt design and directs restoration of the original approved opening, fonts, figures and narration. Use only the eight previously saved corrected/normalized candidates (8/8 Drive hash, size, private status verified). Do not recreate those materials or roll out simplified variant; owner states original assets are internally created, record as owner statement, not independent third-party legal clearance. Preserve scientific/numerical fixes. Do not repeatedly request provenance or approvals; investigate only concrete outstanding license issues with new evidence. Retain existing release gates, resolve technical playback, quota and attribution; owner iPhone review occurs only after public release; register latest eight privately through authorized route, verify processing/IDs/markers, then delete exactly eight matched obsolete uploads as authorized, confirm absence, synchronize publication. No old version publication, no duplicates, no paid work, no coin, EP01 release first, EP02 next authorized. Actual uploads/deletions/publications still zero. 28 synthetic guard checks passed, production wiring remains unverified. Apply owner_workload V1: no routine owner checks or per-video approvals; AI obtains actual QA evidence through authorized routes, if unavailable block only affected stage and advance independent eligible work. Escalate only owner-exclusive action after alternatives; never fabricate QA or bypass gate. On actual verified public release, immediately execute rules.post_release_notification V1; persist deduplicated X and Instagram feed/Reel/Story outcomes and notify owner with verified links. Active Studio handoff via Mochimochi: reconcile latest receipt before any overlapping registration. Exact eight download already authorized; no sharing changes, no repeated approval; owner iPhone post-release. Distinguish reported Studio access from independently verified publication.",
       "acceptance": "EP01 release complete only after exact eight approved candidate bytes, rights/attribution, system technical AV playback and independent actual listening, verified quota and authorized executor gates pass; eight unique latest private uploads with correct channels, markers and processing independently read back; exactly eight matched obsolete uploads deleted and absence verified, unrelated videos preserved; all eight latest videos public across four channels with verified URLs and synchronized release timestamps; no duplicate, no additional cost. Research calibration evidence is separate and never substitutes for publication. Owner iPhone review follows public release and is never a prepublication gate.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -2013,6 +2013,44 @@
         "actual_youtube_writes": 0,
         "paid_operations": 0,
         "next": "No repeated unchanged alternative connection checks; pursue only new authorized evidence or access. Owner iPhone post-publication."
+      },
+      "studio_work_handoff_20261211": {
+        "date_jst": "2026-12-11",
+        "priority": "EP01 release first",
+        "route": "Owner-authorized first-party Studio via Mochimochi, not a retry or circumvention of rejected integration",
+        "handoff": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "release/ep01-studio-work-handoff-20261211.json",
+          "commit": "9f4e0ac4955104a54dd0c732119348637535bcf1",
+          "blob": "a81767b73d978cb00265fad2b9134d769c6a905a",
+          "rows": 8
+        },
+        "reported_by_mochimochi": {
+          "studio_login": true,
+          "channels_checked": 4,
+          "exact_candidates_checked": 8,
+          "full_decode_checked": 8,
+          "drive_download_completed": false,
+          "opening_sfx_rights_confirmed": false,
+          "source": "Owner-provided screenshot, conversation report; not independently observed Studio session"
+        },
+        "owner_authorization": {
+          "latest_eight_download": true,
+          "scope": "only eight specified files, no sharing changes",
+          "old_eight_delete_after_replacement_verified": true,
+          "publication": true,
+          "owner_iphone_review": "post_publication",
+          "additional_cost": 0
+        },
+        "actual_new_studio_receipt_available": false,
+        "actual_new_uploads_verified": 0,
+        "actual_deletions_verified": 0,
+        "actual_publications_verified": 0,
+        "public_urls": [],
+        "rights_final": false,
+        "next": "Reconcile new Mochimochi receipt when available; do not repeatedly request approved download, login or iPhone playback. Direct Studio path does not use Data API upload quota; verify actual Studio platform limits and copyright checks, retain rights and attribution review. Do not alter eight files without concrete verified defect and authorization. Verify all eight private processing and exact IDs before authorized old eight deletion, then synchronize and verify public URLs; execute post-release notification. Never claim success without receipt. Do not duplicate a pending Studio action through another route.",
+        "limitations": "No direct access from this chat to Mochimochi's live browser or internal task execution; latest available report precedes approved download. Handoff documentation only, not executed publication.",
+        "paid_operations": 0
       }
     },
     {
