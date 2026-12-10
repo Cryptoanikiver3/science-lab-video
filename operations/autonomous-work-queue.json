@@ -124,7 +124,7 @@
       "id": "Q05",
       "priority": 1,
       "status": "ready",
-      "action": "Release first: latest private production audit supersedes old eight-upload checkpoint. Eight corrected/normalized technical candidates are persisted, but current YouTube inventory contains eight OLD private processed uploads (17:35 JST), zero candidate markers, zero scheduled/public. Original JA/ZH main exponent glyph defect; do not publish old set. Keep accepted narration and originals; no repeat optimization, duplicate upload or deletion. Verify corrected release set adoption, rights (SFX/font/data and credit), actual device/codec playback and actual project quota before controlled private migration; verify all eight candidate IDs, processing and metadata then publish in sync only if all gates pass. Current 00:00 JST is conditional, no reservation. If blocked, move to independent eligible research/live work. No coin, no second MMT episode, zero extra cost.",
+      "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed.",
       "acceptance": "Source and derived hash verification, actual descriptive calibration with fixed splits, independent score agreement <=1e-8, finite outputs, no missing imputation; no causal or publication claims.",
       "observed": {
         "protocol": "research/economics/mmt-01/structural-empirical-protocol-v13.md",
@@ -183,7 +183,7 @@
       },
       "publication_acceleration": {
         "status": "eight_private_processed_encoded_audio_verified_release_gates_pending",
-        "action": "Release first: latest private production audit supersedes old eight-upload checkpoint. Eight corrected/normalized technical candidates are persisted, but current YouTube inventory contains eight OLD private processed uploads (17:35 JST), zero candidate markers, zero scheduled/public. Original JA/ZH main exponent glyph defect; do not publish old set. Keep accepted narration and originals; no repeat optimization, duplicate upload or deletion. Verify corrected release set adoption, rights (SFX/font/data and credit), actual device/codec playback and actual project quota before controlled private migration; verify all eight candidate IDs, processing and metadata then publish in sync only if all gates pass. Current 00:00 JST is conditional, no reservation. If blocked, move to independent eligible research/live work. No coin, no second MMT episode, zero extra cost.",
+        "action": "Release first. Owner explicitly authorizes deletion of exactly eight obsolete MMT EP01 YouTube uploads and latest-only release. Production side must verify GPT-created/selected SFX, fonts, figures, data and credits; no owner source-identification requests. Prior original sound claim recorded but exact generation evidence missing. Preserve approved narration; no unnecessary optimization. Verify latest candidate rights/device playback/project quota and adoption, register latest eight privately using authorized route, read back IDs/processing/metadata, delete exactly matched obsolete eight only after latest private processing is verified, read back latest-only inventory, then synchronize public release if all gates pass. Old versions never publish; do not delete unrelated assets or evidence. No duplicate uploads, no gate waiver, no coin, MMT one episode, zero added cost. If blocked, continue distinct eligible research/live work. Actual deletion and upload not yet executed.",
         "source_result_commit": "245f87c03b132277d424a4fc7d92f5ae8931118e",
         "draft_readback": true,
         "video_generated": true,
@@ -1217,6 +1217,22 @@
         "paid_operations": 0,
         "publication_writes": 0,
         "scheduled_execution_verified": false
+      },
+      "owner_latest_only_direction_20261210": {
+        "source": "direct owner instruction",
+        "date_jst": "2026-12-10",
+        "old_upload_delete_authorized": true,
+        "scope": "obsolete eight MMT EP01 YouTube uploads only; no unrelated media or evidence deletion",
+        "latest_only": true,
+        "asset_provenance_responsibility": "production side; do not ask owner to identify GPT-selected/created assets. Prior assistant record describes approved nine-second A sound as original; exact generation source not recovered. Do not claim rights clearance from that statement alone.",
+        "sequence": "verify exact eight corrected candidate releases and current inventory; register and process latest privately when existing gates permit; read back unique channel and video matches; permanently delete exactly eight matched obsolete private uploads using authorized endpoint; independently verify absence and latest-only inventory; synchronized release only when gates pass. Old videos remain private pending safe replacement; no repeated upload on uncertain outcome.",
+        "private_release_manifest_updated": true,
+        "private_release_manifest_readback_exact": true,
+        "alternative_vidiq_connected_channels": 0,
+        "actual_deletions": 0,
+        "actual_uploads": 0,
+        "actual_publications": 0,
+        "paid_operations": 0
       }
     },
     {
