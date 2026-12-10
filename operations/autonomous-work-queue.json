@@ -2214,6 +2214,30 @@
         "next": "Reconcile new Mochimochi receipt when available; do not repeatedly request approved download, login or iPhone playback. Direct Studio path does not use Data API upload quota; verify actual Studio platform limits and copyright checks, retain rights and attribution review. Do not alter eight files without concrete verified defect and authorization. Verify all eight private processing and exact IDs before authorized old eight deletion, then synchronize and verify public URLs; execute post-release notification. Never claim success without receipt. Do not duplicate a pending Studio action through another route.",
         "limitations": "No direct access from this chat to Mochimochi's live browser or internal task execution; latest available report precedes approved download. Handoff documentation only, not executed publication.",
         "paid_operations": 0
+      },
+      "studio_rights_decision_20261211": {
+        "source_commit": "1a79b4092d42c75a3500365308a0938f13855328",
+        "source_blob": "9dfb23e25af54510c11341a03c80b0d1a2ca6f11",
+        "source_path": "audit/mmt-ep01-release-rights-20261211.json",
+        "observed_jst": "2026-12-11T01:22:42+09:00",
+        "decision_reported": "Proceed with coordinated release of the verified rendered MP4 outputs on the basis of owner production confirmation, corroborating material and no observed separate restricted asset. No blanket non-infringement warranty, no finding of exact font binary and no republication of original official tables. Preserve visual design and exact private IDs. Public 0 at time of this receipt.",
+        "independent_review": {
+          "official_noto_and_ofl_terms_checked": true,
+          "ofl_video_titles_permitted": true,
+          "ofl_artwork_attribution_not_required": true,
+          "exact_font_file_identified": false,
+          "visual_correspondence_132_reported_not_independently_reproduced": true,
+          "boj_original_chart_reproduction_not_observed_by_studio_operator": true,
+          "boj_commercial_reproduction_requires_consultation": true,
+          "independent_calculation_distinct_from_original_chart_reproduction": true,
+          "source_credit_reported_readback_all_eight": true,
+          "legal_warranty": false
+        },
+        "latest_private_verified_receipt": 8,
+        "latest_sd_processed_receipt": 8,
+        "public_at_receipt": 0,
+        "additional_cost_this_review": 0,
+        "next": "Studio operator has recorded scoped release decision. Reconcile exact eight current IDs against processing receipt and final release conditions; do not reupload, repeat already settled source checks absent new evidence, or request owner routine approval. Only Studio operator executes approved deletion and synchronized publication, then record actual public URLs. No independent proof of current Studio live session or publication from GPT."
       }
     },
     {
