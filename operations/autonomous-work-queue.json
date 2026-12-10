@@ -2324,6 +2324,42 @@
         "public_playback_verified": 0,
         "post_release_announcement": false,
         "next": "Q05 verify eight actual public and playable at/after 02:15 JST then deduplicated postrelease notices; do not repeat old deletion or upload."
+      },
+      "public_release_20261211": {
+        "verified_public": 8,
+        "playable_stream_available": 8,
+        "embeddable_signal": 8,
+        "verified_at_utc": "2026-12-10T17:18:23.146336+00:00",
+        "source_receipt": "91fde0ad101f85e563dfc9e052c070eb855b6eb2",
+        "old_eight_deleted": 8,
+        "site_registry_commit": "ee95813e40b349ee7a3ca7373275181d95e7f24b",
+        "site_registry_readback": true,
+        "cost_additional_jpy": 0,
+        "x": {
+          "id": "6b1adf0cd8ebe6dfeac1c1cf",
+          "status": "sent",
+          "sent_at": "2026-12-10T17:19:08.860Z"
+        },
+        "instagram": [
+          {
+            "format": "POST",
+            "id": 462759349,
+            "state": "PENDING",
+            "autoPublish": true
+          },
+          {
+            "format": "REEL",
+            "id": 462759532,
+            "state": "PENDING",
+            "autoPublish": true
+          },
+          {
+            "format": "STORY",
+            "id": 462759651,
+            "state": "PENDING",
+            "autoPublish": true
+          }
+        ]
       }
     },
     {
@@ -2649,7 +2685,12 @@
           "unpublished_links": 0,
           "phone_viewport_px": "390×844 local Chromium on the retained source, no horizontal overflow",
           "live_youtube_playback": "pending EP01 release proof"
-        }
+        },
+        "ep01_signed_out_release_verified": 8,
+        "ep01_registry_commit": "ee95813e40b349ee7a3ca7373275181d95e7f24b",
+        "ep01_registry_readback": true,
+        "ep01_player_embed_permission": 8,
+        "ep01_actual_site_embed_playback": "pending separate browser test"
       },
       "policy": {
         "published_only": true,
@@ -2673,7 +2714,32 @@
           "readback_verified": true,
           "previous_links_preserved": 5,
           "published": false
-        }
+        },
+        "x_ep01_post": {
+          "id": "6b1adf0cd8ebe6dfeac1c1cf",
+          "status": "sent",
+          "sent_at": "2026-12-10T17:19:08.860Z"
+        },
+        "instagram_release_formats": [
+          {
+            "format": "POST",
+            "id": 462759349,
+            "state": "PENDING",
+            "site_cta": "QR code to site"
+          },
+          {
+            "format": "REEL",
+            "id": 462759532,
+            "state": "PENDING",
+            "site_cta": "caption URL; not confirmed clickable"
+          },
+          {
+            "format": "STORY",
+            "id": 462759651,
+            "state": "PENDING",
+            "site_cta": "QR code to site"
+          }
+        ]
       }
     }
   ],
