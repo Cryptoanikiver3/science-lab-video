@@ -1753,6 +1753,27 @@
         "research": null,
         "technology": null,
         "operations": null
+      },
+      "specialist_reports": {
+        "ai_command": {
+          "department": "AI COMMAND",
+          "parent": "RESEARCH HQ",
+          "run_id": "AI-COMMAND-BOTTLENECK-20261211-R1",
+          "revision": "1.1",
+          "reported_jst": "2026-12-11T23:50:07+09:00",
+          "state": "department report saved and exact readback verified; COO/HQ receipt and operational closure pending",
+          "incident_count": 6,
+          "critical_count": 2,
+          "reference": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/ai-command-bottleneck-v1.1-20261211.json",
+            "commit": "ae82e76a9113d200238ca0ddb6b79be41c4283db",
+            "blob": "0d1f5b692b2ba12000c2cc3a27db35ef505f6854"
+          },
+          "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
+          "next": "Existing hourly COO run read pinned report; acknowledge actual receipt, execute eligible remedies under existing MMT priority and QA/rights gates, save and read back evidence; Research HQ/Central aggregate. No duplicate or new task.",
+          "cost_jpy": 0
+        }
       }
     }
   },
