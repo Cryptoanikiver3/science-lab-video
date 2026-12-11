@@ -3442,6 +3442,23 @@
         "verified_utc": "2026-12-11T03:11:09.916Z",
         "selection": "For EP02 reviews/derivatives use the exact JA/ZH masters and the EN/ES caption-v1 replacements in the private receipt. Do not use FX variants.",
         "next": "Integrate the Taiwan-facing metadata draft, verify targeted Taiwan on-screen terminology and Spanish chart decimal notation, finish independent listen/rights and Shorts checks. Preserve existing release slots and ads/posts; no new automation or cost."
+      },
+      "shorts_v1_20261211": {
+        "status": "four exact 9:16 review MP4s exported; technical decode, PCM alignment and sample frame checks passed 4/4; final approval gates open",
+        "trigger": "interactive_recovery_not_scheduled",
+        "audit_ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-shorts-v1-20261211.json",
+          "commit": "fceefec671241c9d3eb0704685717f5c33c99a13",
+          "blob": "f50e3e969b758eb227dd8a8fce2e286b039280ad"
+        },
+        "main_masters_unchanged": true,
+        "shorts_review_exports": 4,
+        "shorts_technical_verified": 4,
+        "publications": 0,
+        "new_reservations": 0,
+        "additional_cost_jpy": 0,
+        "next": "No duplicate rendering. Resume from 4 approved mains and 4 Short review files; independent listening, rights and metadata then permitted Studio upload/processing/booking under existing gates; no launch-slot changes."
       }
     },
     {
