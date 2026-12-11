@@ -1098,6 +1098,22 @@
         "publication_schedule_unchanged": true,
         "separate_scheduler": false,
         "lab_or_api_connection": false
+      },
+      "ai_command_visual_approval_v1_20261211": {
+        "id": "AI-COMMAND-VISUAL-20261211-001",
+        "revision": "1.0",
+        "state": "ISSUED",
+        "owner": "COO",
+        "scope": "CEO-approved green AI COMMAND master; four languages x three aspect ratios; no publication authorization; MMT protected",
+        "private_reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-proposals/ai-command-visual-approval-v1-20261211.json",
+          "commit": "ef3301a7ed0602ec120c71d0aaf07762b19f3e24",
+          "blob": "96440960e10d393bd03a3e43e151d63b721eb70f"
+        },
+        "next": "Read private directive and retrieve approved master via authorized Drive; acknowledge exact ID/version/run; verify bytes against SHA256; prepare and QA derivatives only in eligible capacity, save/readback; no new task or fees. Preserve confirmed releases.",
+        "acknowledgment": null,
+        "cost_jpy": 0
       }
     },
     "global_strategy_v1_1": {
