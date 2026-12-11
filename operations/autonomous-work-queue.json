@@ -1530,6 +1530,24 @@
           "department_revision": "1.0",
           "scheduler_relinked": false,
           "chat_id": null
+        },
+        "intelligence": {
+          "recipient": "intelligence",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
+          "run_id": "INTELLIGENCE-HQ-V2-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/intelligence-hq-v2-intake-20261211.json",
+            "commit": "03df48e467ce59404dd52eb150ecf8f12cf1e68c",
+            "blob": "d129a371c5790cb2e51aab28e99d59b41fbc9485"
+          },
+          "readback": true,
+          "department_revision": "2.0",
+          "scheduler_relinked": false,
+          "chat_id": null
         }
       }
     },
