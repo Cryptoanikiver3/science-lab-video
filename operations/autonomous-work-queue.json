@@ -1114,6 +1114,23 @@
         "next": "Read private directive and retrieve approved master via authorized Drive; acknowledge exact ID/version/run; verify bytes against SHA256; prepare and QA derivatives only in eligible capacity, save/readback; no new task or fees. Preserve confirmed releases.",
         "acknowledgment": null,
         "cost_jpy": 0
+      },
+      "ai_command_launch_directive_v1_20261211": {
+        "id": "AI-COMMAND-LAUNCH-20261211-001",
+        "revision": "1.0",
+        "state": "ISSUED; COO acknowledgment pending; teasers and booking unverified",
+        "owner": "COO",
+        "priority": "Time-sensitive teaser recovery and Dec14 intro preparation; MMT commitments protected",
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-proposals/ai-command-launch-directive-v1-20261211.json",
+          "commit": "ba68d53bd36f5051fb5699ca4454833e9bc545ba",
+          "blob": "376a7417549a47d5b0e99aed5c684ce70254408c"
+        },
+        "scope": "CEO authorizes announcements; six research episodes, no fixed duration; Dec14 JST intro target outside six (editorial interpretation); four languages; no waiver of release gates",
+        "next": "Immediately reconcile Buffer image upload connection failure and duplicate check, use authorized free paths to publish teaser, verify actual timestamps; prepare intro and regional reservations when ready within 48–72h gate. Save evidence and readback. No new scheduler or fees.",
+        "acknowledgment": null,
+        "cost_jpy": 0
       }
     },
     "global_strategy_v1_1": {
