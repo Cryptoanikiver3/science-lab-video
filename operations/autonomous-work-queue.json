@@ -3459,6 +3459,18 @@
         "new_reservations": 0,
         "additional_cost_jpy": 0,
         "next": "No duplicate rendering. Resume from 4 approved mains and 4 Short review files; independent listening, rights and metadata then permitted Studio upload/processing/booking under existing gates; no launch-slot changes."
+      },
+      "eight_candidate_preflight_20261211": {
+        "status": "verified 8/8 exact MP4s and subtitle pairs, 28 chapter markers, 4 main covers; localized Studio descriptions drafted; not rights or Studio clearance",
+        "ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "commit": "9dee869cdfcbb2b79ed5e6cd5dabc27396111a36",
+          "path": "release/ep02-eight-candidate-preflight-20261211.json",
+          "blob": "ca6bd5bcfe8bbe124ca80ee2acf5c174c7cb609b"
+        },
+        "last_checked_jst": "2026-12-11T17:40:17+09:00",
+        "next": "Use fixed 8 files and language metadata; continue original exact voice/opening provenance and independent quality review. No re-render of approved mains without documented defect; Studio registration/processing/reservation separately verify.",
+        "additional_cost_jpy": 0
       }
     },
     {
