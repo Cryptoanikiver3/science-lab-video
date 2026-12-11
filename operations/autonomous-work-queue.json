@@ -1468,6 +1468,20 @@
           "readback": true
         },
         "coo": null
+      },
+      "central_hq_receipt": {
+        "recipient": "central_command",
+        "revision": "1.1",
+        "directive_id": "CENTRAL-COMMAND-20261211-001",
+        "state": "ACKNOWLEDGED",
+        "trigger": "interactive",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-command-v1.1-central-hq-intake-20261211.json",
+          "commit": "4727aad49f416dc9f9e5692e6b9ada1ef6837403",
+          "blob": "ff13a49b52646cfea4f0df903aa03fe5dc90f3af"
+        },
+        "readback": true
       }
     },
     "central_department_migration_v1_1": {
