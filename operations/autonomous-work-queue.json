@@ -1454,7 +1454,19 @@
         "research": null,
         "technology": null,
         "global_strategy": null,
-        "sns_v2": null,
+        "sns_v2": {
+          "run_id": "SNS-V2-20261211-2300",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-COMMAND-20261211-001",
+          "trigger": "scheduled",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/sns-v2-20261211-2300-central-command-and-ai-command.json",
+            "commit": "0a48bbdec215f755fa2cf32d9fdd640e5be8f75a",
+            "blob": "74ae4effc7f39bfbca84d4fd11afa801d94a329a"
+          },
+          "readback": true
+        },
         "coo": null
       }
     },
