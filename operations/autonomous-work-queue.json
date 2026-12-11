@@ -3435,6 +3435,13 @@
         },
         "rule": "Round local illustrative sums representing a meaningful amount, not nominal FX or purchasing power equivalence. Same figure in tax cut and payment on each language. Latest EN/ZH/ES in main/assembly-local-round with revised subtitles and descriptions. No platform upload or booking.",
         "audit_ref": "science-lab-production/audit/mmt-ep02-round-local-amounts-masters-20261211.json@a81d78f02d7e0d4535a4680eda78f95674f79f66"
+      },
+      "localization_v1_application_20261211": {
+        "status": "four main review files checked; EN/ES numeral captions patched; final localization release gate pending",
+        "evidence": "science-lab-production/audit/mmt-ep02-localization-v1-execution-20261211.json@2ec7c300f66828f9dae506aa5d1259ccc54df91a",
+        "verified_utc": "2026-12-11T03:11:09.916Z",
+        "selection": "For EP02 reviews/derivatives use the exact JA/ZH masters and the EN/ES caption-v1 replacements in the private receipt. Do not use FX variants.",
+        "next": "Integrate the Taiwan-facing metadata draft, verify targeted Taiwan on-screen terminology and Spanish chart decimal notation, finish independent listen/rights and Shorts checks. Preserve existing release slots and ads/posts; no new automation or cost."
       }
     },
     {
