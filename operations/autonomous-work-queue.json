@@ -1531,7 +1531,7 @@
     "central_department_migration_v1_1": {
       "id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
       "revision": "1.1",
-      "status": "ISSUED; chat creation and receipt pending",
+      "status": "COO ACKNOWLEDGED; all 12 departmental chat receipts verified; new-chat notification and scheduling unverified; existing active scheduler preserved",
       "private_reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/central-command-department-migration-v1.1-20261211.json",
@@ -1539,8 +1539,25 @@
         "blob": "c45002662379dc099778354997f30cc9f578b81a"
       },
       "hierarchy": "Murakami CEO > CENTRAL COMMAND > STRATEGIC HQ, RESEARCH HQ, TECHNOLOGY HQ, OPERATIONS HQ (COO); audit independent and direct escalation. Supersedes hierarchy only of central_command_v1.",
-      "next": "Existing SNS V2 and COO read exact revision and acknowledge; migrate each chat by readback receipt, retain active tasks, source evidence and schedules; no duplicate task, no old route disable until replacement verified; no research reset or publication changes.",
-      "acknowledgment": null,
+      "next": "At the next existing SNS V2 run read the retained handoff, timestamp version and run ID, select eligible existing work without interruption, and independently verify only actual output or notification receipt. Do not relink or disable the existing scheduler unless supported safe replacement and delivery are confirmed. No duplicate or costs.",
+      "acknowledgment": {
+        "recipient": "Mochimochi COO / OPERATIONS HQ",
+        "received_jst": "2026-12-11T23:12:17.030+09:00",
+        "run_id": "COO-CENTRAL-MIGRATION-20261211-R1",
+        "trigger": "interactive",
+        "source_readback": true,
+        "department_receipts_verified": 12,
+        "new_chat_automation_verified": 0,
+        "audit": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-department-migration-v1.1-coo-reconciliation-20261211.json",
+          "commit": "672f95439884e89c497d91804b857c35aad81b8c",
+          "blob": "f6348dce90deb841fb681493ac87182a00de6054"
+        },
+        "legacy_scheduler_preserved": true,
+        "new_scheduler_count": 0,
+        "cost_jpy": 0
+      },
       "cost_jpy": 0,
       "department_receipts": {
         "research": {
@@ -1635,6 +1652,20 @@
           "scheduler_preserved": true,
           "notification_route": "existing V2 route retained; delivery unknown; daily 16 JST summary inherited"
         }
+      },
+      "coo_verified_roster": {
+        "central_command": "acknowledged",
+        "strategic_hq": "acknowledged",
+        "research_hq": "acknowledged",
+        "technology_hq": "acknowledged",
+        "operations_hq": "acknowledged",
+        "mmt": "acknowledged",
+        "ai_command": "acknowledged",
+        "intelligence": "acknowledged",
+        "global_strategy": "acknowledged",
+        "idea_discovery": "acknowledged",
+        "sns_v3": "acknowledged",
+        "information_center": "acknowledged"
       }
     },
     "research_hq_v1": {
