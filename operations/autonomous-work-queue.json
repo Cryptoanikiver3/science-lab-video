@@ -1765,7 +1765,20 @@
           },
           "readback": true
         },
-        "technology": null,
+        "technology": {
+          "state": "ACKNOWLEDGED; initial report saved/read back; central recipient receipt pending",
+          "report_id": "TECH-BOTTLENECK-20261211-001",
+          "directive_revision": "1.1",
+          "trigger": "interactive",
+          "private_report": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/technology-hq-bottleneck-report-v1.1-20261211.json",
+            "commit": "306748e5c307984ca6cd11673caa70580b684519",
+            "blob": "f1d355e022b66a382850345c650b17fc16c06843"
+          },
+          "next": "Existing hourly run: read report; verify CI result and eligible corrections; record actual recipient and COO acknowledgment; preserve gates and schedules.",
+          "cost_jpy": 0
+        },
         "operations": {
           "recipient": "operations_hq_gpt_audit",
           "revision": "1.1",
