@@ -3957,6 +3957,54 @@
           }
         },
         "next": "Independent final-listening of actual approved files is still required. Resolve precisely without rerender; after eligible actual checks select exact channel via normal brand switch, verify no existing IDs, register private uploads, exact IDs/Checks/credit/processing then schedule and verify. No duplicates."
+      },
+      "release_gate_reconciliation_20261211": {
+        "event_time_utc": "2026-12-11T11:33:44.679Z",
+        "trigger": "interactive",
+        "phase": {
+          "production": "PASSED 8 actual candidates (7 carried forward and ZH main caption v2)",
+          "technical": "PASSED full previous known checks plus full decode repaired ZH and 107 midpoint checks",
+          "independent_listening": "OPEN; full-track ASR is a screen only, not independent native listening",
+          "rights": "Scoped audit exists; exact corrective typography from same authorized Noto font collection; Studio credits/Checks not yet observed",
+          "studio_upload": "UNVERIFIED 0/8 IDs",
+          "studio_processing": "UNVERIFIED",
+          "reservation": "UNVERIFIED 0/8",
+          "publication": "UNVERIFIED 0/8"
+        },
+        "replacement_zh_main_only": {
+          "superseded_mp4_sha256": "052aece1ae2270e66303b0ebb5d34dfb3c249e1411766fce09871c470e88c37d",
+          "mp4_sha256": "472ae811226e7fa6ae2504da178943eef676458ae2b9953e54428bfbddbe5be6",
+          "srt_sha256": "4504d77336242da36c9b935e8f9ba3691affce0d9d050234eeb7690e2d8e2a01",
+          "caption_count": 107,
+          "aac_payload_unchanged": true,
+          "chapter_timestamps_unchanged": true,
+          "retain_other_seven_exact_files": true
+        },
+        "private_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-full-qa-zh-tw-caption-repair-20261211.json",
+          "commit": "2f25356e7742f2a397665c0d251d3c3ceeb8f9ff",
+          "blob": "15f6b78aea8cfce311e6ac7309d6dc23929460ad"
+        },
+        "studio_english_inventory_reread_ep02_matches": 0,
+        "timing_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-booking-timing-opening-provenance-20261211.json",
+          "commit": "d4dc74150ca5f3941ab9f4f8b831fcaef997c1e3",
+          "blob": "42f529da3132399b40ba49aef111e3ac4fb01690"
+        },
+        "slots_unchanged": true,
+        "automation": {
+          "id": "6b1bdc3678c481918e2973c27adeac62",
+          "prompt": true,
+          "same_schedule": true,
+          "enabled": true,
+          "next": "2026-12-11T21:00:00+09:00",
+          "mode": "exact_schedule",
+          "timezone": "Asia/Tokyo"
+        },
+        "additional_cost_jpy": 0,
+        "next": "Resolve independent actual speech/naturalness review, especially JA/ZH numeric and technical passages, using private exact pairs; no more duplicate ASR or production. After release gates, check Studio inventory in correct brands, privately register just missing approved IDs. After 8 process/Checks/credit review, set existing schedule and re-open 8 IDs/timestamps. Independent future clip release and website conditions still apply."
       }
     },
     {
