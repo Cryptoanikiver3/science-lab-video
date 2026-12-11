@@ -832,10 +832,20 @@
           "private_reference": {
             "repo": "Cryptoanikiver3/science-lab-production",
             "path": "operations/research-proposals/neuro-self-wiring-20261211.json",
-            "commit": "0d70451546527ac5e3c0c62eb5b46db61171ca69",
-            "blob": "4cd81f9d10ab5105d96a11963467f6dbe88215c8"
+            "commit": "236a6097f242541422f4a4ba2abd9367645a9368",
+            "blob": "1faf2f1733bc6774c02a87fb5a085156eb14b5c8"
           },
-          "next": "Evaluate linked side stories on biological vs artificial intelligence, memory, savant domain-specific skills and matched task benchmarking; distinguish deterministic algorithms from AI; ethical published-data-only feasibility, novelty, regional demand and integration vs separate series. Preserve MMT, rank and production schedule; no source footage reuse without rights."
+          "next": "Evaluate linked side stories on biological vs artificial intelligence, memory, savant domain-specific skills and matched task benchmarking; distinguish deterministic algorithms from AI; ethical published-data-only feasibility, novelty, regional demand and integration vs separate series. Preserve MMT, rank and production schedule; no source footage reuse without rights.",
+          "feature_length_owner_standard": {
+            "status": "owner format approved, candidate not selected",
+            "target_minutes": 60,
+            "planning_range": [
+              50,
+              70
+            ],
+            "scope": "NEURO-SELF-WIRING and related biological intelligence vs AI side stories only; overrides 15–30-minute main duration only for this candidate if adopted; not MMT, other series or LIVE",
+            "next": "Include feature-length capacity and audience retention in portfolio evaluation; pilot modular chapter production before dates; all existing scientific, localization, rights, zero-cost and release gates retained."
+          }
         }
       }
     },
