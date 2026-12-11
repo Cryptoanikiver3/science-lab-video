@@ -3376,6 +3376,15 @@
         "audit_ref": "science-lab-production/audit/mmt-ep02-full-masters-20261211.json@35245813c370cc87f477f08fa72c8350c22cd438",
         "trigger": "interactive",
         "next": "Do not rebuild chapters. Advance four Shorts from checked assets, then existing release gates and platform reservation readback. Keep regional slots unchanged unless launch gates fail."
+      },
+      "japanese_main_reading_pace_v3_20261211": {
+        "status": "approved wording implemented and verified in corrected private review copy",
+        "supersedes": "Japanese only; EN ZH ES unchanged",
+        "file_name": "MMT-EP02-full-review-ja-v3-slower.mp4",
+        "wording": "道路を直す前と、直した後で",
+        "pace_ratio": 0.93,
+        "release_gate": "Use the revised Japanese MP4, adjusted SRT and description timecodes from main/assembly/ja/slow-final. The previous JP master must not be uploaded. No publication done.",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-ja-exact-reading-and-pace-20261211.json@c7475a628be7b099a1d00462f81b1a7b7e75c37e"
       }
     },
     {
