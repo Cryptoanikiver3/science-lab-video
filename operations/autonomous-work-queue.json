@@ -999,6 +999,18 @@
         "next": "Existing hourly run reads exact revision and records acknowledgment/run ID; verify lawful source artifacts, versions, licenses, corrections and capacity, independently rerun small test; advance pre-fixed actual research protocol if gates pass; save/readback and distinguish scheduled work from manual. Preserve MMT. No video release authorization.",
         "acknowledgment": null,
         "cost_jpy": 0
+      },
+      "alphafold_kinome_intake_20261211": {
+        "id": "INT-LIT-20261211-AFK",
+        "status": "registered literature candidate; independent review and COO acknowledgment pending",
+        "private_reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "research/intelligence/literature/2026-12-11-alphafold-kinome-intake.json",
+          "commit": "18e34a357864ed7922a4aef1916b3d53eb1c135b",
+          "blob": "2a1aa4fbbfe14406893b08add2579dfe33100f61"
+        },
+        "next": "Existing literature review: dedupe by title/authors, check versions/DOI/corrections, assess relevance for EP01 without displacing existing work. Noncommercial data license: metadata only; no dataset reuse or monetized derivative until rights cleared. No new task or cost.",
+        "cost_jpy": 0
       }
     },
     "global_strategy_v1_1": {
