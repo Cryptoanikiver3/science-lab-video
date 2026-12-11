@@ -4864,8 +4864,8 @@
       "evidence": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "audit/ai-command-ep00-first-coo-execution-20261211.json",
-        "commit": "1b53bcbb6653e385e964a6e5dc3a6e0d4a3361fe",
-        "blob": "1bb83760947a6e56dc6ddd8dbde32906e7fb2cc6",
+        "commit": "e443badab30a0657bbef194cd6af3cfd13566c35",
+        "blob": "d12d39d0ab39b00ca547ff24f812b0762e529c20",
         "readback": true
       },
       "release": {
@@ -4883,7 +4883,40 @@
         "bookings_verified": 0,
         "public_verified": 0,
         "gate": "use later of required actual X and Instagram teaser publication +48–72h and regional/quality conditions; do not substitute site or pending schedule. Dec 14 is not confirmed.",
-        "actual_latest_teaser_jst": null
+        "actual_latest_teaser_jst": "2026-12-11T22:15:07.601+09:00",
+        "window": {
+          "from_jst": "2026-12-13T22:15:07.601+09:00",
+          "through_jst": "2026-12-14T22:15:07.601+09:00",
+          "x": "2026-12-11T13:15:07.601Z",
+          "ig": "2026-12-11T13:11:54.000Z",
+          "slots": [
+            {
+              "l": "es",
+              "jst": "2026-12-14T04:00:00+09:00",
+              "hours_after_later": 53.74788861111111,
+              "temporal_gate": true
+            },
+            {
+              "l": "en",
+              "jst": "2026-12-14T09:00:00+09:00",
+              "hours_after_later": 58.74788861111111,
+              "temporal_gate": true
+            },
+            {
+              "l": "ja",
+              "jst": "2026-12-14T20:00:00+09:00",
+              "hours_after_later": 69.74788861111111,
+              "temporal_gate": true
+            },
+            {
+              "l": "zh-Hant",
+              "jst": "2026-12-14T21:00:00+09:00",
+              "hours_after_later": 70.74788861111111,
+              "temporal_gate": true
+            }
+          ]
+        },
+        "slots_only_candidates": true
       },
       "channels": {
         "site": {
@@ -4893,27 +4926,32 @@
           "verified_assets": true
         },
         "instagram_feed": {
+          "state": "PUBLISHED",
           "id": 463904342,
-          "status": "PENDING",
-          "scheduled_jst": "2026-12-11T22:11:00+09:00",
-          "actual_jst": null
+          "actual_jst": "2026-12-11T22:11:54+09:00",
+          "url": "https://www.instagram.com/p/DgzzlPNDX1s/"
         },
         "instagram_reel_and_story": {
           "state": "READY_ASSETS_HOLD_FOR_FREE_CAPACITY",
           "no_change_to_MMT": true
         },
         "x": {
-          "state": "BLOCKED_UPLOAD_SCOPE_AND_SEPARATE_BROWSER_LOGIN",
-          "post_id": null,
-          "duplicate_reconciliation": "checked Buffer history; verify again after any sign-in",
-          "confirmed_no_mutation": true
+          "state": "SENT_NATIVE_BUFFER",
+          "actual_jst": "2026-12-11T22:15:07.601+09:00",
+          "id": "6b1bf75acfb08d127c72a6b9",
+          "public_url": "https://x.com/2129961511108112385/status/2131377238100623759",
+          "api_upload_scope_remains_ungranted": true
         },
         "youtube_community": {
-          "state": "VERIFICATION_IN_PROGRESS",
-          "post_id": null
+          "ja": {
+            "state": "PUBLISHED",
+            "url": "https://www.youtube.com/post/Ugkx61kphnwtLYdt8RSdQcPTiT1qkJkDqG_I",
+            "approx_jst": "2026-12-11T22:12:45+09:00"
+          },
+          "others": "UNVERIFIED"
         }
       },
-      "current_next": "Verify actual Instagram publication and YouTube Community where existing permissions allow; X publication requires signed-in Buffer desktop session or verified granted image write scope. Do not require routine user work. Continue independent QA/short teaser work; calculate time window only after both actual teasers and preserve MMT and quarterly INTELLIGENCE.",
+      "current_next": "Do not repost X, Instagram Feed or Japanese YouTube Community. Finish independent native listening, rights and platform checks. If quality permits, use proposed regional slots inside verified timing window; read back all Studio bookings and honor MMT first. Keep IG Reel/Story on hold pending free capacity compatible with MMT.",
       "formal_research_after": "MMT final paper",
       "safety_scope": "governance, decision sciences, nonviolent cooperation; no tactical/operational support",
       "cost_jpy": 0,
