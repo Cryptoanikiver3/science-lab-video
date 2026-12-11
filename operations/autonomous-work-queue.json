@@ -813,6 +813,42 @@
         "completion": "require version-specific acknowledgment and implementation evidence; not just GitHub write"
       },
       "cost_additional_jpy": 0
+    },
+    "hq_coo_dispatch_v1": {
+      "status": "registered; receipt by COO and sustained execution not verified",
+      "effective_jst": "2026-12-11",
+      "authority": "CEO: HQ to generate corrective directives for reported incidents; direct dispatch where supported, no routine CEO relay",
+      "mechanism": "Use existing shared queue as HQ-to-COO authoritative instruction channel; no claim of direct dot messaging. Each existing hourly run must fetch current queue and new directive versions, reconcile owners and artifact leases, acknowledge exact version/run ID, execute first eligible concrete step, independently verify and save/read back. If blocked record precise cause and changed-condition retry, continue another eligible item. No new scheduler or duplicate execution.",
+      "incident_protocol": {
+        "idempotency": "incident_id plus directive revision; record affected task, evidence/time, severity, cause confirmed vs hypothesis, corrective action, owner, acceptance criteria, safe fallback, next eligible check, cost",
+        "states": [
+          "ISSUED",
+          "ACKNOWLEDGED",
+          "RUNNING",
+          "BLOCKED",
+          "VERIFIED",
+          "CLOSED"
+        ],
+        "completion": "Require execution evidence, exact artifact/provider IDs and independent readback; issued or acknowledged is not closed. On new or escalated incident HQ creates a ready-to-copy directive if direct handoff fails; only owner-exclusive action or major policy escalates to CEO, via existing notification route.",
+        "notifications": "No new routine notifications; dedupe unchanged incidents and use SNS V2/notification-only lane for material change."
+      },
+      "initial_incident": {
+        "id": "YT-LIVE-JA-403-20261211",
+        "directive": "Q03.recovery_diagnosis_20261211",
+        "revision": "4d224aecdc0283e51ddbf49819cb840798494475",
+        "state": "ISSUED",
+        "acknowledged": null,
+        "action": "Only recheck after changed authorized access; verify runtime in parallel; preserve EP02/03 priorities. No unauthorized retries."
+      },
+      "autonomy_audit": {
+        "source": "existing hourly automation peek plus queue",
+        "last_scheduled_jst": "2026-12-11T18:00:00+09:00",
+        "last_start_jst": "2026-12-11T18:04:51+09:00",
+        "last_result": "completed execution envelope, no latest queue retrieval or new production; substantive result 0",
+        "history": "latest 24 run records completed, previous 25th failed; do not infer deliverable or exact timing",
+        "next": "Separate trigger success, queue read success, substantive deliverable, verified output and owner intervention metrics; 24h/7d/30d coverage with null where missing."
+      },
+      "cost_additional_jpy": 0
     }
   },
   "items": [
