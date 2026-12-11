@@ -1539,6 +1539,25 @@
         "status": "JA Studio channel dashboard verified after authorized selector; former 403 no longer current for this dashboard",
         "not_yet": "specific live eligibility/roles, safe secure ingest/5-min capacity, external playback, archive",
         "next": "Reconcile exact live-role in active valid JA brand, verify local sustained run and safe route, no public/transmission claim."
+      },
+      "live_acceleration_20261211": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/live-acceleration-platform-preflight-and-local-5m-20261211.json",
+          "commit": "ef01bbaa10f3292e13bbaf899433eb373e8191c8",
+          "blob": "8a68b033e8b6231c3405bf32870c8c92b33a7bec"
+        },
+        "update": "12/27 JST deadline is a management target; first 5-minute external A/V send/playback/end before 30-minute real research then 60–120; unchanged MMT EP02/EP03 and no KICK.",
+        "platform_status": "Official JA brand Live Control Room reached; no existing schedule shown. Exact role/write and actual ingest not yet verified. Secure authorized encoder not connected. Historical 403 not current on verified route.",
+        "local_test": {
+          "sender_seconds": 300,
+          "independent_receiver_seconds": 299.954666,
+          "decode": true,
+          "dropped_sender_frames": 0
+        },
+        "actual_ingest": false,
+        "external_replay": false,
+        "additional_cost_jpy": 0
       }
     },
     {
@@ -1570,7 +1589,26 @@
         "blocked_on": "Official page inaccessible in last observation; alternative authorized route needed.",
         "acceptance": "Independent viewer-side playback evidence."
       },
-      "blocked_on": "Actual free transport and external playback are not verified; next check streaming eligibility and account category, separate from branding. No authentication blocker for the dashboard."
+      "blocked_on": "Actual free transport and external playback are not verified; next check streaming eligibility and account category, separate from branding. No authentication blocker for the dashboard.",
+      "live_acceleration_20261211": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/live-acceleration-platform-preflight-and-local-5m-20261211.json",
+          "commit": "ef01bbaa10f3292e13bbaf899433eb373e8191c8",
+          "blob": "8a68b033e8b6231c3405bf32870c8c92b33a7bec"
+        },
+        "update": "12/27 JST deadline is a management target; first 5-minute external A/V send/playback/end before 30-minute real research then 60–120; unchanged MMT EP02/EP03 and no KICK.",
+        "platform_status": "Signed-in official Twitch Stream BETA reached, Go Live and sharing visible, OFFLINE, cloud mic permission blocked. Sound path and external monitoring unresolved.",
+        "local_test": {
+          "sender_seconds": 300,
+          "independent_receiver_seconds": 299.954666,
+          "decode": true,
+          "dropped_sender_frames": 0
+        },
+        "actual_ingest": false,
+        "external_replay": false,
+        "additional_cost_jpy": 0
+      }
     },
     {
       "id": "Q05",
@@ -5037,6 +5075,67 @@
         "publish_ok": false,
         "additional_cost_jpy": 0
       }
+    },
+    {
+      "id": "SL-RESEARCH-OPEN-CALL-20261211",
+      "priority": 3,
+      "status": "in_progress",
+      "owner": "COO + SNS V2 + research portfolio",
+      "action": "Reconcile actual publication IDs per platform/format/locale first. Do not repost published feed. Use only authorized free routes, preserve MMT and AI COMMAND capacity. Fix/capture highlights only with owner management access; no retry if upload approval dismissed without changed conditions. Add verified campaign URLs only. At configured hourly checks, anonymize official scoped inputs through the private intake core; keep submissions and views null until read; no bulk private inbox access.",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/research-open-call-v1-20261211.json",
+        "commit": "4671d74dcf6d15cee2b2e1f1b18269a31663ade6",
+        "blob": "c70937e764da8d4dc203caff35284c5baaa50d96"
+      },
+      "observed": {
+        "instagram_feed": {
+          "state": "PUBLISHED",
+          "post_id": "Dgz3lv9jYAh",
+          "provider_record_id": 463947004,
+          "public_url": "https://www.instagram.com/p/Dgz3lv9jYAh/",
+          "actual_jst": "2026-12-11T22:46:56+09:00",
+          "locales": [
+            "ja",
+            "en",
+            "zh-Hant",
+            "es"
+          ],
+          "visual": "A square, AI disclosure present",
+          "pin": null,
+          "views": null,
+          "submissions": null
+        },
+        "instagram_reel": {
+          "id": 463952197,
+          "state": "SCHEDULED_NOT_VERIFIED_PUBLISHED",
+          "slot_jst": "2026-12-11T22:51:00+09:00",
+          "locale": "ja",
+          "caption_locales": [
+            "ja",
+            "en",
+            "zh-Hant",
+            "es"
+          ],
+          "audio_proof": "deterministic source phonemes and actual waveform 4/4, not human listening"
+        },
+        "public_site": {
+          "url": "https://science-lab-open-research.smoothgear1.chatgpt.site",
+          "deployment": "appgdep_6b1bff19e8808191a7c7f9b5da066411",
+          "state": "PUBLISHED_AND_ANONYMOUS_FOUR_ROUTES_VERIFIED",
+          "source": "17f6d77823da74eb8ee6f29cc401f9e0438e0ff1"
+        },
+        "x": "image upload approval dismissed; not published",
+        "community": "pending separate per-channel reconciliation; not verified",
+        "shorts": "review files only",
+        "stories": "unpublished; protected social capacity; sticker and Highlight owner UI not verified"
+      },
+      "automation": {
+        "id": "6b1bdc3678c481918e2973c27adeac62",
+        "next": "2026-12-11T23:00:00+09:00",
+        "enabled": true
+      },
+      "additional_cost_jpy": 0
     }
   ],
   "last_reconciled": {
