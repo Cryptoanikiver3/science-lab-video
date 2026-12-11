@@ -1427,6 +1427,21 @@
       "next": "Existing SNS V2: verify recruitment posts and actual intake, dedupe and screen genuine submissions for mission/science/ethics/feasibility, shortlist 3–4 if enough, run comparable ja/en/zh/es polls using available authorized native formats or clearly labeled reply fallback; 7-day intake and vote are provisional. Record valid ballots per platform, no invented votes or unique cross-platform people. Apply results to uncommitted future candidates via existing weekly research_selection_v2, preserve selected AI COMMAND, MMT and INTELLIGENCE. No new tasks, no spend, no automatic adoption.",
       "acknowledgment": null,
       "cost_jpy": 0
+    },
+    "central_command_v1": {
+      "id": "CENTRAL-COMMAND-20261211-001",
+      "revision": "1.0",
+      "status": "ISSUED; new chat and COO acknowledgment pending",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-command-v1-20261211.json",
+        "commit": "4d686f459ab2a957027fc7dbc3390eadb5b9f0e7",
+        "blob": "0487611e8f8d0b7e39a1074eb50aab41d33176a5"
+      },
+      "scope": "Consolidate cross-HQ directives, prioritize and dispatch within existing authorization; strategy and independent scientific QA retain their authority. Reuse rules.hq_coo_dispatch_v1 and existing SNS V2, no extra approvals or scheduler; no change to active research, committed releases or queue items.",
+      "next": "Read exact revision, acknowledge with run ID, reconcile current directives and conflicts, select and execute one eligible concrete task, verify and save/read back; report material events via existing route. Do not claim direct messaging or autonomous proof from registration.",
+      "acknowledgment": null,
+      "cost_jpy": 0
     }
   },
   "items": [
