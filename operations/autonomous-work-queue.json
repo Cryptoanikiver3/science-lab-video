@@ -3471,6 +3471,22 @@
         "last_checked_jst": "2026-12-11T17:40:17+09:00",
         "next": "Use fixed 8 files and language metadata; continue original exact voice/opening provenance and independent quality review. No re-render of approved mains without documented defect; Studio registration/processing/reservation separately verify.",
         "additional_cost_jpy": 0
+      },
+      "audio_and_asset_screen_20261211": {
+        "status": "eight exact audio streams measured; ASR 28 main cues plus complete speech in four Shorts; approved opening visual lineage matched 20/20; local asset evidence pinned; Spanish Studio login and listings checked",
+        "pending": [
+          "independent native-level listening and adjudication of JA/ZH ASR ambiguity",
+          "exact opening audio provenance/final rights signoff",
+          "YouTube Studio nonpublic registration, processing, slot reservation"
+        ],
+        "studio_writes": 0,
+        "extra_jpy": 0,
+        "private_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-audio-assets-prepublication-20261211.json",
+          "commit": "c70049348ed012664ca5c225f4270d48ab17083d",
+          "blob": "c0fd10df11bd0abca6a72f71c6121a9d5c32236b"
+        }
       }
     },
     {
