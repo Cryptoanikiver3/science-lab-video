@@ -3989,6 +3989,44 @@
           }
         },
         "next": "Freeze next EP03 chapter and timing/diagrams without duplicating pilot; independent naturalness/audio joins and senior evidence review, then render next eligible chapter under existing hourly scheduler. Do not infer full scripts or published availability. If Japanese/Taipei local Dec20 20:00, Spain Dec20 20:00, US-East Dec20 19:00, later teaser must fall Dec18 09:00–20:00 JST, not Dec17 JST; prep remains Dec17, no posting or revised slot yet."
+      },
+      "ep03_ceo_handoff_design_ch02_20261211": {
+        "trigger": "interactive",
+        "date_jst": "2026-12-11",
+        "owner": "GPT",
+        "status": "draft_saved_readback_verified",
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "research/mmt-01/ep03-competition-design-chapter02-20261211.md",
+          "commit": "2b87d56078702dfe329aa5e91a76ad9c5e28651a",
+          "blob": "de3270046e35aa7b2df527b4350736334be3af9a"
+        },
+        "scope": "EP03 hypothesis design and four-locale chapter 02 draft; bilingual manuscript methods addition; no render, no causal fit, no release",
+        "ceo_latest_scope": {
+          "episode": "MMT-01-EP03",
+          "full_duration_min_target": [
+            20,
+            25
+          ],
+          "allowed": [
+            15,
+            30
+          ],
+          "locales": [
+            "ja-JP",
+            "en-US",
+            "zh-TW",
+            "es-ES"
+          ],
+          "target_release_date_jst": "2026-12-20",
+          "live_primary": "YouTube Live",
+          "live_secondary": "Twitch",
+          "kick": "retired",
+          "ep02_calendar": "preserve existing authorized slots; verify exact Studio receipts",
+          "scheduler": "existing only"
+        },
+        "next": "COO read private reference, incorporate into remaining timed script without duplicating existing pilot; check scope lease and latest asset version before render; independent native review and release gates remain open. EP02 closeout independent. EP04 causal fit blocked pending authorized exact inputs and identification; descriptive work may continue.",
+        "additional_cost_jpy": 0
       }
     }
   ],
