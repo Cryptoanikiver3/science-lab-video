@@ -2120,6 +2120,24 @@
             "blob": "1ca24b34f58ee997ab224be3f68174fa9408775a",
             "readback": true,
             "scope": "4 isolated fictional-label candidate improvements at 390px; outside region all decoded pixels unchanged, original audio, timing and SRT unchanged; unpublished, unapproved candidate; native listening/Studio pending"
+          },
+          "ep03_ch03_visual_workprints": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep03-ch03-four-language-visual-roughcut-20261212.json",
+            "commit": "42745d664ef700a583cbc98278a9d5eaf1c0bf8b",
+            "blob": "8e0b27ca5808a0c1842dae7645d72eb681e08de3",
+            "readback": true,
+            "complete_visual_roughcuts": 4,
+            "independent_technical_hash_and_decode": "ja True 0\nen True 0\nzh True 0\nes True 0",
+            "caption_cues": 63,
+            "mobile_size_samples": 28,
+            "audio": false,
+            "independent_actual_playback": false,
+            "release_ready": false,
+            "protected_chapters": [
+              1,
+              2
+            ]
           }
         },
         "auto_execution_settings": {
