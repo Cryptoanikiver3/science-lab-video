@@ -1215,7 +1215,22 @@
         "next": "2026-12-11T22:00:00+09:00"
       },
       "additional_cost_jpy": 0,
-      "no_new_automations": true
+      "no_new_automations": true,
+      "ep01_ja_reel_variant1": {
+        "stage": "DRAFT_ONLY_DO_NOT_POST_OR_SCHEDULE",
+        "scope": "One Japanese 27.6-second vertical finished preview delivered to owner; no provider draft made and no publication authorized yet.",
+        "audit": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep01-ja-instagram-reel-variant-20261211.json",
+          "commit": "23c5fbe43e2520472744e1d7cc87e4654858dd37",
+          "blob": "fd002d447bc721bf00b2579d95359cd919e1f0fb",
+          "readback": true
+        },
+        "original_reel_unchanged": "https://www.instagram.com/reel/DgxrvvDR-6k/",
+        "media_count": 1,
+        "published": false,
+        "additional_cost_jpy": 0
+      }
     }
   },
   "items": [
