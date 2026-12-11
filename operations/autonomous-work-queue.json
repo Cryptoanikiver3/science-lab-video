@@ -981,6 +981,24 @@
         "next_existing_run": "2026-12-11T20:00:00+09:00",
         "new_tasks": 0,
         "cost_jpy": 0
+      },
+      "hq_bootstrap_20261211": {
+        "directive_id": "INT-HQ-20261211-001",
+        "revision": "1.0",
+        "state": "ISSUED",
+        "owner": "COO / GPT science audit",
+        "priority": "P3; no interference with MMT or committed releases",
+        "source": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "research/intelligence/2026-12-11-hq-bootstrap-model-check.json",
+          "commit": "806ff7c48e54dfb8e63bd2df36ca8d1360491ea1",
+          "blob": "f12b08269ae30c5a5c2e299cfd523fff44d00620"
+        },
+        "scope": "HQ initial research and 2027-Q1 planning; 60 min 4 languages only INTELLIGENCE; calendar quarter; December preparation; no duplicate task",
+        "result": "Executed interactive analytic toy-model sanity check; two numerical methods and seeded MC cross-check; not author reproduction or new discovery; external independent review pending",
+        "next": "Existing hourly run reads exact revision and records acknowledgment/run ID; verify lawful source artifacts, versions, licenses, corrections and capacity, independently rerun small test; advance pre-fixed actual research protocol if gates pass; save/readback and distinguish scheduled work from manual. Preserve MMT. No video release authorization.",
+        "acknowledgment": null,
+        "cost_jpy": 0
       }
     }
   },
