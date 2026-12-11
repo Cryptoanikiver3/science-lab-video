@@ -3687,7 +3687,21 @@
         "scheduled_execution": false,
         "additional_cost_jpy": 0
       },
-      "next": "Check authorized replication materials; then pin and freeze next empirical test. Existing hourly dispatch only."
+      "next": "Use the four-language opening and make the rest of the localized script/diagram production, preserving EP02 priority. Lawfully obtain author replication inputs and vintage/forecast rights; official ESRI growth checks pass but cannot replace author inputs or causal ID. Continue existing hourly only.",
+      "execution_20261211": {
+        "verified_private_outputs": [
+          "research/mmt-01/ep03-four-language-opening-v1-20261211.md@0cd78c467b912dabffabbfca45f5b4efa6efabf5",
+          "research/mmt-01/ep04-esri-quarterly-preflight-20261211.json@bccf93e1d5a534501c5eb837e735085d7cb057c9",
+          "research/mmt-01/ep05-08-methods-and-findings-draft-20261211.md@d8fbe137c0bf3c82a33464d7471bb4ff856abe5d"
+        ],
+        "official_esri_quarters": 131,
+        "esri_growth_crosschecks": 520,
+        "independent_annual_model_selection_and_arithmetic": true,
+        "quarterly_causal_fit": false,
+        "ep03_rendered": false,
+        "unreviewed_manuscript": true,
+        "cost_jpy": 0
+      }
     }
   ],
   "last_reconciled": {
