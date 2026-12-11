@@ -1801,6 +1801,35 @@
           "central_acknowledged": false,
           "cost_jpy": 0,
           "ceo_action_required_now": false
+        },
+        "intelligence": {
+          "department": "INTELLIGENCE",
+          "parent": "RESEARCH HQ",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+          "run_id": "INT-BN-20261211-001",
+          "trigger": "interactive",
+          "state": "REPORT_SUBMITTED; REMEDIATION_STARTED; FOUR OPEN",
+          "open_incidents": [
+            "INT-BN-001",
+            "INT-BN-002",
+            "INT-BN-003",
+            "INT-BN-004"
+          ],
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/intelligence-bottleneck-v1.1-20261211.json",
+            "commit": "db6d21961bf0e68b0a8dd629c4072718877bd475",
+            "blob": "7da466d30201a52aa26355ceea8a62a793330538",
+            "readback": true
+          },
+          "target_jst": "2026-12-12T18:00:00+09:00",
+          "target_scope": "daily scheduled proof, source feasibility, separate review feasibility and actual consumer receipt; external rights/reproduction and chat relink recovery unknown",
+          "next_checkpoint_jst": "2026-12-12T00:00:00+09:00",
+          "daily_eligible_jst": "2026-12-12T09:00:00+09:00",
+          "action": "Existing hourly COO reads evidence and records own receipt; execute incident-specific instructions, preserve MMT and all release gates; next daily eligible slot performs and saves actual scheduled literature watch. Same-actor numerical rerun 4/4 passed; separate reviewer pending. No new task or cost.",
+          "coo_acknowledgment": null,
+          "cost_jpy": 0
         }
       },
       "information_center_next_action": {
