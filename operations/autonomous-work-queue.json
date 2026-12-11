@@ -3393,6 +3393,19 @@
         "file_name": "MMT-EP02-full-review-ja-v4-5percent-slower.mp4",
         "release_gate": "Use this Japanese MP4 plus matching SRT and description timecodes from main/assembly/ja/slow-5percent; supersedes earlier Japanese masters. No publication done.",
         "audit_ref": "science-lab-production/audit/mmt-ep02-ja-five-percent-pace-20261211.json@36bb75e5da334c3f2048e9730691bc612a2c2bcd"
+      },
+      "localized_currency_review_masters_20261211": {
+        "status": "verified and shared EN/ZH/ES; previous nonlocalized EN/ZH/ES masters superseded",
+        "currencies": {
+          "en": "USD 62",
+          "zh": "TWD 2100 (Taiwan, no CNY)",
+          "es": "EUR 55 (Spain)",
+          "ja": "JPY 10000, keep separately revised 0.95 pace"
+        },
+        "rate_date": "2026-12-10",
+        "basis": "Nominal exchange-rate equivalent rounded to a nearby sum payable with banknotes; charts use original schematic artwork.",
+        "release_gate": "Use final localized files and matching subtitles/description under main/assembly-fx-final for EN/ZH/ES. Japanese latest under main/assembly/ja/slow-5percent unchanged. No upload or publication authorized by this edit alone.",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-local-currency-masters-20261211.json@06b9b4b988299952df90040c90ed3643d4a7f955"
       }
     },
     {
