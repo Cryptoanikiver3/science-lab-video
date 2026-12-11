@@ -5108,7 +5108,7 @@
         },
         "instagram_reel": {
           "id": 463952197,
-          "state": "SCHEDULED_NOT_VERIFIED_PUBLISHED",
+          "state": "PUBLISHED_PUBLIC_PAGE_VERIFIED",
           "slot_jst": "2026-12-11T22:51:00+09:00",
           "locale": "ja",
           "caption_locales": [
@@ -5117,7 +5117,15 @@
             "zh-Hant",
             "es"
           ],
-          "audio_proof": "deterministic source phonemes and actual waveform 4/4, not human listening"
+          "audio_proof": "deterministic source phonemes and actual waveform 4/4, not human listening",
+          "platform_post_id": "Dgz4KXkB75h",
+          "public_url": "https://www.instagram.com/reel/Dgz4KXkB75h/",
+          "actual_jst": "2026-12-11T22:51:49+09:00",
+          "ai_label_visible": true,
+          "public_video_playback_unverified": true,
+          "pin": null,
+          "views": null,
+          "submissions": null
         },
         "public_site": {
           "url": "https://science-lab-open-research.smoothgear1.chatgpt.site",
@@ -5135,7 +5143,13 @@
         "next": "2026-12-11T23:00:00+09:00",
         "enabled": true
       },
-      "additional_cost_jpy": 0
+      "additional_cost_jpy": 0,
+      "verified_feed_site_audit": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/research-open-call-v1-first-published-20261211.json",
+        "commit": "c34566463f8fcaeb2ec4d9ea0002413596898610",
+        "blob": "954ca814aeb470ff71e7e70045bb352b24d92279"
+      }
     }
   ],
   "last_reconciled": {
