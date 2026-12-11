@@ -3395,7 +3395,7 @@
         "audit_ref": "science-lab-production/audit/mmt-ep02-ja-five-percent-pace-20261211.json@36bb75e5da334c3f2048e9730691bc612a2c2bcd"
       },
       "localized_currency_review_masters_20261211": {
-        "status": "verified and shared EN/ZH/ES; previous nonlocalized EN/ZH/ES masters superseded",
+        "status": "superseded by round local examples per owner: no FX conversion",
         "currencies": {
           "en": "USD 62",
           "zh": "TWD 2100 (Taiwan, no CNY)",
@@ -3406,6 +3406,17 @@
         "basis": "Nominal exchange-rate equivalent rounded to a nearby sum payable with banknotes; charts use original schematic artwork.",
         "release_gate": "Use final localized files and matching subtitles/description under main/assembly-fx-final for EN/ZH/ES. Japanese latest under main/assembly/ja/slow-5percent unchanged. No upload or publication authorized by this edit alone.",
         "audit_ref": "science-lab-production/audit/mmt-ep02-local-currency-masters-20261211.json@06b9b4b988299952df90040c90ed3643d4a7f955"
+      },
+      "round_local_amount_review_masters_20261211": {
+        "status": "complete; three full local-language review copies verified",
+        "values": {
+          "en": "USD 100, one 100-dollar note",
+          "zh": "TWD 2000, two NT$1000 notes (Taiwan)",
+          "es": "EUR 100, one €100 note (Spain)",
+          "ja": "JPY 10000; latest Japanese 0.95 pace file unchanged"
+        },
+        "rule": "Round local illustrative sums representing a meaningful amount, not nominal FX or purchasing power equivalence. Same figure in tax cut and payment on each language. Latest EN/ZH/ES in main/assembly-local-round with revised subtitles and descriptions. No platform upload or booking.",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-round-local-amounts-masters-20261211.json@a81d78f02d7e0d4535a4680eda78f95674f79f66"
       }
     },
     {
