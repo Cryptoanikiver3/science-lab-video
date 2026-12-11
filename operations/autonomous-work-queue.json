@@ -4866,6 +4866,16 @@
         "blocked_causal_replication": "lawful original spending/forecast series, exact data construction/specification, and independent fit; public aggregate is not a substitute",
         "next": "Use latest manuscript to continue Methods and owner-approved EP03 chapter 3; verify original inputs before any quarterly causal fit. If unavailable, develop a distinct, clearly labelled public-data descriptive appendix without implying an equivalent replication.",
         "cost_jpy": 0
+      },
+      "chapter03_script_20261211": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "research/mmt-01/ep03-ch03-competing-hypotheses-script-v1-20261211.md",
+        "commit": "ef1e3de35d5d34af25efbf491ea73e0b95cd9c92",
+        "blob": "e5f29d24846b12873864ec0305c23fbd80582fa4",
+        "status": "source_ready_four_languages_readback",
+        "native_listening": false,
+        "mp4_render": false,
+        "next": "Reuse completed chapters 1–2. Render and independently QA only chapter 3. Four economic hypotheses, and one distinct estimation explanation; no invented results."
       }
     },
     {
