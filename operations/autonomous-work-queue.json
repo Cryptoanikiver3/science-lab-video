@@ -1010,7 +1010,18 @@
           "blob": "2a1aa4fbbfe14406893b08add2579dfe33100f61"
         },
         "next": "Existing literature review: dedupe by title/authors, check versions/DOI/corrections, assess relevance for EP01 without displacing existing work. Noncommercial data license: metadata only; no dataset reuse or monetized derivative until rights cleared. No new task or cost.",
-        "cost_jpy": 0
+        "cost_jpy": 0,
+        "coo_review": {
+          "run_id": "INT-DM-20261211-MANUAL-01",
+          "status": "first-party 2026-12-10 preprint announcement and official noncommercial condition rechecked; bibliographic candidate only; no independent scientific reproduction",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/deepmind-research-intake-v1-20261211.json",
+            "commit": "5d03b84cf19cca3bf014464fa89e5e531c4db0f4",
+            "blob": "2a2f73d885074156a5240f3214fe29d5c1363d54",
+            "readback": true
+          }
+        }
       },
       "ai_commander_in_chief_candidate_20261211": {
         "id": "INT-AI-COMMAND-20261211",
@@ -1023,6 +1034,19 @@
         },
         "next": "Existing weekly portfolio review: assess evidence, ethics, safety, feasibility, deduplicate, preserve committed work. Research governance and nonviolent decision safety only, no operational military optimization. No episode/date commitment or new task.",
         "cost_jpy": 0
+      },
+      "deepmind_intake_v1": {
+        "rule": "rules.deepmind_research_intake_v1",
+        "last_manual_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/deepmind-research-intake-v1-20261211.json",
+          "commit": "5d03b84cf19cca3bf014464fa89e5e531c4db0f4",
+          "blob": "2a2f73d885074156a5240f3214fe29d5c1363d54",
+          "readback": true
+        },
+        "publication_schedule_unchanged": true,
+        "separate_scheduler": false,
+        "lab_or_api_connection": false
       }
     },
     "global_strategy_v1_1": {
@@ -1242,6 +1266,62 @@
         "media_count": 1,
         "published": false,
         "additional_cost_jpy": 0
+      }
+    },
+    "deepmind_research_intake_v1": {
+      "id": "INT-DM-20261211-001",
+      "revision": "1.0",
+      "state": "ACKNOWLEDGED; actual isolated citation parser verification; sources monitored in existing route; no external services connected or adopted",
+      "owner": "Mochimochi COO, science audit GPT, operational decisions HQ",
+      "intake_run": {
+        "id": "INT-DM-20261211-MANUAL-01",
+        "execution_mode": "interactive",
+        "checked_jst": "2026-12-11T21:38:40.883+09:00",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/deepmind-research-intake-v1-20261211.json",
+          "commit": "5d03b84cf19cca3bf014464fa89e5e531c4db0f4",
+          "blob": "2a2f73d885074156a5240f3214fe29d5c1363d54",
+          "readback": true
+        },
+        "original_upstream_multi_record_JSON_failed": true,
+        "patched_offline_controls_passed": true,
+        "public_reference_cases_passed": 4,
+        "actual_api": false,
+        "scientific_discoveries": 0,
+        "cost_jpy": 0
+      },
+      "only_existing_daily": {
+        "route": "INTELLIGENCE first eligible existing SNS V2 hourly wake >=09:00 JST; one merged day record, not separate scheduler",
+        "date_marker": "2026-12-11 initial manual technical intake, not scheduled run evidence",
+        "catchup": "Search overlapping days since last verified; no duplicate DOI, source ID, versions or terms changes",
+        "dispatch_verified": {
+          "automation": "6b1bdc3678c481918e2973c27adeac62",
+          "exact": true,
+          "unchanged_schedule": true,
+          "active": true,
+          "next": "2026-12-11T22:00:00+09:00",
+          "timezone": "Asia/Tokyo",
+          "toolUpdate": true
+        }
+      },
+      "official_source_policy": "read-only public metadata; allowlisted sources and exact revisions; separately check Japan/account/free limit/cost, code/data/model/output/figures and security advisories without technical exploitation",
+      "limits": "No unreviewed code or automated installation, no paid run or signup, no private-data/tokens export, no standalone biology functional experiment queues, no partnership claim, no changes to MMT, schedules, finished projects, or quarter policy.",
+      "candidate_decisions": {
+        "science_skills": "pinned patch offline only; public HTTPS API connectivity unverified; do not use original multirow parser",
+        "co_scientist": "interest/early access only; no key or verified access",
+        "alphaevolve": "excluded from all zero-cost execution due to consumption pricing",
+        "kinome": "preprint bibliographic tracking; noncommercial data not approved for monetized reuse",
+        "researcher_grants": "waiting list/eligibility monitoring only, never counts as granted access"
+      },
+      "notify_only": "Matterful improvement/discovery, verified free resource, serious blocker, decision required; existing alert route only",
+      "next": "Safe computational reference benchmark and renegotiate whether actual permitted HTTPS connectivity is available; then independent open-set comparison on matched conditions; exclude metrics not measured.",
+      "formal_hq_report": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/deepmind-research-intake-v1-20261211.json",
+        "commit": "5d03b84cf19cca3bf014464fa89e5e531c4db0f4",
+        "blob": "2a2f73d885074156a5240f3214fe29d5c1363d54",
+        "readback": true
       }
     }
   },
