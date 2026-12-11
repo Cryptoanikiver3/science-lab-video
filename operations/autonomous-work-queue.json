@@ -1407,6 +1407,11 @@
         "blob": "2a2f73d885074156a5240f3214fe29d5c1363d54",
         "readback": true
       }
+    },
+    "ai_command_launch_v1": {
+      "registry_id": "AI-COMMAND-LAUNCH-20261211-001",
+      "policy": "MMT continues; separate governance-oriented AI COMMAND research after MMT paper, promo work parallel",
+      "scheduler": "existing SNS V2"
     }
   },
   "items": [
@@ -4841,6 +4846,85 @@
         },
         "next": "Do not regenerate opening or chapter02. Add Chapter 03 five-hypothesis diagram and narration; tighten EN/ES public-purchases label at final edit; external rights/quality and timing gates remain. No teaser scheduled and Dec20 is only target.",
         "additional_cost_jpy": 0
+      }
+    },
+    {
+      "id": "AI-COMMAND-LAUNCH-20261211-001",
+      "project": "INT-AI-COMMAND-20261211",
+      "revision": "1.0",
+      "status": "in_progress",
+      "owner": "COO operations and GPT science audit",
+      "received_jst": "2026-12-11T22:02:30+09:00",
+      "run_id": "AI-COMMAND-EP00-20261211-COO-R1",
+      "source_blobs": {
+        "directive": "376a7417549a47d5b0e99aed5c684ce70254408c",
+        "visual_approval": "96440960e10d393bd03a3e43e151d63b721eb70f"
+      },
+      "master_readback_sha256": "99efa6273afab04e116db926e4fd7b38bdfa28b84a79e31848a3fa5b9b1f91f3",
+      "evidence": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/ai-command-ep00-first-coo-execution-20261211.json",
+        "commit": "1b53bcbb6653e385e964a6e5dc3a6e0d4a3361fe",
+        "blob": "1bb83760947a6e56dc6ddd8dbde32906e7fb2cc6",
+        "readback": true
+      },
+      "release": {
+        "target_jst_date": "2026-12-14",
+        "episode": "EP00 outside six substantive episodes",
+        "variants": [
+          "ja",
+          "en",
+          "zh-Hant",
+          "es"
+        ],
+        "native_final_QA": false,
+        "private_YouTube_uploads_verified": 0,
+        "YouTube_processing_verified": 0,
+        "bookings_verified": 0,
+        "public_verified": 0,
+        "gate": "use later of required actual X and Instagram teaser publication +48–72h and regional/quality conditions; do not substitute site or pending schedule. Dec 14 is not confirmed.",
+        "actual_latest_teaser_jst": null
+      },
+      "channels": {
+        "site": {
+          "state": "PUBLISHED_PREANNOUNCEMENT_ONLY",
+          "live": "https://science-lab-open-research.smoothgear1.chatgpt.site",
+          "checked_locale_count": 4,
+          "verified_assets": true
+        },
+        "instagram_feed": {
+          "id": 463904342,
+          "status": "PENDING",
+          "scheduled_jst": "2026-12-11T22:11:00+09:00",
+          "actual_jst": null
+        },
+        "instagram_reel_and_story": {
+          "state": "READY_ASSETS_HOLD_FOR_FREE_CAPACITY",
+          "no_change_to_MMT": true
+        },
+        "x": {
+          "state": "BLOCKED_UPLOAD_SCOPE_AND_SEPARATE_BROWSER_LOGIN",
+          "post_id": null,
+          "duplicate_reconciliation": "checked Buffer history; verify again after any sign-in",
+          "confirmed_no_mutation": true
+        },
+        "youtube_community": {
+          "state": "VERIFICATION_IN_PROGRESS",
+          "post_id": null
+        }
+      },
+      "current_next": "Verify actual Instagram publication and YouTube Community where existing permissions allow; X publication requires signed-in Buffer desktop session or verified granted image write scope. Do not require routine user work. Continue independent QA/short teaser work; calculate time window only after both actual teasers and preserve MMT and quarterly INTELLIGENCE.",
+      "formal_research_after": "MMT final paper",
+      "safety_scope": "governance, decision sciences, nonviolent cooperation; no tactical/operational support",
+      "cost_jpy": 0,
+      "new_automation_count": 0,
+      "automation_readback": {
+        "id": "6b1bdc3678c481918e2973c27adeac62",
+        "exact": true,
+        "same_schedule": true,
+        "enabled": true,
+        "next": "2026-12-11T23:00:00+09:00",
+        "write_error": false
       }
     }
   ],
