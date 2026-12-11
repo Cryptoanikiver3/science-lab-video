@@ -1774,6 +1774,40 @@
           "next": "Existing hourly COO run read pinned report; acknowledge actual receipt, execute eligible remedies under existing MMT priority and QA/rights gates, save and read back evidence; Research HQ/Central aggregate. No duplicate or new task.",
           "cost_jpy": 0
         }
+      },
+      "department_reports": {
+        "information_center": {
+          "department": "INFORMATION CENTER",
+          "parent": "OPERATIONS HQ",
+          "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+          "revision": "1.1",
+          "run_id": "INFORMATION-CENTER-BOTTLENECK-20261211-001",
+          "trigger": "interactive",
+          "state": "REPORT_SUBMITTED_MITIGATION_STARTED",
+          "incident_id": "INF-001",
+          "priority": "P1",
+          "status": "Existing V2 route retained; new chat and device delivery unverified",
+          "completion_target_jst": null,
+          "evaluation_target_jst": "2026-12-12T18:00:00+09:00",
+          "next_checkpoint_jst": "2026-12-12T00:00:00+09:00",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/information-center-bottleneck-v1.1-20261211.json",
+            "commit": "59cc5c44b1a3971d569d762bc437e54ed434d454",
+            "blob": "481862d4d84aec05812a6eb2885670a098aed4cc"
+          },
+          "readback": true,
+          "coo_acknowledged": false,
+          "central_acknowledged": false,
+          "cost_jpy": 0,
+          "ceo_action_required_now": false
+        }
+      },
+      "information_center_next_action": {
+        "owner": "Mochimochi COO",
+        "existing_task_id": "6b1bdc3678c481918e2973c27adeac62",
+        "instruction": "At next actual existing run read INF-001 private audit and record receipt; preserve existing route; verify legitimate destination control and actual important-event or 16 JST digest delivery separately from generation; if no supported control, persist event ID/time/evidence and delivery unknown in existing shared handoff. Report new material changes only. Evaluate by 12/12 18 JST, no unsupported closure, new tasks, fees, duplicates or release changes.",
+        "state": "PENDING_EXECUTOR_RECEIPT"
       }
     }
   },
