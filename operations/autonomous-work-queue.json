@@ -1981,6 +1981,42 @@
           "scope": "MMT specialist report only; no parent HQ or COO acknowledgment implied",
           "next": "Existing Q08, MMT-EP03-08-RESEARCH-ADVANCE and Q03 owners read private report, reconcile current evidence/leases, execute eligible corrective steps and save/readback; no duplicate task or release changes",
           "cost_jpy": 0
+        },
+        "sns_v3": {
+          "recipient": "sns_v3",
+          "parent": "operations",
+          "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+          "revision": "1.1",
+          "run_id": "SNS-V3-BOTTLENECK-20261211-001",
+          "trigger": "interactive",
+          "state": "REPORT_SAVED_READBACK; COO_RETRIEVAL_VERIFIED; partial technical correction; 9 open",
+          "incident_count": 9,
+          "closed_count": 0,
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/sns-v3-bottleneck-report-v1.1-20261211.json",
+            "commit": "3428f7dbb93d92e6ad0b0ec069323032306e2e27",
+            "blob": "49c284e6acee8b67ffc22928bbab8b922bd78974"
+          },
+          "readback": true,
+          "coo_receipt": {
+            "run_id": "COO-EMERGENCY-20261211-01",
+            "source_retrieved": true
+          },
+          "delta": {
+            "SNS_B01": "exact eight technical passed; V4-V6 audio 50256 total / 528 changed / 49728 unchanged; earlier arithmetic superseded; native listening and rights remain open",
+            "SNS_B06": "existing task prompt contains directive/report path; active and old route retained; scheduled post-directive execution and notification unverified",
+            "SNS_B09": "CI fix 13/13 on push; new scheduled success pending"
+          },
+          "technical_evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-emergency-v1.1-exact-eight-technical-20261211.json",
+            "commit": "3fff12b3ea1a19a543bb791d1b3025f3b5344558",
+            "blob": "7f963244d232b4f8ab2986d44a442d71e08b6978",
+            "readback": true
+          },
+          "next_checkpoint_jst": "2026-12-12T00:00:00+09:00",
+          "cost_jpy": 0
         }
       },
       "information_center_next_action": {
