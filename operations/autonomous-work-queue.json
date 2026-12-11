@@ -1130,7 +1130,19 @@
       },
       "gates": "Production entrypoint operations/pronunciation/ja/prepare_voicevox_input.py must derive speech-only C from A/B before synthesis. Require engine evidence + targeted waveform or independent method + independent actual listening as appropriate; ASR cannot grant release. Stop only affected steps, resume other languages/research. Maintain accuracy and existing scheduling.",
       "ep03_real_usage": "CH02 original Japanese input 8/8 passed preflight, no rerender, native listening not declared",
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "hq_report": {
+        "commit": "baf1898934ee9da2fc8842dfe1b2776839f9bd48",
+        "path": "operations/hq-coo-report-20261211-ja-qa-global.md",
+        "exact": true,
+        "url": "https://github.com/Cryptoanikiver3/science-lab-production/blob/baf1898934ee9da2fc8842dfe1b2776839f9bd48/operations/hq-coo-report-20261211-ja-qa-global.md"
+      },
+      "latest_ep02": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/mmt-ep02-ja-voice-qa-v6-20261211.json",
+        "commit": "31e7898c18a057dc0cb9d1a25b24ce1f8856272a",
+        "blob": "6a1a1cbcfe90d5fb65942e0790af5661b8680d89"
+      }
     }
   },
   "items": [
@@ -4138,7 +4150,7 @@
         "next": "Resolve independent actual speech/naturalness review, especially JA/ZH numeric and technical passages, using private exact pairs; no more duplicate ASR or production. After release gates, check Studio inventory in correct brands, privately register just missing approved IDs. After 8 process/Checks/credit review, set existing schedule and re-open 8 IDs/timestamps. Independent future clip release and website conditions still apply."
       },
       "ja_ch06_pronunciation_release_v1_20261211": {
-        "status": "corrected and local technical/acoustic checks pass; exact full-master independent listening and Studio gates remain pending",
+        "status": "CH06 repair approved by CEO on comparison clip only; retain in v6. CH05 HAC 2 further corrections checked. Entire native listening and Studio booking still open.",
         "reference": {
           "repo": "Cryptoanikiver3/science-lab-production",
           "path": "audit/mmt-ep02-ja-ch06-pronunciation-v1-20261211.json",
@@ -4147,14 +4159,23 @@
           "verified": true
         },
         "exclude_previous_ja_main_mp4_sha256": "1a20a54f9374a106605757dcd11b9a42ac9e249cfdcbc8cda65ed2020a0b8ead",
-        "eligible_ja_candidate_sha256": "f0f94adeb692c63f9996d18e9b7bd7b67906a29da9bd59d3fe391656c24e1b58",
+        "eligible_ja_candidate_sha256": "ca545c0a69c3c2079d52d7d09d56127f4f230d88f2ff75189b432727785d5771",
         "unchanged_srt_sha256": "96117c048cecb9aa0aa72d11ed8cceb5a30888b6fbd11d71056ea883deea64d2",
         "replaced_audio_packets": 209,
         "other_7_untouched": true,
         "essential_note": "Keep approved TW caption v2 from release_gate_reconciliation; do not revert to old Taiwan rendering; this revision changes JA main only.",
         "verified_bookings": 0,
         "publication_changed": false,
-        "slots_unchanged": true
+        "slots_unchanged": true,
+        "exclude_v4_and_v5_ja_main": true,
+        "superseded_candidate_sha256": "f0f94adeb692c63f9996d18e9b7bd7b67906a29da9bd59d3fe391656c24e1b58",
+        "latest_receipt": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-ja-voice-qa-v6-20261211.json",
+          "commit": "31e7898c18a057dc0cb9d1a25b24ce1f8856272a",
+          "blob": "6a1a1cbcfe90d5fb65942e0790af5661b8680d89"
+        },
+        "ceo_targeted_review_jst": "2026-12-11T21:03:24+09:00"
       }
     },
     {
