@@ -1083,7 +1083,22 @@
           "precedence": "Supersedes only previous undecided post-MMT manuscript theme selection; keep scientific and rights gates. MMT final manuscript and committed releases protected; existing INTELLIGENCE quarterly research and Q1 preparation retained. No confirmed release date or episode number.",
           "dispatch": "Existing hourly/weekly task reads revision, acknowledges exact revision/run ID; bounded literature review and protocol prep permitted within available capacity; start main manuscript work after verified MMT final manuscript. Portfolio scoring may inform research design but cannot silently replace this selected topic. Governance, meaningful human control, nonviolent decision safety, ethics and law only; no operational military optimization. No new tasks or cost.",
           "acknowledgment": null,
-          "cost_jpy": 0
+          "cost_jpy": 0,
+          "coo_acknowledgment": {
+            "recipient": "COO",
+            "id": "INT-AI-COMMAND-20261211",
+            "revision": "1.1",
+            "received_jst": "2026-12-12T00:18:08.147+09:00",
+            "run_id": "COO-BOTTLENECK-V12-20261212-001",
+            "evidence": {
+              "repo": "Cryptoanikiver3/science-lab-production",
+              "path": "audit/coo-bottleneck-deadline-v1.2-first-reconciliation-20261212.json",
+              "commit": "e3e9f00efe13d26ea137dbf4493cf50784709f40",
+              "blob": "96649740213fe0b2d160be36c468ac0a59d91c29",
+              "readback": true
+            },
+            "scope": "selection and precedence only; no main research or publish started"
+          }
         }
       },
       "deepmind_intake_v1": {
@@ -2402,9 +2417,122 @@
           "coo",
           "sns_v2_executor"
         ],
-        "acknowledgments": {},
+        "acknowledgments": {
+          "coo": {
+            "recipient": "coo",
+            "id": "CENTRAL-BOTTLENECK-20261211-001",
+            "revision": "1.2",
+            "received_jst": "2026-12-12T00:18:08.147+09:00",
+            "run_id": "COO-BOTTLENECK-V12-20261212-001",
+            "state": "ACKNOWLEDGED; initial correction review executed",
+            "evidence": {
+              "repo": "Cryptoanikiver3/science-lab-production",
+              "path": "audit/coo-bottleneck-deadline-v1.2-first-reconciliation-20261212.json",
+              "commit": "e3e9f00efe13d26ea137dbf4493cf50784709f40",
+              "blob": "96649740213fe0b2d160be36c468ac0a59d91c29",
+              "readback": true
+            }
+          }
+        },
         "next": "Existing executions retrieve amendment; report earliest feasible completion JST and evidence for each incident, in ascending order, or UNKNOWN with cause and checkpoint. Execute eligible corrections by CEO deadline; retain earlier milestones and all quality, rights, release and security gates; disclose any residual blockers. Separate V1.1 receipt from V1.2. No new tasks or cost, no direct delivery claim.",
-        "cost_jpy": 0
+        "cost_jpy": 0,
+        "coo_deadline_audit": {
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/coo-bottleneck-deadline-v1.2-first-reconciliation-20261212.json",
+            "commit": "e3e9f00efe13d26ea137dbf4493cf50784709f40",
+            "blob": "96649740213fe0b2d160be36c468ac0a59d91c29",
+            "readback": true
+          },
+          "department_source_reports": 11,
+          "incident_references_before_dedup": 62,
+          "calendar": [
+            {
+              "time_jst": "2026-12-12T00:18:08.147+09:00",
+              "scope": "AI-COMMAND-NEXT",
+              "state": "verified own receipt; not research or release"
+            },
+            {
+              "time_jst": "12/12 01:00",
+              "scope": "CI / PDCA",
+              "state": "conditional evidence checkpoint"
+            },
+            {
+              "time_jst": "12/12 09:00",
+              "scope": "INTELLIGENCE / SEO",
+              "state": "earliest start/check only"
+            },
+            {
+              "time_jst": "12/12 18:00",
+              "scope": "指令・通知／市場調査／日次研究",
+              "state": "diagnostic checkpoint, final time unknown"
+            },
+            {
+              "time_jst": "12/12 20:00",
+              "scope": "EP02",
+              "state": "conditional milestone, external processing duration unknown"
+            },
+            {
+              "time_jst": "12/13 08:00",
+              "scope": "EP02 スタジオ追跡",
+              "state": "follow-up only"
+            },
+            {
+              "time_jst": "12/13 18:00",
+              "scope": "EP00・EP03第3章・外部LIVE・テーマ募集",
+              "state": "conditional milestones, material deadline risk"
+            },
+            {
+              "time_jst": "12/13 20:00",
+              "scope": "着想通知",
+              "state": "diagnostic checkpoint, final time unknown"
+            },
+            {
+              "time_jst": "12/13 23:59",
+              "scope": "最終監査",
+              "state": "CEO deadline; no guarantee"
+            }
+          ],
+          "deadline_risks": [
+            {
+              "scope": "新チャットへの直接配信と端末到達",
+              "cause": "正規の変更手段なし。通知生成と到達は別。",
+              "alternative": "台帳一斉掲載、旧経路維持。12/12 18:00再判定。完了未定",
+              "actual_completion_time": null
+            },
+            {
+              "scope": "EP02/EP00最終合格とStudio予約",
+              "cause": "独立全編聴取、権利、処理完了を外部に依存。",
+              "alternative": "指定枠維持、未合格は公開保留。12/12 18:00残り時間判定",
+              "actual_completion_time": null
+            },
+            {
+              "scope": "研究LIVE外部送出",
+              "cause": "認証済み無料映像音声環境なし。",
+              "alternative": "安全な正規経路確保時に実送出。ローカル試験は別。12/12 18:00再判定",
+              "actual_completion_time": null
+            },
+            {
+              "scope": "MMT/INTELLIGENCEの原著再現と因果確定",
+              "cause": "原著入力、権利、同時点のデータと識別不足。",
+              "alternative": "許諾済みの範囲に限定し、未再現を明記。12/13 18:00実施可否",
+              "actual_completion_time": null
+            },
+            {
+              "scope": "市場順位・収益化・募集の十分な回答",
+              "cause": "自然発生する視聴・資格・応募不足。12/14 20:00市場レビューと12/18 22:46投票判定は期限後。",
+              "alternative": "既知と欠測を前倒しで記録、順位・応募は捏造しない。12/12 18:00診断",
+              "actual_completion_time": null
+            },
+            {
+              "scope": "7日・30日継続運転",
+              "cause": "実時間が期限までに経過しない。24時間も合格開始時刻に依存。",
+              "alternative": "単回・経過・中断を分離し、期間実績と混同しない",
+              "actual_completion_time": null
+            }
+          ],
+          "earlier_targets_and_quality_gates_retained": true
+        }
       }
     },
     "research_hq_bottleneck_v1_1": {
