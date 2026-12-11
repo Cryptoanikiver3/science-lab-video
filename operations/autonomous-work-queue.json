@@ -3264,7 +3264,13 @@
           "commit": "711349599f4295963e3753e63954b091436373d2",
           "exact_readback": true
         },
-        "additional_jpy": 0
+        "additional_jpy": 0,
+        "owner_playback_check": {
+          "language": "ja",
+          "scope": "exact Japanese Chapter 02 speaker mix shared in the owner conversation; owner reported it was audible. Other languages and the final assembled video were not physically tested.",
+          "status": "confirmed_by_owner",
+          "integrated_lufs": -16.09
+        }
       }
     },
     {
