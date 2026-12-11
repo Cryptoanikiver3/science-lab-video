@@ -1496,6 +1496,21 @@
             "blob": "bd5a96402f791b4e1ce60d0268e7953a07a7692c"
           },
           "readback": true
+        },
+        "information_center": {
+          "recipient": "information_center",
+          "revision": "1.1",
+          "run_id": "INFORMATION-CENTER-V1-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/information-center-v1-intake-20261211.json",
+            "commit": "73e492439df127f0180f6626fdaf64cbb6d621ba",
+            "blob": "8bbee1c374286e22b3b5ac1cc9dc4160313f78cc"
+          },
+          "readback": true,
+          "directive_id": "CENTRAL-COMMAND-20261211-001"
         }
       },
       "central_hq_receipt": {
@@ -1600,6 +1615,25 @@
           "scheduler_relinked": false,
           "scheduler_preserved": true,
           "notification_route": "existing V2 route retained; delivery unknown"
+        },
+        "information_center": {
+          "recipient": "information_center",
+          "revision": "1.1",
+          "run_id": "INFORMATION-CENTER-V1-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/information-center-v1-intake-20261211.json",
+            "commit": "73e492439df127f0180f6626fdaf64cbb6d621ba",
+            "blob": "8bbee1c374286e22b3b5ac1cc9dc4160313f78cc"
+          },
+          "readback": true,
+          "directive_id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
+          "department_revision": "1.0",
+          "scheduler_relinked": false,
+          "scheduler_preserved": true,
+          "notification_route": "existing V2 route retained; delivery unknown; daily 16 JST summary inherited"
         }
       }
     },
