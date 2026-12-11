@@ -1548,6 +1548,24 @@
           "department_revision": "2.0",
           "scheduler_relinked": false,
           "chat_id": null
+        },
+        "global_strategy": {
+          "recipient": "global_strategy",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
+          "run_id": "GLOBAL-STRATEGY-HQ-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/global-strategy-hq-v2-intake-20261211.json",
+            "commit": "fc657a1099461034e52a7b01942ec362e7917eff",
+            "blob": "27a743ef63b2c8f59ff11d3d896fa42cea3b6cef"
+          },
+          "readback": true,
+          "department_revision": "2.0",
+          "scheduler_relinked": false,
+          "chat_id": null
         }
       }
     },
