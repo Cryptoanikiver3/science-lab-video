@@ -730,6 +730,28 @@
       },
       "next": "Read private standard; apply bounded final QA to latest EP02 round-local-amount master versions and matching subtitles/descriptions; save per-locale proof; no redundant renders or booking changes.",
       "runtime_adoption": "not yet verified"
+    },
+    "ep03_permanent_improvement_and_impact_v2": {
+      "status": "registered; structural validator implemented and 12/12 synthetic fixtures passed; real integration pending",
+      "scope": "EP03 onward; preserve EP02 closeout and current slots, V3.0, scientific/rights gates, research selection, localization and zero cost",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/ep03-permanent-improvement-and-impact-v2-20261211.json",
+        "commit": "56d9333e5a6849f1ff02473b77478a697f23da65",
+        "blob": "85de7cee76284a46c3f7c65243257ea16d059095"
+      },
+      "mandatory": "Five logical lanes, evidence-based states and checkpoint/lease design, localized glossary/example IDs before production, modular masters, independent actual AV/rights/claim verification, parallel release prep. Use tested structural validator as one check, never substitute synthetic flags for actual evidence. Each episode has a sourced audience question and distinct contribution; track matched-age regional discovery, comprehension proxies, main traffic, watch time and scientific impact, unknown null; no causal or fame claim from counts. Existing hourly and weekly review only.",
+      "dispatch": "In existing EP03–08 item, proceed with real structured example extraction/formula validation and lease/checkpoint integration, real production quality evidence and audience brief. Do not duplicate an in-flight artifact. EP02 publication remains priority. Once all eight actual reservations verified, treat EP02 as awaiting release, advance EP03, maintain post-release checks.",
+      "targets": "EP03 Dec 20, weekly episodes through EP07 Jan 17, EP08 Jan 24–31 accelerated management target only; March 11 remains 90-day planning checkpoint; adjust for actual evidence/48–72h gate",
+      "evidence": {
+        "validator_commit": "4ce91babec9493c9debdec2711a33ffaa0f5a1c7",
+        "fixture_receipt": "e41aac1556d0b825214508fdc7c12a8829467b1d",
+        "synthetic_passed": 12,
+        "synthetic_total": 12,
+        "real_run": false,
+        "scheduled_adoption": false
+      },
+      "cost_additional_jpy": 0
     }
   },
   "items": [
