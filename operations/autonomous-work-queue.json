@@ -2531,7 +2531,29 @@
               "actual_completion_time": null
             }
           ],
-          "earlier_targets_and_quality_gates_retained": true
+          "earlier_targets_and_quality_gates_retained": true,
+          "ep03_offline_av_progress": {
+            "proof": {
+              "repo": "Cryptoanikiver3/science-lab-production",
+              "path": "audit/mmt-ep03-ch03-four-language-offline-av-v1-20261212.json",
+              "commit": "a5182c6d6f1a96a73cd1d76a4431dba011b51754",
+              "blob": "3b4bf79556d8ab9ea07299d5af2376156b37c4bf",
+              "readback": true
+            },
+            "four_language_audio_candidates": 4,
+            "technical_full_av_decode": 4,
+            "cues_timing": 63,
+            "offline": true,
+            "independent_reviewer_in_progress": true,
+            "independent_native_listening": false,
+            "normalization_target_deviations_lufs": {
+              "ja": -16.75,
+              "es": -16.25
+            },
+            "release_approved": false,
+            "previous_chapters_unchanged": true,
+            "additional_cost_jpy": 0
+          }
         }
       }
     },
