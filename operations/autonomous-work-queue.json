@@ -3253,6 +3253,18 @@
         "scope": "Domestic value added and direct purchases vs transfers/taxes; first chapter unchanged.",
         "next": "Chapter 03: per-unit GDP change (fiscal multiplier), held-out hypothetical example clearly separated from authors’ reported estimates. Continue in existing automation without regenerating chapters 01–02.",
         "extra_jpy": 0
+      },
+      "chapter02_speaker_mix_20261211": {
+        "status": "four corrected private workprints verified by decoding and audio measurement; real iPhone speaker not yet verified",
+        "supersedes": "chapter02_workprints_20261211 audio only; identical picture and timed subtitles",
+        "technical_target": "Check full-length Japanese/English/Chinese/Spanish MP4s and Shorts for intelligible phone playback, centered default stereo AAC-LC 48kHz, aim around -16 LUFS with controlled true peak; do not repeatedly normalize an already-matched mix; verify right before release.",
+        "verified_at_jst": "2026-12-11T09:15:21+09:00",
+        "private_evidence": {
+          "path": "audit/mmt-ep02-chapter02-speaker-mix-20261211.json",
+          "commit": "711349599f4295963e3753e63954b091436373d2",
+          "exact_readback": true
+        },
+        "additional_jpy": 0
       }
     },
     {
