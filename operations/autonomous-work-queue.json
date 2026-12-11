@@ -1715,6 +1715,31 @@
         "sns_v2": null
       },
       "cost_jpy": 0
+    },
+    "central_bottleneck_reporting_v1": {
+      "id": "CENTRAL-BOTTLENECK-20261211-001",
+      "revision": "1.0",
+      "status": "ISSUED; receipts pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-bottleneck-reporting-v1-20261211.json",
+        "commit": "725b72d6a26efca95cd879ab1ac4c59c307ca484",
+        "blob": "afa89aaaae05fda91f01d1fca0c5ad06eccad478"
+      },
+      "recipients": [
+        "STRATEGIC HQ",
+        "RESEARCH HQ",
+        "TECHNOLOGY HQ",
+        "OPERATIONS HQ"
+      ],
+      "acknowledgments": {
+        "strategic": null,
+        "research": null,
+        "technology": null,
+        "operations": null
+      },
+      "next": "On existing execution read directive and report actual bottlenecks or verified NONE/UNKNOWN with evidence, owner, severity, mitigation, acceptance and next step. Continue safe delegated work; aggregate changed blockers centrally, use existing material-event notification. No new schedule or duplicate work.",
+      "cost_jpy": 0
     }
   },
   "items": [
