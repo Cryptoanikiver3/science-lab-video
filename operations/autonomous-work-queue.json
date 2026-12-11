@@ -1734,7 +1734,22 @@
       ],
       "acknowledgments": {
         "strategic": null,
-        "research": null,
+        "research": {
+          "recipient": "RESEARCH HQ",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+          "run_id": "RESEARCH-HQ-BOTTLENECK-20261211-001",
+          "trigger": "interactive",
+          "state": "REPORT_SAVED_AND_READBACK; correction initiated; COO receipt pending",
+          "incident_count": 6,
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/research-hq-bottleneck-v1.1-20261211.json",
+            "commit": "d28c5849cfe4570836072d8ab7c431e74d3fb16a",
+            "blob": "3cc82237ee3a38d38ee26dda1f2a097ad0b49849"
+          },
+          "readback": true
+        },
         "technology": null,
         "operations": null
       },
@@ -1838,6 +1853,26 @@
         "instruction": "At next actual existing run read INF-001 private audit and record receipt; preserve existing route; verify legitimate destination control and actual important-event or 16 JST digest delivery separately from generation; if no supported control, persist event ID/time/evidence and delivery unknown in existing shared handoff. Report new material changes only. Evaluate by 12/12 18 JST, no unsupported closure, new tasks, fees, duplicates or release changes.",
         "state": "PENDING_EXECUTOR_RECEIPT"
       }
+    },
+    "research_hq_bottleneck_v1_1": {
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/research-hq-bottleneck-v1.1-20261211.json",
+        "commit": "d28c5849cfe4570836072d8ab7c431e74d3fb16a",
+        "blob": "3cc82237ee3a38d38ee26dda1f2a097ad0b49849"
+      },
+      "incident_ids": [
+        "RES-001",
+        "RES-002",
+        "RES-003",
+        "RES-004",
+        "RES-005",
+        "RES-006"
+      ],
+      "next": "Existing hourly consumer: read report, acknowledge exact revision/run, execute per-incident COO instructions without duplicating ongoing work; maintain gates, slots and leases; report evidence and unresolved blockers. Do not treat target as completion. First report target Dec12 01:00 JST, next actual eligible execution if missed.",
+      "priority_guard": "Q07 action updated; prior pilot and all item IDs preserved",
+      "additional_cost_jpy": 0,
+      "new_tasks": 0
     }
   },
   "items": [
@@ -4031,7 +4066,7 @@
       "id": "Q07",
       "priority": 7,
       "status": "ready",
-      "action": "Bounded experiment development fallback only after higher-priority eligible work has been attempted. UBI-01-PILOT-01 already executed; do not rerun unchanged. Next: retrieve authorized public aggregate income/tax/benefit sources for UBI, document units and comparability, freeze a new testable specification, implement a reviewed handler, run actual computation and independent check, then save/readback. If empirical inputs unavailable, record blocker and select a separate approved safe synthetic method test; never label it empirical. Preserve MMT final-paper and video/live priorities. Do not treat UBI preparation or the existing synthetic pilot as selection or approval to start a new series; apply rules.research_selection_v2.",
+      "action": "Priority guard (Research HQ emergency V1.1): MMT final manuscript first; CEO-selected AI COMMAND is the next main manuscript, with INTELLIGENCE parallel low-impact work. UBI is uncommitted, not the next selected study. Any UBI fallback must be separately eligible under current authority, have no higher-priority eligible research work or committed release displaced, and never initiate a new series or change portfolio selection. Bounded experiment development fallback only after higher-priority eligible work has been attempted. UBI-01-PILOT-01 already executed; do not rerun unchanged. Next: retrieve authorized public aggregate income/tax/benefit sources for UBI, document units and comparability, freeze a new testable specification, implement a reviewed handler, run actual computation and independent check, then save/readback. If empirical inputs unavailable, record blocker and select a separate approved safe synthetic method test; never label it empirical. Preserve MMT final-paper and video/live priorities. Do not treat UBI preparation or the existing synthetic pilot as selection or approval to start a new series; apply rules.research_selection_v2.",
       "acceptance": "New executable result with frozen protocol, input provenance/hash, code version, baseline/alternative, bounded execution, independent check, limitations, durable readback. No manual result counts as scheduled; no publishing, private data, payment or hosting changes.",
       "observed": {
         "pilot": "research/economics/ubi-01/pilot-01-result.json",
@@ -4046,6 +4081,13 @@
         "runner_commit": "6cd2694ac5a5aa38151050b22f79d212db42bab1",
         "verifier": "research/engine/independent-check-v1.mjs",
         "verifier_commit": "7d0b78c1c0d33266b7bdc4a04af85b99b5597cc7"
+      },
+      "research_hq_priority_guard_v1": {
+        "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+        "report_id": "RESEARCH-HQ-BOTTLENECK-20261211-001",
+        "prior_pilot_preserved": true,
+        "scope": "dispatch precedence only",
+        "trigger": "interactive"
       }
     },
     {
