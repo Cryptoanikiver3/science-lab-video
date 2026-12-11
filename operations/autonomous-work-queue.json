@@ -412,7 +412,8 @@
       "scope": "GPT strategy/audit; Mochimochi operational measurement. Existing hourly PDCA only; read at first eligible strategic review and weekly thereafter; preserve release priorities, regional pilot and all in-flight work; no duplicate publication or notifications. Private measurement records, no private metrics in public queue. Cost 0; actual adoption and execution proof separate.",
       "next": "Read private strategy; collect authorized per-channel evidence, preserve unknowns, use existing notification lane.",
       "does_not_override": "V3.0, release gates, regional experiment or existing schedule",
-      "research_order_override": "MMT remains current through final manuscript; CEO-selected next main manuscript INT-AI-COMMAND-20261211 V1.1. Other candidates remain subject to existing research selection and capacity review."
+      "research_order_override": "MMT remains current through final manuscript; CEO-selected next main manuscript INT-AI-COMMAND-20261211 V1.1. Other candidates remain subject to existing research selection and capacity review.",
+      "weekly_plan_amendment": "rules.central_weekly_rolling_plan_v1"
     },
     "episode_thumbnail_v1": {
       "effective_from": "MMT-01-EP02",
@@ -2798,6 +2799,47 @@
       ],
       "acknowledgments": {},
       "next": "Reuse exact reviewed assets and prior rights evidence only within unchanged terms/use/hash; recheck changed items only. Keep Q08 current assets; do not repeat whole rights audit or rebuild unchanged reviewed materials. Separate material rights, credits, native QA, Studio checks and booking. Wire existing preproduction validator to actual render/synthesis entrypoints and prove real-input positive and rejection tests. Use lawful substitutes or omit optional unclear assets. Existing execution only; record remaining dependency and verified outcome, save/readback. No new task, cost or publication gate waiver.",
+      "cost_jpy": 0
+    },
+    "central_weekly_rolling_plan_v1": {
+      "id": "CENTRAL-WEEKLY-PLAN-20261212-001",
+      "revision": "1.0",
+      "issuer": "CENTRAL COMMAND",
+      "status": "ISSUED; receipt and real throughput pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-weekly-rolling-plan-v1-20261212.json",
+        "commit": "c1161412713d7a23c1f55706ec468bc59e49077b",
+        "blob": "23f726df401e81c79740bbac3cb92e2be4bc1d5e"
+      },
+      "recipients": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "global_strategy",
+        "mmt",
+        "ai_command",
+        "intelligence",
+        "idea_discovery",
+        "sns_v3",
+        "information_center",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "weekly_review": "Existing first eligible Monday >=20 JST; review quarterly plans and rolling 4-week calendar, actual throughput, rights/QA/capacity, audience data, revised dates, owners and evidence; once per ISO week; catch up if missed.",
+      "first_target_jst": "2026-12-14T20:00:00+09:00",
+      "targets": {
+        "regular_per_week": 2,
+        "special_per_week": 1,
+        "count_unique_editorial_episodes": true,
+        "four_languages": true,
+        "conditional": true
+      },
+      "special": "Weekly short/ordinary special educational feature; preserve quarterly INTELLIGENCE 60-minute feature, count it as the weekly special when released; no fabricated findings.",
+      "supersession": "Volume planning only: replaces previous annual 24 regular goal. No changes to actual committed releases, research priority, permissions or quality gates; zero additional costs and new schedules.",
+      "next": "Read exact directive, acknowledge, assess measured capacity and earliest feasible ramp; perform weekly review via existing task, save/readback; no duplicate tasks or forced publication.",
       "cost_jpy": 0
     }
   },
