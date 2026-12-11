@@ -828,14 +828,14 @@
       "cost_additional_jpy": 0,
       "pending_proposals": {
         "NEURO-SELF-WIRING-20261211": {
-          "status": "preliminary_candidate_AI_proposal_from_user_shared_source",
+          "status": "CEO side-story questions recorded; research candidate not selected",
           "private_reference": {
             "repo": "Cryptoanikiver3/science-lab-production",
             "path": "operations/research-proposals/neuro-self-wiring-20261211.json",
-            "commit": "8ccfbf1c50d7de9eb0227f9b766c44a7156d1175",
-            "blob": "df0e3e86d2e0ea7637336eda1b9eaa7c23682dd3"
+            "commit": "0d70451546527ac5e3c0c62eb5b46db61171ca69",
+            "blob": "4cd81f9d10ab5105d96a11963467f6dbe88215c8"
           },
-          "next": "Compare scientific novelty, data availability and matched regional demand in existing portfolio review; no rank change or production authorization; preserve MMT. Source video reuse not cleared."
+          "next": "Evaluate linked side stories on biological vs artificial intelligence, memory, savant domain-specific skills and matched task benchmarking; distinguish deterministic algorithms from AI; ethical published-data-only feasibility, novelty, regional demand and integration vs separate series. Preserve MMT, rank and production schedule; no source footage reuse without rights."
         }
       }
     },
