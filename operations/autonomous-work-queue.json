@@ -61,6 +61,60 @@
           "check exact output against approved inputs and actual description credits; preserve independent evidence and readback"
         ],
         "failure_handling": "If blocked, record precise missing evidence, owner action only when genuinely necessary, and continue an independent eligible item in the same run; do not report this policy as renderer wiring or production completion."
+      },
+      "central_rights_v1_0_20261212": {
+        "id": "CENTRAL-RIGHTS-20261212-001",
+        "revision": "1.0",
+        "deadline_jst": "2026-12-13T23:59:00+09:00",
+        "registry": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/rights-registry-v1-20261212.json",
+          "commit": "f285c0b536f4959fe19aedd17c33de29c30ec361",
+          "blob": "e1a78499972b4d22cb6e0cee9d451e6069077644",
+          "readback": true,
+          "scope": "22 initial exact/scoped active asset entries and holds; broader coverage not certified"
+        },
+        "technical_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-rights-v1.0-real-materials-verification-20261212.json",
+          "commit": "6b05db11cf53b54e1172655bf969000ea093e2ec",
+          "blob": "dc2498843fd546353eea226995096f8c459fecba",
+          "readback": true
+        },
+        "gate": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/preproduction-rights-gate-v2.mjs",
+          "commit": "a5f23fd86ea3bcd1f000715ade36d2f3d595e91a",
+          "blob": "61b55207aec40ee08880bf7443dfa1792062d033",
+          "test_report_commit": "608dd74a8bc23e7bf37102b62acc10189c95402c",
+          "synthetic_tests": 39,
+          "original_v1_unchanged": true
+        },
+        "execution": "CH03 actual planned input rights pass; exact same candidate without verified Studio target is blocked; requested redistribution of source weights is blocked. This record predates default-runner certification.",
+        "material_preflight_is_required": true,
+        "release_requires_separate_actual_studio_evidence": true,
+        "preflight_attachment": "in progress for actual CH03 offline runner; other builders and scheduling not certified",
+        "latest_ep02": {
+          "exact_candidate_pairs": 8,
+          "release_approved": false,
+          "publications_changed": 0,
+          "studio_checks_verified": 0,
+          "carry_forward_exact_approved_rights": true,
+          "remaining": "scoped final actual credits / independent listening / Studio checks"
+        },
+        "separate_ep03_independent": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep03-ch03-independent-four-locale-preflight-20261212.json",
+          "commit": "3cf9db33b735ca36cd20fc84e9f27cb0345dee9b",
+          "blob": "ded7306dad1a9c1a4708b8b1f4be6a5a3c5846c4",
+          "readback": true,
+          "scope": "4/4 A/V decoding, 63 subtitle and audio comparisons; external native/device review pending, audio level audit remains"
+        },
+        "first_rights_only_delay": "not measurable pre-slot; verify actual lateness and sole blocker separately",
+        "research_holds": "Unknown/restricted replication and archive files remain held; public ESRI descriptive calculation has real output, not an author replication",
+        "no_unneeded_rebuilds": true,
+        "cost_jpy": 0,
+        "new_tasks": 0
       }
     },
     "retired_episode_exclusion": {
