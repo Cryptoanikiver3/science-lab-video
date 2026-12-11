@@ -2841,6 +2841,42 @@
       "supersession": "Volume planning only: replaces previous annual 24 regular goal. No changes to actual committed releases, research priority, permissions or quality gates; zero additional costs and new schedules.",
       "next": "Read exact directive, acknowledge, assess measured capacity and earliest feasible ramp; perform weekly review via existing task, save/readback; no duplicate tasks or forced publication.",
       "cost_jpy": 0
+    },
+    "central_calendar_integration_v1_1": {
+      "id": "CENTRAL-CALENDAR-20261212-001",
+      "revision": "1.1",
+      "deadline_jst": "2026-12-13T23:59:00+09:00",
+      "verified_calendar": {
+        "name": "SCIENCE LAB",
+        "timezone": "Asia/Tokyo",
+        "access": "private; user viewer; personal calendar not touched"
+      },
+      "scope": "all platforms, separate planned/confirmed phases, no publication action",
+      "existing_weekly_review": "Monday first eligible existing hourly run at or after 20:00 JST",
+      "guards": [
+        "Do not create a second calendar or repeat import unresolved",
+        "Do not write personal calendars",
+        "No external invites from managed events",
+        "No new scheduler or cost"
+      ],
+      "configuration": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/calendar-integration-v1.1-20261212.json",
+        "commit": "5f53674adf5c6233c550e10db5f2670816e00522",
+        "blob": "f4d98ba6ea0584eb294d3be80fb19be630c9643a",
+        "readback": true
+      },
+      "provider_events": {
+        "prepared": 51,
+        "recurring_prepared": 15,
+        "initial_provider_read_count": 0,
+        "import": "awaiting browser file approval or selected file; not imported",
+        "exact_event_ids_verified": 0,
+        "actual_event_colors_verified": 0
+      },
+      "post_confirm_sns_target_minutes": 5,
+      "post_confirm_sns_proven": false,
+      "visibility_only": true
     }
   },
   "items": [
