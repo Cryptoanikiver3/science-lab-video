@@ -68,8 +68,13 @@ jobs:
           const q=JSON.parse(fs.readFileSync('operations/autonomous-work-queue.json','utf8'));
           assert(Array.isArray(q.items)&&q.items.length>0);
           assert.equal(new Set(q.items.map(x=>x.id)).size,q.items.length);
-          assert(q.items.every(x=>Number.isFinite(x.priority)&&['ready','blocked','waiting','done','running'].includes(x.status)));
-          console.log(JSON.stringify({scope:'synthetic regression and queue schema only',tests:11,real_data_calibrated:false,publish:false}));
+          const allowedQueueStates=['ready','blocked','waiting','done','running','active','in_progress'];
+          // Active and in_progress are existing recurring/department states; retain their semantics.
+          const validQueueItem=x=>Number.isFinite(x.priority)&&allowedQueueStates.includes(x.status);
+          assert(q.items.every(validQueueItem));
+          assert(!validQueueItem({priority:null,status:'active'}));
+          assert(!validQueueItem({priority:2,status:'unknown'}));
+          console.log(JSON.stringify({scope:'synthetic regression and queue schema only',tests:13,real_data_calibrated:false,publish:false}));
           NODE
       - name: Record exact-commit regression status
         if: always() && steps.resolve.outputs.needed == 'true'
