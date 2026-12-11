@@ -3664,6 +3664,30 @@
         "pilot_start": "first independently verified Twitch public research stream; not yet started",
         "pilot_days": 28
       }
+    },
+    {
+      "id": "MMT-EP03-08-RESEARCH-ADVANCE",
+      "priority": 1.8,
+      "status": "ready",
+      "owner": "GPT research; Mochimochi production/distribution when eligible",
+      "episode": "MMT-01-EP03–EP08",
+      "action": "Read private advance package and current EP02 state. Preserve Q08 and current release slots. When EP02 production/publication has no eligible action or an independent research lane is available, advance one bounded next step: lawful quarterly replication license/readme/code/data acquisition with hashes; freeze exact common estimand and protocol; then execute new fit and independent checks only when inputs pass. EP03 draft localized outline and EP05 negative forecast results may be prepared in parallel, EP07/08 final claims remain evidence-gated. No duplicate work, paid operations, new task, or early release. Save and reread proof; if unavailable, continue eligible script/data preparation without fabricated results.",
+      "acceptance": "Each stage distinguishes proposal, aggregate audit, empirical calculation, actual render, QA, schedule and public status; no causal claim from annual diagnostics; preserve EP02 and all localization/release gates.",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "research/mmt-01/ep03-08-advance-package-20261211.json",
+        "commit": "b814d624c3a09da70435a123cf00cf993ea6794c",
+        "blob": "8a5ca870284c86208c940b5b744574eecf6e07c4"
+      },
+      "observed": {
+        "new_aggregate_audit": "3 target selection and delta checks passed; no new raw-data fit",
+        "localized_ep03_outline": 4,
+        "bilingual_partial_manuscript": true,
+        "actual_new_videos": 0,
+        "scheduled_execution": false,
+        "additional_cost_jpy": 0
+      },
+      "next": "Check authorized replication materials; then pin and freeze next empirical test. Existing hourly dispatch only."
     }
   ],
   "last_reconciled": {
