@@ -784,6 +784,35 @@
         "blob": "b9edc82c4a0de63425fa1809e0fca4be363c7918"
       },
       "priority": "Independent eligible work in existing Q03/Q04 only, no new schedule; never displace EP02/EP03 due to access issue."
+    },
+    "research_portfolio_optimization_v1": {
+      "status": "CEO directive registered; initial review hold; downstream acknowledgment pending",
+      "effective_jst": "2026-12-11",
+      "owner": "GPT 経営戦略本部",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/research-portfolio-optimization-v1-20261211.json",
+        "commit": "61cf1360f45096307a20ea19575e34dc42f8bd79",
+        "blob": "9db03acc0a2e66682882e213b168a50a8ab6cfbf"
+      },
+      "scope": "Uncommitted research candidates only; published or committed episodes and current MMT protected; existing scientific gates and research_selection_v2 preserved.",
+      "intake": "Read provenance-linked new proposals from 着想ヒアリング・研究戦略提案室; dedupe by ID/version; do not invent missing proposals.",
+      "dispatch": "Reuse existing internal weekly research_selection_v2 review and next eligible invocation after new intake; compare demand, scientific value, production and revenue constraints, long-term fit; save before/after decision and evidence; no new automation, no routine HQ notifications.",
+      "initial_decision": {
+        "new_proposals_confirmed": 0,
+        "rank_changed": false,
+        "formal_successor_selected": false,
+        "reason": "No confirmed new intake in inspected sources; incomplete comparable demand data."
+      },
+      "handoff": {
+        "targets": [
+          "SCIENCE LAB｜SNS自動運営 V2",
+          "関係研究本部"
+        ],
+        "status": "shared pointer registered; consumer readback/application pending",
+        "completion": "require version-specific acknowledgment and implementation evidence; not just GitHub write"
+      },
+      "cost_additional_jpy": 0
     }
   },
   "items": [
