@@ -3360,6 +3360,22 @@
         "note": "56 verified caption frames, Arabic numerals, speaker-focused Japanese workprint is revised version. Full video and YouTube reservation pending.",
         "trigger": "interactive",
         "release_changed": false
+      },
+      "chapter06_workprints_20261211": {
+        "status": "verified in all four languages",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-chapter06-workprints-20261211.json@69509982b40edd1f0301f43e081a58d6da07fe07",
+        "trigger": "interactive"
+      },
+      "chapter07_workprints_20261211": {
+        "status": "verified in all four languages, including worked example in full masters",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-chapter07-workprints-20261211.json@2780014583807c87c817e0531328a8f9630787ad",
+        "trigger": "interactive"
+      },
+      "full_review_masters_20261211": {
+        "status": "four languages, seven chapters; full decode and joins passed, private review delivery; release and Shorts not done",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-full-masters-20261211.json@35245813c370cc87f477f08fa72c8350c22cd438",
+        "trigger": "interactive",
+        "next": "Do not rebuild chapters. Advance four Shorts from checked assets, then existing release gates and platform reservation readback. Keep regional slots unchanged unless launch gates fail."
       }
     },
     {
