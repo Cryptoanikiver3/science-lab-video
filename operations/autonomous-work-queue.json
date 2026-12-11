@@ -2112,6 +2112,14 @@
             "commit": "7804360d0755574816770b0cb7e54dd6e6a131ad",
             "blob": "d5774040c64d52f4762722e9db143486e36efcdc",
             "readback": true
+          },
+          "ai_command_candidate_quality": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/ai-command-ep00-fiction-label-v3-isolated-qa-20261211.json",
+            "commit": "e050ded739b81bb7c3bf6a211c204f4bf383ad31",
+            "blob": "1ca24b34f58ee997ab224be3f68174fa9408775a",
+            "readback": true,
+            "scope": "4 isolated fictional-label candidate improvements at 390px; outside region all decoded pixels unchanged, original audio, timing and SRT unchanged; unpublished, unapproved candidate; native listening/Studio pending"
           }
         },
         "auto_execution_settings": {
@@ -2129,7 +2137,14 @@
           "failed_run": "48745527456",
           "reason": "legacy validation excluded legitimate active and in_progress statuses",
           "independent_replay": "legacy failed with both saved inputs; corrected 13/13 each",
-          "new_scheduled_pass_verified": false
+          "new_scheduled_pass_verified": false,
+          "github_push_test": {
+            "run": "48806751229",
+            "job": "150059071086",
+            "passed": 13,
+            "source": "https://github.com/Cryptoanikiver3/science-lab-video/actions/runs/48806751229",
+            "scheduled": false
+          }
         },
         "deadline_risks": [
           {
@@ -2142,7 +2157,87 @@
             "cause": "GUI付き接続PCが未検出。クラウドのみでは正規の両媒体A/V送出を実証できない",
             "mitigation": "12/12 18:00 JSTに認証済み無料経路を再判定、なければ外部試験完了時刻未定を明記。ローカル結果を代替完了としない。"
           }
-        ]
+        ],
+        "source_department_reports": [
+          {
+            "department": "operations",
+            "path": "audit/operations-hq-bottleneck-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "cee96372dce2af447abd290169d7b0338e335ddc",
+            "retrieved": true
+          },
+          {
+            "department": "ai",
+            "path": "audit/ai-command-bottleneck-v1.1-20261211.json",
+            "ref": "ae82e76a9113d200238ca0ddb6b79be41c4283db",
+            "blob": "0d1f5b692b2ba12000c2cc3a27db35ef505f6854",
+            "retrieved": true
+          },
+          {
+            "department": "intelligence",
+            "path": "audit/intelligence-bottleneck-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "7da466d30201a52aa26355ceea8a62a793330538",
+            "retrieved": true
+          },
+          {
+            "department": "idea",
+            "path": "audit/idea-discovery-bottleneck-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "6cdcca0746bd987c14b35faae6de10dff08d38cb",
+            "retrieved": true
+          },
+          {
+            "department": "technology",
+            "path": "audit/technology-hq-ci-repair-verification-20261211.json",
+            "ref": "main",
+            "blob": "c2aeb08438e208d7afc29c61b45ea990d10ca0f0",
+            "retrieved": true
+          },
+          {
+            "department": "mmt",
+            "path": "audit/mmt-central-bottleneck-report-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "c8438242ffc0d6f8693262edb1b32a98456a57e3",
+            "retrieved": true
+          },
+          {
+            "department": "global",
+            "path": "audit/global-strategy-bottleneck-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "874c046e685bb49866a070d13e842cbb8c5a18d4",
+            "retrieved": true
+          },
+          {
+            "department": "research",
+            "path": "audit/research-hq-bottleneck-v1.1-20261211.json",
+            "ref": "main",
+            "blob": "3cc82237ee3a38d38ee26dda1f2a097ad0b49849",
+            "retrieved": true
+          },
+          {
+            "department": "sns",
+            "path": "audit/sns-v3-bottleneck-report-v1.1-20261211.json",
+            "ref": "3428f7dbb93d92e6ad0b0ec069323032306e2e27",
+            "blob": "49c284e6acee8b67ffc22928bbab8b922bd78974",
+            "retrieved": true
+          },
+          {
+            "department": "information",
+            "path": "audit/information-center-bottleneck-v1.1-20261211.json",
+            "ref": "59cc5c44b1a3971d569d762bc437e54ed434d454",
+            "blob": "481862d4d84aec05812a6eb2885670a098aed4cc",
+            "retrieved": true
+          },
+          {
+            "department": "strategic",
+            "path": "operations/strategic-hq-bottleneck-v1.1-20261211.json",
+            "ref": "134ca704f483d76c8aa6518a5eede6f7167de11a",
+            "blob": "add8754a1d6496c631266dd04a3146b7c684f7da",
+            "retrieved": true
+          }
+        ],
+        "not_in_scope_for_closure": "Search Console manual indexing quota (next check 12/12 09:00 JST); MMT causal-data rights/coverage and exact original model unresolved; historical audits retained."
       },
       "central_review": {
         "state": "SIX_REPORT_DOCUMENTS_READ_AND_HASH_MATCHED",
