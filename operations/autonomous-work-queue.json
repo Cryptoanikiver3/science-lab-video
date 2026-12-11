@@ -3339,6 +3339,14 @@
         "qa": "60 decoded cue midpoint frames tested; occupied glyphs do not enter the diagram area; separate accessibility SRTs preserved.",
         "carry_forward": "In next chapters and final assembly, reserve lower caption-safe space; ensure charts, axes and sources are never behind text even at maximum cue height. Do not duplicate burned text with auto-enabled player CC; independent captions retained. No need to stop already permitted chapters for repeat owner review.",
         "additional_jpy": 0
+      },
+      "chapter04_workprints_20261211": {
+        "status": "four language workprints technically verified",
+        "next": "Chapter 05: uncertainty, 5%/10%, HAC and Anderson–Rubin",
+        "validation": "48 cue frames in dedicated lower strip; stereo audio, Japanese speaker-focused review copy at -13.5 LUFS; iPhone playback not tested for this version.",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-chapter04-workprints-20261211.json@cbf00ee4c34f3644ae042216640d8ed42af529c0",
+        "trigger": "interactive",
+        "release_changed": false
       }
     },
     {
