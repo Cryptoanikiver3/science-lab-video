@@ -2927,8 +2927,8 @@
           "evidence": {
             "repo": "Cryptoanikiver3/science-lab-production",
             "path": "audit/coo-calendar-progress-v1-first-reconciliation-20261212.json",
-            "commit": "0a8d5b5018822e58cf03e5b405ba7583de33e9ea",
-            "blob": "5e5a6d2894079d11c3f1958caeb8cb8c63ecd598",
+            "commit": "e17a3fc0c99fe66893089d9b12917478d06d321d",
+            "blob": "e6b39f130aa4957556f2c19f4e8a99434ac588f1",
             "readback": true
           }
         }
@@ -2938,7 +2938,7 @@
       "coo_actual_reconciliation_20261212": {
         "calendar_december_occurrences": 55,
         "duplicate_occurrence_keys": 0,
-        "first_verified_exception": "FIX-CI-0112 startup record absent, pause visible",
+        "first_verified_exception": "FIX-CI-0112 01:00 JST scheduled run attempted and failed; 00:00 JST also failed; pause observed; generated text slot label differed from provider timestamp",
         "production_task": "paused; reason and actor unverified; settings untouched",
         "next_eligible_slot_jst": "2026-12-12T02:00:00+09:00",
         "next_slot_conditional": true,
