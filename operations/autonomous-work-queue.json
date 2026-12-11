@@ -3352,6 +3352,14 @@
         "audit_ref": "science-lab-production/audit/mmt-ep02-chapter04-workprints-20261211.json@cbf00ee4c34f3644ae042216640d8ed42af529c0",
         "trigger": "interactive",
         "release_changed": false
+      },
+      "chapter05_workprints_20261211": {
+        "status": "four language chapter workprints verified",
+        "next": "Chapter 6: generalization. Evidence brief and Japanese storyboard in main/ch06.",
+        "audit_ref": "science-lab-production/audit/mmt-ep02-chapter05-workprints-20261211.json@4a855f273134b5606228de7af6eee85ea20e82f2",
+        "note": "56 verified caption frames, Arabic numerals, speaker-focused Japanese workprint is revised version. Full video and YouTube reservation pending.",
+        "trigger": "interactive",
+        "release_changed": false
       }
     },
     {
