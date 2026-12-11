@@ -2686,6 +2686,37 @@
           "readback": true
         }
       }
+    },
+    "central_rights_remediation_v1": {
+      "id": "CENTRAL-RIGHTS-20261212-001",
+      "revision": "1.0",
+      "issuer": "CENTRAL COMMAND",
+      "state": "ISSUED; scoped registry seed saved; actual pipeline enforcement pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-rights-remediation-v1-20261212.json",
+        "commit": "3462a2b0ee4b382b31fc50d40a5395b1f606dc23",
+        "blob": "3887d98eb69047a4f27b537a2e6991c43ac4351d"
+      },
+      "deadline_jst": "2026-12-13T23:59:00+09:00",
+      "recipients": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "global_strategy",
+        "mmt",
+        "ai_command",
+        "intelligence",
+        "idea_discovery",
+        "sns_v3",
+        "information_center",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "next": "Reuse exact reviewed assets and prior rights evidence only within unchanged terms/use/hash; recheck changed items only. Keep Q08 current assets; do not repeat whole rights audit or rebuild unchanged reviewed materials. Separate material rights, credits, native QA, Studio checks and booking. Wire existing preproduction validator to actual render/synthesis entrypoints and prove real-input positive and rejection tests. Use lawful substitutes or omit optional unclear assets. Existing execution only; record remaining dependency and verified outcome, save/readback. No new task, cost or publication gate waiver.",
+      "cost_jpy": 0
     }
   },
   "items": [
