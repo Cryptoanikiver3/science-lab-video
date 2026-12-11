@@ -69,10 +69,11 @@
         "registry": {
           "repo": "Cryptoanikiver3/science-lab-production",
           "path": "operations/rights-registry-v1-20261212.json",
-          "commit": "f285c0b536f4959fe19aedd17c33de29c30ec361",
-          "blob": "e1a78499972b4d22cb6e0cee9d451e6069077644",
+          "commit": "e85892ba38a2e9eb03f768781fe25bfb83535b79",
+          "blob": "318c483efaaa9eedc5d5e152397e8e11f011ae46",
           "readback": true,
-          "scope": "22 initial exact/scoped active asset entries and holds; broader coverage not certified"
+          "entries": 23,
+          "scope": "initial active asset classes and selected known historical evidence; no total exhaustive cross-project confirmation"
         },
         "technical_evidence": {
           "repo": "Cryptoanikiver3/science-lab-production",
@@ -93,7 +94,7 @@
         "execution": "CH03 actual planned input rights pass; exact same candidate without verified Studio target is blocked; requested redistribution of source weights is blocked. This record predates default-runner certification.",
         "material_preflight_is_required": true,
         "release_requires_separate_actual_studio_evidence": true,
-        "preflight_attachment": "in progress for actual CH03 offline runner; other builders and scheduling not certified",
+        "preflight_attachment": "CH03 actual offline entry checks exact inputs before original renderer. Valid no-data premise by independent evidence. Direct limited rollout only; no universal renderer or live Studio release certification.",
         "latest_ep02": {
           "exact_candidate_pairs": 8,
           "release_approved": false,
@@ -114,7 +115,34 @@
         "research_holds": "Unknown/restricted replication and archive files remain held; public ESRI descriptive calculation has real output, not an author replication",
         "no_unneeded_rebuilds": true,
         "cost_jpy": 0,
-        "new_tasks": 0
+        "new_tasks": 0,
+        "runtime_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-rights-v1.0-production-and-studio-recheck-20261212.json",
+          "commit": "feff2ac64024ece6e46e3a6140713fac1a14b133",
+          "blob": "f89c22725a3245c91fb7b81ab894c51754be19a8",
+          "readback": true,
+          "independent": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/central-rights-ch03-production-entry-independent-check-20261212.json",
+            "commit": "8f028717d78f613e8ea3d6d6c2da5b79646e7852",
+            "blob": "708aecb8cde168f742f5e93ebef5762f2682cc36",
+            "readback": true
+          },
+          "prior_candidates_unchanged": true,
+          "positive_smoke": "JA emitted 3.208s H.264/AAC through production entry with EN rejected",
+          "negative_no_output_3": true,
+          "recognized_eligible_languages": 4
+        },
+        "current_spanish_studio_inventory": {
+          "ep02_main": false,
+          "ep02_short": false,
+          "copyright_state": "not observable for nonregistered candidates",
+          "authorized_no_writes": true,
+          "other_language_fresh_checks_not_counted": true
+        },
+        "delay_measurement": "No scheduled public slot reached; actual rights-only delay presently not measurable. Mark concurrent QA and Studio constraints separately from rights.",
+        "deadline_risk": "Exact author data licenses and current Studio remain open; stop only affected use. Recheck approved-route readiness 12/12 18:00 JST (not an assurance of completion), broader builder inventory and authorized staged rollout by 12/13 18:00 JST management target, true completion unknown."
       }
     },
     "retired_episode_exclusion": {
