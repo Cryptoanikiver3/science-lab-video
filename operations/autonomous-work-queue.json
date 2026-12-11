@@ -828,7 +828,7 @@
       "cost_additional_jpy": 0,
       "pending_proposals": {
         "NEURO-SELF-WIRING-20261211": {
-          "status": "CEO side-story questions recorded; research candidate not selected",
+          "status": "CEO approved permanent literature-monitoring and research planning project INTELLIGENCE; main series production not scheduled",
           "private_reference": {
             "repo": "Cryptoanikiver3/science-lab-production",
             "path": "operations/research-proposals/neuro-self-wiring-20261211.json",
@@ -845,7 +845,8 @@
             ],
             "scope": "NEURO-SELF-WIRING and related biological intelligence vs AI side stories only; overrides 15–30-minute main duration only for this candidate if adopted; not MMT, other series or LIVE",
             "next": "Include feature-length capacity and audience retention in portfolio evaluation; pilot modular chapter production before dates; all existing scientific, localization, rights, zero-cost and release gates retained."
-          }
+          },
+          "long_term_project_ref": "rules.intelligence_project_v1"
         }
       }
     },
@@ -895,6 +896,21 @@
         "next": "Separate trigger success, queue read success, substantive deliverable, verified output and owner intervention metrics; 24h/7d/30d coverage with null where missing."
       },
       "cost_additional_jpy": 0
+    },
+    "intelligence_project_v1": {
+      "status": "owner approved permanent research monitoring; initial targeted scan recorded; scheduled execution and publication unverified",
+      "effective_jst": "2026-12-11",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/intelligence-project-v1-20261211.json",
+        "commit": "b6ad36340745b6a07115e57a19a7e59f60133305",
+        "blob": "afd05131acd2af9db0d1dc530d96811a16d0b7af"
+      },
+      "dispatch": "Existing hourly run, first eligible JST at/after 09:00 daily, date-dedupe and catch-up; metadata/rights/retraction/version checks, weekly scientific review, monthly release assessment. Use no paid access, no new scheduler. MMT and all committed releases protected. Do not invent discoveries.",
+      "deliverable": "1–3 month target for substantial verified findings or accurately labeled research progress, 60-min four-language feature, research and production subject to evidence/capacity gates; no quota of novelty",
+      "notification": "Internal daily receipts, material events only through existing SNS V2/notification route; no routine owner relay.",
+      "acceptance": "Exact dated paper IDs, sources, actual query coverage, new/updated dedupe, independent evidence review, save/readback, downstream acknowledgment; scheduled proof separate",
+      "cost_jpy": 0
     }
   },
   "items": [
