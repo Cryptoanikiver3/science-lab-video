@@ -4993,6 +4993,19 @@
         "enabled": true,
         "next": "2026-12-11T23:00:00+09:00",
         "write_error": false
+      },
+      "followthrough_qa_20261211": {
+        "path": "audit/ai-command-ep00-four-preview-qa-and-zh-tw-v2-20261211.json",
+        "commit": "19f85ab2b3b8c480db5c47a37ae53b8ddfd59aa3",
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "blob": "1eac130e597710fd3553625d6e38ea9fc09d6449",
+        "readback": true,
+        "original_preview_technical_decode": "4/4",
+        "zh_hant_candidate_version": 2,
+        "zh_hant_candidate_duration_seconds": 38.5,
+        "status": "ready_for_targeted_native_listening_not_release",
+        "publish_ok": false,
+        "additional_cost_jpy": 0
       }
     }
   ],
