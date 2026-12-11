@@ -1000,6 +1000,22 @@
         "acknowledgment": null,
         "cost_jpy": 0
       }
+    },
+    "global_strategy_v1_1": {
+      "status": "ISSUED; private policy saved and read back; COO acknowledgment and scheduled market evaluation unverified",
+      "effective_jst": "2026-12-11",
+      "directive_id": "GLOBAL-HQ-20261211-001",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/global-strategy-v1.1-20261211.json",
+        "commit": "84153c269d78c90daa1a0e82bc8ee90a5138e720",
+        "blob": "4b9dbfbf8634c9e87032b5d59becb55703be2bbc"
+      },
+      "scope": "Global market strategy replaces ASIA STRATEGY name and scope; all regions eligible; initial candidates not rankings.",
+      "dispatch": "Existing hourly PDCA and existing weekly strategic review Monday JST 20:00 or later, ISO-week dedupe; acknowledge revision/run ID; pre-monetization prioritize subscriber and eligible watch-hour efficiency, after monetization actual net revenue per production/operation hour. Preserve four languages, use existing content and localized notices/captions/SEO. English is candidate only. Record missing as null, benchmark vs own metrics separately; private evidence, shared reference and verification/readback. No new task, no costs, no change to MMT, INTELLIGENCE quarter, current release slots, or mainland China gates.",
+      "acknowledgment": null,
+      "weekly_execution_verified": false,
+      "cost_jpy": 0
     }
   },
   "items": [
