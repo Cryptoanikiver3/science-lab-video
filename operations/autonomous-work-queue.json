@@ -1481,7 +1481,22 @@
           },
           "readback": true
         },
-        "coo": null
+        "coo": null,
+        "sns_v3": {
+          "recipient": "sns_v3",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-COMMAND-20261211-001",
+          "run_id": "SNS-V3-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/sns-v3-intake-20261211.json",
+            "commit": "3a313032cbb658c816053551c26245b4444744bd",
+            "blob": "bd5a96402f791b4e1ce60d0268e7953a07a7692c"
+          },
+          "readback": true
+        }
       },
       "central_hq_receipt": {
         "recipient": "central_command",
@@ -1566,6 +1581,25 @@
           "department_revision": "2.0",
           "scheduler_relinked": false,
           "chat_id": null
+        },
+        "sns_v3": {
+          "recipient": "sns_v3",
+          "revision": "1.1",
+          "directive_id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
+          "run_id": "SNS-V3-20261211-001",
+          "trigger": "interactive",
+          "state": "ACKNOWLEDGED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/sns-v3-intake-20261211.json",
+            "commit": "3a313032cbb658c816053551c26245b4444744bd",
+            "blob": "bd5a96402f791b4e1ce60d0268e7953a07a7692c"
+          },
+          "readback": true,
+          "department_revision": "3.0",
+          "scheduler_relinked": false,
+          "scheduler_preserved": true,
+          "notification_route": "existing V2 route retained; delivery unknown"
         }
       }
     },
