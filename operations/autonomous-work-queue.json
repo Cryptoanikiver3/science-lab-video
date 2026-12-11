@@ -1630,6 +1630,26 @@
       "acceptance": "Q05 skip absent new defect; Q08 actual independent listening, rights, current IDs/Checks/reservation readback; Q03/Q04 actual external 5-minute A/V and end readback; 24h/7d/30d substantive execution measured separately from triggers",
       "next_action": "Central Command and existing SNS V2 read exact revision, acknowledge directive ID/revision/run ID, respect leases, execute eligible step, verify, save and read back; continue independent work if blocked.",
       "cost_jpy": 0
+    },
+    "idea_discovery_v2": {
+      "id": "IDEA-DISCOVERY-20261211-001",
+      "revision": "2.0",
+      "state": "ISSUED; interactive intake verified; recipient acknowledgments pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/idea-discovery-v2-intake-20261211.json",
+        "commit": "b496db29956fa9b486314f35be97cecd9da31c99",
+        "blob": "db887ae940eb31358b15406d78aa089b4b783df3"
+      },
+      "scope": "Research HQ intake, Management Strategy HQ liaison, Central Command oversight; uncommitted future candidates only; preserve MMT, AI COMMAND and INTELLIGENCE; no selector weight changes",
+      "next": "Existing weekly idea task and SNS V2 / Monday research review: read exact receipt, acknowledge revision and run ID, verify real recruitment and qualified submissions, screen and shortlist, route non-sensitive candidate decisions to both HQs. No direct chat delivery claim; no new tasks or cost.",
+      "weekly_intake": "Existing Sunday 19 JST task enabled; notification destination unchanged; migration unsupported by available action",
+      "acknowledgments": {
+        "research": null,
+        "management": null,
+        "sns_v2": null
+      },
+      "cost_jpy": 0
     }
   },
   "items": [
