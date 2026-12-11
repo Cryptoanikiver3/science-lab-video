@@ -706,6 +706,12 @@
         ]
       },
       "additional_jpy": 0
+    },
+    "ep02_onward_numeral_style": {
+      "state": "active",
+      "scope": "EP02 chapter 1 onward; all subsequent production deliverables",
+      "instruction": "Display quantitative numbers as Arabic numerals in subtitles, diagrams, graphs, and overlays (50, 100, 200, 0.6, 5%, 10,000円). Keep natural spoken pronunciation and established terms or idioms, preserve data values and language-specific decimal punctuation. Keep captions in reserved lower band in preview. Audit before export and check muxed captions against sidecar.",
+      "evidence": "Japanese chapters 1–3 numeric caption revisions; Chapter 3 speaker preview separately remastered with screen and subtitles preserved."
     }
   },
   "items": [
