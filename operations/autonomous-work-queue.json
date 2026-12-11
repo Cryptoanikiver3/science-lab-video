@@ -330,7 +330,7 @@
       "scope": "GPT strategy/audit; Mochimochi operational measurement. Existing hourly PDCA only; read at first eligible strategic review and weekly thereafter; preserve release priorities, regional pilot and all in-flight work; no duplicate publication or notifications. Private measurement records, no private metrics in public queue. Cost 0; actual adoption and execution proof separate.",
       "next": "Read private strategy; collect authorized per-channel evidence, preserve unknowns, use existing notification lane.",
       "does_not_override": "V3.0, release gates, regional experiment or existing schedule",
-      "research_order_override": "rules.research_selection_v2 replaces prior fixed UBI order and theme scoring only; MMT remains current."
+      "research_order_override": "MMT remains current through final manuscript; CEO-selected next main manuscript INT-AI-COMMAND-20261211 V1.1. Other candidates remain subject to existing research selection and capacity review."
     },
     "episode_thumbnail_v1": {
       "effective_from": "MMT-01-EP02",
@@ -342,7 +342,7 @@
     },
     "research_selection_v2": {
       "status": "first_manual_baseline_verified; weekly dispatch configured; scheduled execution and mutual audit not yet verified",
-      "precedence": "Supersedes any fixed post-MMT order or previous research-theme weights in editorial_standard, Q07, and management_strategy_v1 only. MMT continues through the final manuscript. No committed successor.",
+      "precedence": "MMT continues through the final manuscript. CEO-selected next manuscript INT-AI-COMMAND-20261211 V1.1 supersedes previous uncommitted theme selection only; preserve other candidates, existing quarterly research, scientific gates, approved releases and weekly review.",
       "private_reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/research-selection-v2-baseline-20261211.json",
@@ -352,7 +352,24 @@
       "cadence": "Existing hourly SCIENCE LAB run, first eligible Monday at/after 20:00 Asia/Tokyo; one receipt per ISO week; no new task. Do not pause releases or current research.",
       "validation": "Read private baseline and current weeks' receipts. Keep measured relative search indices, search volumes and platform audience metrics separate, unmeasured null. Scientific gate before formal selection. Preserve existing UBI experiment, avoid reruns, no retired projects or added spend.",
       "review": "GPT: review score structure, source normalization and relevance, unknown values, gate status and recommendation independently using the pinned private receipt. Publication rights and scheduling unchanged.",
-      "next": "Complete unmatched search windows/markets and comparable candidate queries, check official channel/site analytics where accessible, and record independent audit and actual scheduled first run separately."
+      "next": "Complete unmatched search windows/markets and comparable candidate queries, check official channel/site analytics where accessible, and record independent audit and actual scheduled first run separately.",
+      "ceo_selected_post_mmt_manuscript_20261211": {
+        "id": "INT-AI-COMMAND-20261211",
+        "revision": "1.1",
+        "state": "CEO_SELECTED_NEXT_MANUSCRIPT; consumer acknowledgment pending",
+        "authority": "CEO: これをMMTの次の論文課題にしたい",
+        "effective_jst": "2026-12-11",
+        "private_reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-proposals/ai-commander-in-chief-20261211.json",
+          "commit": "cf05e37aa3338e971ad6691178f6666582245fda",
+          "blob": "1e94e34bd50eba943f0c32bde48115bddf86f910"
+        },
+        "precedence": "Supersedes only previous undecided post-MMT manuscript theme selection; keep scientific and rights gates. MMT final manuscript and committed releases protected; existing INTELLIGENCE quarterly research and Q1 preparation retained. No confirmed release date or episode number.",
+        "dispatch": "Existing hourly/weekly task reads revision, acknowledges exact revision/run ID; bounded literature review and protocol prep permitted within available capacity; start main manuscript work after verified MMT final manuscript. Portfolio scoring may inform research design but cannot silently replace this selected topic. Governance, meaningful human control, nonviolent decision safety, ethics and law only; no operational military optimization. No new tasks or cost.",
+        "acknowledgment": null,
+        "cost_jpy": 0
+      }
     },
     "live_platform_migration_20261211": {
       "version": "1.0",
@@ -848,6 +865,23 @@
           },
           "long_term_project_ref": "rules.intelligence_project_v1"
         }
+      },
+      "ceo_selected_post_mmt_manuscript_20261211": {
+        "id": "INT-AI-COMMAND-20261211",
+        "revision": "1.1",
+        "state": "CEO_SELECTED_NEXT_MANUSCRIPT; consumer acknowledgment pending",
+        "authority": "CEO: これをMMTの次の論文課題にしたい",
+        "effective_jst": "2026-12-11",
+        "private_reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-proposals/ai-commander-in-chief-20261211.json",
+          "commit": "cf05e37aa3338e971ad6691178f6666582245fda",
+          "blob": "1e94e34bd50eba943f0c32bde48115bddf86f910"
+        },
+        "precedence": "Supersedes only previous undecided post-MMT manuscript theme selection; keep scientific and rights gates. MMT final manuscript and committed releases protected; existing INTELLIGENCE quarterly research and Q1 preparation retained. No confirmed release date or episode number.",
+        "dispatch": "Existing hourly/weekly task reads revision, acknowledges exact revision/run ID; bounded literature review and protocol prep permitted within available capacity; start main manuscript work after verified MMT final manuscript. Portfolio scoring may inform research design but cannot silently replace this selected topic. Governance, meaningful human control, nonviolent decision safety, ethics and law only; no operational military optimization. No new tasks or cost.",
+        "acknowledgment": null,
+        "cost_jpy": 0
       }
     },
     "hq_coo_dispatch_v1": {
@@ -1025,15 +1059,32 @@
       },
       "ai_commander_in_chief_candidate_20261211": {
         "id": "INT-AI-COMMAND-20261211",
-        "state": "candidate registered; COO receipt pending",
+        "state": "CEO_SELECTED_NEXT_MANUSCRIPT; consumer acknowledgment pending",
         "reference": {
           "repo": "Cryptoanikiver3/science-lab-production",
           "path": "operations/research-proposals/ai-commander-in-chief-20261211.json",
-          "commit": "02c4bda89f8b3720c7486985b98b7bc5510ec938",
-          "blob": "c773ecf7d1c871e52ec75c997eb2885c442d2706"
+          "commit": "cf05e37aa3338e971ad6691178f6666582245fda",
+          "blob": "1e94e34bd50eba943f0c32bde48115bddf86f910"
         },
-        "next": "Existing weekly portfolio review: assess evidence, ethics, safety, feasibility, deduplicate, preserve committed work. Research governance and nonviolent decision safety only, no operational military optimization. No episode/date commitment or new task.",
-        "cost_jpy": 0
+        "next": "Existing hourly/weekly task reads revision, acknowledges exact revision/run ID; bounded literature review and protocol prep permitted within available capacity; start main manuscript work after verified MMT final manuscript. Portfolio scoring may inform research design but cannot silently replace this selected topic. Governance, meaningful human control, nonviolent decision safety, ethics and law only; no operational military optimization. No new tasks or cost.",
+        "cost_jpy": 0,
+        "ceo_successor_decision": {
+          "id": "INT-AI-COMMAND-20261211",
+          "revision": "1.1",
+          "state": "CEO_SELECTED_NEXT_MANUSCRIPT; consumer acknowledgment pending",
+          "authority": "CEO: これをMMTの次の論文課題にしたい",
+          "effective_jst": "2026-12-11",
+          "private_reference": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/research-proposals/ai-commander-in-chief-20261211.json",
+            "commit": "cf05e37aa3338e971ad6691178f6666582245fda",
+            "blob": "1e94e34bd50eba943f0c32bde48115bddf86f910"
+          },
+          "precedence": "Supersedes only previous undecided post-MMT manuscript theme selection; keep scientific and rights gates. MMT final manuscript and committed releases protected; existing INTELLIGENCE quarterly research and Q1 preparation retained. No confirmed release date or episode number.",
+          "dispatch": "Existing hourly/weekly task reads revision, acknowledges exact revision/run ID; bounded literature review and protocol prep permitted within available capacity; start main manuscript work after verified MMT final manuscript. Portfolio scoring may inform research design but cannot silently replace this selected topic. Governance, meaningful human control, nonviolent decision safety, ethics and law only; no operational military optimization. No new tasks or cost.",
+          "acknowledgment": null,
+          "cost_jpy": 0
+        }
       },
       "deepmind_intake_v1": {
         "rule": "rules.deepmind_research_intake_v1",
