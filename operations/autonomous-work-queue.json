@@ -2870,13 +2870,30 @@
         "prepared": 51,
         "recurring_prepared": 15,
         "initial_provider_read_count": 0,
-        "import": "awaiting browser file approval or selected file; not imported",
-        "exact_event_ids_verified": 0,
-        "actual_event_colors_verified": 0
+        "import": "completed",
+        "exact_event_ids_verified": 51,
+        "actual_event_colors_verified": 0,
+        "recurrence_expanded_count": 483,
+        "duplicates": 0,
+        "applied_color_scope": "Google owner web calendar; personal reader connector does not expose event labels/colors",
+        "personal_view_color_verified": false,
+        "date_preservation_verified": true,
+        "per_event_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/calendar-integration-v1.1-import-20261212.json",
+          "commit": "1bd58a15c42df1d331a0f8465d3bb57e13ef1bef",
+          "blob": "586af07d23cba011f3be38d8ca9b7aa835bfb348",
+          "readback": true
+        }
       },
       "post_confirm_sns_target_minutes": 5,
       "post_confirm_sns_proven": false,
-      "visibility_only": true
+      "visibility_only": true,
+      "pending_permissions": {
+        "connector_role": "reader",
+        "unattended_calendar_writes_verified": false,
+        "no_elevation": true
+      }
     }
   },
   "items": [
