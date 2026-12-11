@@ -1172,11 +1172,28 @@
       "guard": "Unique viewers, total plays, impressions, post clicks, observed first-party traffic, subs and watch time remain distinct. Provider freshness + observation time accompany snapshot. Missing is null. Do not backfill from later cumulative totals. One lever at a time; only compare matching language/format and actual observed public age. Logging views is not proof of attributable lift.",
       "youtube_documentation": "https://support.google.com/youtube/answer/14075157?hl=en",
       "latest_links": {
-        "status": "verified public pairs, native settings check in progress",
+        "status": "1 saved with Studio readback; actual viewer click not verified; per-channel result evidence",
         "writer": "first-party owner Studio only",
         "same_channel_required": true,
         "do_not_change_if_existing_other": true,
-        "privacy_or_schedule_changes_allowed": false
+        "privacy_or_schedule_changes_allowed": false,
+        "episode": "MMT-01-EP01",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep01-shorts-related-video-and-launch-media-20261211.json",
+          "commit": "9ddaab24c0da7b239c4c212465ef4ea738d38393",
+          "blob": "c5b036f37fbb5a2788f64663557610f160d1c099",
+          "readback": true
+        },
+        "Studio_save_readback_count": 1,
+        "viewer_verified_click_paths": 0,
+        "per_locale": {
+          "ja": "SAVED_READBACK",
+          "en": "BLOCKED_PHONE_VERIFICATION",
+          "zh": "BLOCKED_PHONE_VERIFICATION",
+          "es": "NOT_VERIFIED_STUDIO_EDITOR"
+        },
+        "next": "Do not redo the saved Japanese entry. Read viewer surface when available without bypass. Do not repeat EN/ZH until phone/eligibility state changes, no routine CEO dependency. Verify remaining ES via authorized correct brand; keep existing approved release plans and links."
       },
       "updated_existing_hourly": {
         "exact": true,
