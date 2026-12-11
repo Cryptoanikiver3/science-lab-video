@@ -712,6 +712,24 @@
       "scope": "EP02 chapter 1 onward; all subsequent production deliverables",
       "instruction": "Display quantitative numbers as Arabic numerals in subtitles, diagrams, graphs, and overlays (50, 100, 200, 0.6, 5%, 10,000円). Keep natural spoken pronunciation and established terms or idioms, preserve data values and language-specific decimal punctuation. Keep captions in reserved lower band in preview. Audit before export and check muxed captions against sidecar.",
       "evidence": "Japanese chapters 1–3 numeric caption revisions; Chapter 3 speaker preview separately remastered with screen and subtitles preserved."
+    },
+    "global_localization_quality_v1": {
+      "status": "in_force",
+      "effective_jst": "2026-12-11",
+      "scope": "EP02 latest master QA and all future authorized main/Shorts/SNS/site educational content; no EP01 remake",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/global-localization-quality-v1-20261211.json",
+        "commit": "c0aff37018fd08ec78784cc5fea8b93c65e86935",
+        "blob": "8b146f1d8773e98a09822f053d0af512abd84e4f"
+      },
+      "mandatory": "Apply per-locale plain language, sourced local examples and units, natural audio, explanatory visuals, numerical consistency, localized discovery metadata and independent AV/claim QA. Preserve real data, uncertainty and research conclusions; label illustrative local amounts, no unverified FX/PPP claims. Record actual evidence per locale; critical unresolved errors block release. Use existing latest EP02 masters and correct only demonstrated defects; preserve current schedule and all existing gates. Existing hourly PDCA and weekly review only; zero additional cost.",
+      "owners": {
+        "strategy_and_independent_audit": "GPT",
+        "production_distribution_and_measurement": "Mochimochi"
+      },
+      "next": "Read private standard; apply bounded final QA to latest EP02 round-local-amount master versions and matching subtitles/descriptions; save per-locale proof; no redundant renders or booking changes.",
+      "runtime_adoption": "not yet verified"
     }
   },
   "items": [
