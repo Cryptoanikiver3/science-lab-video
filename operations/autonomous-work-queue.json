@@ -4846,6 +4846,26 @@
         },
         "next": "Do not regenerate opening or chapter02. Add Chapter 03 five-hypothesis diagram and narration; tighten EN/ES public-purchases label at final edit; external rights/quality and timing gates remain. No teaser scheduled and Dec20 is only target.",
         "additional_cost_jpy": 0
+      },
+      "manuscript_v0_1_20261211": {
+        "status": "draft_saved_readback_not_submitted",
+        "ep": "EP08",
+        "languages": [
+          "ja",
+          "en"
+        ],
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "research/mmt-01/ep08-manuscript-ja-en-v0.1-20261211.md",
+        "commit": "1a8dcce4e663141f0f39b26403b448ffa4a56685",
+        "blob": "c2726838866c9a3b17ed456d7e85858a67af6676",
+        "annual_loss_metrics": [
+          "RMSE_primary",
+          "MAE_secondary"
+        ],
+        "independent_current_check_scope": "model selection and score deltas from saved aggregate; quarterly calendar arithmetic; no raw-data refit",
+        "blocked_causal_replication": "lawful original spending/forecast series, exact data construction/specification, and independent fit; public aggregate is not a substitute",
+        "next": "Use latest manuscript to continue Methods and owner-approved EP03 chapter 3; verify original inputs before any quarterly causal fit. If unavailable, develop a distinct, clearly labelled public-data descriptive appendix without implying an equivalent replication.",
+        "cost_jpy": 0
       }
     },
     {
