@@ -3222,7 +3222,38 @@
         "published": false,
         "extra_jpy": 0
       },
-      "ontime_release_ref": "rules.ontime_release_v1.ep02"
+      "ontime_release_ref": "rules.ontime_release_v1.ep02",
+      "chapter02_workprints_20261211": {
+        "status": "4 localized MP4 workprints technically verified; not final episode masters",
+        "trigger": "conversation_requested_not_scheduled",
+        "verified_at_jst": "2026-12-11T09:07:15+09:00",
+        "proof": {
+          "path": "audit/mmt-ep02-chapter02-workprints-20261211.json",
+          "commit": "98526d76a7e384f5e9f60a4f6de43ce2d0e73c19",
+          "readback_exact": true
+        },
+        "durations_seconds": [
+          [
+            "ja",
+            168.583333
+          ],
+          [
+            "en",
+            138.625
+          ],
+          [
+            "zh",
+            139.125
+          ],
+          [
+            "es",
+            140.041667
+          ]
+        ],
+        "scope": "Domestic value added and direct purchases vs transfers/taxes; first chapter unchanged.",
+        "next": "Chapter 03: per-unit GDP change (fiscal multiplier), held-out hypothetical example clearly separated from authors’ reported estimates. Continue in existing automation without regenerating chapters 01–02.",
+        "extra_jpy": 0
+      }
     },
     {
       "id": "OPEN-RESEARCH-SITE",
