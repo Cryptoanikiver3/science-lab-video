@@ -3320,6 +3320,19 @@
         "note": "Japanese unspaced GDP captions; same centered speaker mix target as approved Chapter 02. No new phone listening claim.",
         "next": "Production continues with Chapter 04 chronological spending surprise and Japan near-zero-rate regime. Distinguish on-impact published estimates from Chapter 03 didactic bars, then resume evidence comparison and final assembly.",
         "additional_cost_jpy": 0
+      },
+      "chapter03_caption_safe_20261211": {
+        "status": "four localized caption-safe MP4s technical verification complete",
+        "supersedes": "Chapter 03 mobile viewing workprints only; scope limited to subtitle sizing and graphic area separation, dominant audio bytes unchanged.",
+        "verified_at_jst": "2026-12-11T09:32:38+09:00",
+        "private_evidence": {
+          "path": "audit/mmt-ep02-chapter03-caption-safe-20261211.json",
+          "commit": "bf0dd93a0eb16757840e58892ac5534128709d4d",
+          "readback_exact": true
+        },
+        "qa": "60 decoded cue midpoint frames tested; occupied glyphs do not enter the diagram area; separate accessibility SRTs preserved.",
+        "carry_forward": "In next chapters and final assembly, reserve lower caption-safe space; ensure charts, axes and sources are never behind text even at maximum cue height. Do not duplicate burned text with auto-enabled player CC; independent captions retained. No need to stop already permitted chapters for repeat owner review.",
+        "additional_jpy": 0
       }
     },
     {
