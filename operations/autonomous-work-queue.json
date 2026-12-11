@@ -829,6 +829,46 @@
           "blob": "996904ee3914fa41066209186a2d83bb33d3f0ec"
         },
         "blocked_on": "JA Studio returns 403 channel permission; existing switch control not restoring access. Valid authenticated secure ingest and end-to-end viewer/playback absent. Do not retry unchanged."
+      },
+      "recovery_diagnosis_20261211": {
+        "status": "triage and recovery sequence registered; no new authenticated Studio or ingest test",
+        "observed": "JA cloud Studio HTTP 403; existing switch unsuccessful. Earlier live API list success and zero items do not prove create/write or ingest authorization. No provider-wide outage, channel penalty, disabled live or exact underlying role proven.",
+        "evidence": {
+          "program": "science-lab-production/operations/live-research-program-v1-20261211.json@9d6f0abfd507d757b6fe18e94d4cf89c73dcfccb",
+          "local": "science-lab-production/audit/live-v1-safe-scene-local-smoke-and-pilot-20261211.json@22a9fd3a20ee4c41142629981a587c5855102582"
+        },
+        "sequence": [
+          {
+            "id": "R1",
+            "owner": "Mochimochi",
+            "action": "On changed auth evidence only, verify existing authorized JA channel identity, role, live eligibility and restrictions in official Studio; distinguish browser 403 from API reason. Check exact read/write OAuth scopes and channel binding separately. If unavoidable owner authentication, summarize one minimal request; no credential sharing."
+          },
+          {
+            "id": "R2",
+            "owner": "GPT/CTO and Mochimochi",
+            "action": "In parallel verify already authorized zero-additional-cost runner: actual remaining minutes, sustained CPU/network/egress and safe public-only renderer-to-encoder path; use local 5-min encode health check before any stream; no paid capacity or fake live."
+          },
+          {
+            "id": "R3",
+            "owner": "Mochimochi",
+            "action": "After auth and runtime gates, reconcile existing broadcast IDs, create/bind at most one authorized unlisted test broadcast/stream, secure RTMPS, do not log keys, verify ingest and viewer-side audio/video, terminate and read back; no public announcement."
+          },
+          {
+            "id": "R4",
+            "owner": "GPT independent audit; Mochimochi execution",
+            "action": "After successful short test, run substantive 30-min pilot if free capacity measured; record actual elapsed time, ingest status, playback, end and archive; only then advance 60-minute public session with existing announcement policy."
+          }
+        ],
+        "official_refs": [
+          "https://support.google.com/youtube/answer/9481328",
+          "https://developers.google.com/youtube/data/live/reference/rest/v3/liveBroadcasts/insert",
+          "https://support.google.com/youtube/answer/2907883",
+          "https://support.google.com/youtube/answer/10364924"
+        ],
+        "no_repeat_unchanged": true,
+        "no_new_scheduler": true,
+        "preserve_ep02_ep03": true,
+        "additional_cost_jpy": 0
       }
     },
     {
