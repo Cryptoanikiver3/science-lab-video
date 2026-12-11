@@ -3487,6 +3487,72 @@
           "commit": "c70049348ed012664ca5c225f4270d48ab17083d",
           "blob": "c0fd10df11bd0abca6a72f71c6121a9d5c32236b"
         }
+      },
+      "owner_booking_instruction_20261211": {
+        "status": "owner authorized target slots; Studio reservations not verified",
+        "owner_request_jst": "2026-12-11T18:01:00+09:00",
+        "slots": [
+          {
+            "language": "ja",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-13 20:00",
+            "utc": "2026-12-13T11:00:00Z",
+            "formats": [
+              "main",
+              "short"
+            ],
+            "studio_reserved": null
+          },
+          {
+            "language": "zh",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-13 21:00",
+            "utc": "2026-12-13T12:00:00Z",
+            "formats": [
+              "main",
+              "short"
+            ],
+            "studio_reserved": null
+          },
+          {
+            "language": "es",
+            "local": "2026-12-13 20:00",
+            "jst": "2026-12-14 04:00",
+            "utc": "2026-12-13T19:00:00Z",
+            "formats": [
+              "main",
+              "short"
+            ],
+            "studio_reserved": null
+          },
+          {
+            "language": "en",
+            "local": "2026-12-13 19:00",
+            "jst": "2026-12-14 09:00",
+            "utc": "2026-12-14T00:00:00Z",
+            "formats": [
+              "main",
+              "short"
+            ],
+            "studio_reserved": null
+          }
+        ],
+        "x_teaser": {
+          "status": "sent",
+          "actual_jst": "2026-12-11T10:00:36.009+09:00",
+          "id": "6b1ac5cce968c730bc5ddd42",
+          "url": "https://x.com/2129961511108112385/status/2131192388085231710",
+          "source": "Buffer get_post live read"
+        },
+        "instagram_teaser": {
+          "id": 462707120,
+          "actual_sent_at": null,
+          "status": "actual publication timestamp not verified in this invocation; Metricool feed analytics returned no rows; not evidence of nonpublication"
+        },
+        "window": "Every slot must remain 48–72h from later actual verified teaser. Given X actual, all slots fit if later actual teaser lies between 2026-12-11 09:00 and 20:00 JST inclusive; X actual already after lower bound. Verify Instagram actual before booking. If actual IG later than 20:00 JST, recompute affected slots; no duplicate teaser.",
+        "latest_candidate_status": "8/8 exact MP4s and subtitles verified in existing preflight, independent listening/rights/Studio registration and processing not confirmed",
+        "priority": "COO first eligible action: verify actual Instagram post and timestamp; close remaining gates; use authorized Studio native reservation for eight exact current IDs at listed times; re-open rows and record actual schedule and processing, no duplicate writes. Preserve existing EP02 release/rights/quality policy; all eight ready before first launch. Escalate only unavoidable owner authorization. No new task or costs.",
+        "cost_additional_jpy": 0
       }
     },
     {
