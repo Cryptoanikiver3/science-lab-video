@@ -767,6 +767,19 @@
           "30d"
         ],
         "existing_trigger_only": true
+      },
+      "scheduled_reliability_incident_20261211": {
+        "run_id": "SL-20261211-1850JST-EP02-EP03-REMEDIATION",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/ep02-ep03-hourly-handoff-incident-20261211.json",
+          "commit": "6c268f3f59a918912d9f813c1d01039abeaa63ed",
+          "blob": "e45edb334aab1df1860991a9a3272f0d52c57dfd"
+        },
+        "latest_18JST": "scheduler ran, route-only, zero substantive artifacts",
+        "next_19JST": "same existing job, readback instructions updated to ch03 only after checks; not yet demonstrated",
+        "spawned_schedulers": 0,
+        "additional_cost_jpy": 0
       }
     },
     "live_research_program_v1_20261211": {
@@ -836,9 +849,20 @@
         "id": "YT-LIVE-JA-403-20261211",
         "directive": "Q03.recovery_diagnosis_20261211",
         "revision": "4d224aecdc0283e51ddbf49819cb840798494475",
-        "state": "ISSUED",
-        "acknowledged": null,
-        "action": "Only recheck after changed authorized access; verify runtime in parallel; preserve EP02/03 priorities. No unauthorized retries."
+        "state": "RUNNING",
+        "acknowledged": {
+          "run_id": "SL-20261211-1850JST-EP02-EP03-REMEDIATION",
+          "revision": "4d224aecdc0283e51ddbf49819cb840798494475",
+          "trigger": "interactive",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-studio-brand-switch-recovery-20261211.json",
+            "commit": "24bcc1aefd387e4c90c0c5c805fd10425f21d79f",
+            "blob": "6fbcd653d7659f45ad909810b59fa342b5dbef1d"
+          }
+        },
+        "action": "Only recheck after changed authorized access; verify runtime in parallel; preserve EP02/03 priorities. No unauthorized retries.",
+        "latest_disposition": "R1 dashboard access recovered. Live eligibility / ingest / external playback not verified; whole incident remains open."
       },
       "autonomy_audit": {
         "source": "existing hourly automation peek plus queue",
@@ -934,6 +958,18 @@
         "no_new_scheduler": true,
         "preserve_ep02_ep03": true,
         "additional_cost_jpy": 0
+      },
+      "brand_permission_recovery_20261211": {
+        "run_id": "SL-20261211-1850JST-EP02-EP03-REMEDIATION",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-studio-brand-switch-recovery-20261211.json",
+          "commit": "24bcc1aefd387e4c90c0c5c805fd10425f21d79f",
+          "blob": "6fbcd653d7659f45ad909810b59fa342b5dbef1d"
+        },
+        "status": "JA Studio channel dashboard verified after authorized selector; former 403 no longer current for this dashboard",
+        "not_yet": "specific live eligibility/roles, safe secure ingest/5-min capacity, external playback, archive",
+        "next": "Reconcile exact live-role in active valid JA brand, verify local sustained run and safe route, no public/transmission claim."
       }
     },
     {
@@ -3757,6 +3793,43 @@
           "commit": "ec000fc213f9979a938352065b4fd1accd15c315",
           "blob": "bbfd3b2fb3a464ef398b3bef25a2251e8efcf19d"
         }
+      },
+      "remediation_readback_20261211": {
+        "run_id": "SL-20261211-1850JST-EP02-EP03-REMEDIATION",
+        "trigger": "interactive",
+        "status": "Studio brand-switch access resolved for JA/EN, targeted source phonetics and scoped rights checked; independent final listening and platform stages remain open",
+        "frozen_assets": 8,
+        "studio_readonly": {
+          "ja": "EP02 absent from both lists",
+          "en": "EP02 absent from both lists",
+          "zh": "prior both lists reviewed",
+          "es": "prior lists reviewed"
+        },
+        "studio_uploads": 0,
+        "studio_booking_verified": 0,
+        "public_confirmed": 0,
+        "schedule_unchanged": true,
+        "evidence": {
+          "studio": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-studio-brand-switch-recovery-20261211.json",
+            "commit": "24bcc1aefd387e4c90c0c5c805fd10425f21d79f",
+            "blob": "6fbcd653d7659f45ad909810b59fa342b5dbef1d"
+          },
+          "phonetic": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-ja-zh-phonetic-adjudication-20261211.json",
+            "commit": "b20a2edf66b8674885100af0f96e9239554aea90",
+            "blob": "dcfad229a24b9575324c096eae114044f205fdcc"
+          },
+          "rights": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-frozen-eight-scoped-rights-disposition-20261211.json",
+            "commit": "35d51013bafc5f9998a36dba08c1bcc61fd3d977",
+            "blob": "c1e223828dce6bcd1ea13351c058572829d8f6c7"
+          }
+        },
+        "next": "Independent final-listening of actual approved files is still required. Resolve precisely without rerender; after eligible actual checks select exact channel via normal brand switch, verify no existing IDs, register private uploads, exact IDs/Checks/credit/processing then schedule and verify. No duplicates."
       }
     },
     {
@@ -4131,6 +4204,23 @@
           "scheduler": "existing only"
         },
         "next": "COO read private reference, incorporate into remaining timed script without duplicating existing pilot; check scope lease and latest asset version before render; independent native review and release gates remain open. EP02 closeout independent. EP04 causal fit blocked pending authorized exact inputs and identification; descriptive work may continue.",
+        "additional_cost_jpy": 0
+      },
+      "chapter02_render_20261211": {
+        "run_id": "SL-20261211-1850JST-EP02-EP03-REMEDIATION",
+        "trigger": "interactive",
+        "status": "VERIFYING; 4 localized chapter workprints rendered and independent technical check passed, not final native listening",
+        "verified_videos": 4,
+        "verified_subtitles": 32,
+        "actual_qa": "full AV decode, strict monotonic packets, no cue overlap, separate caption/footer, original placement no misleading not-equal symbol, PCM concatenation timing A/V duration delta max 0.667 ms",
+        "library_private": "see private evidence only",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep03-ch02-four-language-render-20261211.json",
+          "commit": "4eaae3e26075053b6dab9b254357e3f95c54f462",
+          "blob": "318e5e24fed8f53bf90be35c83f41724258a5429"
+        },
+        "next": "Do not regenerate opening or chapter02. Add Chapter 03 five-hypothesis diagram and narration; tighten EN/ES public-purchases label at final edit; external rights/quality and timing gates remain. No teaser scheduled and Dec20 is only target.",
         "additional_cost_jpy": 0
       }
     }
