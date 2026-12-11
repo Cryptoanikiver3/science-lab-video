@@ -1788,6 +1788,24 @@
           "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
           "next": "Existing hourly COO run read pinned report; acknowledge actual receipt, execute eligible remedies under existing MMT priority and QA/rights gates, save and read back evidence; Research HQ/Central aggregate. No duplicate or new task.",
           "cost_jpy": 0
+        },
+        "global_strategy": {
+          "department": "GLOBAL STRATEGY",
+          "parent": "STRATEGIC HQ",
+          "revision": "1.1",
+          "run_id": "GLOBAL-STRATEGY-BOTTLENECK-20261211-001",
+          "status": "REPORT_SAVED_READBACK_VERIFIED; 5 OPEN; corrective data access audit executed",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/global-strategy-bottleneck-v1.1-20261211.json",
+            "commit": "b2cff45933ee0cd5078730318de2b2414d823485",
+            "blob": "874c046e685bb49866a070d13e842cbb8c5a18d4"
+          },
+          "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
+          "target_type": "management target",
+          "coo_receipt_verified": false,
+          "central_receipt_verified": false,
+          "cost_jpy": 0
         }
       },
       "department_reports": {
