@@ -1988,6 +1988,102 @@
         "existing_task_id": "6b1bdc3678c481918e2973c27adeac62",
         "instruction": "At next actual existing run read INF-001 private audit and record receipt; preserve existing route; verify legitimate destination control and actual important-event or 16 JST digest delivery separately from generation; if no supported control, persist event ID/time/evidence and delivery unknown in existing shared handoff. Report new material changes only. Evaluate by 12/12 18 JST, no unsupported closure, new tasks, fees, duplicates or release changes.",
         "state": "PENDING_EXECUTOR_RECEIPT"
+      },
+      "coo_emergency_v1_1": {
+        "revision": "1.1",
+        "run_id": "COO-EMERGENCY-20261211-01",
+        "received_at_utc": "2026-12-11T14:52:44.402Z",
+        "owner": "もちもち COO",
+        "record_type": "initial consolidation and correction dispatch; not closure",
+        "four_hq_reports_observed": 4,
+        "specialist_and_operational_reports_observed": 7,
+        "central_directive_observed": true,
+        "central_direct_chat_delivery": false,
+        "initial_report": {
+          "repository": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/coo-emergency-correction-v1.1-20261211.json",
+          "commit": "700006e87ef6e6d59329db026967bfe71433d89b",
+          "blob": "ab4f1ef051f3dcb1b4022216d7fdba0febc2ab98",
+          "readback": true
+        },
+        "episode_gates_and_existing_slots_unchanged": true,
+        "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
+        "work": [
+          {
+            "id": "EP02",
+            "priority": "P0",
+            "owner": "COO・言語QA・Studio",
+            "target_jst": "2026-12-12T20:00:00+09:00",
+            "next_check_jst": "2026-12-12T01:00:00+09:00",
+            "progress": "実行総監部はV4/V5/V6の実パケット差209+319=528、映像と時刻差0を報告。独立聴取ではない",
+            "completion_test": "同一8本の全編QA・Studio処理/著作権・ID/予約JSTの再読込"
+          },
+          {
+            "id": "EP00",
+            "priority": "P1",
+            "owner": "COO・AI COMMAND・言語QA",
+            "target_jst": "2026-12-13T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T18:00:00+09:00",
+            "progress": "技術検査4/4の既存証跡。公開予約の確認なし",
+            "completion_test": "4言語の品質・権利と予約ID/時刻再読込"
+          },
+          {
+            "id": "PDCA",
+            "priority": "P1",
+            "owner": "CTO・COO・INFORMATION CENTER",
+            "target_jst": "2026-12-12T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T01:00:00+09:00",
+            "progress": "23時枠旧チャット結果確認、指令取得・監査保存は確認、新規制作・Studioは未実施。独立確認の範囲、端末、新チャット到達は未確認",
+            "completion_test": "同じ既存タスクの実行IDに各段階の証拠。次の正常な定時CIと新通知の確認"
+          },
+          {
+            "id": "LIVE",
+            "priority": "P2",
+            "owner": "技術統括・COO",
+            "target_jst": "2026-12-13T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T18:00:00+09:00",
+            "progress": "ローカル5分は実測。外部0媒体",
+            "completion_test": "各サービスで5分実送出、別視聴側の映像・音声、終了、費用0円を確認"
+          },
+          {
+            "id": "EP03-CH03",
+            "priority": "P2",
+            "owner": "研究統括・MMT・COO",
+            "target_jst": "2026-12-13T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T18:00:00+09:00",
+            "progress": "第1・2章保護。既存原稿確認",
+            "completion_test": "4言語MP4/SRT・証拠・全編音声と同期の独立QA"
+          },
+          {
+            "id": "INT-DAILY",
+            "priority": "P3",
+            "owner": "INTELLIGENCE・CSO・既存V2",
+            "target_jst": "2026-12-12T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T09:00:00+09:00",
+            "progress": "手動検索証跡のみ確認",
+            "completion_test": "日次JST・定時run ID・独立再読込済み証拠。手動監査を混ぜない"
+          },
+          {
+            "id": "GLOBAL",
+            "priority": "P3",
+            "owner": "経営戦略・GLOBAL STRATEGY",
+            "target_jst": "2026-12-12T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T18:00:00+09:00",
+            "progress": "暫定 JA 303回/0.6h、EN 6回/0.0h表示、各登録差分0。ZH/ES未取得",
+            "completion_test": "言語・市場別に出典・期間・分母・欠測理由を保存し再読込"
+          },
+          {
+            "id": "OPEN-CALL",
+            "priority": "P3",
+            "owner": "着想・SNS V3・COO",
+            "target_jst": "2026-12-13T18:00:00+09:00",
+            "next_check_jst": "2026-12-12T18:00:00+09:00",
+            "progress": "IGフィード・リールの公開ページ及び4言語サイト確認。応募件数不明",
+            "completion_test": "実公開ID/時刻・固定確認・許可範囲内の匿名化された応募取得証跡"
+          }
+        ],
+        "cost_jpy": 0,
+        "new_automation_count": 0
       }
     },
     "research_hq_bottleneck_v1_1": {
