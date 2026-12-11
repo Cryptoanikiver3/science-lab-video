@@ -1733,7 +1733,22 @@
         "OPERATIONS HQ"
       ],
       "acknowledgments": {
-        "strategic": null,
+        "strategic": {
+          "department": "STRATEGIC HQ",
+          "revision": "1.1",
+          "run_id": "STRATEGIC-HQ-BOTTLENECK-20261211-R1",
+          "observed_jst": "2026-12-11T23:49:22+09:00",
+          "trigger": "interactive",
+          "status": "private report saved and exact readback verified; six open, zero closure; direct receipt pending",
+          "reference": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/strategic-hq-bottleneck-v1.1-20261211.json",
+            "commit": "134ca704f483d76c8aa6518a5eede6f7167de11a",
+            "blob": "add8754a1d6496c631266dd04a3146b7c684f7da"
+          },
+          "next_checkpoint_jst": "2026-12-12T00:00:00+09:00",
+          "cost_jpy": 0
+        },
         "research": {
           "recipient": "RESEARCH HQ",
           "revision": "1.1",
