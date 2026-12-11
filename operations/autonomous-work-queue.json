@@ -1015,7 +1015,18 @@
       "dispatch": "Existing hourly PDCA and existing weekly strategic review Monday JST 20:00 or later, ISO-week dedupe; acknowledge revision/run ID; pre-monetization prioritize subscriber and eligible watch-hour efficiency, after monetization actual net revenue per production/operation hour. Preserve four languages, use existing content and localized notices/captions/SEO. English is candidate only. Record missing as null, benchmark vs own metrics separately; private evidence, shared reference and verification/readback. No new task, no costs, no change to MMT, INTELLIGENCE quarter, current release slots, or mainland China gates.",
       "acknowledgment": null,
       "weekly_execution_verified": false,
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "sns_v2_acknowledgment": {
+        "run_id": "SL-20261211-2100JST-SNSV2",
+        "revision": "84153c269d78c90daa1a0e82bc8ee90a5138e720",
+        "trigger": "scheduled",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/sns-v2-first-scheduled-receipt-20261211.json",
+          "commit": "c4cdd3c4dbe91a9b517ea4b30d01cc4cfa257363",
+          "blob": "663eb1622df2a56372e6b555ee3774423c8501bd"
+        }
+      }
     }
   },
   "items": [
