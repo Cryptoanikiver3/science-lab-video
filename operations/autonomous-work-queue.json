@@ -825,7 +825,19 @@
         "status": "shared pointer registered; consumer readback/application pending",
         "completion": "require version-specific acknowledgment and implementation evidence; not just GitHub write"
       },
-      "cost_additional_jpy": 0
+      "cost_additional_jpy": 0,
+      "pending_proposals": {
+        "NEURO-SELF-WIRING-20261211": {
+          "status": "preliminary_candidate_AI_proposal_from_user_shared_source",
+          "private_reference": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/research-proposals/neuro-self-wiring-20261211.json",
+            "commit": "8ccfbf1c50d7de9eb0227f9b766c44a7156d1175",
+            "blob": "df0e3e86d2e0ea7637336eda1b9eaa7c23682dd3"
+          },
+          "next": "Compare scientific novelty, data availability and matched regional demand in existing portfolio review; no rank change or production authorization; preserve MMT. Source video reuse not cleared."
+        }
+      }
     },
     "hq_coo_dispatch_v1": {
       "status": "registered; receipt by COO and sustained execution not verified",
