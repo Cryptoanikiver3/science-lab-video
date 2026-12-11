@@ -1143,6 +1143,50 @@
         "commit": "31e7898c18a057dc0cb9d1a25b24ce1f8856272a",
         "blob": "6a1a1cbcfe90d5fb65942e0790af5661b8680d89"
       }
+    },
+    "launch_media_acquisition_v1": {
+      "status": "active in existing SNS V2; manual baseline measured; no autonomous result claimed",
+      "law": "CEO 2026-12-11 21:10 JST / V1.0",
+      "scope": {
+        "X": "research questions, hypotheses, computations, progress, counterevidence, results, genuine interaction; not announcements only",
+        "IG": "Feed diagrams, Reel explanations, Stories separately measured",
+        "YTShort": "viewer question + exact same-episode/language public main via native Related Video; verify configuration and separately viewer link/traffic",
+        "YTMain": "title/cover, first-30s/chapters retention, watch time; preserve scientific accuracy",
+        "global": "reuse existing GLOBAL STRATEGY weekly, 4 languages, inclusion of Africa/other regions; don't infer country ranking from sparse data"
+      },
+      "checkpoint_hours": [
+        1,
+        6,
+        24,
+        72,
+        168,
+        672
+      ],
+      "baseline": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/launch-media-acquisition-v1-baseline-20261211.json",
+        "commit": "abc6611d6e3f2963663c063bd44076ef617147ff",
+        "blob": "baaa03f4eb073664a46ec10854d64ca92dc25152",
+        "readback": true
+      },
+      "guard": "Unique viewers, total plays, impressions, post clicks, observed first-party traffic, subs and watch time remain distinct. Provider freshness + observation time accompany snapshot. Missing is null. Do not backfill from later cumulative totals. One lever at a time; only compare matching language/format and actual observed public age. Logging views is not proof of attributable lift.",
+      "youtube_documentation": "https://support.google.com/youtube/answer/14075157?hl=en",
+      "latest_links": {
+        "status": "verified public pairs, native settings check in progress",
+        "writer": "first-party owner Studio only",
+        "same_channel_required": true,
+        "do_not_change_if_existing_other": true,
+        "privacy_or_schedule_changes_allowed": false
+      },
+      "updated_existing_hourly": {
+        "exact": true,
+        "enabled": true,
+        "schedule_unchanged": true,
+        "timezone": "Asia/Tokyo",
+        "next": "2026-12-11T22:00:00+09:00"
+      },
+      "additional_cost_jpy": 0,
+      "no_new_automations": true
     }
   },
   "items": [
@@ -4366,7 +4410,7 @@
       "first_approved_pilot": {
         "episode": "MMT-01-EP01",
         "key": "x|ep01|en_GB|method-comparison|01",
-        "status": "scheduled",
+        "status": "sent",
         "buffer_post_id": "6b1ae80bd837fce5e690d333",
         "planned_jst": "2026-12-11T05:00:00+09:00",
         "planned_local": "2026-12-10T20:00:00+00:00",
@@ -4375,8 +4419,17 @@
         "bank_holiday": false,
         "holiday_source": "https://www.gov.uk/bank-holidays",
         "promotion_language_only": "Timed for UK, not geofenced; audience location unproven",
-        "sent_at": null,
-        "additional_cost_jpy": 0
+        "sent_at": "2026-12-10T20:00:46.703Z",
+        "additional_cost_jpy": 0,
+        "source": "Buffer authoritative send and per-post metrics readback",
+        "public_url": "https://x.com/2129961511108112385/status/2131116936251523402",
+        "metrics_evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/launch-media-acquisition-v1-baseline-20261211.json",
+          "commit": "abc6611d6e3f2963663c063bd44076ef617147ff",
+          "blob": "baaa03f4eb073664a46ec10854d64ca92dc25152",
+          "readback": true
+        }
       },
       "checkpoint_hours": [
         1,
@@ -4387,9 +4440,9 @@
         672
       ],
       "scheduler": "Use only the existing hourly SCIENCE LAB SNS PDCA",
-      "ep02": "Immutable existing teaser reservations and 48–72 h after later actual teaser. Immediate release notice and simultaneous 4 languages; after release test only distinct promotion.",
-      "ep03": "Use regional slots with localization, no launch-date promise; retain synchronized four-language main release and compare like with like.",
-      "next": "Read actual pilot send at/after 05:00 JST; use actual time per provider, save first eligible readback measurement with lag and do not repeat an existing key.",
+      "ep02": "Preserve actual-teaser +48–72h and the owner-approved per-language JST release slots; actual public paired main/Short triggers own-language notices; see rules.regional_release_slots_owner_20261211 and Q08. No simultaneous reset.",
+      "ep03": "Respect most recent approved per-language slots; existing targets remain conditional on actual teaser/quality. Do not impose a simultaneous release.",
+      "next": "Follow rules.launch_media_acquisition_v1; next available EP01 snapshot is as-of with platform lag, not retrospective 1h/6h estimates. Inspect and verify native Related Video paths by exact main/Short ID.",
       "live_migration": {
         "ref": "rules.live_platform_migration_20261211",
         "primary": "YouTube Live",
