@@ -1714,7 +1714,37 @@
         "management": null,
         "sns_v2": null
       },
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "bottleneck_report": {
+        "report_id": "IDEA-DISCOVERY-BN-20261211-001",
+        "revision": "1.1",
+        "state": "SUBMITTED; source registry saved/readback; external recovery open; Central receipt pending",
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/idea-discovery-bottleneck-v1.1-20261211.json",
+          "commit": "67ecf4886d425315c2e25cd9b8e917b8b18ab088",
+          "blob": "6cdcca0746bd987c14b35faae6de10dff08d38cb",
+          "readback": true
+        },
+        "source_registry": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-open-call-source-registry-v1-20261211.json",
+          "commit": "7c47f2d4ef7d6ecdd2c98a8070b635dce97b4617",
+          "blob": "e80b20663aa391a1e9a454274a1d938250891910",
+          "readback": true
+        },
+        "incident_ids": [
+          "IDEA-BN-20261211-001",
+          "IDEA-BN-20261211-002",
+          "IDEA-BN-20261211-003",
+          "IDEA-BN-20261211-004",
+          "IDEA-BN-20261211-005"
+        ],
+        "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
+        "owner": "COO + Research HQ + Strategy HQ",
+        "next": "Read exact report; execute eligible scoped source checks and per-incident instructions; preserve release priorities; record actual recipient acknowledgment, results, and next checkpoint.",
+        "cost_jpy": 0
+      }
     },
     "central_bottleneck_reporting_v1": {
       "id": "CENTRAL-BOTTLENECK-20261211-001",
@@ -1847,6 +1877,36 @@
           "target_type": "management target",
           "coo_receipt_verified": false,
           "central_receipt_verified": false,
+          "cost_jpy": 0
+        },
+        "idea_discovery": {
+          "report_id": "IDEA-DISCOVERY-BN-20261211-001",
+          "revision": "1.1",
+          "state": "SUBMITTED; source registry saved/readback; external recovery open; Central receipt pending",
+          "reference": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/idea-discovery-bottleneck-v1.1-20261211.json",
+            "commit": "67ecf4886d425315c2e25cd9b8e917b8b18ab088",
+            "blob": "6cdcca0746bd987c14b35faae6de10dff08d38cb",
+            "readback": true
+          },
+          "source_registry": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/research-open-call-source-registry-v1-20261211.json",
+            "commit": "7c47f2d4ef7d6ecdd2c98a8070b635dce97b4617",
+            "blob": "e80b20663aa391a1e9a454274a1d938250891910",
+            "readback": true
+          },
+          "incident_ids": [
+            "IDEA-BN-20261211-001",
+            "IDEA-BN-20261211-002",
+            "IDEA-BN-20261211-003",
+            "IDEA-BN-20261211-004",
+            "IDEA-BN-20261211-005"
+          ],
+          "next_checkpoint_jst": "2026-12-12T01:00:00+09:00",
+          "owner": "COO + Research HQ + Strategy HQ",
+          "next": "Read exact report; execute eligible scoped source checks and per-incident instructions; preserve release priorities; record actual recipient acknowledgment, results, and next checkpoint.",
           "cost_jpy": 0
         }
       },
@@ -5648,6 +5708,17 @@
         "path": "audit/research-open-call-v1-first-published-20261211.json",
         "commit": "c34566463f8fcaeb2ec4d9ea0002413596898610",
         "blob": "954ca814aeb470ff71e7e70045bb352b24d92279"
+      },
+      "source_registry_v1": {
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-open-call-source-registry-v1-20261211.json",
+          "commit": "7c47f2d4ef7d6ecdd2c98a8070b635dce97b4617",
+          "blob": "e80b20663aa391a1e9a454274a1d938250891910",
+          "readback": true
+        },
+        "scope": "Two verified IG posts only; analytics empty rows, no observed zero, no live comment intake; first provisional intake review 12/18 22:46:56 JST; no poll authorization inferred",
+        "qualified_submissions": null
       }
     }
   ],
