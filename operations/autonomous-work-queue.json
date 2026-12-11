@@ -2337,7 +2337,7 @@
     "central_command_distribution_v1": {
       "id": "CENTRAL-DISTRIBUTION-20261211-001",
       "revision": "1.0",
-      "status": "ISSUED; available via shared queue; actual recipient receipt pending",
+      "status": "ISSUED; available via shared queue; COO acknowledged; other recipient evidence evaluated separately",
       "issuer": "CENTRAL COMMAND",
       "reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
@@ -2360,9 +2360,70 @@
         "coo",
         "sns_v2_executor"
       ],
-      "acknowledgments": {},
+      "acknowledgments": {
+        "coo": {
+          "directive_id": "CENTRAL-DISTRIBUTION-20261211-001",
+          "revision": "1.0",
+          "recipient": "coo",
+          "state": "ACKNOWLEDGED",
+          "received_jst": "2026-12-12T00:07:15.759+09:00",
+          "run_id": "COO-CENTRAL-DISTRIBUTION-20261212-0005",
+          "trigger": "interactive",
+          "source_blob": "870fc7ca8f3ed1e5f877dc4d4dbbefd1603b309f",
+          "source_lookup_verified": true,
+          "execution": "verification of direct route, scheduling of existing executor",
+          "independent_downstream_verification": false,
+          "completion": false,
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/central-distribution-v1-coo-first-verification-20261212.json",
+            "commit": "5f077004de899e186d85892219c35371cbee1f53",
+            "blob": "940f1431f8966a5c0f1ba91937a746f7bc425037",
+            "readback": true
+          }
+        }
+      },
       "next": "All recipients read each new Central Command directive or revision via existing queue at their actual execution; save individual ID/revision/JST/run ID/evidence acknowledgment. Existing hourly COO/SNS V2 check unacknowledged recipients and act on eligible authorized steps. No fabricated receipt, no direct chat delivery claim, no simultaneous activation claim, no new scheduler. Preserve routine delegated work, independent audit, CEO authority, existing releases and notification routes.",
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "coo_first_verification": {
+        "audit": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-distribution-v1-coo-first-verification-20261212.json",
+          "commit": "5f077004de899e186d85892219c35371cbee1f53",
+          "blob": "940f1431f8966a5c0f1ba91937a746f7bc425037",
+          "readback": true
+        },
+        "acknowledged_ids": [
+          "coo"
+        ],
+        "pending_recipient_ids": [
+          "strategic_hq",
+          "research_hq",
+          "technology_hq",
+          "operations_hq",
+          "global_strategy",
+          "mmt",
+          "ai_command",
+          "intelligence",
+          "idea_discovery",
+          "sns_v3",
+          "information_center",
+          "sns_v2_executor"
+        ],
+        "other_chat_direct_send": false,
+        "official_chat_routes_checked": 11,
+        "old_hourly_resume_verified_in_settings": true,
+        "scheduled_new_policy_roundtrip": false,
+        "midnight_slot": {
+          "saved_previous_emergency_receipt": true,
+          "platform_run_status": "failed",
+          "includes_new_distribution_directive": false
+        },
+        "first_target_jst": "2026-12-12T01:00:00+09:00",
+        "alternative_target_jst": "2026-12-12T18:00:00+09:00",
+        "new_tasks": 0,
+        "cost_jpy": 0
+      }
     }
   },
   "items": [
