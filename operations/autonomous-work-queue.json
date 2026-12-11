@@ -3553,6 +3553,24 @@
         "latest_candidate_status": "8/8 exact MP4s and subtitles verified in existing preflight, independent listening/rights/Studio registration and processing not confirmed",
         "priority": "COO first eligible action: verify actual Instagram post and timestamp; close remaining gates; use authorized Studio native reservation for eight exact current IDs at listed times; re-open rows and record actual schedule and processing, no duplicate writes. Preserve existing EP02 release/rights/quality policy; all eight ready before first launch. Escalate only unavoidable owner authorization. No new task or costs.",
         "cost_additional_jpy": 0
+      },
+      "owner_booking_timing_readback_20261211": {
+        "status": "Instagram exact first-party linked timestamp verified; all four owner slots pass. No Studio reservations.",
+        "instagram_actual_jst": "2026-12-11T10:06:02+09:00",
+        "calculation_reference_conservative_jst": "2026-12-11T10:06:03+09:00",
+        "proof": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-booking-timing-opening-provenance-20261211.json",
+          "commit": "d4dc74150ca5f3941ab9f4f8b831fcaef997c1e3",
+          "blob": "42f529da3132399b40ba49aef111e3ac4fb01690"
+        },
+        "booking_pending": [
+          "independent final listening",
+          "final quality/rights disposition",
+          "private Studio upload/processing and eight ID/slot readback"
+        ],
+        "existing_automation_only": true,
+        "fee_jpy": 0
       }
     },
     {
