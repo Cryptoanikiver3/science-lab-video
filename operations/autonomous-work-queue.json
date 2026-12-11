@@ -751,7 +751,39 @@
         "real_run": false,
         "scheduled_adoption": false
       },
-      "cost_additional_jpy": 0
+      "cost_additional_jpy": 0,
+      "first_execution": {
+        "checked_jst": "2026-12-11T18:26:18+09:00",
+        "proof": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/five-lane-runtime-v2-shadow-20261211.json",
+          "commit": "293cfe853824f6cd558bc93a14f85e6e8949a9b0",
+          "blob": "88218971499978a7888953275b0370e6a4b2163f"
+        },
+        "implementation": "runtime and 13 tests executed, actual queue shadow selection 1, no writer connected; do not count shadow as scheduled material run",
+        "reviews_required": [
+          "24h",
+          "7d",
+          "30d"
+        ],
+        "existing_trigger_only": true
+      }
+    },
+    "live_research_program_v1_20261211": {
+      "status": "local public data to numeric screen tested; provider ingest blocked",
+      "policy_and_rundown": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/live-research-program-v1-20261211.json",
+        "commit": "9d6f0abfd507d757b6fe18e94d4cf89c73dcfccb",
+        "blob": "996904ee3914fa41066209186a2d83bb33d3f0ec"
+      },
+      "local_proof": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/live-v1-safe-scene-local-smoke-and-pilot-20261211.json",
+        "commit": "22a9fd3a20ee4c41142629981a587c5855102582",
+        "blob": "b9edc82c4a0de63425fa1809e0fca4be363c7918"
+      },
+      "priority": "Independent eligible work in existing Q03/Q04 only, no new schedule; never displace EP02/EP03 due to access issue."
     }
   },
   "items": [
@@ -787,7 +819,17 @@
         "writes": 0,
         "publish": false
       },
-      "blocked_on": "Production live runtime and verified no-extra-cost capacity; no actual transmission yet."
+      "blocked_on": "Production live runtime and verified no-extra-cost capacity; no actual transmission yet.",
+      "live_program_v1_20261211": {
+        "stage": "BLOCKED external; local supported encoder H.264/AAC/RTMPS and data→visual tested",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/live-research-program-v1-20261211.json",
+          "commit": "9d6f0abfd507d757b6fe18e94d4cf89c73dcfccb",
+          "blob": "996904ee3914fa41066209186a2d83bb33d3f0ec"
+        },
+        "blocked_on": "JA Studio returns 403 channel permission; existing switch control not restoring access. Valid authenticated secure ingest and end-to-end viewer/playback absent. Do not retry unchanged."
+      }
     },
     {
       "id": "Q04",
@@ -3593,6 +3635,23 @@
         ],
         "existing_automation_only": true,
         "fee_jpy": 0
+      },
+      "owner_v2_closeout_reconciliation_20261211": {
+        "checked_jst": "2026-12-11T18:26:18+09:00",
+        "production_exact_8_av_and_srt_hash_match": 8,
+        "independent_quality": "open; technical not independent listening/final rights",
+        "verified_yt_registrations": 0,
+        "verified_yt_reservations": 0,
+        "verified_yt_public": 0,
+        "scope": "ES earlier and ZH direct list show none; JA/EN channel roles not fully confirmed; zero means no verified IDs, not confirmed global absence",
+        "calendar_unchanged": true,
+        "rerenders": 0,
+        "retrospective": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-12-bottleneck-retrospective-v2-20261211.md",
+          "commit": "ec000fc213f9979a938352065b4fd1accd15c315",
+          "blob": "bbfd3b2fb3a464ef398b3bef25a2251e8efcf19d"
+        }
       }
     },
     {
@@ -3852,6 +3911,84 @@
         "ep03_rendered": false,
         "unreviewed_manuscript": true,
         "cost_jpy": 0
+      },
+      "v2_first_execution_20261211": {
+        "checked_jst": "2026-12-11T18:26:18+09:00",
+        "trigger": "interactive",
+        "cost_jpy": 0,
+        "ep03": {
+          "status": "VERIFYING",
+          "locale_pilots": 4,
+          "chapter_narration_cues": 52,
+          "script_core_locales": 4,
+          "release_target_jst_date": "2026-12-20",
+          "research_hypotheses": 5,
+          "native_review_final": false
+        },
+        "ep04": {
+          "status": "BLOCKED for author causal replication only; descriptive verified",
+          "official_quarters": 131,
+          "author_sample_overlap": 81,
+          "usual_rate_overlap": 7,
+          "cause": "Author file license and exact historical inputs not validated; official alternative timed out and publisher download 403 on bounded checks.",
+          "causal_fit": false
+        },
+        "kpi": {
+          "demand_indices": null,
+          "iteration_scope": "ZH dependency correction only; JA/EN/ES audio-only balance correction; no approved EP02 recreation",
+          "autonomous_time_observed": false
+        },
+        "proof": {
+          "config": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "production/mmt-ep03/locale-asset-caption-template-v2-20261211.json",
+            "commit": "08d0fe4eaaf0237e45a40834386d6fe0863a9ed4",
+            "blob": "34056a14e2d957afced9c218947d4407ff3ae4b0"
+          },
+          "hypotheses": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "production/mmt-ep03/five-hypotheses-core-script-v2-20261211.json",
+            "commit": "41991bf5114dc33d1d78c738470ce19bb2d9b81e",
+            "blob": "838e58d3a4e0fbf0de3aff88fb400498b3141b52"
+          },
+          "pilot": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep03-v2-actual-opening-pilots-20261211.json",
+            "commit": "ceb52ff10f894656ff59af229dde5167a72c14a7",
+            "blob": "cc33b9b38240b4605c119ede6379637a399ed5de"
+          },
+          "independent_pilot_qa": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/ep03-real-pilot-text-numeric-and-asr-v2-20261211.json",
+            "commit": "bc6211cea5bc8bf53618ba22a448305d0b2a2e75",
+            "blob": "bf088c5044b1e2e6e563ba7e089ca1c60f2dc9db"
+          },
+          "phonetics": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/ep03-pilot-ja-zh-asr-phonetic-adjudication-20261211.json",
+            "commit": "27582c8e04e6dc7db7d79780281247be3d91b7f6",
+            "blob": "ccfc5a6416e524327c0ddffa9e9ec801d31063c1"
+          },
+          "numeric": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "operations/quality/ep03-numeric-gate-v2.mjs",
+            "commit": "100de8a1638c43ef754bc7fe3d397af50edb1445",
+            "blob": "96faeb22e822da310b99cf4bcca3c191877e8af5"
+          },
+          "demand": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep03-audience-and-comparator-preflight-v2-20261211.json",
+            "commit": "b89ab58f3bc561996698974764ce1bfe35512164",
+            "blob": "8fc4d4bdb9c07143a9436418d7a81e6c379f67d6"
+          },
+          "ep04": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "research/mmt-01/ep04-identification-and-coverage-audit-v2-20261211.json",
+            "commit": "66f136538a5ae1fc1731ece9c861a8e2bf819a46",
+            "blob": "20b4d02fd25fc41b79ffb8d54221b17cd6abd110"
+          }
+        },
+        "next": "Freeze next EP03 chapter and timing/diagrams without duplicating pilot; independent naturalness/audio joins and senior evidence review, then render next eligible chapter under existing hourly scheduler. Do not infer full scripts or published availability. If Japanese/Taipei local Dec20 20:00, Spain Dec20 20:00, US-East Dec20 19:00, later teaser must fall Dec18 09:00–20:00 JST, not Dec17 JST; prep remains Dec17, no posting or revised slot yet."
       }
     }
   ],
