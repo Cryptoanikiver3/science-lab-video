@@ -2894,6 +2894,32 @@
         "unattended_calendar_writes_verified": false,
         "no_elevation": true
       }
+    },
+    "central_calendar_progress_report_v1": {
+      "id": "CENTRAL-CALENDAR-PROGRESS-20261212-001",
+      "revision": "1.0",
+      "issuer": "CENTRAL COMMAND",
+      "status": "ISSUED; provider read and independent report task configured; scheduled delivery pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-calendar-progress-report-v1-20261212.json",
+        "commit": "ca93a73d48c335b1f6becb6fc58b62c59f4f26be",
+        "blob": "f46f9a3e9f278f975bfceee13420a8b923b0efc5"
+      },
+      "report_task": "Automation_df1664dfcba88191bdd9bb14c27f708b",
+      "recipient_ids": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "coo",
+        "information_center",
+        "sns_v3",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "next": "COO reconcile provider import evidence, actual execution and deadline deviations; report earliest feasible remediation JST and dependencies or unknown + checkpoint. Do not duplicate import, alter original dates to conceal delay, or assert booking/publication from calendar. Diagnose stopped production task separately. Independent report task is read-only, not production. Existing gate and cost policy retained.",
+      "cost_jpy": 0
     }
   },
   "items": [
