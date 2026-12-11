@@ -3271,6 +3271,55 @@
           "status": "confirmed_by_owner",
           "integrated_lufs": -16.09
         }
+      },
+      "chapter03_workprints_20261211": {
+        "status": "four localized chapter workprints technical QA passed, no episode masters yet",
+        "trigger": "conversation_requested_not_scheduled",
+        "verified_at_jst": "2026-12-11T09:26:14+09:00",
+        "receipt": {
+          "path": "audit/mmt-ep02-chapter03-workprints-20261211.json",
+          "commit": "5c76de765f91a412f9d4153ab79f9859537dd004",
+          "readback_exact": true
+        },
+        "durations_seconds": [
+          [
+            "ja",
+            123.5
+          ],
+          [
+            "en",
+            117.541667
+          ],
+          [
+            "zh",
+            114.041667
+          ],
+          [
+            "es",
+            112.083333
+          ]
+        ],
+        "audio_lufs": [
+          [
+            "ja",
+            -16.08
+          ],
+          [
+            "en",
+            -16.04
+          ],
+          [
+            "zh",
+            -16.02
+          ],
+          [
+            "es",
+            -16.04
+          ]
+        ],
+        "note": "Japanese unspaced GDP captions; same centered speaker mix target as approved Chapter 02. No new phone listening claim.",
+        "next": "Production continues with Chapter 04 chronological spending surprise and Japan near-zero-rate regime. Distinguish on-impact published estimates from Chapter 03 didactic bars, then resume evidence comparison and final assembly.",
+        "additional_cost_jpy": 0
       }
     },
     {
