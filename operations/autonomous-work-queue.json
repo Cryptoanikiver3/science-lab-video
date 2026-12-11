@@ -1749,7 +1749,7 @@
     "central_bottleneck_reporting_v1": {
       "id": "CENTRAL-BOTTLENECK-20261211-001",
       "revision": "1.1",
-      "status": "ISSUED; actual recipient reports pending",
+      "status": "ISSUED; exact V1.1 receipt evidence read back for 13/13 incl. COO and executor; remediation and delivery tracked separately",
       "reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/central-bottleneck-reporting-v1.1-20261211.json",
@@ -2312,7 +2312,68 @@
           "intelligence"
         ]
       },
-      "distribution_rule": "rules.central_command_distribution_v1"
+      "distribution_rule": "rules.central_command_distribution_v1",
+      "receipt_reconciliation_20261212": {
+        "verified_ids": [
+          "strategic_hq",
+          "research_hq",
+          "technology_hq",
+          "operations_hq",
+          "global_strategy",
+          "mmt",
+          "ai_command",
+          "intelligence",
+          "idea_discovery",
+          "sns_v3",
+          "information_center",
+          "coo",
+          "sns_v2_executor"
+        ],
+        "count": 13,
+        "scope": "This exact emergency directive version only; not simultaneous delivery or correction completion",
+        "report_ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-bottleneck-v1.1-13-recipient-broadcast-20261212.json",
+          "commit": "9baf58db67ff25da706d61d184774142bad92e67",
+          "blob": "93e3b5aca5bcd47c709dc7a6e938bfd9cdf82348",
+          "readback": true
+        },
+        "scheduled_executor": {
+          "artifact_saved": true,
+          "overall_run_failed": true,
+          "chat_delivery_verified": false
+        }
+      },
+      "broadcast_reissue": {
+        "broadcast_id": "CENTRAL-BOTTLENECK-20261211-001@1.1/20261212-all",
+        "directive_id": "CENTRAL-BOTTLENECK-20261211-001",
+        "revision": "1.1",
+        "same_source": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/central-bottleneck-reporting-v1.1-20261211.json",
+          "commit": "ba78859c9f98622fbe1f2e9c11ce5630da0e7901",
+          "blob": "a8372d027796bcb3ddb61d9d1ab20f0fe74b5268"
+        },
+        "recipient_ids": [
+          "strategic_hq",
+          "research_hq",
+          "technology_hq",
+          "operations_hq",
+          "global_strategy",
+          "mmt",
+          "ai_command",
+          "intelligence",
+          "idea_discovery",
+          "sns_v3",
+          "information_center",
+          "coo",
+          "sns_v2_executor"
+        ],
+        "policy_ref": "rules.central_command_distribution_v1.owner_broadcast_policy_20261212",
+        "state": "ONE_RELEASE_AVAILABLE_ON_SHARED_LEDGER",
+        "simultaneous_direct_chat_delivery": false,
+        "do_not_duplicate_actions": true
+      }
     },
     "research_hq_bottleneck_v1_1": {
       "reference": {
@@ -2423,6 +2484,25 @@
         "alternative_target_jst": "2026-12-12T18:00:00+09:00",
         "new_tasks": 0,
         "cost_jpy": 0
+      },
+      "owner_broadcast_policy_20261212": {
+        "effective_jst": "2026-12-12T00:10:31+09:00",
+        "issuer": "CENTRAL COMMAND publishes as one broadcast",
+        "primary": "single atomic common-ledger publication: same official order ID, revision, content fingerprint and full intended recipient list in a single write/readback",
+        "transport_limit": "same availability moment is not simultaneous receipt, delivery, or activation; actual ordinary-chat send unavailable under current confirmed permissions",
+        "recipient_behavior": "Existing execution records recipient's own receipt, separately records action, verification and completion. No CEO forwarding, simulated receipt or duplicate schedule",
+        "dedupe": "directive_id + revision + recipient_id",
+        "existing_hourly_only": true,
+        "mode": "ONE_RELEASE_TO_ALL_TARGETS_VIA_SHARED_QUEUE",
+        "direct_chat_broadcast_verified": false,
+        "verified_scope": "single ledger update with all ids; recipient receipts and delivery tracked separately",
+        "source_ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-bottleneck-v1.1-13-recipient-broadcast-20261212.json",
+          "commit": "9baf58db67ff25da706d61d184774142bad92e67",
+          "blob": "93e3b5aca5bcd47c709dc7a6e938bfd9cdf82348",
+          "readback": true
+        }
       }
     }
   },
