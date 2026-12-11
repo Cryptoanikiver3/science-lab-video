@@ -1430,18 +1430,33 @@
     },
     "central_command_v1": {
       "id": "CENTRAL-COMMAND-20261211-001",
-      "revision": "1.0",
-      "status": "ISSUED; new chat and COO acknowledgment pending",
+      "revision": "1.1",
+      "status": "ISSUED; downstream exact revision acknowledgments pending",
       "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-command-v1.1-20261211.json",
+        "commit": "3c4c9030f61216225c2277ae98a442d40dc4e1f0",
+        "blob": "ba91411f503de3ceecc73b1878be4ae5211d092e"
+      },
+      "scope": "CEO > Central Command (GPT) > Management Strategy HQ, Research HQ, Technology HQ, Execution Inspectorate (Mochimochi COO). Central Command integrates cross-HQ priorities, ownership, dependencies and acceptance within existing authority; no change to approved research, release gates, work items or schedules. Routine authorized work continues without central preapproval. CEO retains important decisions, expense, contracts and exclusive authentication. Scientific findings, ethics, rights and security have independent direct escalation to CEO and Central Command.",
+      "next": "Each existing relevant execution reads private V1.1 and latest queue, acknowledges exact ID/revision/run ID for each actual recipient, checks hierarchy and scope, continues an eligible concrete step, verifies and saves/readbacks. No direct chat or dot receipt claim without proof. No new scheduler, no routine CEO relay.",
+      "acknowledgment": null,
+      "cost_jpy": 0,
+      "supersedes": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/central-command-v1-20261211.json",
         "commit": "4d686f459ab2a957027fc7dbc3390eadb5b9f0e7",
         "blob": "0487611e8f8d0b7e39a1074eb50aab41d33176a5"
       },
-      "scope": "Consolidate cross-HQ directives, prioritize and dispatch within existing authorization; strategy and independent scientific QA retain their authority. Reuse rules.hq_coo_dispatch_v1 and existing SNS V2, no extra approvals or scheduler; no change to active research, committed releases or queue items.",
-      "next": "Read exact revision, acknowledge with run ID, reconcile current directives and conflicts, select and execute one eligible concrete task, verify and save/read back; report material events via existing route. Do not claim direct messaging or autonomous proof from registration.",
-      "acknowledgment": null,
-      "cost_jpy": 0
+      "routing": "Management: GLOBAL STRATEGY, portfolio, monetization, investment planning and analysis. Research: MMT, AI COMMAND, INTELLIGENCE and ideation. Technology: PDCA, computation and platform. Execution: SNS V2, production, publishing, LIVE, recovery and reporting. Use existing hq_coo_dispatch_v1.",
+      "acknowledgments": {
+        "management": null,
+        "research": null,
+        "technology": null,
+        "global_strategy": null,
+        "sns_v2": null,
+        "coo": null
+      }
     },
     "central_department_migration_v1_1": {
       "id": "CENTRAL-DEPARTMENT-MIGRATION-20261211-001",
