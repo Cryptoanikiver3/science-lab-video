@@ -5386,7 +5386,8 @@
         "status": "ready_for_targeted_native_listening_not_release",
         "publish_ok": false,
         "additional_cost_jpy": 0
-      }
+      },
+      "priority": 2.5
     },
     {
       "id": "SL-RESEARCH-OPEN-CALL-20261211",
