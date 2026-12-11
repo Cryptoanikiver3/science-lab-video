@@ -1412,6 +1412,21 @@
       "registry_id": "AI-COMMAND-LAUNCH-20261211-001",
       "policy": "MMT continues; separate governance-oriented AI COMMAND research after MMT paper, promo work parallel",
       "scheduler": "existing SNS V2"
+    },
+    "audience_research_selection_v1": {
+      "status": "ISSUED; consumer acknowledgment, actual submissions and polling unverified",
+      "effective_jst": "2026-12-11",
+      "directive_id": "AUDIENCE-RESEARCH-20261211-001",
+      "revision": "1.0",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/audience-research-selection-v1-20261211.json",
+        "commit": "ea4b9a9cab5ef6345d28350d81d74911a6bec4c9",
+        "blob": "d2c30bfdc0de812cef1ff876d0210636ee4ee35d"
+      },
+      "next": "Existing SNS V2: verify recruitment posts and actual intake, dedupe and screen genuine submissions for mission/science/ethics/feasibility, shortlist 3–4 if enough, run comparable ja/en/zh/es polls using available authorized native formats or clearly labeled reply fallback; 7-day intake and vote are provisional. Record valid ballots per platform, no invented votes or unique cross-platform people. Apply results to uncommitted future candidates via existing weekly research_selection_v2, preserve selected AI COMMAND, MMT and INTELLIGENCE. No new tasks, no spend, no automatic adoption.",
+      "acknowledgment": null,
+      "cost_jpy": 0
     }
   },
   "items": [
