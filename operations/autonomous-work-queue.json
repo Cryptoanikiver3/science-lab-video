@@ -2083,7 +2083,66 @@
           }
         ],
         "cost_jpy": 0,
-        "new_automation_count": 0
+        "new_automation_count": 0,
+        "executed_readback": {
+          "initial_execution": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/coo-emergency-v1.1-first-execution-20261211.json",
+            "commit": "ec5459337494123e4fb9cba6998efebd09d686ac",
+            "blob": "4eb63aaca8867a9d547ff78d936dc97501ae4f7c",
+            "readback": true
+          },
+          "ep02_exact_eight": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-ep02-emergency-v1.1-exact-eight-technical-20261211.json",
+            "commit": "3fff12b3ea1a19a543bb791d1b3025f3b5344558",
+            "blob": "7f963244d232b4f8ab2986d44a442d71e08b6978",
+            "readback": true
+          },
+          "intelligence_manual_probe": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "research/intelligence/literature/2026-12-11-coo-emergency-manual-probe.json",
+            "commit": "e2ff288c67986c62a03c02c90634ba0ea9195aa6",
+            "blob": "0d080d5ade19a89ef19b803fac9c8d7e96353c1a",
+            "readback": true
+          },
+          "global_initial": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/global-strategy-emergency-v1.1-initial-evidence-20261211.json",
+            "commit": "7804360d0755574816770b0cb7e54dd6e6a131ad",
+            "blob": "d5774040c64d52f4762722e9db143486e36efcdc",
+            "readback": true
+          }
+        },
+        "auto_execution_settings": {
+          "exact_prompt": true,
+          "schedule_unchanged": true,
+          "enabled": true,
+          "route_unchanged": true,
+          "timezone_unchanged": true,
+          "last_run_time": "2026-12-11T14:01:02.221993+00:00",
+          "next_run_time": "2026-12-12T00:00:00+09:00",
+          "task_id": "6b1bdc3678c481918e2973c27adeac62"
+        },
+        "tech_repair": {
+          "prior_fix": "6f069652fef713f3bba669f41ccba296e7afe796",
+          "failed_run": "48745527456",
+          "reason": "legacy validation excluded legitimate active and in_progress statuses",
+          "independent_replay": "legacy failed with both saved inputs; corrected 13/13 each",
+          "new_scheduled_pass_verified": false
+        },
+        "deadline_risks": [
+          {
+            "id": "EP02",
+            "cause": "全編独立聴取・最終権利およびStudio予約証拠が揃わないリスク",
+            "mitigation": "12/12 18:00に未達言語と所要を中央向け台帳に更新。12/12 20:00に未合格なら保留、承認済み日時変更・未合格公開なし。次の立て直し判定は12/12 21:00 JST既存枠、実完了時刻は条件確定まで未定。"
+          },
+          {
+            "id": "LIVE",
+            "cause": "GUI付き接続PCが未検出。クラウドのみでは正規の両媒体A/V送出を実証できない",
+            "mitigation": "12/12 18:00 JSTに認証済み無料経路を再判定、なければ外部試験完了時刻未定を明記。ローカル結果を代替完了としない。"
+          }
+        ]
       },
       "central_review": {
         "state": "SIX_REPORT_DOCUMENTS_READ_AND_HASH_MATCHED",
