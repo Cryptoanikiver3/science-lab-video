@@ -1965,6 +1965,22 @@
           "action": "Existing hourly COO reads evidence and records own receipt; execute incident-specific instructions, preserve MMT and all release gates; next daily eligible slot performs and saves actual scheduled literature watch. Same-actor numerical rerun 4/4 passed; separate reviewer pending. No new task or cost.",
           "coo_acknowledgment": null,
           "cost_jpy": 0
+        },
+        "MMT": {
+          "state": "REPORTED; corrective execution pending",
+          "run_id": "MMT-BOTTLENECK-20261211-001",
+          "trigger": "interactive",
+          "revision": "1.1",
+          "report": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/mmt-central-bottleneck-report-v1.1-20261211.json",
+            "commit": "d2f190b5429ad4d43e33c617a9126a2b17ce1d57",
+            "blob": "c8438242ffc0d6f8693262edb1b32a98456a57e3"
+          },
+          "private_readback": true,
+          "scope": "MMT specialist report only; no parent HQ or COO acknowledgment implied",
+          "next": "Existing Q08, MMT-EP03-08-RESEARCH-ADVANCE and Q03 owners read private report, reconcile current evidence/leases, execute eligible corrective steps and save/readback; no duplicate task or release changes",
+          "cost_jpy": 0
         }
       },
       "information_center_next_action": {
