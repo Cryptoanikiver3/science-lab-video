@@ -1011,6 +1011,18 @@
         },
         "next": "Existing literature review: dedupe by title/authors, check versions/DOI/corrections, assess relevance for EP01 without displacing existing work. Noncommercial data license: metadata only; no dataset reuse or monetized derivative until rights cleared. No new task or cost.",
         "cost_jpy": 0
+      },
+      "ai_commander_in_chief_candidate_20261211": {
+        "id": "INT-AI-COMMAND-20261211",
+        "state": "candidate registered; COO receipt pending",
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/research-proposals/ai-commander-in-chief-20261211.json",
+          "commit": "02c4bda89f8b3720c7486985b98b7bc5510ec938",
+          "blob": "c773ecf7d1c871e52ec75c997eb2885c442d2706"
+        },
+        "next": "Existing weekly portfolio review: assess evidence, ethics, safety, feasibility, deduplicate, preserve committed work. Research governance and nonviolent decision safety only, no operational military optimization. No episode/date commitment or new task.",
+        "cost_jpy": 0
       }
     },
     "global_strategy_v1_1": {
