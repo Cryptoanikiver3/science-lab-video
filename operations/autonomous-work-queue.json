@@ -2084,7 +2084,27 @@
         ],
         "cost_jpy": 0,
         "new_automation_count": 0
-      }
+      },
+      "central_review": {
+        "state": "SIX_REPORT_DOCUMENTS_READ_AND_HASH_MATCHED",
+        "source_queue_blob": "8eda25b823a141aee39193de1946b92b01db80d9",
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/central-command-distribution-v1-20261211.json",
+          "commit": "5e7cbe2e303316efce6bff778fbe710602a94bef",
+          "blob": "870fc7ca8f3ed1e5f877dc4d4dbbefd1603b309f"
+        },
+        "scope": "Central review of six reports; not operational closure",
+        "recipients": [
+          "research",
+          "operations",
+          "ai_command",
+          "global_strategy",
+          "information_center",
+          "intelligence"
+        ]
+      },
+      "distribution_rule": "rules.central_command_distribution_v1"
     },
     "research_hq_bottleneck_v1_1": {
       "reference": {
@@ -2105,6 +2125,36 @@
       "priority_guard": "Q07 action updated; prior pilot and all item IDs preserved",
       "additional_cost_jpy": 0,
       "new_tasks": 0
+    },
+    "central_command_distribution_v1": {
+      "id": "CENTRAL-DISTRIBUTION-20261211-001",
+      "revision": "1.0",
+      "status": "ISSUED; available via shared queue; actual recipient receipt pending",
+      "issuer": "CENTRAL COMMAND",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-command-distribution-v1-20261211.json",
+        "commit": "5e7cbe2e303316efce6bff778fbe710602a94bef",
+        "blob": "870fc7ca8f3ed1e5f877dc4d4dbbefd1603b309f"
+      },
+      "recipient_ids": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "global_strategy",
+        "mmt",
+        "ai_command",
+        "intelligence",
+        "idea_discovery",
+        "sns_v3",
+        "information_center",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "next": "All recipients read each new Central Command directive or revision via existing queue at their actual execution; save individual ID/revision/JST/run ID/evidence acknowledgment. Existing hourly COO/SNS V2 check unacknowledged recipients and act on eligible authorized steps. No fabricated receipt, no direct chat delivery claim, no simultaneous activation claim, no new scheduler. Preserve routine delegated work, independent audit, CEO authority, existing releases and notification routes.",
+      "cost_jpy": 0
     }
   },
   "items": [
