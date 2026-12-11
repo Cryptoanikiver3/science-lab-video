@@ -1751,7 +1751,21 @@
           "readback": true
         },
         "technology": null,
-        "operations": null
+        "operations": {
+          "recipient": "operations_hq_gpt_audit",
+          "revision": "1.1",
+          "run_id": "OPS-HQ-BOTTLENECK-20261211-2350-INTERACTIVE",
+          "trigger": "interactive",
+          "state": "REPORT_SUBMITTED_PARTIAL_CORRECTION_VERIFIED",
+          "evidence": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "audit/operations-hq-bottleneck-v1.1-20261211.json",
+            "commit": "e55b315a6b6b166529a1526caf044eff98012110",
+            "blob": "cee96372dce2af447abd290169d7b0338e335ddc"
+          },
+          "readback": true,
+          "coo_acknowledged": false
+        }
       },
       "next": "Read exact V1.1 at existing execution; immediately submit each HQ and subordinate blocker with observed evidence, cause vs hypothesis, severity, impact, owner, corrective target JST with basis or UNKNOWN, next checkpoint and acceptance, ready-to-copy COO instructions per remedy. Execute safe delegated steps without waiting; preserve gates, leases and approved releases. Save/readback private evidence; notify material changes only. No duplicate scheduler, costs, or claims of receipt/closure without proof.",
       "cost_jpy": 0,
