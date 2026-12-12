@@ -742,9 +742,9 @@
             },
             "studio": {
               "scheduled_main": null,
-              "scheduled_short": null,
+              "scheduled_short": "2026-12-13T21:00:00+09:00",
               "processed_main": null,
-              "processed_short": null
+              "processed_short": "Y1rEWK75toA"
             },
             "actual_public_at": null,
             "first_verified_playable_at": null,
@@ -3005,10 +3005,14 @@
           "locale": "zh-TW",
           "slot": "2026-12-13T21:00:00+09:00",
           "main": {
-            "state": "blocked until Intermediate enabled"
+            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
+            "duration_seconds": 888.041667
           },
           "short": {
-            "state": "eligible upload, not yet verified"
+            "id": "Y1rEWK75toA",
+            "state": "scheduled",
+            "checks": "clear",
+            "studio_readback": "2026/12/13 21:00 GMT+0900"
           }
         },
         {
@@ -3016,7 +3020,8 @@
           "slot": "2026-12-14T04:00:00+09:00",
           "main": {
             "id": "XgolUPg74Is",
-            "state": "failed processing; over 15m phone verification required"
+            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
+            "duration_seconds": 888.041667
           },
           "short": {
             "id": "g3kC0w_qkQI",
@@ -3029,25 +3034,26 @@
           "locale": "en",
           "slot": "2026-12-14T09:00:00+09:00",
           "main": {
-            "state": "blocked until Intermediate enabled"
+            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
+            "duration_seconds": 888.041667
           },
           "short": {
-            "state": "eligible upload, not yet verified"
+            "state": "native English batch transfer confirmation pending"
           }
         }
       ],
       "metrics": {
-        "verified_processed": 3,
-        "verified_scheduled": 3,
+        "verified_processed": 4,
+        "verified_scheduled": 4,
         "published": 0,
         "exact_stage_timestamps_from_provider": null,
         "observation_recorded_utc": "2026-12-12T00:36:25.479Z",
         "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
       },
       "pending": [
-        "EN/TW Shorts transfers",
-        "EN/TW/ES account-owner phone-verification for long-form; Google anti-abuse path not retried",
-        "future true end-to-end time traces"
+        "Native English batch transfer, studio checks and schedules",
+        "Taiwanese and Spanish under-cap main transfers, checks and schedules",
+        "Exact handoff-to-processing timing, when observable"
       ],
       "cost_jpy": 0,
       "reference": {
@@ -6259,8 +6265,8 @@
           "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
           "readback": true
         },
-        "scheduled_confirmed": 3,
-        "processed_confirmed": 3,
+        "scheduled_confirmed": 4,
+        "processed_confirmed": 4,
         "original_slots_changed": false,
         "latest_japanese_main_readback": {
           "id": "kIK5uE33V3Y",
@@ -6292,7 +6298,15 @@
           "es": "2026-12-14T04:00:00+09:00"
         },
         "target_work_jst": "2026-12-12T20:00:00+09:00",
-        "status": "approved; exact shortened masters in offline render; confirm duration/quality before upload; prior ES XgolUPg74Is is failed not booked, preserve proof, do not reuse as successful or delete without instruction"
+        "status": "three exact 888s localized versions pass duration, original caption text/chapter names and complete decode; Studio remaining",
+        "production_receipt": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-14m50-approved-retime-preflight-20261212.json",
+          "commit": "2ca064a2e9dbaf7881df118788eea15fc7517f79",
+          "blob": "91af3439ffed96d9bd03ee772058a54bf49383bd",
+          "readback": true
+        },
+        "original_ES_rejected_id": "XgolUPg74Is"
       }
     },
     {
