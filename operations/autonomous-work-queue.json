@@ -4410,6 +4410,49 @@
       "next": "Use existing successor and independent read-only task. Do not reactivate paused legacy tasks, schedule duplicates, or replay before a changed condition. At cutoff preserve baseline and report causes, authorized alternatives, dependency and evidence-based next date or unknown.",
       "new_automations": 0,
       "cost_jpy": 0
+    },
+    "global_market_six_language_pilot_v1": {
+      "id": "SL-GLOBAL-SIX-LANGUAGE-20261212-001",
+      "revision": "1.0",
+      "state": "CEO approved; issued via common ledger; execution and recipient acknowledgment pending",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/global-market-six-language-pilot-v1-20261212.json",
+        "commit": "0c583b8f188c5eb89e5b5f3e0f99748ce52fae6c",
+        "blob": "011be3215227223a843114bebccfb0ddfaf212b6",
+        "readback": true
+      },
+      "parent": "rules.global_market_directive_v4_0",
+      "scope_override": "Only bounded Hindi/Arabic SNS, localized metadata/subtitles and verified alternate audio pilot authorized; existing four full-production languages and no new channel remain. No Spanish replacement or EP02 changes.",
+      "recipients": [
+        "strategic_hq",
+        "global_strategy",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "sns_v3",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "pilot": {
+        "locales": [
+          "hi",
+          "ar"
+        ],
+        "days": 28,
+        "weekly_packages_per_locale_target": 3,
+        "start": "after verified readiness; January 2027 target",
+        "first_review_jst": "2026-12-14T20:00:00+09:00",
+        "time_hypotheses_jst": {
+          "hi": "00:00",
+          "ar": "01:00"
+        },
+        "capacity_guard": "do not displace existing approved work or critical recovery"
+      },
+      "execution": "Existing approved free routes and existing execution/review only. Read formal record, verify account/video feature, rights, independent language/science QA, exact public destination and capacity before posting. Record actual IDs/times and attributable metrics, missing null; do not duplicate. Report results before permanent rollout.",
+      "new_tasks": 0,
+      "additional_cost_jpy": 0
     }
   },
   "items": [
