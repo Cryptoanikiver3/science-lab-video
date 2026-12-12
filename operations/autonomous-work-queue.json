@@ -2710,8 +2710,23 @@
         "readback": true
       },
       "request": "Report individual blockers with evidence and corrective instructions to COO. This revision consolidates the existing request. Preserve prior responses and first recovery scope. Use existing private reporting routes only.",
-      "acknowledgments": {},
-      "reply_refs": {},
+      "acknowledgments": {
+        "coo": {
+          "revision": "1.1",
+          "state": "SELF_RECEIVED",
+          "received_jst": "2026-12-12T17:38:49+09:00",
+          "run_id": "COO-CENTRAL-PROGRESS-20261212-001-R11"
+        }
+      },
+      "reply_refs": {
+        "coo": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-progress-20261212-001/coo.json",
+          "commit": "6d92f6a3a1cf3fd4fea27ee80bb3d9f0c3bd9b3a",
+          "blob": "0bf65d27a400cbe15453c083ae1dbe4b923da3a9",
+          "readback": true
+        }
+      },
       "new_tasks": 0,
       "cost_jpy": 0,
       "prior_reference": {
