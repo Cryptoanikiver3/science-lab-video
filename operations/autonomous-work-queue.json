@@ -898,7 +898,8 @@
         "commit": "22a9fd3a20ee4c41142629981a587c5855102582",
         "blob": "b9edc82c4a0de63425fa1809e0fca4be363c7918"
       },
-      "priority": "Independent eligible work in existing Q03/Q04 only, no new schedule; never displace EP02/EP03 due to access issue."
+      "priority": "Independent eligible work in existing Q03/Q04 only, no new schedule; never displace EP02/EP03 due to access issue.",
+      "latest_specialist_directive_ref": "rules.technology_live_directive_v4_0"
     },
     "research_portfolio_optimization_v1": {
       "status": "CEO directive registered; initial review hold; downstream acknowledgment pending",
@@ -1289,7 +1290,8 @@
       "entrypoint": "Existing SNS V2 weekly market frame JST Monday 20:00+, no separate scheduler. 2026-12-14 next eligible. Existing research governance/INTELLIGENCE continues.",
       "unknowns": "JA/EN audience geography insufficient; ZH/ES current country-level analytics not checked. No market ranks or converted income claims.",
       "guard": "Existing JA/EN/ZH/ES episodes and schedules unchanged. Test English growth as hypothesis, reuse videos/localized organic posts/subtitles/SEO. No additional languages/channels until demand proof. No spend.",
-      "additional_cost_jpy": 0
+      "additional_cost_jpy": 0,
+      "latest_specialist_directive_ref": "rules.global_market_directive_v4_0"
     },
     "ja_pronunciation_qa_v1": {
       "status": "deployed tools and dictionary; actual files audited; chapter-level export applied; complete independent listening and unattended integration unproven",
@@ -2909,7 +2911,8 @@
         ],
         "phase": "planned targets; not booking",
         "all_locales": true
-      }
+      },
+      "market_review_ref": "rules.global_market_directive_v4_0"
     },
     "central_calendar_integration_v1_1": {
       "id": "CENTRAL-CALENDAR-20261212-001",
@@ -3833,7 +3836,7 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01, 02, 03 verified; remaining numbered originals require individual verification",
+        "index_status": "01, 02, 03, 05, 06 verified; remaining numbered originals require individual verification",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
@@ -3846,6 +3849,14 @@
           "03": {
             "id": "SL-COO-03-V4.0",
             "ref": "rules.material_rights_directive_v4_0"
+          },
+          "05": {
+            "id": "SL-COO-05-V4.0",
+            "ref": "rules.technology_live_directive_v4_0"
+          },
+          "06": {
+            "id": "SL-COO-06-V4.0",
+            "ref": "rules.global_market_directive_v4_0"
           }
         }
       },
@@ -4161,6 +4172,113 @@
       },
       "new_tasks": 0,
       "additional_cost_jpy": 0
+    },
+    "technology_live_directive_v4_0": {
+      "id": "SL-COO-05-V4.0",
+      "revision": "4.0",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-technology-live-directive-v4.0-20261212.md",
+        "commit": "4a6c769fe45354f59614e3b2745626371f483a4e",
+        "blob": "ffcee783c5375bb876f67c21af9014ac101720ac",
+        "readback": true
+      },
+      "mode": "existing GitHub, compute and orchestration only; simulations, real-environment checks and production separated; no paid service, unauthorized code or high-risk function",
+      "monitor": "Existing INTELLIGENCE tech scan, source and version, science/reproducibility, permissions, safety, JPY and comparative benefit",
+      "primary": "YouTube Live",
+      "secondary": "Twitch",
+      "kick": "no new broadcasts",
+      "phases": [
+        "LIVE-specific eligibility and official path",
+        "five actual minutes, separate external visual/audio, end and result",
+        "30-minute research pilot",
+        "60-minute full research",
+        "up to ~120 when justified"
+      ],
+      "safe": "No secrets, PII, confidential screens/data. No recorded work misrepresented as real research. Required public approval retained.",
+      "audit": [
+        "environment",
+        "version",
+        "start",
+        "end",
+        "observed measures",
+        "failure",
+        "proof"
+      ],
+      "current": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/technology-live-v4-stage1-and-local-av-20261212.json",
+          "commit": "906ab49c3843398f0bafd2f48551cd8b1c11bfc6",
+          "blob": "79d06dd98fbdd478eecff3f9fe1c597c8096d3e6",
+          "readback": true
+        },
+        "platform_controls_confirmed": true,
+        "encoder_authenticated_send_path_confirmed": false,
+        "actual_stream_minutes": 0,
+        "foreign_viewer_playback": false,
+        "local_fixture_sec": 300,
+        "next": "Test approved authenticated encoder-to-platform path in existing free environment before advancing; follow approved 08 only once matched."
+      },
+      "new_tasks": 0,
+      "cost_jpy": 0
+    },
+    "global_market_directive_v4_0": {
+      "id": "SL-COO-06-V4.0",
+      "revision": "4.0",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-global-market-directive-v4.0-20261212.md",
+        "commit": "7f45343ecca79455e1794ecae732ad639a1c4d9a",
+        "blob": "f100ad5fe3a0aa8a5607de36885628c8c88e0dd3",
+        "readback": true
+      },
+      "baseline": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/global-market-v4-baseline-and-ypp-20261212.json",
+        "commit": "f1e2aae3fec0d0a67791fa06eabea757c43de788",
+        "blob": "7f2a348af6127059b283183065c94216238ea42b",
+        "readback": true
+      },
+      "regions": [
+        "JP",
+        "TW",
+        "North America",
+        "South America",
+        "Europe",
+        "Asia",
+        "Africa",
+        "Middle East",
+        "Oceania"
+      ],
+      "locales": [
+        "ja",
+        "zh-TW",
+        "en",
+        "es"
+      ],
+      "new_language_or_channel": "proof of demand and capacity plus CEO approval",
+      "mainland": "research only until formal approval",
+      "metrics": [
+        "views",
+        "watch time",
+        "qualified public watch hours",
+        "CTR",
+        "retention",
+        "subscribers gained",
+        "country and locale audience",
+        "main-video traffic",
+        "production time",
+        "watch hours per production hour",
+        "schedule adherence",
+        "monetization progress",
+        "actual revenue"
+      ],
+      "comparison": "Match age, format, locale/market coverage and metric source; use actual timestamps; missing null, do not conflate reference CPM/RPM and actual revenue.",
+      "weekly": "Existing first Monday slot >=20:00 JST; plan-vs-actual, production capacity, markets, timing, demand, blockers and efficiency, roll 4 weeks, quarter and monetization. Maintain release targets and evidence/quality; reprioritize on constrained capacity.",
+      "monetization": "Official requirements/read actual account progress; no contracts, cost, material investment, new channel or binding sponsor communication without CEO approval.",
+      "new_tasks": 0,
+      "cost_jpy": 0
     }
   },
   "items": [
