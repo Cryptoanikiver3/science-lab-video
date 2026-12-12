@@ -3861,7 +3861,7 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01, 02, 03, 05, 06, 07, 08 verified; remaining numbered originals require individual verification",
+        "index_status": "01–08 current originals verified; application and scheduled evidence managed separately",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
@@ -3890,6 +3890,10 @@
           "08": {
             "id": "SL-COO-08-V4.0",
             "ref": "rules.incident_recovery_directive_v4_0"
+          },
+          "04": {
+            "id": "SL-COO-04-V4.0",
+            "ref": "rules.publication_sns_directive_v4_0"
           }
         }
       },
@@ -4210,7 +4214,7 @@
       "id": "SL-COO-04-V4.0",
       "revision": "4.0",
       "reissued_jst": "2026-12-12T17:20:53+09:00",
-      "state": "CEO authorized reissue; active on registration; COO acknowledgment and execution unverified",
+      "state": "CEO-authorized reissue; active; COO acknowledgment read back; unattended execution not yet certified",
       "formal": {
         "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/science-lab-publication-sns-directive-v4.0-20261212.md",
@@ -4221,7 +4225,14 @@
       "parent": "rules.operating_directive_v4_0",
       "scope": "Publication and SNS coordination. Preserve existing bookings, regional pilot amendments and platform gates. No automatic dispatch on registration.",
       "new_tasks": 0,
-      "additional_cost_jpy": 0
+      "additional_cost_jpy": 0,
+      "coo_receipt": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/sl-coo-04-v4-coo-receipt-20261212.json",
+        "commit": "d5c51149eb51748fc4cc5c82ea7cb7e9285c03ed",
+        "blob": "e197c3b64f4276497cc933cda4ee9ce80ddacdb4",
+        "readback": true
+      }
     },
     "technology_live_directive_v4_0": {
       "id": "SL-COO-05-V4.0",
