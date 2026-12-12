@@ -6045,6 +6045,18 @@
           "readback": true
         },
         "additional_fees_jpy": 0
+      },
+      "ceo_audio_approval_studio_transition_20261212": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-ceo-audio-approval-studio-handoff-20261212.json",
+          "commit": "88cff93237097ee4643d37ffc226538aebec44ca",
+          "blob": "b6037d9acd7b2a5aceba432912fce5555d125f57",
+          "readback": true
+        },
+        "state": "CEO audio confirmation accepted; Studio ES Short file handoff awaiting native upload approval; no video ID, no upload or schedule verified",
+        "management_target": "2026-12-12T20:00:00+09:00",
+        "schedule_changed": false
       }
     },
     {
