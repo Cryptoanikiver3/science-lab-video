@@ -3440,7 +3440,8 @@
       },
       "special_compilation": "rules.central_special_compilation_v1",
       "latest_channel_status_ref": "rules.central_longform_four_channels_v1",
-      "latest_preflight_ref": "rules.central_longform_four_channels_v1"
+      "latest_preflight_ref": "rules.central_longform_four_channels_v1",
+      "current_eligibility_authority": "rules.central_longform_four_channels_v1; channels array is dated historical 10:08 observation, not current eligibility"
     },
     "central_calendar_dynamic_management_v1": {
       "id": "CENTRAL-CALENDAR-DYNAMIC-20261212-001",
@@ -3620,7 +3621,8 @@
         "blob": "ed8ada9a081d25012e19cb7c735ef75d07129b3a",
         "readback": true
       },
-      "next": "First existing Monday review 2026-12-14 20:00 JST or next existing eligible slot; assign monthly/terminal proposals only after checking workload and real reservations."
+      "next": "First existing Monday review 2026-12-14 20:00 JST or next existing eligible slot; assign monthly/terminal proposals only after checking workload and real reservations.",
+      "current_runtime_authority": "rules.central_longform_four_channels_v1; all four currently verified intermediate enabled; old split condition applies only if future eligibility ceases, not now"
     },
     "central_longform_four_channels_v1": {
       "id": "CENTRAL-LONGFORM-FOUR-CHANNELS-20261212-001",
@@ -3758,6 +3760,41 @@
       "next": "EP03: measure the full narration per locale and collect remaining evidence; use original weekly schedule only, and separately prove runtime after lawful recovery; LIVE not inferred.",
       "new_tasks": 0,
       "incremental_cost_jpy": 0
+    },
+    "central_bottleneck_recovery_v1": {
+      "id": "CENTRAL-RECOVERY-20261212-001",
+      "revision": "1.0",
+      "issuer": "CENTRAL COMMAND",
+      "issued_jst": "2026-12-12T14:25:00+09:00",
+      "state": "ISSUED; independent execution receipts pending",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-bottleneck-recovery-v1-20261212.json",
+        "commit": "26501e55287d26a925a7469f9cc57a1f59f9b52d",
+        "blob": "0987f2d9486e7a36064f39a747b80f587f30c4b5",
+        "readback": true
+      },
+      "recipients": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "global_strategy",
+        "mmt",
+        "ai_command",
+        "intelligence",
+        "idea_discovery",
+        "sns_v3",
+        "information_center",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "acknowledgments": {},
+      "deadline_jst": "2026-12-13T23:59:00+09:00",
+      "next_checkpoint_jst": "2026-12-12T15:00:00+09:00",
+      "first_priority": "REC-01 existing successor V2 and independent report schedule recovery; no legacy notification restart; REC-02 protect EP02 and reconcile longform rule; REC-03 through REC-08 per private order",
+      "execution": "Read exact current evidence and reference; one concrete eligible action per lane; actual run ID, artifact, independent verification, save and readback. Historical records are not current eligibility; latest rules.central_longform_four_channels_v1 governs, no forced split. No unverified status, no duplicate, no cost.",
+      "additional_cost_jpy": 0
     }
   },
   "items": [
