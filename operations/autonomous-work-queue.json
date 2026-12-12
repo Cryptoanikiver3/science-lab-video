@@ -3,6 +3,35 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "central_december_20261212_004": {
+      "id": "CENTRAL-DECEMBER-20261212-004",
+      "status": "active existing work; target not actual",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-december-20261212-004-coo-register.json",
+        "commit": "caba57f767b265845e949dba64f39060b62221c3",
+        "blob": "666243a0ebdee2331b922760ceb76a6fe8d818bd"
+      },
+      "no_new_task": true
+    },
+    "growth_rebuild_20261212": {
+      "status": "manual EP01 link remediation verified; actual traffic pending",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/media-acquisition-rebuild-execution-20261212.json",
+        "commit": "e63fe6bf3e782d93594e4a6783dbb3317c03e4f4",
+        "blob": "5cddbfaf4ca4b2fcee23c923a2b08a37415a921a"
+      }
+    },
+    "quarterly_revenue_plan_2027_target_20261212": {
+      "status": "draft management scenarios only; no contracted revenue",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/2027-quarterly-revenue-plan-and-2026-baseline-20261212.md",
+        "commit": "cab6fb37225ac207c58ba1c849eacc76c1e90010",
+        "blob": "9032d0ad9f2f683932aff8110d066b8aa6f18a21"
+      }
+    },
     "central_next_20261212_003": {
       "directive_id": "CENTRAL-NEXT-20261212-003",
       "ceo_review": {
