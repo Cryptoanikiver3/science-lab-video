@@ -3034,16 +3034,18 @@
           "locale": "en",
           "slot": "2026-12-14T09:00:00+09:00",
           "main": {
-            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
+            "state": "100% uploaded in batch, Studio ID/processing not yet verified and owner review before schedule",
             "duration_seconds": 888.041667
           },
           "short": {
-            "state": "native English batch transfer confirmation pending"
+            "id": "CNZ4TxHPtX8",
+            "state": "private; verified processing and copyright clear; no scheduled receipt yet",
+            "checks": "clear"
           }
         }
       ],
       "metrics": {
-        "verified_processed": 4,
+        "verified_processed": 5,
         "verified_scheduled": 4,
         "published": 0,
         "exact_stage_timestamps_from_provider": null,
@@ -6306,7 +6308,12 @@
           "blob": "91af3439ffed96d9bd03ee772058a54bf49383bd",
           "readback": true
         },
-        "original_ES_rejected_id": "XgolUPg74Is"
+        "original_ES_rejected_id": "XgolUPg74Is",
+        "review": {
+          "requested_jst": "2026-12-12T09:52:34+09:00",
+          "scope": "show the three completed shortened mains to owner in chat before scheduling; no change to Japanese or existing reservations",
+          "status": "building private review attachment delivery; three shorter mains unscheduled"
+        }
       }
     },
     {
