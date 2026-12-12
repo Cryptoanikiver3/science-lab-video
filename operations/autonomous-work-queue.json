@@ -3078,7 +3078,7 @@
         "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
       },
       "pending": [
-        "Actual public playback and post-publication verification"
+        "actual public playback at unchanged target slots; no repeat EP02 reservation work"
       ],
       "cost_jpy": 0,
       "reference": {
@@ -3300,6 +3300,63 @@
         ],
         "full_script_ready": false,
         "deadline_jst": "2026-12-13T23:59:00+09:00"
+      },
+      "preflight_implementation": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "files": {
+          "preflight.py": {
+            "path": "operations/production-preflight-v2/preflight.py",
+            "commit": "714787eecb39085fc61c6b76ccec29c2aeb604fb",
+            "blob": "891549d02409e7af732d5ff102c059cabda6b08a",
+            "sha256": "580c839fd78e80a0a3f8a75ec17baa466577dbe64bc4fd2ffd5e762b0d44fb13",
+            "readback": true
+          },
+          "test_preflight.py": {
+            "path": "operations/production-preflight-v2/test_preflight.py",
+            "commit": "bec59eb84b646a55a990230888f5b8de23ae4a62",
+            "blob": "e50d11b367fe017a85e9813443f1b86995b3d18b",
+            "sha256": "9e9c3a8aa315922a316f9d66d7eb483d327aef3f5429f4454748370889173e2b",
+            "readback": true
+          },
+          "ep03-input.json": {
+            "path": "operations/production-preflight-v2/ep03-input.json",
+            "commit": "e73fd3ca1370fa790daf41eabd1b221622ed0c52",
+            "blob": "46a34879f42d3458551817c7940be845ad27f4f4",
+            "sha256": "c933ad4db659b63791dcb64f53cfb1f8c78dfb72f4cfb7a85e8caab1d8c26394",
+            "readback": true
+          },
+          "ep03-output.json": {
+            "path": "operations/production-preflight-v2/ep03-output.json",
+            "commit": "27517b676a240571ac10689c6c9a7eb2e488bdb5",
+            "blob": "99b9c5d826f0e5d84fbec63b63038698f89ddeda",
+            "sha256": "156c62d3871d82c5511c1083a7bc757997d6b92b3a8217d10c5a4ce08d73d4c3",
+            "readback": true
+          }
+        },
+        "synthetic_cli_tests": {
+          "passed": 9,
+          "total": 9,
+          "independent_rerun": true
+        },
+        "first_real_input": {
+          "episode": "MMT-EP03",
+          "status": "4 auth passed; 4 duration blocked until complete measured scripts; other unasserted prerequisites fail closed; research unaffected",
+          "executed": true
+        },
+        "entrypoint": "Existing PDCA must call this checker on each exact intake manifest before render decisions; full unattended wiring has not been proved",
+        "safety": "read-only, no network, no scheduler or Studio actions; independently validate cited evidence."
+      },
+      "central_command_submission": {
+        "via": "common operations ledger",
+        "actual_direct_chat_delivery": false,
+        "state": "available for central review",
+        "ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-video-production-rebuild-v2-20261212.json",
+          "commit": "278f5b0c8b606b0bac98fc3f2c31b97248599763",
+          "blob": "fa748774ff214e8d6e1261d76454abf013d8dbe8",
+          "readback": true
+        }
       }
     }
   },
