@@ -3,6 +3,7 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "sns_v2_management_handover_20261212": {"state":"COO_RECEIVED_NEW_MANAGEMENT_THREAD_OPENED_ACK_PENDING","formal":{"repo":"Cryptoanikiver3/science-lab-production","path":"operations/sns-v2-chat-handover-20261212.json","commit":"437058b1d55204c6c8868ff2906e705a6474c8ff","blob":"4776815efe25b22566383937ad514c6461d76580"},"coo_receipt":{"repo":"Cryptoanikiver3/science-lab-production","path":"audit/sns-v2-chat-handover-coo-receipt-20261212.json","commit":"47b2ef6f0d000c4f64899c7b287b7751339f0c18","blob":"356b39aa1b99a401b584e7098562f31455a5cfca"},"continuity":"Keep exact V2 schedule, execution route and history unchanged. 19:00 JST only SNS-B01; no manual substitute as scheduled evidence. Preserve all eight existing reservations.","dedup":"Use existing queue; check directive ID, revision, affected item, existing owner and proof. Management and Central do not run a second executor."},
     "operating_directive_v3_0": {
       "version": "3.0",
       "effective_jst": "2026-12-11",
