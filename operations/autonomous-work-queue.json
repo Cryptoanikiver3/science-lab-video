@@ -2840,7 +2840,16 @@
       "special": "Weekly short/ordinary special educational feature; preserve quarterly INTELLIGENCE 60-minute feature, count it as the weekly special when released; no fabricated findings.",
       "supersession": "Volume planning only: replaces previous annual 24 regular goal. No changes to actual committed releases, research priority, permissions or quality gates; zero additional costs and new schedules.",
       "next": "Read exact directive, acknowledge, assess measured capacity and earliest feasible ramp; perform weekly review via existing task, save/readback; no duplicate tasks or forced publication.",
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "v2_intake_review": {
+        "existing_slot": "Monday 20:00 JST or next eligible existing execution",
+        "protect_cadence": {
+          "normal": 2,
+          "special": 1,
+          "intelligence_per_quarter": 1
+        },
+        "review": "Per-locale throughput and accepted/published vs planned; uncapped central research; long-form split routing if not enabled; delays, stage metrics, owner interventions and scope of unknowns; quarterly policy and rolling 4 weeks."
+      }
     },
     "central_calendar_integration_v1_1": {
       "id": "CENTRAL-CALENDAR-20261212-001",
@@ -3252,6 +3261,45 @@
         "commit": "278f5b0c8b606b0bac98fc3f2c31b97248599763",
         "blob": "fa748774ff214e8d6e1261d76454abf013d8dbe8",
         "readback": true
+      },
+      "first_real_draft_measurement": {
+        "scope": "existing EP03 spoken samples only, 13 WAV files per language; no re-render or claim of full-script duration",
+        "rows": [
+          {
+            "locale": "ja",
+            "draft_narration_input_sha256": "aded0a3e5851cdf99bfca9ffa5d8b82413f7af58edccabee02d514fe5063f3ae",
+            "sample_wav_count": 13,
+            "narration_sample_seconds": 48.331,
+            "full_script_seconds": null,
+            "status": "existing spoken pilot subset only"
+          },
+          {
+            "locale": "zh-TW",
+            "draft_narration_input_sha256": "670013c9fb46e087a849b5763ff26981647a3cbe60a49ad0ef097ea1a8f74b2b",
+            "sample_wav_count": 13,
+            "narration_sample_seconds": 51.335,
+            "full_script_seconds": null,
+            "status": "existing spoken pilot subset only"
+          },
+          {
+            "locale": "en",
+            "draft_narration_input_sha256": "583e19f86246720773b0abbd000f26b308ec9f651de3beea311619c231b03af3",
+            "sample_wav_count": 13,
+            "narration_sample_seconds": 50.375,
+            "full_script_seconds": null,
+            "status": "existing spoken pilot subset only"
+          },
+          {
+            "locale": "es",
+            "draft_narration_input_sha256": "c8f10d04666143fe9df302104607f812a4b67033bbe415f2bce2f2333802eec6",
+            "sample_wav_count": 13,
+            "narration_sample_seconds": 52.231,
+            "full_script_seconds": null,
+            "status": "existing spoken pilot subset only"
+          }
+        ],
+        "full_script_ready": false,
+        "deadline_jst": "2026-12-13T23:59:00+09:00"
       }
     }
   },
