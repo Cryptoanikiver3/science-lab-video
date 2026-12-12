@@ -743,7 +743,7 @@
             "studio": {
               "scheduled_main": null,
               "scheduled_short": "2026-12-13T21:00:00+09:00",
-              "processed_main": null,
+              "processed_main": "mwgiEnkY7dE",
               "processed_short": "Y1rEWK75toA"
             },
             "actual_public_at": null,
@@ -791,10 +791,10 @@
               "final_review": "2026-12-14 08:00"
             },
             "studio": {
-              "scheduled_main": null,
-              "scheduled_short": null,
-              "processed_main": null,
-              "processed_short": null
+              "processed_main": "kp22jPUPYbg",
+              "processed_short": "CNZ4TxHPtX8",
+              "scheduled_main": "2026-12-14T09:00:00+09:00",
+              "scheduled_short": "2026-12-14T09:00:00+09:00"
             },
             "actual_public_at": null,
             "first_verified_playable_at": null,
@@ -3005,8 +3005,9 @@
           "locale": "zh-TW",
           "slot": "2026-12-13T21:00:00+09:00",
           "main": {
-            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
-            "duration_seconds": 888.041667
+            "id": "mwgiEnkY7dE",
+            "state": "processed SD; checks pending; no schedule",
+            "mp4_sha256": "6631b38e57cf59771b747c43265d0857e56c56efea53735ab362d830cfc69b7d"
           },
           "short": {
             "id": "Y1rEWK75toA",
@@ -3019,9 +3020,10 @@
           "locale": "es",
           "slot": "2026-12-14T04:00:00+09:00",
           "main": {
-            "id": "XgolUPg74Is",
-            "state": "eligible new 888.04s candidate; awaiting Studio open/upload evidence",
-            "duration_seconds": 888.041667
+            "id": "_GDyFvI3hbM",
+            "state": "accepted new 14:48 asset; SD processing, checks pending; no schedule",
+            "mp4_sha256": "df34aa18baa77fbcb1e7de59b88473eb346ff84740a94d259cc66371acaf8653",
+            "supersedes_failed_id": "XgolUPg74Is"
           },
           "short": {
             "id": "g3kC0w_qkQI",
@@ -3034,28 +3036,31 @@
           "locale": "en",
           "slot": "2026-12-14T09:00:00+09:00",
           "main": {
-            "state": "100% uploaded in batch, Studio ID/processing not yet verified and owner review before schedule",
-            "duration_seconds": 888.041667
+            "id": "kp22jPUPYbg",
+            "state": "scheduled",
+            "checks": "clear",
+            "studio_readback": "2026/12/14 09:00 GMT+0900",
+            "mp4_sha256": "f84f4fa46c835727cb029ce157ee54285f12e1472d86bae4722e8adef07ce3cd",
+            "provider_thumbnail": "automatic; separate custom thumbnail requires enabled Intermediate, not verified"
           },
           "short": {
             "id": "CNZ4TxHPtX8",
-            "state": "private; verified processing and copyright clear; no scheduled receipt yet",
-            "checks": "clear"
+            "state": "scheduled",
+            "checks": "clear",
+            "studio_readback": "2026/12/14 09:00 GMT+0900"
           }
         }
       ],
       "metrics": {
-        "verified_processed": 5,
-        "verified_scheduled": 4,
+        "verified_processed": 7,
+        "verified_scheduled": 6,
         "published": 0,
         "exact_stage_timestamps_from_provider": null,
         "observation_recorded_utc": "2026-12-12T00:36:25.479Z",
         "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
       },
       "pending": [
-        "Native English batch transfer, studio checks and schedules",
-        "Taiwanese and Spanish under-cap main transfers, checks and schedules",
-        "Exact handoff-to-processing timing, when observable"
+        "TW and ES exact IDs copyright/Studio execution; do not re-upload or change prior schedules"
       ],
       "cost_jpy": 0,
       "reference": {
@@ -6267,8 +6272,8 @@
           "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
           "readback": true
         },
-        "scheduled_confirmed": 4,
-        "processed_confirmed": 4,
+        "scheduled_confirmed": 6,
+        "processed_confirmed": 7,
         "original_slots_changed": false,
         "latest_japanese_main_readback": {
           "id": "kIK5uE33V3Y",
@@ -6312,7 +6317,8 @@
         "review": {
           "requested_jst": "2026-12-12T09:52:34+09:00",
           "scope": "show the three completed shortened mains to owner in chat before scheduling; no change to Japanese or existing reservations",
-          "status": "building private review attachment delivery; three shorter mains unscheduled"
+          "status": "CEO confirmed reviewed versions; exact approved upload only",
+          "confirmed_jst": "2026-12-12T09:56:40+09:00"
         }
       }
     },
