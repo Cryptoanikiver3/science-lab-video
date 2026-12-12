@@ -2874,6 +2874,38 @@
         },
         "guard": "Treat each original package once. Monday review chooses the substitute type for a special slot according to verified commitments, scientific readiness and capacity. Never stack more output simply to reach targets. If displaced, release later only after capacity/slot verification; record reason.",
         "weekly_review": "Existing Monday first eligible >=20:00 JST: actual output and throughput by locale and format, capacity and conflict check, exceptions, rolling 4 weeks, next month candidate, quarterly revision"
+      },
+      "longform_review": {
+        "authority": "rules.central_longform_four_channels_v1",
+        "latest_targets_minutes": {
+          "regular": [
+            15,
+            25
+          ],
+          "special": [
+            30,
+            45
+          ],
+          "monthly_compilation": [
+            30,
+            60
+          ],
+          "research_conclusion_compilation": [
+            45,
+            90
+          ],
+          "intelligence": {
+            "target": 60
+          }
+        },
+        "axes": [
+          "production capacity",
+          "actual public releases",
+          "view retention",
+          "production efficiency"
+        ],
+        "phase": "planned targets; not booking",
+        "all_locales": true
       }
     },
     "central_calendar_integration_v1_1": {
@@ -2930,6 +2962,13 @@
       },
       "special_compilation_calendar_update": {
         "ref": "rules.central_special_compilation_v1",
+        "verified": true,
+        "updated_quarters": 4,
+        "new_events": 0,
+        "dates_changed": 0
+      },
+      "longform_calendar_update": {
+        "ref": "rules.central_longform_four_channels_v1",
         "verified": true,
         "updated_quarters": 4,
         "new_events": 0,
@@ -3153,9 +3192,17 @@
       "latest_cap_by_locale": {
         "ja": null,
         "zh-TW": null,
+        "en": null,
+        "es": null
+      },
+      "prior_cap_by_locale": {
+        "ja": null,
+        "zh-TW": null,
         "en": 890,
         "es": 890
-      }
+      },
+      "latest_status_ref": "rules.central_longform_four_channels_v1",
+      "scope_note": "Historical backup rule only while a lane is in fact not enabled. All four verified enabled on latest read; applies prospectively only if qualification changes. EP02 kept as booked."
     },
     "central_video_production_rebuild_v2": {
       "id": "CENTRAL-VIDEO-PRODUCTION-REBUILD-20261212-002",
@@ -3391,7 +3438,9 @@
           "readback": true
         }
       },
-      "special_compilation": "rules.central_special_compilation_v1"
+      "special_compilation": "rules.central_special_compilation_v1",
+      "latest_channel_status_ref": "rules.central_longform_four_channels_v1",
+      "latest_preflight_ref": "rules.central_longform_four_channels_v1"
     },
     "central_calendar_dynamic_management_v1": {
       "id": "CENTRAL-CALENDAR-DYNAMIC-20261212-001",
@@ -3483,7 +3532,8 @@
         ],
         "reuse": "Use already cleared and identical audiovisual materials, charts, model credits and licenses; confirm changed/new inputs only; exact asset hashes; not concatenation alone.",
         "length": "JA and zh-TW use continuous long form when suited and Studio eligibility still verified. EN/ES use meaningful <=890s parts until Intermediate is enabled. Preserve contents and ~60min quarterly INTELLIGENCE across parts; no claim about new results until verified.",
-        "preflight": "Apply existing production V2 checker each locale for channel/duration, rights, environment, upload route, local prime time, zero cost. Preserve existing 48–72h gate and four independent schedules."
+        "preflight": "Apply existing production V2 checker each locale for channel/duration, rights, environment, upload route, local prime time, zero cost. Preserve existing 48–72h gate and four independent schedules.",
+        "latest_length_policy_ref": "rules.central_longform_four_channels_v1"
       },
       "cycle": "Existing Monday first eligible >=20:00 JST: actual output and throughput by locale and format, capacity and conflict check, exceptions, rolling 4 weeks, next month candidate, quarterly revision",
       "calendar": {
@@ -3571,6 +3621,143 @@
         "readback": true
       },
       "next": "First existing Monday review 2026-12-14 20:00 JST or next existing eligible slot; assign monthly/terminal proposals only after checking workload and real reservations."
+    },
+    "central_longform_four_channels_v1": {
+      "id": "CENTRAL-LONGFORM-FOUR-CHANNELS-20261212-001",
+      "revision": "1.0",
+      "received_jst": "2026-12-12T14:22:12+09:00",
+      "scope": "EP03 onward; do not edit, re-render, replace, upload or reschedule booked EP02",
+      "studio": {
+        "source": "youtube_studio_feature_eligibility",
+        "ui_path": "設定 > チャンネル > 機能の利用資格",
+        "proof": "中級者向け機能 → 15 分を超える動画 → 有効",
+        "observations": [
+          {
+            "locale": "ja",
+            "channel_id": "UCinr8S7D1m0nYoUAnCxj13A",
+            "checked_at_utc": "2026-12-12T05:23:44.909Z",
+            "state": "intermediate_enabled",
+            "standard": "enabled",
+            "advanced": "enabled",
+            "studio_url": "https://studio.youtube.com/channel/UCinr8S7D1m0nYoUAnCxj13A"
+          },
+          {
+            "locale": "zh-TW",
+            "channel_id": "UC4l6zxQjxeaKNjY9hc7iQ4w",
+            "checked_at_utc": "2026-12-12T05:23:48.811Z",
+            "state": "intermediate_enabled",
+            "standard": "enabled",
+            "advanced": "enabled",
+            "studio_url": "https://studio.youtube.com/channel/UC4l6zxQjxeaKNjY9hc7iQ4w"
+          },
+          {
+            "locale": "en",
+            "channel_id": "UCCIFt0I1Qe_IQsYiYEdbq6Q",
+            "checked_at_utc": "2026-12-12T05:23:40.897Z",
+            "state": "intermediate_enabled",
+            "standard": "enabled",
+            "advanced": "enabled",
+            "studio_url": "https://studio.youtube.com/channel/UCCIFt0I1Qe_IQsYiYEdbq6Q"
+          },
+          {
+            "locale": "es",
+            "channel_id": "UCimncleoYLdhHPcEa_OtkrQ",
+            "checked_at_utc": "2026-12-12T05:23:31.963Z",
+            "state": "intermediate_enabled",
+            "standard": "enabled",
+            "advanced": "enabled",
+            "studio_url": "https://studio.youtube.com/channel/UCimncleoYLdhHPcEa_OtkrQ"
+          }
+        ],
+        "independent_live_sending_and_playback": "not tested; separate from feature badge"
+      },
+      "editorial_runtime_minutes": {
+        "regular": [
+          15,
+          25
+        ],
+        "special": [
+          30,
+          45
+        ],
+        "monthly_compilation": [
+          30,
+          60
+        ],
+        "research_conclusion_compilation": [
+          45,
+          90
+        ],
+        "intelligence": {
+          "target": 60
+        }
+      },
+      "runtime_treatment": "Editorial targets, not padding requirements; prioritize scientific content and viewer understanding. Remove the 890 s planning cap from the four verified channels for EP03 onward. Fresh exact-channel preflight remains required before production lock; stale, ineligible or unknown evidence never authorizes long uploads.",
+      "workflow": {
+        "reuse": "Common research, imagery, illustrations and approved assets; do not split solely to meet the prior cap.",
+        "independent_release": true,
+        "preflight": "rights, measured narration, runtime, environment, correct authorized channel/upload path, regional prime time and zero cost; retain preannouncement gate",
+        "live": "verify separately; no change to LIVE tasks",
+        "rhythm": "weekly regular 2, weekly special 1, monthly compilation, verified research-conclusion compilation, quarterly INTELLIGENCE; special-slot substitution as capacity permits",
+        "monday_existing_review_jst": "First existing Monday slot at or after 20:00: compare capacity, actual publishing, retention and production efficiency; do not add a task."
+      },
+      "ep02_protected": true,
+      "formal_ref": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-longform-four-channels-v1-20261212.json",
+        "commit": "f2901bbe752cd3ddd61b1b9d568e8d868c68c812",
+        "blob": "6ec898b860fb9309c25005d212bd34e98d0a19a5",
+        "readback": true
+      },
+      "preflight": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/production-preflight-v2/preflight.py",
+        "commit": "242929961cd84d759fbc08abf28b74e6820b2b66",
+        "blob": "ebf55093afbbae10672ad76976dad98b5e7932af",
+        "test_blob": "0c3a06d74dba720ba2a647701535646bd32fba76",
+        "ep03_input_blob": "7ce3d8191dfc2367de825911a048feeb14783adf",
+        "ep03_output_blob": "5630020759dca82a44f1a2d79ce68d9ca2f3440c",
+        "readback": true,
+        "test_passed": 12,
+        "test_count": 12,
+        "independent_root_rerun": true,
+        "actual_ep03": {
+          "authentication_passed": 4,
+          "channels": 4,
+          "verified_duration_cap_removed": 4,
+          "ready": 0,
+          "blocked_reason": "The current project manifest still lacks finalized measured narration duration and sufficient references for rights, production environment, exact upload route, local release slot and fiscal checks; this is not a claim those records do not exist elsewhere."
+        },
+        "advisory_only": true
+      },
+      "quarterly_calendar": {
+        "name": "SCIENCE LAB",
+        "verified": true,
+        "updated_quarters": 4,
+        "original_and_result_event_count": 428,
+        "changed_fields": "description only for Q1–Q4, plus provider-generated update metadata",
+        "dates_changed": 0,
+        "new_events": 0,
+        "deleted_events": 0,
+        "readback_via_independent_connector": true,
+        "last_jst": "2026-12-12T14:25:15.859+09:00",
+        "management_ids": [
+          "2027-Q1",
+          "2027-Q2",
+          "2027-Q3",
+          "2027-Q4"
+        ]
+      },
+      "weekly_task": {
+        "configuration_saved": true,
+        "existing_tasks_paused": true,
+        "scheduled_execution_verified": false,
+        "first_original_monday_target_jst": "2026-12-14T20:00:00+09:00",
+        "cadence_changed": false
+      },
+      "next": "EP03: measure the full narration per locale and collect remaining evidence; use original weekly schedule only, and separately prove runtime after lawful recovery; LIVE not inferred.",
+      "new_tasks": 0,
+      "incremental_cost_jpy": 0
     }
   },
   "items": [
