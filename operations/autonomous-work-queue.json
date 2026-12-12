@@ -2849,6 +2849,31 @@
           "intelligence_per_quarter": 1
         },
         "review": "Per-locale throughput and accepted/published vs planned; uncapped central research; long-form split routing if not enabled; delays, stage metrics, owner interventions and scope of unknowns; quarterly policy and rolling 4 weeks."
+      },
+      "special_compilation": {
+        "authority": "rules.central_special_compilation_v1",
+        "targets": {
+          "regular": {
+            "goal": "2 per week"
+          },
+          "special": {
+            "goal": "1 per week"
+          },
+          "monthly_compilation": {
+            "goal": "1 per calendar month JST",
+            "preferred_slot": "one existing weekly special slot as capacity permits; not a separate slot or additional output obligation on that week"
+          },
+          "research_conclusion_compilation": {
+            "goal": "upon verified research conclusion; use existing special slot as capacity permits"
+          },
+          "intelligence": {
+            "goal": "one per quarter",
+            "total_research_presentation_seconds": 3600,
+            "preferred_slot": "one existing weekly special slot; do not count split parts as additional episodes"
+          }
+        },
+        "guard": "Treat each original package once. Monday review chooses the substitute type for a special slot according to verified commitments, scientific readiness and capacity. Never stack more output simply to reach targets. If displaced, release later only after capacity/slot verification; record reason.",
+        "weekly_review": "Existing Monday first eligible >=20:00 JST: actual output and throughput by locale and format, capacity and conflict check, exceptions, rolling 4 weeks, next month candidate, quarterly revision"
       }
     },
     "central_calendar_integration_v1_1": {
@@ -2902,6 +2927,13 @@
         "connector_role": "reader",
         "unattended_calendar_writes_verified": false,
         "no_elevation": true
+      },
+      "special_compilation_calendar_update": {
+        "ref": "rules.central_special_compilation_v1",
+        "verified": true,
+        "updated_quarters": 4,
+        "new_events": 0,
+        "dates_changed": 0
       }
     },
     "central_calendar_progress_report_v1": {
@@ -3358,7 +3390,8 @@
           "blob": "fa748774ff214e8d6e1261d76454abf013d8dbe8",
           "readback": true
         }
-      }
+      },
+      "special_compilation": "rules.central_special_compilation_v1"
     },
     "central_calendar_dynamic_management_v1": {
       "id": "CENTRAL-CALENDAR-DYNAMIC-20261212-001",
@@ -3410,6 +3443,134 @@
       "approval_scope": "All user-directed conditions followed; dedupe on work ID, exact calendar occurrence ID and original start. Never cross media or calendar.",
       "cost_jpy": 0,
       "no_new_task": true
+    },
+    "central_special_compilation_v1": {
+      "id": "CENTRAL-SPECIAL-COMPILATION-20261212-001",
+      "revision": "1.0",
+      "owner_received_jst": "2026-12-12T10:26:35+09:00",
+      "scope": "SCIENCE LAB all content, keep research quality and existing plans",
+      "programs": {
+        "regular": {
+          "goal": "2 per week"
+        },
+        "special": {
+          "goal": "1 per week"
+        },
+        "monthly_compilation": {
+          "goal": "1 per calendar month JST",
+          "preferred_slot": "one existing weekly special slot as capacity permits; not a separate slot or additional output obligation on that week"
+        },
+        "research_conclusion_compilation": {
+          "goal": "upon verified research conclusion; use existing special slot as capacity permits"
+        },
+        "intelligence": {
+          "goal": "one per quarter",
+          "total_research_presentation_seconds": 3600,
+          "preferred_slot": "one existing weekly special slot; do not count split parts as additional episodes"
+        }
+      },
+      "clashes": "Treat each original package once. Monday review chooses the substitute type for a special slot according to verified commitments, scientific readiness and capacity. Never stack more output simply to reach targets. If displaced, release later only after capacity/slot verification; record reason.",
+      "production": {
+        "scientific_sections": [
+          "research objective",
+          "research process",
+          "main hypotheses",
+          "verification results",
+          "confirmed findings",
+          "unresolved questions",
+          "limits",
+          "next research"
+        ],
+        "reuse": "Use already cleared and identical audiovisual materials, charts, model credits and licenses; confirm changed/new inputs only; exact asset hashes; not concatenation alone.",
+        "length": "JA and zh-TW use continuous long form when suited and Studio eligibility still verified. EN/ES use meaningful <=890s parts until Intermediate is enabled. Preserve contents and ~60min quarterly INTELLIGENCE across parts; no claim about new results until verified.",
+        "preflight": "Apply existing production V2 checker each locale for channel/duration, rights, environment, upload route, local prime time, zero cost. Preserve existing 48–72h gate and four independent schedules."
+      },
+      "cycle": "Existing Monday first eligible >=20:00 JST: actual output and throughput by locale and format, capacity and conflict check, exceptions, rolling 4 weeks, next month candidate, quarterly revision",
+      "calendar": {
+        "named": "SCIENCE LAB only",
+        "update": "Update descriptions of four existing 2027 quarterly entries; no extra event, no date changes or reservations",
+        "quarters": [
+          {
+            "management_id": "2027-Q1",
+            "id": "_edm2qchg68riqs9h81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+            "original_start": "2027-01-01",
+            "original_end": "2027-04-01"
+          },
+          {
+            "management_id": "2027-Q2",
+            "id": "_edm2qchg68riqs9i81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+            "original_start": "2027-04-01",
+            "original_end": "2027-07-01"
+          },
+          {
+            "management_id": "2027-Q3",
+            "id": "_edm2qchg68riqs9j81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+            "original_start": "2027-07-01",
+            "original_end": "2027-10-01"
+          },
+          {
+            "management_id": "2027-Q4",
+            "id": "_edm2qchg68riqs9k81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+            "original_start": "2027-10-01",
+            "original_end": "2028-01-01"
+          }
+        ],
+        "pending": false,
+        "write_and_independent_readback": {
+          "observed_utc": "2026-12-12T01:29:25.175Z",
+          "before": 428,
+          "after": 428,
+          "extra": [],
+          "missing": [],
+          "otherChanged": [],
+          "quarters": [
+            {
+              "management_id": "2027-Q1",
+              "event_id": "_edm2qchg68riqs9h81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+              "added": true,
+              "times_unchanged": true,
+              "title_unchanged": true,
+              "old_description_retained": true
+            },
+            {
+              "management_id": "2027-Q2",
+              "event_id": "_edm2qchg68riqs9i81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+              "added": true,
+              "times_unchanged": true,
+              "title_unchanged": true,
+              "old_description_retained": true
+            },
+            {
+              "management_id": "2027-Q3",
+              "event_id": "_edm2qchg68riqs9j81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+              "added": true,
+              "times_unchanged": true,
+              "title_unchanged": true,
+              "old_description_retained": true
+            },
+            {
+              "management_id": "2027-Q4",
+              "event_id": "_edm2qchg68riqs9k81pm6qb5dphmabbcc5h2qs3cc5n6sqbecs",
+              "added": true,
+              "times_unchanged": true,
+              "title_unchanged": true,
+              "old_description_retained": true
+            }
+          ],
+          "ok": true
+        }
+      },
+      "goals_not_confirmed": true,
+      "new_tasks": 0,
+      "cost_jpy": 0,
+      "formal_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-special-compilation-v1-20261212.json",
+        "commit": "1628a0262f33b86902a77dafe54c95df4210de46",
+        "blob": "ed8ada9a081d25012e19cb7c735ef75d07129b3a",
+        "readback": true
+      },
+      "next": "First existing Monday review 2026-12-14 20:00 JST or next existing eligible slot; assign monthly/terminal proposals only after checking workload and real reservations."
     }
   },
   "items": [
