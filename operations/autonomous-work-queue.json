@@ -2946,6 +2946,22 @@
         "baseline_unchanged": true,
         "cost_jpy": 0
       }
+    },
+    "youtube_channel_release_capability_preflight_v1": {
+      "applies_to": "All episodes, all channels, existing PDCA only",
+      "policy": {
+        "status": "operational preflight recorded in existing publish queue, no scheduler change; continue manual audit until automated execution proved",
+        "before": "For each exact channel ID before production lock, record date/video duration and standard, intermediate, custom thumbnails, any needed live, permission and upload route status. Verify Intermediate actually Enabled for >900 seconds; 'Eligible' doesn't pass. Check before preannounce.",
+        "run": "Freeze source SHA and check both Studio inventories; compare exact approved asset key/IDs; classify rejected ID, draft, pending, processed private, reserved, public separately. Do not retry any attempted upload without inventory/receipt readback. Batch correct files per channel through native chooser where supported; never bypass security.",
+        "on_block": "Continue unaffected Shorts or already-enabled channels. One consolidated request for all genuinely pending channel verifications. Do not alter assets or dates, and do not schedule partial package that would break agreed release gates."
+      },
+      "checkpoints": [
+        "before locking long-form plan",
+        "before first announcement",
+        "before entering Studio upload"
+      ],
+      "evidence_status": "First four-channel readiness matrix verified; unattended capability read not yet verified",
+      "cost_jpy": 0
     }
   },
   "items": [
@@ -6072,6 +6088,44 @@
             "scheduled": false
           }
         ]
+      },
+      "studio_upload_eligibility_recovery_20261212": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/mmt-ep02-studio-upload-eligibility-recovery-20261212.json",
+          "commit": "c5524a92755d15760798786c0f3e819b11c64405",
+          "blob": "f62140e9c696b265af5a281f78adaa2ebf13b2e9",
+          "readback": true
+        },
+        "channels": {
+          "ja": {
+            "standard": true,
+            "intermediate": "enabled",
+            "main_seconds": 1072.105,
+            "studio_wait": "JA main V6 and JA Short selected together in pending native transfer; no IDs yet"
+          },
+          "en": {
+            "standard": true,
+            "intermediate": "eligible_not_enabled",
+            "main_seconds": 935.042,
+            "main_gate": "official owner channel phone verification; Shorts not dependent, not yet uploaded"
+          },
+          "zh_tw": {
+            "standard": true,
+            "intermediate": "eligible_not_enabled",
+            "main_seconds": 914.292,
+            "main_gate": "official owner channel phone verification; Shorts not dependent, not yet uploaded"
+          },
+          "es": {
+            "standard": true,
+            "intermediate": "eligible_not_enabled",
+            "main_seconds": 931.458,
+            "short_id": "g3kC0w_qkQI",
+            "short": "private and copyright check clear; don't reupload",
+            "main_gate": "official owner channel phone verification; blocked in delegated cloud and no repeat"
+          }
+        },
+        "phase": "Japanese uploads awaiting file approval; 1/8 private processed, 0/8 booked"
       }
     },
     {
