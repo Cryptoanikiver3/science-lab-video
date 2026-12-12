@@ -33,7 +33,8 @@
       "retired_scope": "No run, acquisition, monitoring, notification, publishing, restoration or new backup. Dedicated assets only after dependency check. Preserve every shared or continuing production dependency.",
       "release": "No duplicate uploads. Proof of public URLs only; source rights and program checks required. Use existing release_cadence, owner_device_review, post_release_notification, preventive_parallel_release_v1 and preproduction_rights_gate.",
       "reporting": "Only evidence-backed material outcomes, blockers, or owner-only actions; no repeat confirmation.",
-      "cost_additional": 0
+      "cost_additional": 0,
+      "superseded_for_current_execution_by": "rules.operating_directive_v4_0"
     },
     "schedule": "Existing ChatGPT hourly JST orchestration plus separate bounded repository CI scheduled every 30 minutes (07/37 JST), development/testing only; no production hosting or automated SNS publication by this CI.",
     "user_trigger_required": false,
@@ -3807,6 +3808,77 @@
         "next_jst": "2026-12-12T15:00:00+09:00",
         "new_tasks": 0,
         "incremental_cost_jpy": 0
+      }
+    },
+    "operating_directive_v4_0": {
+      "id": "SL-COO-00-V4.0",
+      "version": "4.0",
+      "received_jst": "2026-12-12T14:33:52+09:00",
+      "state": "active governing directive",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-integrated-operating-directive-v4.0-20261212.md",
+        "commit": "2308b66d594dea8dfc93c59b44b67f52083c4a6c",
+        "blob": "b797f29570c0c5a58eae18aa451e7e4b8f0f59b8",
+        "readback": true
+      },
+      "supersedes_within_scope": "rules.operating_directive_v3_0; preserve record and valid scoped approvals",
+      "ceo": "final decisions, personal authentication, contracts, expense approval; no routine intervention",
+      "central": "strategy, research, technology, execution and independent audit coordination",
+      "coo": "approved execution, production, publishing, recovery and operational records",
+      "specialist_directives": {
+        "range": "01–08",
+        "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
+        "index_status": "Numbered originals not individually verified from materials available during intake"
+      },
+      "priority": {
+        "P0": "major incidents or major defects in published work",
+        "P1": "protect confirmed release commitments",
+        "P2": "production/release of immediately upcoming episodes",
+        "P3": "research, papers, technical development",
+        "P4": "market expansion, operational improvement, monetization"
+      },
+      "selection": "Within class compare deadlines, dependencies and feasibility; ignore obsolete procedures, exact duplicates and closed items. Prior numeric queue ranks remain historical hints, not V4 priority classes. Block only the affected step.",
+      "cycle": [
+        "fetch current queue",
+        "check pending items and dependencies",
+        "check leases and duplicates",
+        "select an actionable step",
+        "execute or remediate",
+        "independently verify",
+        "save/re-read durable evidence",
+        "decide next step"
+      ],
+      "records": {
+        "trigger": "interactive or scheduled, with run ID",
+        "startup": "only on witnessed start",
+        "substantive_action": "separate result with artifact or platform evidence",
+        "independent_verification": "separate result and evidence, not inferred from startup",
+        "durable_readback": "separate result and timestamp",
+        "next": "remaining gate and actionable follow-up"
+      },
+      "existing_hourly_only": true,
+      "continuous_24x365": "objective; not demonstrated",
+      "retired_permanently": [
+        "Numbers3",
+        "Numbers4",
+        "ロト7",
+        "コイン研究"
+      ],
+      "kick": "no new broadcasts",
+      "no_relaxation": [
+        "scientific quality",
+        "ethics",
+        "rights",
+        "safety",
+        "security"
+      ],
+      "additional_cost_jpy": 0,
+      "ep02": "Protect all eight existing Studio reservations; no replacements or rebooking.",
+      "intake": {
+        "recipient": "COO",
+        "trigger": "interactive",
+        "only_this_recipient_verified": true
       }
     }
   },
