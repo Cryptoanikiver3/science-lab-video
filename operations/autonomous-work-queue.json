@@ -3829,7 +3829,13 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "Numbered originals not individually verified from materials available during intake"
+        "index_status": "01 verified; remaining numbered originals require individual verification",
+        "verified_refs": {
+          "01": {
+            "id": "SL-COO-01-V4.0",
+            "ref": "rules.research_papers_directive_v4_0"
+          }
+        }
       },
       "priority": {
         "P0": "major incidents or major defects in published work",
@@ -3880,6 +3886,51 @@
         "trigger": "interactive",
         "only_this_recipient_verified": true
       }
+    },
+    "research_papers_directive_v4_0": {
+      "id": "SL-COO-01-V4.0",
+      "version": "4.0",
+      "state": "active; COO intake",
+      "ref": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-research-and-papers-directive-v4.0-20261212.md",
+        "commit": "5d6a4c7abe93b2c61edb1c79b678314bc743c88a",
+        "blob": "a9802a54a4dae68adf4f6ba35a59f17c67b636b1",
+        "readback": true
+      },
+      "primary": "MMT until final paper",
+      "next_formal": "AI COMMAND formal manuscript research only after MMT conclusion; EP00 may continue in parallel; governance, oversight, accountability, ethics, safety, law, society",
+      "parallel": "INTELLIGENCE",
+      "others": "preliminary until formal approval",
+      "cycle": [
+        "idea",
+        "literature",
+        "hypotheses",
+        "verification design",
+        "data",
+        "calculation",
+        "independent replication",
+        "interpretation",
+        "paper"
+      ],
+      "mmt": {
+        "EP03": "hypotheses",
+        "EP04": "actual computing",
+        "EP05": "interim result",
+        "EP06": "independent re-check",
+        "EP07": "results and discussion",
+        "EP08": "paper"
+      },
+      "intelligence": {
+        "daily": "first existing hourly slot at or after 09:00 JST; literature, technology, corrections and retractions",
+        "weekly": "scientific evaluation",
+        "monthly": "progress",
+        "quarterly": "one four-language ~60-minute research feature; evidence-based progress/review or documented postponement if justified"
+      },
+      "ideas": "Use existing entry points; dedupe, separate original human idea and AI extensions, score scientific testability, social value, cost, demand and long-term value; no formal adoption without approval.",
+      "paper": "JA/EN; citations, code, data version, limitations and reproduction procedure; exact scientific verification and independent audit before finalization.",
+      "additional_cost_jpy": 0,
+      "no_new_tasks": true
     }
   },
   "items": [
@@ -7543,6 +7594,22 @@
         "native_listening": false,
         "mp4_render": false,
         "next": "Reuse completed chapters 1–2. Render and independently QA only chapter 3. Four economic hypotheses, and one distinct estimation explanation; no invented results."
+      },
+      "public_data_descriptive_v4_20261212": {
+        "ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "research/mmt-01/ep04-public-demand-gdp-descriptive-v1-20261212.json",
+          "commit": "449a8790716496488579653599a76b961caf0e02",
+          "blob": "3bc058ea7651ef32eddb8dc59d8af2d367c496e3",
+          "readback": true
+        },
+        "sample_quarters": 130,
+        "crosschecks": 260,
+        "distinct_from_original_replication": true,
+        "causal_fit": false,
+        "bilingual_ep08_addendum": "draft",
+        "scientific_independent_audit": "pending",
+        "next": "Keep original replication blocked until exact lawful inputs and identification fixed; independent scientific review of descriptive appendix first; preserve current publication commitments."
       }
     },
     {
