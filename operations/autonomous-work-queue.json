@@ -4206,6 +4206,23 @@
       "new_tasks": 0,
       "additional_cost_jpy": 0
     },
+    "publication_sns_directive_v4_0": {
+      "id": "SL-COO-04-V4.0",
+      "revision": "4.0",
+      "reissued_jst": "2026-12-12T17:20:53+09:00",
+      "state": "CEO authorized reissue; active on registration; COO acknowledgment and execution unverified",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-publication-sns-directive-v4.0-20261212.md",
+        "commit": "af9d7bedce28162ec719790d128c7e02cc577f7f",
+        "blob": "fa13de8ba8fc45d0db94791180b877ec3552b1db",
+        "readback": true
+      },
+      "parent": "rules.operating_directive_v4_0",
+      "scope": "Publication and SNS coordination. Preserve existing bookings, regional pilot amendments and platform gates. No automatic dispatch on registration.",
+      "new_tasks": 0,
+      "additional_cost_jpy": 0
+    },
     "technology_live_directive_v4_0": {
       "id": "SL-COO-05-V4.0",
       "revision": "4.0",
