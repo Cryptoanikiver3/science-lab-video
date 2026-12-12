@@ -6054,9 +6054,24 @@
           "blob": "b6037d9acd7b2a5aceba432912fce5555d125f57",
           "readback": true
         },
-        "state": "CEO audio confirmation accepted; Studio ES Short file handoff awaiting native upload approval; no video ID, no upload or schedule verified",
+        "state": "ES Short privately registered, processed, copyright check clear; ES main awaiting native transfer; no reservations yet",
         "management_target": "2026-12-12T20:00:00+09:00",
-        "schedule_changed": false
+        "schedule_changed": false,
+        "studio_receipts": [
+          {
+            "variant": "es-short",
+            "video_id": "g3kC0w_qkQI",
+            "file_sha256": "bc9d9605ee57b411f96d039bb201190cdc929053d3784b4cc3d9e7853db7bb10",
+            "studio_processing": "complete",
+            "copyright_check": "no issues found",
+            "visibility": "private",
+            "metadata": "approved title, description, Kokoro narration credit retained",
+            "readback": true,
+            "verified_utc": "2026-12-12T00:18:27.224Z",
+            "public_slot_jst": "2026-12-14T04:00:00+09:00",
+            "scheduled": false
+          }
+        ]
       }
     },
     {
