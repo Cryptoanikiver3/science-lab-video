@@ -741,7 +741,7 @@
               "final_review": "2026-12-13 20:00"
             },
             "studio": {
-              "scheduled_main": null,
+              "scheduled_main": "2026-12-13T21:00:00+09:00",
               "scheduled_short": "2026-12-13T21:00:00+09:00",
               "processed_main": "mwgiEnkY7dE",
               "processed_short": "Y1rEWK75toA"
@@ -766,9 +766,9 @@
               "final_review": "2026-12-14 03:00"
             },
             "studio": {
-              "processed_main": null,
+              "processed_main": "_GDyFvI3hbM",
               "processed_short": "g3kC0w_qkQI",
-              "scheduled_main": null,
+              "scheduled_main": "2026-12-14T04:00:00+09:00",
               "scheduled_short": "2026-12-14T04:00:00+09:00"
             },
             "actual_public_at": null,
@@ -2961,7 +2961,8 @@
         "before entering Studio upload"
       ],
       "evidence_status": "First four-channel readiness matrix verified; unattended capability read not yet verified",
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "v2_authoritative_rule": "rules.central_video_production_rebuild_v2"
     },
     "youtube_four_channel_independent_release_v1": {
       "id": "CENTRAL-YOUTUBE-4CHANNEL-INDEPENDENT-RELEASE-20261212-001",
@@ -3006,8 +3007,12 @@
           "slot": "2026-12-13T21:00:00+09:00",
           "main": {
             "id": "mwgiEnkY7dE",
-            "state": "processed SD; checks pending; no schedule",
-            "mp4_sha256": "6631b38e57cf59771b747c43265d0857e56c56efea53735ab362d830cfc69b7d"
+            "state": "scheduled",
+            "mp4_sha256": "6631b38e57cf59771b747c43265d0857e56c56efea53735ab362d830cfc69b7d",
+            "checks": "clear",
+            "studio_readback": "2026-12-13T21:00:00+09:00",
+            "processing": "complete",
+            "verified_utc": "2026-12-12T01:08:12.715Z"
           },
           "short": {
             "id": "Y1rEWK75toA",
@@ -3021,9 +3026,13 @@
           "slot": "2026-12-14T04:00:00+09:00",
           "main": {
             "id": "_GDyFvI3hbM",
-            "state": "accepted new 14:48 asset; SD processing, checks pending; no schedule",
+            "state": "scheduled",
             "mp4_sha256": "df34aa18baa77fbcb1e7de59b88473eb346ff84740a94d259cc66371acaf8653",
-            "supersedes_failed_id": "XgolUPg74Is"
+            "supersedes_failed_id": "XgolUPg74Is",
+            "checks": "clear",
+            "studio_readback": "2026-12-14T04:00:00+09:00",
+            "processing": "complete",
+            "verified_utc": "2026-12-12T01:08:12.715Z"
           },
           "short": {
             "id": "g3kC0w_qkQI",
@@ -3052,15 +3061,15 @@
         }
       ],
       "metrics": {
-        "verified_processed": 7,
-        "verified_scheduled": 6,
+        "verified_processed": 8,
+        "verified_scheduled": 8,
         "published": 0,
         "exact_stage_timestamps_from_provider": null,
         "observation_recorded_utc": "2026-12-12T00:36:25.479Z",
         "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
       },
       "pending": [
-        "TW and ES exact IDs copyright/Studio execution; do not re-upload or change prior schedules"
+        "Actual public playback and post-publication verification"
       ],
       "cost_jpy": 0,
       "reference": {
@@ -3098,7 +3107,152 @@
         "Separate candidate hashes and Studio receipts",
         "Observed title and ID, copyright and processing, booking readback per channel"
       ],
-      "add_jpy": 0
+      "add_jpy": 0,
+      "latest_cap_by_locale": {
+        "ja": null,
+        "zh-TW": null,
+        "en": 890,
+        "es": 890
+      }
+    },
+    "central_video_production_rebuild_v2": {
+      "id": "CENTRAL-VIDEO-PRODUCTION-REBUILD-20261212-002",
+      "revision": "2.0",
+      "received_jst": "2026-12-12T10:04:39+09:00",
+      "observed_utc": "2026-12-12T01:08:12.715Z",
+      "deadline_jst": "2026-12-13T23:59:00+09:00",
+      "channels": [
+        {
+          "locale": "ja",
+          "id": "UCinr8S7D1m0nYoUAnCxj13A",
+          "standard": "enabled",
+          "intermediate": "enabled",
+          "advanced": "enabled",
+          "standard_main_max": null
+        },
+        {
+          "locale": "zh-TW",
+          "id": "UC4l6zxQjxeaKNjY9hc7iQ4w",
+          "standard": "enabled",
+          "intermediate": "enabled",
+          "advanced": "enabled",
+          "standard_main_max": null
+        },
+        {
+          "locale": "en",
+          "id": "UCCIFt0I1Qe_IQsYiYEdbq6Q",
+          "standard": "enabled",
+          "intermediate": "eligible_not_enabled",
+          "advanced": "eligible_not_enabled",
+          "standard_main_max": 890
+        },
+        {
+          "locale": "es",
+          "id": "UCimncleoYLdhHPcEa_OtkrQ",
+          "standard": "enabled",
+          "intermediate": "eligible_not_enabled",
+          "advanced": "eligible_not_enabled",
+          "standard_main_max": 890
+        }
+      ],
+      "owner_auth": "Taiwan transitioned from Eligible to Enabled; Japan already Enabled. English and Spanish eligible but not enabled. No repeated authentication or bypass.",
+      "ep02": {
+        "management_target_jst": "2026-12-12T20:00:00+09:00",
+        "verified_utc": "2026-12-12T01:08:12.715Z",
+        "scheduled": 8,
+        "processed": 8,
+        "copyright_clear": 8,
+        "public": 0,
+        "original_slots_kept": true,
+        "assets": [
+          {
+            "loc": "ja",
+            "main": "kIK5uE33V3Y",
+            "short": "GhHF6V54FiI",
+            "slot": "2026-12-13T20:00:00+09:00"
+          },
+          {
+            "loc": "zh-TW",
+            "main": "mwgiEnkY7dE",
+            "short": "Y1rEWK75toA",
+            "slot": "2026-12-13T21:00:00+09:00"
+          },
+          {
+            "loc": "es",
+            "main": "_GDyFvI3hbM",
+            "short": "g3kC0w_qkQI",
+            "slot": "2026-12-14T04:00:00+09:00"
+          },
+          {
+            "loc": "en",
+            "main": "kp22jPUPYbg",
+            "short": "CNZ4TxHPtX8",
+            "slot": "2026-12-14T09:00:00+09:00"
+          }
+        ],
+        "old_es_failed_id": "XgolUPg74Is; not scheduled",
+        "cost_jpy": 0
+      },
+      "preproduction": {
+        "scope": "all video projects; exact channel per lane before production lock",
+        "checks": [
+          "live Studio channel permission read with timestamp",
+          "runtime cap and measured actual localized draft narration",
+          "rights evidence",
+          "video and audio environment",
+          "authorized upload route in exact channel",
+          "planned regional prime local slot with IANA zone/UTC/JST; real 48-72h teaser gate at booking",
+          "confirmed zero incremental cost"
+        ],
+        "unknown": "hold only affected lane; no short-form 890s exception for unverified regular mains",
+        "narration": "Probe each actual localized rough voice with existing authorized engine, add intro/outro and natural pause allowance, revise draft before render, retain scientific contents and caveats. Character counts never count as measured audio.",
+        "retained": "enabled channels retain standard specification; existing booked EP02 untouched"
+      },
+      "research": "Uncapped research and papers. Common results feed four separately produced and tested versions.",
+      "special": "Enabled channels can preserve intact research specials; unverified channel package may split in ordered self-contained parts, each <=890s. Quarterly INTELLIGENCE preserves aggregate ~60-minute research presentation per language and counts as one quarterly work, not multiple originals.",
+      "operating_goals": {
+        "normal_week": 2,
+        "special_week": 1,
+        "intelligence_quarter": 1,
+        "review": "Existing Monday first eligible >=20:00 JST; performance, causes, next four weeks, quarterly plan, no new recurring task"
+      },
+      "metrics": {
+        "key": "episode, locale, kind, exact asset hash",
+        "fields": [
+          "production start/end",
+          "QA start/end",
+          "upload start/end",
+          "processing start/end",
+          "schedule verified timestamp",
+          "planned and actually public times",
+          "on-time rate and denominator coverage",
+          "reproduction count",
+          "CEO interventions"
+        ],
+        "null_policy": "unknown null; no fabricated times; elapsed is actual source timestamps only; keep observations distinct"
+      },
+      "closure": {
+        "verified": [
+          "Studio channel status 4/4",
+          "EP02 reservation 8/8",
+          "operating policy saved and readback"
+        ],
+        "remaining": [
+          "measurement in complete EP03 draft for 4 languages",
+          "next pipeline integration and independence test",
+          "weekly existing cadence result",
+          "end-to-end timing and unattended operation"
+        ],
+        "earliest": "V2 operational rules now; next intake candidate verify before render; Monday 12/14 20:00 JST weekly review, execution not yet verified"
+      },
+      "cost_jpy": 0,
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/central-video-production-rebuild-v2-20261212.json",
+        "commit": "278f5b0c8b606b0bac98fc3f2c31b97248599763",
+        "blob": "fa748774ff214e8d6e1261d76454abf013d8dbe8",
+        "readback": true
+      }
     }
   },
   "items": [
@@ -6272,8 +6426,8 @@
           "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
           "readback": true
         },
-        "scheduled_confirmed": 6,
-        "processed_confirmed": 7,
+        "scheduled_confirmed": 8,
+        "processed_confirmed": 8,
         "original_slots_changed": false,
         "latest_japanese_main_readback": {
           "id": "kIK5uE33V3Y",
@@ -6305,7 +6459,7 @@
           "es": "2026-12-14T04:00:00+09:00"
         },
         "target_work_jst": "2026-12-12T20:00:00+09:00",
-        "status": "three exact 888s localized versions pass duration, original caption text/chapter names and complete decode; Studio remaining",
+        "status": "8/8 processed, Copyright Checks clear and scheduled; actual public playback not yet due",
         "production_receipt": {
           "repo": "Cryptoanikiver3/science-lab-production",
           "path": "audit/mmt-ep02-14m50-approved-retime-preflight-20261212.json",
@@ -6320,6 +6474,17 @@
           "status": "CEO confirmed reviewed versions; exact approved upload only",
           "confirmed_jst": "2026-12-12T09:56:40+09:00"
         }
+      },
+      "rebuild_v2_ep02": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-video-production-rebuild-v2-20261212.json",
+          "commit": "278f5b0c8b606b0bac98fc3f2c31b97248599763",
+          "blob": "fa748774ff214e8d6e1261d76454abf013d8dbe8",
+          "readback": true
+        },
+        "booking_complete": true,
+        "public_verified": false
       }
     },
     {
