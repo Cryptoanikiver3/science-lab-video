@@ -144,7 +144,8 @@
         },
         "delay_measurement": "No scheduled public slot reached; actual rights-only delay presently not measurable. Mark concurrent QA and Studio constraints separately from rights.",
         "deadline_risk": "Exact author data licenses and current Studio remain open; stop only affected use. Recheck approved-route readiness 12/12 18:00 JST (not an assurance of completion), broader builder inventory and authorized staged rollout by 12/13 18:00 JST management target, true completion unknown."
-      }
+      },
+      "latest_specialist_directive_ref": "rules.material_rights_directive_v4_0"
     },
     "retired_episode_exclusion": {
       "episode": "coin-intuition-01",
@@ -2800,7 +2801,8 @@
       ],
       "acknowledgments": {},
       "next": "Reuse exact reviewed assets and prior rights evidence only within unchanged terms/use/hash; recheck changed items only. Keep Q08 current assets; do not repeat whole rights audit or rebuild unchanged reviewed materials. Separate material rights, credits, native QA, Studio checks and booking. Wire existing preproduction validator to actual render/synthesis entrypoints and prove real-input positive and rejection tests. Use lawful substitutes or omit optional unclear assets. Existing execution only; record remaining dependency and verified outcome, save/readback. No new task, cost or publication gate waiver.",
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "latest_specialist_directive_ref": "rules.material_rights_directive_v4_0"
     },
     "central_weekly_rolling_plan_v1": {
       "id": "CENTRAL-WEEKLY-PLAN-20261212-001",
@@ -3831,7 +3833,7 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01, 02 verified; remaining numbered originals require individual verification",
+        "index_status": "01, 02, 03 verified; remaining numbered originals require individual verification",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
@@ -3840,6 +3842,10 @@
           "02": {
             "id": "SL-COO-02-V4.0",
             "ref": "rules.video_production_qa_directive_v4_0"
+          },
+          "03": {
+            "id": "SL-COO-03-V4.0",
+            "ref": "rules.material_rights_directive_v4_0"
           }
         }
       },
@@ -4049,6 +4055,112 @@
       },
       "new_tasks": 0,
       "incremental_cost_jpy": 0
+    },
+    "material_rights_directive_v4_0": {
+      "id": "SL-COO-03-V4.0",
+      "revision": "4.0",
+      "received_jst": "2026-12-12T14:41:18+09:00",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-material-rights-directive-v4.0-20261212.md",
+        "commit": "db153627690445b9318e234c34806d4de8971242",
+        "blob": "8020dc0fecdc01489ba10dc3ec1b1bd7e19cdd6b",
+        "readback": true
+      },
+      "registry": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/rights-registry-v1-20261212.json",
+        "commit": "e85892ba38a2e9eb03f768781fe25bfb83535b79",
+        "blob": "318c483efaaa9eedc5d5e152397e8e11f011ae46",
+        "readback": true,
+        "entries": 23,
+        "scope": "initial active asset classes and selected known historical evidence; no total exhaustive cross-project confirmation"
+      },
+      "reuse_audit": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/sl-coo-03-v4-rights-registry-reuse-20261212.json",
+        "commit": "4eed2204f82b06897f0010d2e428fb759b766330",
+        "blob": "78f5e1930c0bc9b56ee306c771ad809bcb75b5ba",
+        "readback": true
+      },
+      "record_fields": [
+        "asset_id",
+        "version",
+        "official_source",
+        "asset_sha256",
+        "license",
+        "intended_use",
+        "commercial_terms",
+        "attribution",
+        "review_time",
+        "evidence"
+      ],
+      "reuse": "Only if asset/version/hash, usage, license/terms, evidence validity and attribution match exactly; re-review changed/new/expired items only.",
+      "blocked": "Reject unknown. Use lawful verified substitute or omit when science is unaffected. Log mandatory unavailable data as limitation; alternative descriptive data are not exact replication.",
+      "stages": [
+        "material authorization",
+        "output attribution",
+        "AV QA",
+        "Studio Copyright Checks",
+        "booking"
+      ],
+      "prior_ch03_real_evidence": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/central-rights-ch03-production-entry-independent-check-20261212.json",
+        "commit": "8f028717d78f613e8ea3d6d6c2da5b79646e7852",
+        "blob": "708aecb8cde168f742f5e93ebef5762f2682cc36",
+        "readback": true
+      },
+      "coverage": {
+        "global_rollout": false,
+        "entries": {
+          "ep03_ch03": {
+            "status": "existing installed rights gate; 4/4 actual accepted, affected lane rejected in independent hash-mismatch trial",
+            "ref": {
+              "repo": "Cryptoanikiver3/science-lab-production",
+              "path": "audit/sl-coo-03-v4-ch03-installed-rights-entry-check-20261212.json",
+              "commit": "fc73e068cdd0b384cf01baf96187122e320a850b",
+              "blob": "870802fc8b9f88a40c94ebab6dc9116849a647a4",
+              "readback": true
+            }
+          },
+          "ep03_ch02": {
+            "status": "guarded entry staged and verified in existing cloud production workspace; legacy caller untouched, auto-dispatch not verified",
+            "path": "operations/mmt-ep03-ch02-enforced-rights-entry-v4.py",
+            "code_commit": "4e742b1ec78692fb8e1e91fa2e94a499463d2ba9",
+            "positive": 4,
+            "negative": "Inject model bytes mismatch: EN/ZH/ES blocked, JA unaffected; mismatched shared lesson refused globally; no output",
+            "negative_audit": "0c3fdaf5cd855ca3b375867d488f1a9fbfa7aa6e",
+            "cloud_readback": {
+              "repo": "Cryptoanikiver3/science-lab-production",
+              "path": "audit/sl-coo-03-v4-ch02-staged-cloud-verification-20261212.json",
+              "commit": "202bf79b106cdd2e85928604762aac12dcc613b1",
+              "blob": "d4c2770a6df11dbf977e92466f97f38d54574e44",
+              "readback": true
+            }
+          }
+        },
+        "required_next": "Existing PDCA must dispatch CH02 only through guarded command, never legacy direct; catalogue and connect remaining audio/video/image/site/assembly entrypoints by actual path and prove real acceptance/negative for each. No booking or public milestone inferred."
+      },
+      "target": {
+        "preproduction_rights_checks_percent": 100,
+        "avoidable_rights_delays": 0,
+        "unnecessary_reassessment": 0
+      },
+      "observed": {
+        "all_entry_percentage": null,
+        "avoidable_delay_count": null,
+        "unchanged_assets_reaudited_in_this_scope": 0
+      },
+      "ep02": "Preserve eight reservations and already scoped rights; prior blocked snapshots are historical, do not roll back latest verified Studio state.",
+      "automation": {
+        "readback": true,
+        "enabled": true,
+        "same": true,
+        "next": "2026-12-12T15:00:00+09:00"
+      },
+      "new_tasks": 0,
+      "additional_cost_jpy": 0
     }
   },
   "items": [
