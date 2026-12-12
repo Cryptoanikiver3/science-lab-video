@@ -718,7 +718,7 @@
             "studio": {
               "processed_main": "kIK5uE33V3Y",
               "processed_short": "GhHF6V54FiI",
-              "scheduled_main": null,
+              "scheduled_main": "2026-12-13T20:00:00+09:00",
               "scheduled_short": "2026-12-13T20:00:00+09:00"
             },
             "actual_public_at": null,
@@ -2982,9 +2982,17 @@
           "slot": "2026-12-13T20:00:00+09:00",
           "main": {
             "id": "kIK5uE33V3Y",
-            "state": "private",
+            "state": "scheduled",
             "checks": "clear",
-            "pending": "approved thumbnail before booking"
+            "studio_readback": "2026/12/13 20:00 GMT+0900",
+            "thumbnail_verified": true,
+            "governance_teaser_gate": {
+              "source_commit": "d4dc74150ca5f3941ab9f4f8b831fcaef997c1e3",
+              "later_actual_jst": "2026-12-11T10:06:03+09:00",
+              "seconds": 208437,
+              "pass": true
+            },
+            "verified_utc": "2026-12-12T00:38:21.355Z"
           },
           "short": {
             "id": "GhHF6V54FiI",
@@ -3030,14 +3038,13 @@
       ],
       "metrics": {
         "verified_processed": 3,
-        "verified_scheduled": 2,
+        "verified_scheduled": 3,
         "published": 0,
         "exact_stage_timestamps_from_provider": null,
         "observation_recorded_utc": "2026-12-12T00:36:25.479Z",
         "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
       },
       "pending": [
-        "Japan main packaging and booking",
         "EN/TW Shorts transfers",
         "EN/TW/ES account-owner phone-verification for long-form; Google anti-abuse path not retried",
         "future true end-to-end time traces"
@@ -6223,9 +6230,23 @@
           "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
           "readback": true
         },
-        "scheduled_confirmed": 2,
+        "scheduled_confirmed": 3,
         "processed_confirmed": 3,
-        "original_slots_changed": false
+        "original_slots_changed": false,
+        "latest_japanese_main_readback": {
+          "id": "kIK5uE33V3Y",
+          "state": "scheduled",
+          "checks": "clear",
+          "studio_readback": "2026/12/13 20:00 GMT+0900",
+          "thumbnail_verified": true,
+          "governance_teaser_gate": {
+            "source_commit": "d4dc74150ca5f3941ab9f4f8b831fcaef997c1e3",
+            "later_actual_jst": "2026-12-11T10:06:03+09:00",
+            "seconds": 208437,
+            "pass": true
+          },
+          "verified_utc": "2026-12-12T00:38:21.355Z"
+        }
       }
     },
     {
