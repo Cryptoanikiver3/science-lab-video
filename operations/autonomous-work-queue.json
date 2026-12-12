@@ -3613,6 +3613,19 @@
       "latest_specialist_directive_ref": "rules.calendar_progress_reporting_directive_v4_0"
     },
     "central_special_compilation_v1": {
+      "december_20261212_coo_preflight": {
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/mmt-december-compilation-preflight-20261212.json",
+          "commit": "736c0efe6b34d6cc8aa685b8a064b43f2bcb1209",
+          "blob": "1ce41fa8c4bff886f0feb9c720e7f41dcd73666c"
+        },
+        "studio_longform_enabled": 4,
+        "outline_minutes": 50,
+        "candidate_dec27": "HOLD_CAPACITY_AND_EXISTING_EP04_LIVE_CONFLICTS",
+        "included_in_existing_special_slot": true,
+        "no_new_reservation": true
+      },
       "id": "CENTRAL-SPECIAL-COMPILATION-20261212-001",
       "revision": "1.0",
       "owner_received_jst": "2026-12-12T10:26:35+09:00",
