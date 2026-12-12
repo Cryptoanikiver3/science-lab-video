@@ -4298,7 +4298,8 @@
       "monetization": "Official requirements/read actual account progress; no contracts, cost, material investment, new channel or binding sponsor communication without CEO approval.",
       "new_tasks": 0,
       "cost_jpy": 0,
-      "subtitle_pilot_ref": "rules.global_market_six_language_pilot_v1.amendment_v1_1"
+      "subtitle_pilot_ref": "rules.global_market_six_language_pilot_v1.amendment_v1_1",
+      "moj_pilot_ref": "rules.moj_india_pilot_v1"
     },
     "calendar_progress_reporting_directive_v4_0": {
       "id": "SL-COO-07-V4.0",
@@ -4475,6 +4476,61 @@
         "cost_jpy": 0
       },
       "current_scope_authority": "amendment_v1_1 supersedes V1.0 alternate audio authorization in this phase; preserve all remaining guards and existing pilot"
+    },
+    "moj_india_pilot_v1": {
+      "id": "SL-MOJ-INDIA-PILOT-20261212-001",
+      "revision": "1.0",
+      "state": "HOLD on platform conditions; CEO posting authorization received",
+      "owner": "GLOBAL STRATEGY / COO",
+      "ceo_post_permission_jst": "2026-12-12T16:05:23+09:00",
+      "ref": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/moj-india-28-day-pilot-v1-20261212.json",
+        "commit": "08f343924aae90ab0704abcf99f0765eeaf516a5",
+        "blob": "93f29caf9faf02ab573a583d1e40779445d3b224",
+        "readback": true
+      },
+      "caption_draft": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "production/moj-pilot/mmt-ep02-en-short-hi-IN-draft-v1.srt",
+        "commit": "6c5cfa60e220c3d9c0e6e7581a6aca3bef6e44bb",
+        "blob": "52bece06fe46a6f14dee0026261bb7bf5d9c8834",
+        "readback": true,
+        "cue_count": 6,
+        "max_end_seconds": 24.913,
+        "status": "draft; original not modified; no native review or platform upload"
+      },
+      "subtitle_local_render_test": true,
+      "calendar": {
+        "plan_review_only": true,
+        "id": "7720ur7pqmt5csutbe702dimse",
+        "start_jst": "2026-12-14T20:00:00+09:00",
+        "end_jst": "2026-12-14T20:10:00+09:00",
+        "initial_create_and_amend_verified": true,
+        "recurrence": false,
+        "notify": false,
+        "other_events_mutated": 0
+      },
+      "pilot": {
+        "if_platform_conditions_pass": true,
+        "days": 28,
+        "weekly_posts": 3,
+        "initial_time": "00:00 JST (20:30 prior date IST)",
+        "start_date": null,
+        "booked": 0,
+        "published": 0
+      },
+      "missing": [
+        "free lawful posting from Japan, with exact account and geography",
+        "working YouTube link and evidence of view attribution",
+        "material rights allowing Moj grant",
+        "authorized automation (if automation required); native manual proof cannot be counted as automation"
+      ],
+      "implementation": "Draft Hindi captions and a locally tested subtitle workflow only. No third-party automation against Moj. No approval requests repeated for already authorized scope; contact, platform registration and contracts are separate.",
+      "external_action": "None",
+      "next": "Get one grouped official response where official documentation is inconclusive. If native free route and link, material and account gates pass, report how to start with one gated pilot post and verify independent click-through before scheduling the remaining plan.",
+      "incremental_cost_jpy": 0,
+      "existing_cadence": "weekly review prompt saved and verified; SNS V2 currently paused; no assumption it ran."
     }
   },
   "items": [
