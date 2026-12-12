@@ -2680,6 +2680,7 @@
       "new_tasks": 0
     },
     "central_progress_20261212_001": {
+      "coo_immediate_remediation_20261212": {"repo":"Cryptoanikiver3/science-lab-production","path":"audit/central-ep02-sns-b01-correction-start-20261212.json","commit":"9c0c6258917c73e9c1dbc472f33f480e32b9ffc3","blob":"2f432ce06f3b1d16d865cc4d18f2f10274fc5ef9","readback":true,"ep02":"PREPRODUCTION_FIX_VALIDATED_NOT_PUBLISHED","sns_v2":"FAILED_PAUSED_DIAGNOSIS_OPEN","next_check_jst":"2026-12-12T19:00:00+09:00"},
       "central_independent_review": {"repo":"Cryptoanikiver3/science-lab-production","path":"audit/central-ep02-sns-b01-audio-review-20261212.json","commit":"46f61b2478703d2814b2f891fbf933d8e1a08d2f","blob":"af3bb03ccc119f0430562aba64785b5416c0d406","readback":true},
       "id": "CENTRAL-PROGRESS-20261212-001",
       "broadcast_id": "CENTRAL-PROGRESS-20261212-001@1.1/20261212-all",
