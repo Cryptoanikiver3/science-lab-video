@@ -2969,7 +2969,7 @@
       "received_jst": "2026-12-12T09:31:53+09:00",
       "deadline_jst": "2026-12-13T23:59:00+09:00",
       "policy": "Independent channel and exact-asset gate; no shared all-eight or main-short publication prerequisite. New directive supersedes legacy joint gate only. Preserve science, rights, timing, authentic prior notice and no duplicate rule.",
-      "preproduction": "Per channel record permissions, signed-in Studio channel, duration and supported upload route prior to production; >900 s requires actual Intermediate Enabled; batch same-channel main+short with native chooser if both eligible; one eligible work item proceeds alone.",
+      "preproduction": "Per channel record permissions, signed-in Studio channel, duration and supported upload route prior to production; >900 s requires actual Intermediate Enabled; batch same-channel main+short with native chooser if both eligible; one eligible work item proceeds alone. For not-yet-verified channels enforce max 890 seconds under new rule.",
       "measurement": "For eligible and failed attempts log per asset transfer requested, transfer started, upload complete, processing complete, Checks result, schedule submitted and verified, plus observation time and provenance; null if exact provider times are not visible. Do not equate independent first observations with exact underlying event time.",
       "readiness": "Fixed asset SHA/version + QA approval, scoped rights and credits, native processing and copyright result, correct channel ID, existing schedule and 48–72h verified notice. Authorize only required account actions together; never duplicate or evade. Distinguish pending or rejected draft from processed, scheduled and actually public.",
       "timing_window_jst": [
@@ -3057,6 +3057,35 @@
         "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
         "readback": true
       }
+    },
+    "unverified_youtube_channel_runtime_cap_v1": {
+      "revision": "1.0",
+      "issued_jst": "2026-12-12T09:47:55+09:00",
+      "scope": "Future unverified channels maximum 14:50 output file (890 s), standard uploads only; do not attempt phone verification again in refused environment or exceed platform limits. Preserve contents and editorial quality; verified channels do not inherit this cap.",
+      "ep02": {
+        "locales": [
+          "en",
+          "zh-TW",
+          "es"
+        ],
+        "target_seconds_max": 890,
+        "japanese_reserved_untouched": true,
+        "shorts_untouched": true,
+        "slots_jst": {
+          "en": "2026-12-14T09:00:00+09:00",
+          "zh_tw": "2026-12-13T21:00:00+09:00",
+          "es": "2026-12-14T04:00:00+09:00"
+        },
+        "target_work_jst": "2026-12-12T20:00:00+09:00",
+        "status": "approved; exact shortened masters in offline render; confirm duration/quality before upload; prior ES XgolUPg74Is is failed not booked, preserve proof, do not reuse as successful or delete without instruction"
+      },
+      "preflight": [
+        "Read exact duration via media probe",
+        "Verify material output, preserve citations/constraints",
+        "Separate candidate hashes and Studio receipts",
+        "Observed title and ID, copyright and processing, booking readback per channel"
+      ],
+      "add_jpy": 0
     }
   },
   "items": [
@@ -6247,6 +6276,23 @@
           },
           "verified_utc": "2026-12-12T00:38:21.355Z"
         }
+      },
+      "emergency_runtime_adjustment_v1": {
+        "locales": [
+          "en",
+          "zh-TW",
+          "es"
+        ],
+        "target_seconds_max": 890,
+        "japanese_reserved_untouched": true,
+        "shorts_untouched": true,
+        "slots_jst": {
+          "en": "2026-12-14T09:00:00+09:00",
+          "zh_tw": "2026-12-13T21:00:00+09:00",
+          "es": "2026-12-14T04:00:00+09:00"
+        },
+        "target_work_jst": "2026-12-12T20:00:00+09:00",
+        "status": "approved; exact shortened masters in offline render; confirm duration/quality before upload; prior ES XgolUPg74Is is failed not booked, preserve proof, do not reuse as successful or delete without instruction"
       }
     },
     {
