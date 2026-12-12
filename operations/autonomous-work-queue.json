@@ -3,6 +3,22 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "ai_investment_four_channel_growth_2027_v1": {
+      "status": "four-language management targets and costing only; no subscriptions changed",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/ai-investment-and-four-channel-growth-strategy-20261212.md",
+        "commit": "f51e43a7dbebd4ead907d8511fb3030e42838b21",
+        "blob": "21a6b8cc4edbcbe36ed79d834b00616ec6f1d0f3"
+      },
+      "annual": {
+        "subscribers": 2300,
+        "full_view_events": 155000,
+        "eligible_watch_hours": 18250
+      },
+      "existing_review_only": true,
+      "added_cost_jpy": 0
+    },
     "revenue_maximization_2027_v1": {
       "status": "approved policy applied as observation and management targets; no sales guaranteed",
       "private_reference": {
