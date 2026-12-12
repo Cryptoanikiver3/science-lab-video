@@ -2681,9 +2681,9 @@
     },
     "central_progress_20261212_001": {
       "id": "CENTRAL-PROGRESS-20261212-001",
-      "broadcast_id": "CENTRAL-PROGRESS-20261212-001@1.0/20261212-all",
-      "revision": "1.0",
-      "issued_jst": "2026-12-12T17:32:52+09:00",
+      "broadcast_id": "CENTRAL-PROGRESS-20261212-001@1.1/20261212-all",
+      "revision": "1.1",
+      "issued_jst": "2026-12-12T17:36:32+09:00",
       "issuer": "CENTRAL COMMAND",
       "status": "ISSUED",
       "mode": "ONE_RELEASE_TO_ALL_TARGETS_VIA_SHARED_QUEUE",
@@ -2704,16 +2704,23 @@
       ],
       "reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/central-progress-20261212-001-v1.1.json",
+        "commit": "2b69aa89cc8def5657e87843e1df14d805b515bd",
+        "blob": "3b41343bb0d58880fe25c689e5015a1e69642e70",
+        "readback": true
+      },
+      "request": "Report individual blockers with evidence and corrective instructions to COO. This revision consolidates the existing request. Preserve prior responses and first recovery scope. Use existing private reporting routes only.",
+      "acknowledgments": {},
+      "reply_refs": {},
+      "new_tasks": 0,
+      "cost_jpy": 0,
+      "prior_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
         "path": "operations/central-progress-20261212-001.json",
         "commit": "820456ccc34e563c3a42e9191070feabf895b7c8",
         "blob": "48a71efffd25cdaae19393605f81b78cbc78e19d",
         "readback": true
-      },
-      "request": "Each recipient reports own verified progress and blockers to Central via the private source protocol at next eligible existing execution. Preserve recovery constraints. No duplicate execution or schedule changes.",
-      "acknowledgments": {},
-      "reply_refs": {},
-      "new_tasks": 0,
-      "cost_jpy": 0
+      }
     },
     "central_command_distribution_v1": {
       "id": "CENTRAL-DISTRIBUTION-20261211-001",
