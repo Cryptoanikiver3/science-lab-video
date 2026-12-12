@@ -604,7 +604,7 @@
       "owner_instruction": "EP02 onward, schedule releases separately by primary market's local time.",
       "supersedes": "Only the simultaneity requirement in earlier V3.0, preventive release, viewer comprehension and regional plans; keep all other requirements.",
       "mechanics": "Use local 19:00–21:00 as a first test, with IANA zone and seasonal offset. Select one market per language release; main and Short release together on its channel. A single upload is public worldwide from its slot; do not create duplicate country uploads. Reach other markets by distinct localized SNS posts as appropriate.",
-      "gate": "Before first launch confirm all eight final media and quality gates are ready, privately uploaded, processed, and correct channel/video IDs verified. Each slot independently must be 48–72 hours after the later actual and verified X/Instagram teaser. No reservation before applicable readiness. If actual times or quality slips, recalculate; if none fit, record cause and don't bypass window. Verify videos publicly before notices; only link publicly verified languages; no duplicate notifications; registry rule stays eight verified public videos.",
+      "gate": "For each exact main or Short individually, apply the owner’s latest independent-release rule and the verified 48–72h gate. No wait for other assets/channels. Per-language slots unchanged. Site and post-publication rules continue as separately defined.",
       "ep02": {
         "basis": "Conditional on X Dec 11 10:00 JST and Instagram Dec 11 10:05 JST publishing as planned; actual send times not verified.",
         "status": "planning_only_not_youtube_booked",
@@ -669,7 +669,7 @@
     "ontime_release_v1": {
       "version": "1.0",
       "owner_status": "owner instructed and recorded; production deadlines conditional on proposed release slots, not reservations",
-      "scope": "EP02 onward, prioritize market local 19:00–21:00 as a hypothesis, evaluate same-age analytics, preserve earliest shared readiness before first launch",
+      "scope": "EP02 onward: independent per asset/channels. Preserve approved regional slots and verify eligible assets separately.",
       "lead_times_hours": {
         "production_complete": 48,
         "quality_rights_audio": 24,
@@ -716,10 +716,10 @@
               "final_review": "2026-12-13 19:00"
             },
             "studio": {
+              "processed_main": "kIK5uE33V3Y",
+              "processed_short": "GhHF6V54FiI",
               "scheduled_main": null,
-              "scheduled_short": null,
-              "processed_main": null,
-              "processed_short": null
+              "scheduled_short": "2026-12-13T20:00:00+09:00"
             },
             "actual_public_at": null,
             "first_verified_playable_at": null,
@@ -766,10 +766,10 @@
               "final_review": "2026-12-14 03:00"
             },
             "studio": {
-              "scheduled_main": null,
-              "scheduled_short": null,
               "processed_main": null,
-              "processed_short": null
+              "processed_short": "g3kC0w_qkQI",
+              "scheduled_main": null,
+              "scheduled_short": "2026-12-14T04:00:00+09:00"
             },
             "actual_public_at": null,
             "first_verified_playable_at": null,
@@ -2962,6 +2962,94 @@
       ],
       "evidence_status": "First four-channel readiness matrix verified; unattended capability read not yet verified",
       "cost_jpy": 0
+    },
+    "youtube_four_channel_independent_release_v1": {
+      "id": "CENTRAL-YOUTUBE-4CHANNEL-INDEPENDENT-RELEASE-20261212-001",
+      "revision": "1.0",
+      "received_jst": "2026-12-12T09:31:53+09:00",
+      "deadline_jst": "2026-12-13T23:59:00+09:00",
+      "policy": "Independent channel and exact-asset gate; no shared all-eight or main-short publication prerequisite. New directive supersedes legacy joint gate only. Preserve science, rights, timing, authentic prior notice and no duplicate rule.",
+      "preproduction": "Per channel record permissions, signed-in Studio channel, duration and supported upload route prior to production; >900 s requires actual Intermediate Enabled; batch same-channel main+short with native chooser if both eligible; one eligible work item proceeds alone.",
+      "measurement": "For eligible and failed attempts log per asset transfer requested, transfer started, upload complete, processing complete, Checks result, schedule submitted and verified, plus observation time and provenance; null if exact provider times are not visible. Do not equate independent first observations with exact underlying event time.",
+      "readiness": "Fixed asset SHA/version + QA approval, scoped rights and credits, native processing and copyright result, correct channel ID, existing schedule and 48–72h verified notice. Authorize only required account actions together; never duplicate or evade. Distinguish pending or rejected draft from processed, scheduled and actually public.",
+      "timing_window_jst": [
+        "2026-12-13T10:06:02+09:00",
+        "2026-12-14T10:06:02+09:00"
+      ],
+      "rows": [
+        {
+          "locale": "ja",
+          "slot": "2026-12-13T20:00:00+09:00",
+          "main": {
+            "id": "kIK5uE33V3Y",
+            "state": "private",
+            "checks": "clear",
+            "pending": "approved thumbnail before booking"
+          },
+          "short": {
+            "id": "GhHF6V54FiI",
+            "state": "scheduled",
+            "checks": "clear",
+            "studio_readback": "2026/12/13 20:00 GMT+0900"
+          }
+        },
+        {
+          "locale": "zh-TW",
+          "slot": "2026-12-13T21:00:00+09:00",
+          "main": {
+            "state": "blocked until Intermediate enabled"
+          },
+          "short": {
+            "state": "eligible upload, not yet verified"
+          }
+        },
+        {
+          "locale": "es",
+          "slot": "2026-12-14T04:00:00+09:00",
+          "main": {
+            "id": "XgolUPg74Is",
+            "state": "failed processing; over 15m phone verification required"
+          },
+          "short": {
+            "id": "g3kC0w_qkQI",
+            "state": "scheduled",
+            "checks": "clear",
+            "studio_readback": "2026/12/14 04:00 GMT+0900"
+          }
+        },
+        {
+          "locale": "en",
+          "slot": "2026-12-14T09:00:00+09:00",
+          "main": {
+            "state": "blocked until Intermediate enabled"
+          },
+          "short": {
+            "state": "eligible upload, not yet verified"
+          }
+        }
+      ],
+      "metrics": {
+        "verified_processed": 3,
+        "verified_scheduled": 2,
+        "published": 0,
+        "exact_stage_timestamps_from_provider": null,
+        "observation_recorded_utc": "2026-12-12T00:36:25.479Z",
+        "batch_actual": "JA native chooser supports multiple and accepted exact 2 files; both files reached Studio 100%, observed after receipt. Staging is per channel, not between channels."
+      },
+      "pending": [
+        "Japan main packaging and booking",
+        "EN/TW Shorts transfers",
+        "EN/TW/ES account-owner phone-verification for long-form; Google anti-abuse path not retried",
+        "future true end-to-end time traces"
+      ],
+      "cost_jpy": 0,
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/youtube-independent-lane-rollout-v1-20261212.json",
+        "commit": "fddeda67266e0734d816726bd5eb08db7a5b312a",
+        "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
+        "readback": true
+      }
     }
   },
   "items": [
@@ -5184,7 +5272,7 @@
       "priority": 1.5,
       "status": "ready",
       "episode": "MMT-01-EP02",
-      "action": "CURRENT CHECKPOINT overrides obsolete preproduction steps: eight candidates already produced; use latest JA v6 and TW caption v2, preserve other six, verified teaser timing and regional slots. First resolve independent actual full listening and exact final rights/credits disposition using authorized routes; ASR/decode alone is not independent listening. Then reconcile existing Studio IDs, register only missing eligible exact candidates privately, verify processing, Checks, credit and eight reservation readbacks; no duplicate or rerender absent documented defect. If blocked continue independent eligible work. All existing quality, scientific, rights, release, localization, security, quota, zero-cost and post-release rules and acceptance still apply. No routine CEO approval. Prior action retained in Git history.",
+      "action": "Apply rules.youtube_four_channel_independent_release_v1 and CEO audio acceptance. Freeze latest JA V6/TW caption V2, reuse previous scoped material evidence; reconcile and continue each exact Studio ID independently. Only missing eligible assets are uploaded. Do not bypass provider or wait for other channels or assets.",
       "acceptance": "Actual evidence for both SNS posts and times, verified exact assets and approved style, 4 main + 4 Shorts with actual playback and source credits, confirmed free capacity, 48–72h interval and public IDs/links; distinguish planned, produced, private, scheduled and public. All AV V1 scene-level and actual playback QA with evidence; no automatic pass.",
       "target": {
         "episode": "MMT-01-EP02",
@@ -6126,6 +6214,18 @@
           }
         },
         "phase": "Japanese uploads awaiting file approval; 1/8 private processed, 0/8 booked"
+      },
+      "independent_release_rollout": {
+        "ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/youtube-independent-lane-rollout-v1-20261212.json",
+          "commit": "fddeda67266e0734d816726bd5eb08db7a5b312a",
+          "blob": "254b777eca086ae300cfdc14a89c5640f6e65091",
+          "readback": true
+        },
+        "scheduled_confirmed": 2,
+        "processed_confirmed": 3,
+        "original_slots_changed": false
       }
     },
     {
