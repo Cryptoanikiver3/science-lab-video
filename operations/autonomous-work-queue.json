@@ -3,6 +3,36 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "supreme_command_v5_0": {
+      "id": "SL-SUPREME-COMMAND-V5.0",
+      "revision": "5.0",
+      "recipient_ids": [
+        "strategic_hq",
+        "research_hq",
+        "technology_hq",
+        "operations_hq",
+        "global_strategy",
+        "mmt",
+        "ai_command",
+        "intelligence",
+        "idea_discovery",
+        "sns_v3",
+        "information_center",
+        "coo",
+        "sns_v2_executor"
+      ],
+      "mode": "ONE_RELEASE_TO_ALL_TARGETS_VIA_SHARED_QUEUE",
+      "reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/SL-SUPREME-COMMAND-V5.0.md",
+        "commit": "235757ab0de561cacaed5759b11080c371b6da5f",
+        "blob": "d40d0ebec500475fb866cbf3fe4e4a6443b6541b"
+      },
+      "handover_ref": "operations/central-command-v5-handover-20261213.json",
+      "policy": "V5 governs organization. Retain V4 and 01-08 safeguards. Read current private authority before dispatch. One issuer only. Existing authorized work continues. No duplicate schedules, releases or posts.",
+      "dedupe": "id+revision+recipient_id",
+      "acknowledgments": {}
+    },
     "quarterly_original_papers_2027_v1": {
       "status": "approved target; independent releases and projects retain their gates",
       "papers_per_quarter": 1,
