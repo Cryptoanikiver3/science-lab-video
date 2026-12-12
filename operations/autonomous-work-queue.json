@@ -2681,6 +2681,7 @@
       "new_tasks": 0
     },
     "central_progress_20261212_001": {
+      "status_followup_20261212_1847_jst": {"issuer":"CENTRAL COMMAND","scope":"All existing recipient_ids under this broadcast, same ID and revision. No duplicate work.","request":"各部門は既存の個別返信先に現状・前回との差分・証拠・障害・是正着手・責任者・次回確認JST・COO宛指示を報告。既報は参照し差分のみ。未調査は未確認。次の既存実行枠で対応しV2初回の単一作業制限を厳守。追加費用・新規タスク・公開変更なし。"},
       "coo_immediate_remediation_20261212": {"repo":"Cryptoanikiver3/science-lab-production","path":"audit/central-ep02-sns-b01-correction-start-20261212.json","commit":"9c0c6258917c73e9c1dbc472f33f480e32b9ffc3","blob":"2f432ce06f3b1d16d865cc4d18f2f10274fc5ef9","readback":true,"ep02":"PREPRODUCTION_FIX_VALIDATED_NOT_PUBLISHED","sns_v2":"FAILED_PAUSED_DIAGNOSIS_OPEN","next_check_jst":"2026-12-12T19:00:00+09:00"},
       "central_independent_review": {"repo":"Cryptoanikiver3/science-lab-production","path":"audit/central-ep02-sns-b01-audio-review-20261212.json","commit":"46f61b2478703d2814b2f891fbf933d8e1a08d2f","blob":"af3bb03ccc119f0430562aba64785b5416c0d406","readback":true},
       "id": "CENTRAL-PROGRESS-20261212-001",
