@@ -3,6 +3,26 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "revenue_maximization_2027_v1": {
+      "status": "approved policy applied as observation and management targets; no sales guaranteed",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/2027-revenue-maximization-implementation-20261212.json",
+        "commit": "82d79a5f586f5bc8f95d48e1876772e3e5272af5",
+        "blob": "2dd5f682ee0ae07932f20f13b4365ef74fc446d9"
+      },
+      "weekly_existing_only": true
+    },
+    "ep03_brand_private_pilot_20261212": {
+      "status": "initial prototypes technically verified; no release change",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/mmt-ep03-brand-innovation-pilot-20261212.json",
+        "commit": "758d06ce34921f2eb5c6d4f9d2089f23df41d87f",
+        "blob": "7e9f5dc7e9ab7598373ba7b4b8e33f4acf50f261"
+      },
+      "footage_published": false
+    },
     "central_december_20261212_004": {
       "id": "CENTRAL-DECEMBER-20261212-004",
       "status": "active existing work; target not actual",
