@@ -2954,7 +2954,8 @@
         "report_task": "active; read-only; scheduled result not yet verified",
         "baseline_unchanged": true,
         "cost_jpy": 0
-      }
+      },
+      "dynamic_completed_item_removal": "Only with archive verified and evidence of exact task. Preserve original baseline; use rules.central_calendar_dynamic_management_v1."
     },
     "youtube_channel_release_capability_preflight_v1": {
       "applies_to": "All episodes, all channels, existing PDCA only",
@@ -3358,6 +3359,57 @@
           "readback": true
         }
       }
+    },
+    "central_calendar_dynamic_management_v1": {
+      "id": "CENTRAL-CALENDAR-DYNAMIC-20261212-001",
+      "revision": "1.0",
+      "approved_calendar_name": "SCIENCE LAB",
+      "calendar_scope": "exact dedicated provider ID verified at runtime; ignore personal, sharing and permissions",
+      "decision": "Only remove the exact calendar instance for evidence-complete execution with independent verification and archive SHA readback. Reservation closes a reservation milestone only; proof of actual public playback is required for public release tasks. Synchronization or ordinary rollout progress is not completion.",
+      "sequence": [
+        "read provider and latest GitHub work state",
+        "match management ID, concrete event ID, original occurrence timestamp, and dedicated owner calendar",
+        "classify status; preserve pending and active; late preserve original baseline, append cause/earliest correction; blocked add only independently justified non-duplicate remediation events",
+        "archive immutable snapshot+actual timing/evidence+independent assessment",
+        "read back up-to-date archive SHA and re-read unchanged exact target",
+        "delete only completed exact instance; never a recurring parent or all/following occurrences, reject uncertainty",
+        "independently re-read with provider; verify only intended changed, append deletion observed time and archive final verified receipt",
+        "record externally-derived timestamp and unknowns as null; do not infer actual publish"
+      ],
+      "execution": {
+        "schedule_id": "6b1bdc3678c481918e2973c27adeac62",
+        "schedule_state": "paused at last provider read; not restarted in this turn",
+        "manual_verified_route": "existing SCIENCE LAB owner web session; no permissions changed",
+        "read_path": "separate Google Calendar connector (reader); unattended writes not verified",
+        "permission_escalation": false
+      },
+      "initial_ep02": {
+        "removed": [
+          "FIX-Q08-1212"
+        ],
+        "protected": [
+          "FIX-Q08-1213",
+          "EP02-JA-main",
+          "EP02-JA-short",
+          "EP02-ZH-main",
+          "EP02-ZH-short",
+          "EP02-ES-main",
+          "EP02-ES-short",
+          "EP02-EN-main",
+          "EP02-EN-short"
+        ],
+        "unchanged_other_events": true,
+        "evidence": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/calendar-dynamic-fix-q08-1212-archive-20261212.json",
+          "commit": "16146b6664ba70a41af6cd38c9a1ee494e7a3bf8",
+          "blob": "a0826e9439ecae7b980b0816ed5cf87e63574dec",
+          "readback": true
+        }
+      },
+      "approval_scope": "All user-directed conditions followed; dedupe on work ID, exact calendar occurrence ID and original start. Never cross media or calendar.",
+      "cost_jpy": 0,
+      "no_new_task": true
     }
   },
   "items": [
