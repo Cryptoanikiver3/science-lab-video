@@ -3,6 +3,26 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "central_next_20261212_003": {
+      "directive_id": "CENTRAL-NEXT-20261212-003",
+      "ceo_review": {
+        "reported_jst": "2026-12-12T20:12:23+09:00",
+        "scope": "MMT EP02 JA/EN/ZH-TW/ES main and Shorts",
+        "audio_and_image_confirmed": 8,
+        "do_not_repeat": true
+      },
+      "gpt_independent_final_quality": "pending separately; see private evidence",
+      "protected_release_count": 8,
+      "reservations_changed": 0,
+      "ep03_target_jst": "2026-12-20",
+      "next_release_audit_jst": "2026-12-13T08:00:00+09:00",
+      "private_evidence": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/central-next-20261212-003-coo-execution.json",
+        "commit": "9f8862b3d61e1cfa1e41d0e7dbe706691b7cffd9",
+        "blob": "a3542d380fd705f548524e41e5d7cf7f091ab628"
+      }
+    },
     "central_recovery_20261212_002": {
       "directive_id": "CENTRAL-RECOVERY-20261212-002",
       "evidence_commit": "646e02580d76f0fb22fdd70df72b8a65927b396a",
