@@ -3794,7 +3794,20 @@
       "next_checkpoint_jst": "2026-12-12T15:00:00+09:00",
       "first_priority": "REC-01 existing successor V2 and independent report schedule recovery; no legacy notification restart; REC-02 protect EP02 and reconcile longform rule; REC-03 through REC-08 per private order",
       "execution": "Read exact current evidence and reference; one concrete eligible action per lane; actual run ID, artifact, independent verification, save and readback. Historical records are not current eligibility; latest rules.central_longform_four_channels_v1 governs, no forced split. No unverified status, no duplicate, no cost.",
-      "additional_cost_jpy": 0
+      "additional_cost_jpy": 0,
+      "initial_execution": {
+        "state": "two existing schedules enabled and reread; actual scheduled recovery pending",
+        "reference": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-bottleneck-recovery-v1-initial-execution-20261212.json",
+          "commit": "67185f38c1edacb6ce78e10d70014981e45157c9",
+          "blob": "c045ac013f3dbc12cc8df03aacf85b1f9df8cce7",
+          "readback": true
+        },
+        "next_jst": "2026-12-12T15:00:00+09:00",
+        "new_tasks": 0,
+        "incremental_cost_jpy": 0
+      }
     }
   },
   "items": [
