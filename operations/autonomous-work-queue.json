@@ -3442,7 +3442,8 @@
       "special_compilation": "rules.central_special_compilation_v1",
       "latest_channel_status_ref": "rules.central_longform_four_channels_v1",
       "latest_preflight_ref": "rules.central_longform_four_channels_v1",
-      "current_eligibility_authority": "rules.central_longform_four_channels_v1; channels array is dated historical 10:08 observation, not current eligibility"
+      "current_eligibility_authority": "rules.central_longform_four_channels_v1; channels array is dated historical 10:08 observation, not current eligibility",
+      "latest_specialist_directive_ref": "rules.video_production_qa_directive_v4_0"
     },
     "central_calendar_dynamic_management_v1": {
       "id": "CENTRAL-CALENDAR-DYNAMIC-20261212-001",
@@ -3760,7 +3761,8 @@
       },
       "next": "EP03: measure the full narration per locale and collect remaining evidence; use original weekly schedule only, and separately prove runtime after lawful recovery; LIVE not inferred.",
       "new_tasks": 0,
-      "incremental_cost_jpy": 0
+      "incremental_cost_jpy": 0,
+      "latest_production_qa_ref": "rules.video_production_qa_directive_v4_0"
     },
     "central_bottleneck_recovery_v1": {
       "id": "CENTRAL-RECOVERY-20261212-001",
@@ -3829,11 +3831,15 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01 verified; remaining numbered originals require individual verification",
+        "index_status": "01, 02 verified; remaining numbered originals require individual verification",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
             "ref": "rules.research_papers_directive_v4_0"
+          },
+          "02": {
+            "id": "SL-COO-02-V4.0",
+            "ref": "rules.video_production_qa_directive_v4_0"
           }
         }
       },
@@ -3931,6 +3937,118 @@
       "paper": "JA/EN; citations, code, data version, limitations and reproduction procedure; exact scientific verification and independent audit before finalization.",
       "additional_cost_jpy": 0,
       "no_new_tasks": true
+    },
+    "video_production_qa_directive_v4_0": {
+      "id": "SL-COO-02-V4.0",
+      "revision": "4.0",
+      "received_jst": "2026-12-12T14:38:06+09:00",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-video-production-qa-directive-v4.0-20261212.md",
+        "commit": "bd31f30445e569f3806f0cd45ef504599ec99688",
+        "blob": "52c65fd8b7f5dc908e9f0a29fd88225b373ec318",
+        "readback": true
+      },
+      "checklist_and_actual_ch03_status": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/mmt-ep03-video-qa-v4-handoff-20261212.json",
+        "commit": "f0dc66a41c85db3fa58c18e315752a5b11f18e7c",
+        "blob": "d2b52a330478e3aa56152fab93f03b53a3dfeae6",
+        "readback": true
+      },
+      "locales": [
+        "ja",
+        "en",
+        "zh-TW",
+        "es"
+      ],
+      "longform": "EP03 onward: no 14m50s cap on channels with fresh confirmed Studio eligibility; if eligibility lost, alternative for impacted locale only.",
+      "targets_minutes": {
+        "normal": [
+          15,
+          25
+        ],
+        "special": [
+          30,
+          45
+        ],
+        "monthly_compilation": [
+          30,
+          60
+        ],
+        "research_conclusion_compilation": [
+          45,
+          90
+        ],
+        "intelligence": 60
+      },
+      "cadence": "2 normal + 1 special per week; monthly compilation once, completion compilation after concluded research, quarterly INTELLIGENCE; reuse special slots as appropriate, count complete original work only once; Shorts support main episodes.",
+      "preproduction": [
+        "research claims/sources",
+        "fresh channel eligibility",
+        "measured localized narration time",
+        "material rights",
+        "environment/processing capacity",
+        "authorized upload path",
+        "planned release date and time",
+        "zero incremental cost"
+      ],
+      "quality": {
+        "ja_voice": "玄野武宏",
+        "ja_rate": 0.95,
+        "script_layers": [
+          "formal",
+          "display",
+          "TTS"
+        ],
+        "numerals": "keep digits by default",
+        "manual_or_independent_listening_required": true,
+        "asr_only_not_accepted": true,
+        "checks": [
+          "smartphone subtitles/caveat readability",
+          "A/V sync",
+          "localized pronunciation/prosody/terminology",
+          "understandable charts and examples",
+          "research facts, numerical values, and uncertainty"
+        ]
+      },
+      "production": "Chapter based, retain approved assets by exact version, repairs only affected scope; four independent locales; compilations contextualized rather than simple excerpts/playlists.",
+      "ep02": "8 scheduled assets protected; do not change without evidence of a serious defect.",
+      "metrics": [
+        "actual production duration",
+        "actual inspection duration",
+        "repair count",
+        "output version; missing stays unknown"
+      ],
+      "implementation": {
+        "scope": "MMT EP03 CH03 only",
+        "canonical_ref": "2964ff1cdc923c9a21df36d0bf2ebfa94bca9fb0",
+        "canonical_wrapper": "operations/mmt-ep03-ch03-enforced-rights-entry-v1.py",
+        "module": "operations/production-preflight-v2/production_gate.py",
+        "audit": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/sl-coo-02-v4-production-entry-verification-20261212.md",
+          "commit": "d075a24a8981262cf8c646369e3f882a36fe7ee3",
+          "blob": "dddfecf4ead5fba61d0f04ce95b1a5d354704e85",
+          "readback": true
+        },
+        "real_input": "Studio eligibility passed 4/4; other seven required full-episode evidence checks blocked in tested manifest, no output",
+        "isolated_runner_cases_passed": 10,
+        "saved_hash_count_unchanged": 80,
+        "separate_assessment_rerun": true,
+        "worker_deployed": false,
+        "scheduled_run_verified": false,
+        "final_render": false,
+        "next": "Before next normal CH03 production dispatch, use exact canonical wrapper and pinned code in an authorized writable offline production environment; collect whole-episode evidence, then re-run, preserve existing exports. Other production entries remain unverified."
+      },
+      "existing_hourly_configuration": {
+        "readback": true,
+        "enabled": true,
+        "same": true,
+        "next": "2026-12-12T15:00:00+09:00"
+      },
+      "new_tasks": 0,
+      "incremental_cost_jpy": 0
     }
   },
   "items": [
