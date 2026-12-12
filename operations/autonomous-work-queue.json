@@ -3032,7 +3032,8 @@
         "baseline_unchanged": true,
         "cost_jpy": 0
       },
-      "dynamic_completed_item_removal": "Only with archive verified and evidence of exact task. Preserve original baseline; use rules.central_calendar_dynamic_management_v1."
+      "dynamic_completed_item_removal": "Only with archive verified and evidence of exact task. Preserve original baseline; use rules.central_calendar_dynamic_management_v1.",
+      "latest_specialist_directive_ref": "rules.calendar_progress_reporting_directive_v4_0"
     },
     "youtube_channel_release_capability_preflight_v1": {
       "applies_to": "All episodes, all channels, existing PDCA only",
@@ -3499,7 +3500,8 @@
       },
       "approval_scope": "All user-directed conditions followed; dedupe on work ID, exact calendar occurrence ID and original start. Never cross media or calendar.",
       "cost_jpy": 0,
-      "no_new_task": true
+      "no_new_task": true,
+      "latest_specialist_directive_ref": "rules.calendar_progress_reporting_directive_v4_0"
     },
     "central_special_compilation_v1": {
       "id": "CENTRAL-SPECIAL-COMPILATION-20261212-001",
@@ -3836,7 +3838,7 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01, 02, 03, 05, 06 verified; remaining numbered originals require individual verification",
+        "index_status": "01, 02, 03, 05, 06, 07 verified; remaining numbered originals require individual verification",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
@@ -3857,6 +3859,10 @@
           "06": {
             "id": "SL-COO-06-V4.0",
             "ref": "rules.global_market_directive_v4_0"
+          },
+          "07": {
+            "id": "SL-COO-07-V4.0",
+            "ref": "rules.calendar_progress_reporting_directive_v4_0"
           }
         }
       },
@@ -4279,6 +4285,72 @@
       "monetization": "Official requirements/read actual account progress; no contracts, cost, material investment, new channel or binding sponsor communication without CEO approval.",
       "new_tasks": 0,
       "cost_jpy": 0
+    },
+    "calendar_progress_reporting_directive_v4_0": {
+      "id": "SL-COO-07-V4.0",
+      "revision": "4.0",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-calendar-progress-reporting-v4.0-20261212.md",
+        "commit": "0e6290f03c57e5ccee06671e4135135e53c181e3",
+        "blob": "e9138c6552768a48f9a23190f81baf6a58f5f478",
+        "readback": true
+      },
+      "systems": {
+        "calendar": "SCIENCE LAB dedicated only: future and unfinished; never read or mutate personal for this work.",
+        "ledger": "Directives, progress, artifacts, incidents, actuals, audit evidence"
+      },
+      "phase": [
+        "planned",
+        "started",
+        "in_progress",
+        "delayed",
+        "blocked",
+        "verifying",
+        "complete"
+      ],
+      "reserved_vs_public": "separate evidence; actual public/playback required before completion of publication work",
+      "safe_delete": "Only exact eligible instance after completion evidence, independent verification, GitHub archive readback, and authorized edit route. Save observed deletion time and independent calendar readback; protect future, parent series and not-yet-public releases. Without editing access, read and report only.",
+      "delay": "Original plan, cause, owner, corrective action, earliest feasible fix, revised release. When unknown record reason and next test; no rebaselining to hide delay.",
+      "cadence_jst": {
+        "important": "existing run when new material change found",
+        "daily": "first existing eligible run in 16:00–16:59 JST, track date",
+        "weekly": "first existing eligible Monday >=20:00 JST, track ISO week",
+        "monthly": "freeze month-end JST results and report in first eligible existing run after close, month key",
+        "quarterly": "freeze quarter-end JST results and evaluate in first eligible existing run after close, quarter key"
+      },
+      "roles": {
+        "sns_v2": "execution outcomes and material notices",
+        "independent_reconciliation": "read-only and planning variances only",
+        "intake": "existing dedicated idea route only"
+      },
+      "notice": "Dedupe by stable management ID and material state/phase with cadence key; unchanged blocker not repeated; record actual delivery only when verified, acceptance is not delivery.",
+      "proof_phases": [
+        "issued",
+        "received",
+        "executed",
+        "independently_verified",
+        "saved",
+        "read_back",
+        "notification_arrived"
+      ],
+      "first_manual_check": {
+        "ref": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/calendar-progress-reporting-v4-first-reconciliation-20261212.json",
+          "commit": "f7027004b856d743be18fd7d089096c94d76906b",
+          "blob": "f7e3da0c7c417ba70d479c3e4bf5c5ffeb36bddf",
+          "readback": true
+        },
+        "calendar_occurrences": 54,
+        "duplicate_occurrences": 0,
+        "ep02_calendar_vs_reserved": 8,
+        "actual_public_verified": 0,
+        "events_deleted": 0,
+        "all_scoped_unverified_due_events_retained": true
+      },
+      "new_automations": 0,
+      "additional_cost_jpy": 0
     }
   },
   "items": [
