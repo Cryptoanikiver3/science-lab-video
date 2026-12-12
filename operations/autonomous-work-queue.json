@@ -3,6 +3,37 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "quarterly_original_papers_2027_v1": {
+      "status": "approved target; independent releases and projects retain their gates",
+      "papers_per_quarter": 1,
+      "annual": 4,
+      "old_annual": 3,
+      "quarterly_deadlines": [
+        "2027-03-31",
+        "2027-06-30",
+        "2027-09-30",
+        "2027-12-31"
+      ],
+      "q4_formal_adoption": false,
+      "calendar_existing_items_updated": 5,
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/2027-quarterly-original-papers-implementation-20261212.json",
+        "commit": "42c0644e102f6e9021c3cb5e07d026bb74827651",
+        "blob": "fa1a3bf8a16ba5175994819f0e3938e00c7043c0"
+      }
+    },
+    "ai_command_ep01_governance_preflight_20261212": {
+      "status": "public-source governance intake and outline done, no formal research start",
+      "scope": "non-operational and illustrative only",
+      "private_reference": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "research/ai-command/ep01-governance-preflight-and-editorial-outline-20261212.json",
+        "commit": "661e3ca26f4a5337828d296c65833f1de1759897",
+        "blob": "902922eee11db6e4786383ec0698d4d67a4f048a"
+      },
+      "existing_ep00_unchanged": true
+    },
     "ai_investment_four_channel_growth_2027_v1": {
       "status": "four-language management targets and costing only; no subscriptions changed",
       "private_reference": {
@@ -501,6 +532,7 @@
       "reuse_hourly": true
     },
     "management_strategy_v1": {
+      "quarterly_original_papers_ref": "rules.quarterly_original_papers_2027_v1",
       "status": "in_force",
       "effective_jst": "2026-12-11",
       "private_reference": {
@@ -1868,6 +1900,7 @@
       }
     },
     "research_hq_v1": {
+      "quarterly_original_papers_ref": "rules.quarterly_original_papers_2027_v1",
       "id": "RESEARCH-HQ-20261211-001",
       "state": "interactive intake verified; downstream execution not implied",
       "reference": {
@@ -2981,6 +3014,7 @@
       "latest_specialist_directive_ref": "rules.material_rights_directive_v4_0"
     },
     "central_weekly_rolling_plan_v1": {
+      "quarterly_original_papers_ref": "rules.quarterly_original_papers_2027_v1",
       "id": "CENTRAL-WEEKLY-PLAN-20261212-001",
       "revision": "1.0",
       "issuer": "CENTRAL COMMAND",
@@ -3089,6 +3123,7 @@
       "market_review_ref": "rules.global_market_directive_v4_0"
     },
     "central_calendar_integration_v1_1": {
+      "quarterly_original_papers_ref": "rules.quarterly_original_papers_2027_v1",
       "id": "CENTRAL-CALENDAR-20261212-001",
       "revision": "1.1",
       "deadline_jst": "2026-12-13T23:59:00+09:00",
@@ -4120,6 +4155,7 @@
       }
     },
     "research_papers_directive_v4_0": {
+      "quarterly_original_papers_ref": "rules.quarterly_original_papers_2027_v1",
       "id": "SL-COO-01-V4.0",
       "version": "4.0",
       "state": "active; COO intake",
