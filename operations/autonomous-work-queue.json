@@ -4297,7 +4297,8 @@
       "weekly": "Existing first Monday slot >=20:00 JST; plan-vs-actual, production capacity, markets, timing, demand, blockers and efficiency, roll 4 weeks, quarter and monetization. Maintain release targets and evidence/quality; reprioritize on constrained capacity.",
       "monetization": "Official requirements/read actual account progress; no contracts, cost, material investment, new channel or binding sponsor communication without CEO approval.",
       "new_tasks": 0,
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "subtitle_pilot_ref": "rules.global_market_six_language_pilot_v1.amendment_v1_1"
     },
     "calendar_progress_reporting_directive_v4_0": {
       "id": "SL-COO-07-V4.0",
@@ -4452,7 +4453,28 @@
       },
       "execution": "Existing approved free routes and existing execution/review only. Read formal record, verify account/video feature, rights, independent language/science QA, exact public destination and capacity before posting. Record actual IDs/times and attributable metrics, missing null; do not duplicate. Report results before permanent rollout.",
       "new_tasks": 0,
-      "additional_cost_jpy": 0
+      "additional_cost_jpy": 0,
+      "amendment_v1_1": {
+        "revision": "1.1",
+        "state": "CEO approved subtitle-first and local-time redistributions; issued; receipt and execution pending",
+        "formal": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "operations/global-market-six-language-subtitles-amendment-v1.1-20261212.json",
+          "commit": "2c182884f100154eb685c42b1c5c4041d6456a33",
+          "blob": "bc4fe8553859482f2635e4e9ade18ac59dc9a915",
+          "readback": true
+        },
+        "current_scope": "Hindi and Modern Standard Arabic subtitles + translated metadata on eligible English videos; localized X/IG second-wave posts. No alternate audio in this phase. EP02 booked exact assets unchanged. New platforms research only.",
+        "time_hypotheses_jst": {
+          "india": "00:00",
+          "uae_saudi": "01:00",
+          "egypt_optional_winter": "02:00"
+        },
+        "acknowledgments": {},
+        "no_new_task": true,
+        "cost_jpy": 0
+      },
+      "current_scope_authority": "amendment_v1_1 supersedes V1.0 alternate audio authorization in this phase; preserve all remaining guards and existing pilot"
     }
   },
   "items": [
