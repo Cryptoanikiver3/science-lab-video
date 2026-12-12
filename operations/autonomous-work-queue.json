@@ -3,6 +3,20 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "five_hq_v6_0": {
+      "id": "SL-FIVE-HQ-V6.0",
+      "path": "operations/SL-FIVE-HQ-V6.0-20261213.json",
+      "commit": "aa299796ec9f2791e76767a6cd8bfc6a3b65be5f",
+      "blob": "83fa84ef0e16794da7c23f179217e64d662658e8",
+      "recipient_ids": [
+        "HQ01",
+        "HQ02",
+        "HQ03",
+        "HQ04",
+        "HQ05"
+      ],
+      "scope": "Five HQ replace legacy department routing. Keep V5 authority, existing safeguards, COO execution and schedules. Hourly by HQ at :00 Asia/Tokyo. No new tasks. Acknowledgments private only."
+    },
     "supreme_command_v5_0": {
       "id": "SL-SUPREME-COMMAND-V5.0",
       "revision": "5.0",
