@@ -2642,6 +2642,21 @@
             "additional_cost_jpy": 0
           }
         }
+      },
+      "sns_supplement_reconciliation_20261212": {
+        "state": "READBACK_VERIFIED; readiness gaps remain",
+        "id": "CENTRAL-BOTTLENECK-20261211-001",
+        "scope": "SNS-B01 to SNS-B09 and existing departmental evidence; see existing authorized private audit index",
+        "private_audit": {
+          "repo": "Cryptoanikiver3/science-lab-production",
+          "path": "audit/central-bottleneck-sns-v11-reconciliation-20261212-1716jst.json",
+          "commit": "45514b7c364ae40981d655662db0eb2be294fffe",
+          "blob": "26d7b284ec83357dccb57f6e41d74bb25c9db799"
+        },
+        "checkpoint_jst": "2026-12-12T18:00:00+09:00",
+        "reservation_changes": 0,
+        "new_tasks": 0,
+        "cost_jpy": 0
       }
     },
     "research_hq_bottleneck_v1_1": {
