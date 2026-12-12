@@ -3817,6 +3817,14 @@
         "next_jst": "2026-12-12T15:00:00+09:00",
         "new_tasks": 0,
         "incremental_cost_jpy": 0
+      },
+      "latest_specialist_directive_ref": "rules.incident_recovery_directive_v4_0",
+      "current_08_reconciliation": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/incident-recovery-v4-pre-run-check-20261212.json",
+        "commit": "87c6c0e087c1274710195b6a0dddc69edf057c90",
+        "blob": "b7860c580aca93cbbc156c2ce8fa5f994ac999c3",
+        "readback": true
       }
     },
     "operating_directive_v4_0": {
@@ -3838,7 +3846,7 @@
       "specialist_directives": {
         "range": "01–08",
         "rule": "Read latest CEO-approved GitHub originals and confirm scope/version before applying. Do not guess the mapping or approve unpublished candidates.",
-        "index_status": "01, 02, 03, 05, 06, 07 verified; remaining numbered originals require individual verification",
+        "index_status": "01, 02, 03, 05, 06, 07, 08 verified; remaining numbered originals require individual verification",
         "verified_refs": {
           "01": {
             "id": "SL-COO-01-V4.0",
@@ -3863,6 +3871,10 @@
           "07": {
             "id": "SL-COO-07-V4.0",
             "ref": "rules.calendar_progress_reporting_directive_v4_0"
+          },
+          "08": {
+            "id": "SL-COO-08-V4.0",
+            "ref": "rules.incident_recovery_directive_v4_0"
           }
         }
       },
@@ -4227,7 +4239,8 @@
         "next": "Test approved authenticated encoder-to-platform path in existing free environment before advancing; follow approved 08 only once matched."
       },
       "new_tasks": 0,
-      "cost_jpy": 0
+      "cost_jpy": 0,
+      "recovery_authority": "rules.incident_recovery_directive_v4_0"
     },
     "global_market_directive_v4_0": {
       "id": "SL-COO-06-V4.0",
@@ -4351,6 +4364,52 @@
       },
       "new_automations": 0,
       "additional_cost_jpy": 0
+    },
+    "incident_recovery_directive_v4_0": {
+      "id": "SL-COO-08-V4.0",
+      "revision": "4.0",
+      "formal": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/science-lab-incident-prevention-recovery-v4.0-20261212.md",
+        "commit": "73f884b73c89870ffcf976d4ccd29b3d7877ffe6",
+        "blob": "ef883c9168b6ba0fa951f5293653410edfec3b86",
+        "readback": true
+      },
+      "scope": "all departments; incident severity distinct from overall V4 work priority",
+      "priority": {
+        "P0": "major publish incident, scientific error, major rights/safety issue",
+        "P1": "confirmed release at risk, automation stopped",
+        "P2": "production, quality, research",
+        "P3": "market and future plans"
+      },
+      "initial": "Cause isolation targeted within one run, mitigation started in same run; verified facts and hypotheses separate. Stop only affected dependency.",
+      "retries": "No retry without changed conditions; bounded and legitimate alternative for transient issues only; never evade auth, limits, rights or security.",
+      "audit_fields": [
+        "stable_id",
+        "occurred_at",
+        "team",
+        "verified_cause_or_hypothesis",
+        "effect",
+        "mitigation",
+        "dependency",
+        "earliest_feasible_jst_or_null",
+        "next_check",
+        "completion_criteria",
+        "independent_evidence"
+      ],
+      "closure": "root cause resolved, real environment behavior independently verified, durable evidence saved and reread. Automation requires scheduled output, not enable flag. Send verified material changes only.",
+      "parent": "CENTRAL-RECOVERY-20261212-001 and existing orders; retained deadline 2026-12-13T23:59:00+09:00 JST",
+      "recheck": "2026-12-12T15:00:00+09:00",
+      "evidence": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "audit/incident-recovery-v4-pre-run-check-20261212.json",
+        "commit": "87c6c0e087c1274710195b6a0dddc69edf057c90",
+        "blob": "b7860c580aca93cbbc156c2ce8fa5f994ac999c3",
+        "readback": true
+      },
+      "next": "Use existing successor and independent read-only task. Do not reactivate paused legacy tasks, schedule duplicates, or replay before a changed condition. At cutoff preserve baseline and report causes, authorized alternatives, dependency and evidence-based next date or unknown.",
+      "new_automations": 0,
+      "cost_jpy": 0
     }
   },
   "items": [
