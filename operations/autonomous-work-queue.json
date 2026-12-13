@@ -8292,6 +8292,20 @@
     },
     {
       "id": "MMT-EP03-08-RESEARCH-ADVANCE",
+      "coo_forward_20261213_01": {
+          "instruction_id": "SL-MMT-EP03-20261213-01",
+          "status": "EP03 CH03 JA/ES delta corrected, four private review editions decode checked; no final audit or bookings",
+          "record": {
+            "repo": "Cryptoanikiver3/science-lab-production",
+            "path": "production/mmt-ep03/forward-release-log-20261213.json",
+            "commit": "58cd6e68b7adcf63fadeaac6d83d670107537a6b",
+            "blob": "826da52a00ac052ff269d4d020f07f7d29f829f7"
+          },
+          "submission_target_jst": "2026-12-16 18:00",
+          "reservation_target_jst": "2026-12-17 23:59",
+          "public": "Existing Dec20 local per market only; no early public release",
+          "mode": "Preserve all existing reservations/announcements and tasks; no duplicate production. HQ04 starts only after exact bundle notification."
+        },
       "priority": 1.8,
       "status": "ready",
       "owner": "GPT research; Mochimochi production/distribution when eligible",
