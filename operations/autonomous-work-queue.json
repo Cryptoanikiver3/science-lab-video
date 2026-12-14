@@ -3,6 +3,30 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "coo_reform_20261214_01": {
+      "id": "SL-COO-REFORM-20261214-01",
+      "effective_jst": "2026-12-14T09:22:51+09:00",
+      "approval": {
+        "final": "村上CEO直接確認・公開承認",
+        "hq04_mandatory": false,
+        "carry_forward": "対象版と承認範囲が一致する既承認は保持。内容承認と公開承認を混同しない。",
+        "unchanged": [
+          "科学的正確性",
+          "素材利用権利・著作権",
+          "安全性",
+          "制作技術検査",
+          "Studio登録物同一性・著作権・処理確認"
+        ]
+      },
+      "proof": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/sl-coo-reform-20261214-01.json",
+        "commit": "0cf98ff961866dd0574d69b05e3f8f42b947e3ca",
+        "blob": "85340222d63fa2b6635f0ea9cfe34168adb1f844"
+      },
+      "scope": "過去の独立最終監査を必須とする制作・公開条項に優先。研究独立性・権利・技術確認・外部投稿制限は維持。",
+      "authority": "CEO"
+    },
     "five_hq_v6_0": {
       "id": "SL-FIVE-HQ-V6.0",
       "path": "operations/SL-FIVE-HQ-V6.0-20261213.json",
