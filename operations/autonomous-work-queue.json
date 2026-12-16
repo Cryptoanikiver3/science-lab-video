@@ -3,6 +3,26 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "comment_response_startup_20261217_01": {
+      "directive_id": "SL-COMMENT-20261217-01",
+      "source": {
+        "repository": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/SL-COMMENT-20261217-01.md",
+        "commit": "0c2fa1a04f7df34283873e6a93af28bba29e05a1",
+        "blob": "29df1be2050551a5687db179a7967957920eb040"
+      },
+      "trigger": "SCIENCE LAB業務の起動・再開時の最初の確認。既存の毎時照合は閲覧と報告のみ。",
+      "scope": "YouTube全チャンネルの本編・Shorts・コミュニティの公開コメントと返信スレッド（未返信フィルターだけに依存しない）、X返信・メンション、Instagram投稿・リール・ストーリーズ。",
+      "response": "COOのみ、REC-01に抵触しない範囲で、正当な未対応の質問・感想に相手の言語で具体的に1回返信。ハート・高評価だけは未返信。事実確認が必要なら受領を伝え、確認後に同スレッドで追記。非公開の反応は非公開のまま。スパム・嫌がらせ・個人情報は公開返信なし。送信前後に公式画面を照合し、反映不明なら再送しない。アクセス不能・部分確認は未確認。",
+      "constraints": "REC-01維持。新規タスク・追加費用・重複返信なし。",
+      "initial_check": {
+        "date_jst": "2026-12-17",
+        "youtube": "公開コメントを4チャンネルで確認。日本語1スレッド・既存の公式返信を再確認し再送なし。英語・台湾繁体字・西語は表示0件。",
+        "instagram": "コメント通知と直近投稿・リールを部分確認。ストーリーズ反応の全件は未確認。",
+        "x": "公式通知への接続がHTTP 403。返信・メンション未確認。",
+        "new_replies": 0
+      }
+    },
     "coo_reform_20261214_01": {
       "id": "SL-COO-REFORM-20261214-01",
       "effective_jst": "2026-12-14T09:22:51+09:00",
