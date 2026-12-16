@@ -3,6 +3,31 @@
   "policy": "V1.3",
   "episode": "MMT-01-EP01",
   "rules": {
+    "central_youtube_growth_consultation_20261217": {
+      "request_id": "SL-YT-GROWTH-20261217-01",
+      "status": "OPINIONS_REQUESTED_NOT_RECEIVED",
+      "authority": "村上CEO 2026-12-17 00:35 JSTの具申要請。実施決定・予約変更・外部送信承認ではない。",
+      "route": "中央統帥部が既存経路でHQ01〜05の具申を集約。回答受領・採否・執行を区別。新規タスクなし。",
+      "review": {
+        "video": "https://www.youtube.com/watch?v=xS_Zctv-dVc",
+        "evidence": "YouTubeの日本語文字起こしを確認。5:03〜切り口と対象視聴者、7:27〜動画別のCTRと平均視聴時間、10:00〜テーマを揃え月間で判断。",
+        "official": [
+          "https://support.google.com/youtube/answer/16559650",
+          "https://support.google.com/youtube/answer/16533387",
+          "https://support.google.com/youtube/answer/11914225",
+          "https://support.google.com/youtube/answer/16391400"
+        ],
+        "not_adopted": "15%・40〜47本は母集団と元データ未確認。2027年の小規模チャンネル一律優遇、CTR最優先、固定的なおすすめ段階を公式仕様と断定しない。"
+      },
+      "requests": {
+        "HQ01": "各市場でシリーズ別の想定視聴者、現地の検索語と競合を確認。1市場1シリーズから優先順位を具申。",
+        "HQ02": "各話の視聴者が抱く問い1つ、映像で示せる証拠1つ、言えないこと1つ。例：SP02は最後の1回が上がらない理由を検討し、グリコーゲン不足と断定しない。",
+        "HQ03": "次の未予約の日本語本編1本でサムネのみを比較。Studio検証機能が利用可能な場合に限る。CTRと冒頭30秒維持、視聴時間を記録。YouTube標準テストは視聴時間を重視。",
+        "HQ04": "タイトル・サムネ・冒頭と実際の結果の一致、権利、科学的な限界を助言として確認。再度の必須監査や承認待ちは追加しない。",
+        "HQ05": "公開後7日と28日で言語・シリーズ・形式・流入元別に計測。長尺の表示回数・CTR・30秒維持・視聴時間、Shortsの視聴選択・維持、測定可能な本編への流入、再訪。分母と未取得を明記。SL-COMMENT-20261217-01と既存報告経路を使用。"
+      },
+      "central_decision_proposal": "既存4チャンネルと承認済み予約を維持。MMT・AI COMMAND・INTELLIGENCEはシリーズ別に評価。SP02は特別編として別集計。28日でベースラインと比較、同じ期間・形式・流入元を用い、少数のときは採否保留。CEO採否前は本番変更なし。追加費用・新規自動タスク・重複投稿なし。"
+    },
     "comment_response_startup_20261217_01": {
       "directive_id": "SL-COMMENT-20261217-01",
       "source": {
