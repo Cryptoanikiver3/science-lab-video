@@ -164,6 +164,12 @@
       "added_cost_jpy": 0
     },
     "revenue_maximization_2027_v1": {
+      "operating_supplement": {
+        "repo": "Cryptoanikiver3/science-lab-production",
+        "path": "operations/revenue/20261219/README.md",
+        "commit": "abb0453e4da84e9a99113364f04c100627c608b0",
+        "blob": "b6cfd358384ee67c29f3aae33e7c116227811abf"
+      },
       "status": "approved policy applied as observation and management targets; no sales guaranteed",
       "private_reference": {
         "repo": "Cryptoanikiver3/science-lab-production",
